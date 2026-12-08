@@ -71,7 +71,9 @@
     "car-t",
     "onc",
     "research",
-    "modality"
+    "modality",
+    "cgt",
+    "io"
    ],
    "points": [
     "Anito-cel (CAR-T ต้าน BCMA สำหรับ multiple myeloma) จะแสดงข้อมูล iMMagine-1 ติดตามผลอย่างน้อย 18 เดือน และ BLA มีกำหนด PDUFA 23 ธ.ค. 2026",
@@ -102,7 +104,9 @@
     "onc",
     "research",
     "modality",
-    "asia"
+    "asia",
+    "cgt",
+    "io"
    ],
    "points": [
     "In vivo CAR-T คือการฉีดตัวพาหะยีนเข้าร่างกายให้สร้าง CAR-T เองโดยไม่ต้องเก็บเซลล์ไปผลิตนอกร่างกาย",
@@ -132,7 +136,8 @@
     "car-t",
     "research",
     "modality",
-    "asia"
+    "asia",
+    "cgt"
    ],
    "points": [
     "งานตีพิมพ์ใน NEJM (ก.ย. 2026) ของ JY231 จาก Shenzhen Genocury ร่วมกับ Tongji Hospital ในผู้ป่วย 16 ราย (MS, MOGAD, myasthenia gravis, myopathy)",
@@ -161,7 +166,8 @@
    "tags": [
     "car-t",
     "research",
-    "modality"
+    "modality",
+    "cgt"
    ],
    "points": [
     "รายงานผู้ป่วย 13 ราย 14 การตั้งครรภ์ หลังได้ CAR-T รักษาโรคภูมิต้านตนเอง (8 รายเป็น SLE)",
@@ -192,7 +198,8 @@
     "fda",
     "onc",
     "modality",
-    "asia"
+    "asia",
+    "io"
    ],
    "points": [
     "Summit Therapeutics และ Akeso ได้รับ complete response letter สำหรับ ivonescimab + เคมีบำบัด",
@@ -221,7 +228,8 @@
    "tags": [
     "mab",
     "onc",
-    "modality"
+    "modality",
+    "io"
    ],
    "points": [
     "ได้ยามาจากการซื้อ Merus มูลค่า 8 พันล้านดอลลาร์",
@@ -250,7 +258,8 @@
    "tags": [
     "mab",
     "deal",
-    "onc"
+    "onc",
+    "io"
    ],
    "points": [
     "Visugromab เป็นแอนติบอดีต้าน GDF-15 โปรตีนที่เนื้องอกใช้กดภูมิคุ้มกัน",
@@ -306,7 +315,8 @@
    "tags": [
     "mab",
     "fda",
-    "onc"
+    "onc",
+    "io"
    ],
    "points": [
     "รวมแอนติบอดี PD-L1 (Imfinzi) กับ ADC ต้าน Nectin-4 (Padcev)",
@@ -388,7 +398,8 @@
    "tags": [
     "mab",
     "fda",
-    "onc"
+    "onc",
+    "io"
    ],
    "points": [
     "ครอบคลุมทั้ง Keytruda ทางหลอดเลือดและ Keytruda Qlex ใต้ผิวหนัง",
@@ -547,7 +558,8 @@
    "tags": [
     "mfg",
     "deal",
-    "car-t"
+    "car-t",
+    "cgt"
    ],
    "points": [
     "เป็นการซื้อกิจการใหญ่อันดับ 2 ในประวัติศาสตร์ของ Merck KGaA",
@@ -628,7 +640,9 @@
     "car-t",
     "mab",
     "research",
-    "modality"
+    "modality",
+    "cgt",
+    "io"
    ],
    "points": [
     "ยาใหม่ได้รับอนุมัติเร็วกว่าข้อมูลว่าควรใช้ลำดับใดดีที่สุด",
@@ -659,7 +673,9 @@
     "onc",
     "research",
     "modality",
-    "asia"
+    "asia",
+    "cgt",
+    "io"
    ],
    "points": [
     "ผู้ป่วย 10 ราย รักษามาแล้วมัธยฐาน 3 สูตร 70% เคยได้ยา 3 กลุ่มหลัก",
@@ -691,7 +707,8 @@
     "mab",
     "onc",
     "research",
-    "modality"
+    "modality",
+    "io"
    ],
    "points": [
     "Phase 3 (n=563) ผู้ป่วย ES-SCLC ที่ไม่ลุกลามหลังเคมีบำบัดร่วมภูมิคุ้มกันบำบัด",
@@ -719,7 +736,8 @@
     "mab",
     "onc",
     "research",
-    "asia"
+    "asia",
+    "io"
    ],
    "points": [
     "Phase 3 (n=455) ในจีน มะเร็งปอด nonsquamous ที่ไม่มี EGFR/ALK เทียบกับเคมี + pembrolizumab",
@@ -747,7 +765,8 @@
     "mab",
     "onc",
     "research",
-    "modality"
+    "modality",
+    "io"
    ],
    "points": [
     "Phase 1/2 (n=52) ผู้ป่วยมะเร็งก้อนที่ดื้อยา checkpoint inhibitor",
@@ -775,7 +794,9 @@
     "car-t",
     "onc",
     "research",
-    "modality"
+    "modality",
+    "cgt",
+    "io"
    ],
    "points": [
     "Ori-C101 (GPC3 CAR-T) มะเร็งตับ: ORR 50% และ 66.7% ที่ขนาด RP2D, OS มัธยฐาน 21.4 เดือน",
@@ -941,7 +962,8 @@
    "tags": [
     "mfg",
     "car-t",
-    "research"
+    "research",
+    "cgt"
    ],
    "points": [
     "เน้นคุณภาพผลิตภัณฑ์ที่ได้ ไม่บังคับให้ทุกโรงงานใช้อุปกรณ์เดียวกัน",
@@ -1076,7 +1098,9 @@
     "reg",
     "car-t",
     "asia",
-    "onc"
+    "onc",
+    "cgt",
+    "io"
    ],
    "points": [
     "พัฒนาโดย Genepeutic Bio ต่อยอดงานวิจัยของมหาวิทยาลัยมหิดล (ศ.นพ.สุรเดช หงส์อิง) ขึ้นทะเบียน 12 พ.ย. 2026",
@@ -1134,7 +1158,8 @@
     "biosim",
     "mab",
     "asia",
-    "reg"
+    "reg",
+    "io"
    ],
    "points": [
     "Phase 3 (n=555) ใน NSCLC: ORR 34.6% เทียบ 37.9% อยู่ในเกณฑ์เทียบเท่า",
@@ -1206,6 +1231,308 @@
     "NETTER-3 tests first-line Lu-177 dotatate; NET RETREAT tests retreatment"
    ],
    "added": "2026-12-08T13"
+  },
+  {
+   "id": "utsw-egfr-gbm-io",
+   "kind": "paper",
+   "date": "2026-12-08",
+   "source": "Neuro-Oncology / News-Medical",
+   "url": "https://news-medical.net/news/20261208/Ligand-driven-EGFR-activation-boosts-glioblastoma-checkpoint-inhibitor-response.aspx",
+   "tags": [
+    "io",
+    "onc",
+    "research"
+   ],
+   "title": "Neuro-Oncology: กระตุ้น EGFR ด้วย ligand ทำให้ glioblastoma ตอบสนองต่อ checkpoint inhibitor ดีขึ้น",
+   "title_en": "Ligand-driven EGFR activation boosts glioblastoma checkpoint-inhibitor response",
+   "key": "กระตุ้น EGFR ที่มีจำนวนยีนเกินใน glioblastoma ช่วยเปิดทางให้ immunotherapy ได้ผลในหนูทดลอง",
+   "key_en": "Activating amplified EGFR helped immunotherapy work against glioblastoma in mice",
+   "points": [
+    "ทีม UT Southwestern (Amyn Habib) ตีพิมพ์ใน Neuro-Oncology",
+    "glioblastoma ราวครึ่งหนึ่งมียีน EGFR เกินจำนวน เมื่อกระตุ้น EGFR จะเปิดการทำงานของ STAT1 และดึง T cell เข้าเนื้องอก",
+    "ให้ checkpoint inhibitor ร่วมกับ ligand ที่จับ EGFR ทำให้หนูรอดชีวิตนานขึ้นชัดเจน ในโมเดลที่ดื้อต่อการรักษาแต่ละแบบเดี่ยว ๆ",
+    "กลไกเดียวกันพบในเซลล์มะเร็งปอด เต้านม และกระเพาะปัสสาวะ แต่ยังไม่ได้ทดสอบในผู้ป่วย"
+   ],
+   "points_en": [
+    "UT Southwestern team (Amyn Habib), published in Neuro-Oncology",
+    "About half of glioblastomas carry extra EGFR copies; activating EGFR switches on STAT1 and draws T cells into tumors",
+    "Checkpoint inhibitor plus an EGFR-binding ligand clearly improved survival in a model resistant to either alone",
+    "The same pathway appeared in lung, breast and bladder cancer cells; not yet tested in patients"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "intismeran-filing",
+   "kind": "news",
+   "date": "2026-12-07",
+   "source": "Pharmaceutical Technology",
+   "url": "https://pharmaceutical-technology.com/news/fda-revamps-mrna-policies-ahead-of-modernas-cancer-vaccine-filing",
+   "tags": [
+    "io",
+    "fda",
+    "reg",
+    "modality",
+    "onc"
+   ],
+   "title": "FDA ปรับแนวทางกำกับยา mRNA ก่อน Moderna และ MSD ยื่นวัคซีนมะเร็งเฉพาะบุคคล intismeran",
+   "title_en": "FDA revamps mRNA policies ahead of Moderna and MSD cancer vaccine filing",
+   "key": "Moderna และ MSD จะยื่น intismeran วัคซีน mRNA รักษามะเร็งเฉพาะบุคคลต่อ FDA ภายในสิ้นเดือน ธ.ค. 2026",
+   "key_en": "Moderna and MSD plan to file the personalized mRNA cancer vaccine intismeran with the FDA by end of December 2026",
+   "points": [
+    "intismeran autogene เป็นวัคซีน mRNA เฉพาะบุคคลห่อใน lipid nanoparticle (LNP) พัฒนาร่วมกับ MSD",
+    "CBER ร่วมกับ NIAID ตรวจสอบและเทียบวิธีวิเคราะห์ผลิตภัณฑ์ mRNA-LNP เพื่อหาวิธีที่ใช้อ้างอิงทางกฎระเบียบได้",
+    "FDA ทบทวนกรอบความปลอดภัยและมาตรฐานควบคุมคุณภาพ และดูว่าแนวทางเดิมยังเหมาะกับ mRNA-LNP หรือไม่",
+    "ประเด็น CMC ของ mRNA จะมีผลโดยตรงต่อการพิจารณาวัคซีนมะเร็งตัวแรกของกลุ่มนี้"
+   ],
+   "points_en": [
+    "Intismeran autogene is a personalized LNP-encapsulated mRNA vaccine co-developed with MSD",
+    "CBER and NIAID will independently validate and compare analytical methods for mRNA-LNP products",
+    "FDA is reviewing safety frameworks and quality standards, and whether existing guidance fits mRNA-LNP products",
+    "mRNA CMC expectations will shape review of the first cancer vaccine in this class"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "vnx101-ash",
+   "kind": "trial",
+   "date": "2026-12-04",
+   "source": "Vironexis / BioSpace",
+   "url": "https://www.biospace.com/press-releases/vironexis-announces-oral-presentation-of-interim-first-in-human-data-on-vnx-101-a-single-infusion-t-cell-engager-gene-therapy-at-the-68th-ash-annual-meeting",
+   "tags": [
+    "cgt",
+    "io",
+    "onc",
+    "modality",
+    "research"
+   ],
+   "title": "VNX-101 ยีนบำบัดที่ให้ร่างกายผลิต T-cell engager เอง เตรียมนำเสนอข้อมูลในคนครั้งแรกที่ ASH 2026",
+   "title_en": "VNX-101, a single-infusion T-cell engager gene therapy, to present first-in-human data at ASH 2026",
+   "key": "ยีนบำบัด AAV ฉีดครั้งเดียวให้ตับผลิต bispecific CD19×CD3 เอง รายงานโรคสงบแบบ MRD-negative ใน ALL",
+   "key_en": "One-dose AAV gene therapy makes the liver produce a CD19×CD3 bispecific; MRD-negative remissions reported in ALL",
+   "points": [
+    "VNX-101 ใช้ AAV ทางกระแสเลือดให้ร่างกายผลิต GP101 ซึ่งเป็น bispecific T-cell engager จับ CD19 และ CD3",
+    "เป้าหมายคือมะเร็งเม็ดเลือด CD19+ ที่กลับเป็นซ้ำหรือดื้อยา เริ่มจาก ALL",
+    "บริษัทระบุว่าเห็นโรคสงบลึกแบบ MRD-negative อย่างรวดเร็ว แต่ยังไม่เปิดตัวเลข",
+    "นำเสนอปากเปล่าที่ ASH วันที่ 12 ธ.ค. 2026 โดย Nicholas Short จาก MD Anderson"
+   ],
+   "points_en": [
+    "VNX-101 uses systemic AAV to make the body produce GP101, a CD19×CD3 T-cell engager",
+    "Targets relapsed/refractory CD19+ blood cancers, starting with ALL",
+    "Company reports rapid, deep MRD-negative remissions but has not released numbers",
+    "Oral presentation at ASH on Dec 12, 2026, by Nicholas Short of MD Anderson"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "latus-lts201",
+   "kind": "trial",
+   "date": "2026-12-02",
+   "source": "Latus Bio / BioSpace",
+   "url": "https://www.biospace.com/press-releases/latus-bio-announces-fda-clearance-of-its-ind-application-for-lts-201-an-investigational-msh3-lowering-gene-therapy-for-huntingtons-disease",
+   "tags": [
+    "cgt",
+    "fda",
+    "lifesci"
+   ],
+   "title": "FDA อนุญาต IND ยีนบำบัด LTS-201 ลด MSH3 สำหรับโรคฮันติงตัน",
+   "title_en": "FDA clears IND for LTS-201, an MSH3-lowering gene therapy for Huntington’s disease",
+   "key": "ยีนบำบัด AAV ตัวแรกที่มุ่งลด MSH3 ได้ไฟเขียวเข้า Phase 1/2 ในโรคฮันติงตัน",
+   "key_en": "First AAV gene therapy aimed at lowering MSH3 cleared for a Phase 1/2 Huntington’s trial",
+   "points": [
+    "ใช้ capsid AAV-DB-3 ส่ง microRNA ลด MSH3 เข้าเซลล์ประสาทใน striatum ผ่านการฉีดที่ globus pallidus",
+    "ในลิง ฉีดครั้งเดียวลด MSH3 mRNA ได้ 48–94% ในเซลล์ประสาทเป้าหมายมากกว่า 90%",
+    "Phase 1/2 (NCT07965763) ในผู้ป่วยระยะเริ่มมีอาการ วัดความปลอดภัย NfL ในน้ำไขสันหลัง และ MRI",
+    "ยังไม่มียารักษาที่ชะลอโรคฮันติงตันได้"
+   ],
+   "points_en": [
+    "AAV-DB-3 capsid delivers an MSH3-lowering microRNA to striatal neurons via the globus pallidus",
+    "In primates, one dose cut MSH3 mRNA 48–94% in over 90% of target neurons",
+    "Phase 1/2 (NCT07965763) in early symptomatic patients; safety, CSF NfL and MRI endpoints",
+    "No disease-modifying Huntington’s therapy is approved"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "zolgensma-tumors",
+   "kind": "news",
+   "date": "2026-11-09",
+   "source": "BioSpace",
+   "url": "https://www.biospace.com/drug-development/novartis-confirms-9-reported-cases-of-tumors-in-patients-treated-with-zolgensma",
+   "tags": [
+    "cgt",
+    "fda",
+    "reg"
+   ],
+   "title": "FDA สอบสวนยีนบำบัด Zolgensma หลังพบเนื้องอก 9 รายในผู้ที่เคยได้รับยา",
+   "title_en": "FDA investigates Novartis’ Zolgensma after 9 tumor cases",
+   "key": "พบเนื้องอก 9 รายหลังรับ Zolgensma โดย 2 รายพบ vector แทรกเข้า DNA แต่ FDA ยังมองว่าประโยชน์มากกว่าความเสี่ยง",
+   "key_en": "Nine tumors after Zolgensma, two with vector integration; FDA still sees benefit outweighing risk",
+   "points": [
+    "Novartis ยืนยันเนื้องอก 9 รายนับตั้งแต่อนุมัติปี 2019 จากผู้ป่วยกว่า 6,000 ราย",
+    "2 รายพบ AAV vector แทรกเข้าจีโนม อีก 7 รายยังไม่พบความเชื่อมโยงกับยา",
+    "FDA ให้ติดตามผู้ป่วยเรื่องเนื้องอก และความเสี่ยงนี้ครอบคลุม Itvisma ที่ใช้ vector เดียวกัน",
+    "เป็นสัญญาณความปลอดภัยระยะยาวที่ทั้งวงการยีนบำบัด AAV ต้องจับตา"
+   ],
+   "points_en": [
+    "Novartis confirmed 9 tumors since the 2019 approval, among more than 6,000 treated patients",
+    "Two cases showed AAV vector integration; the other seven are not causally linked",
+    "FDA asks for tumor monitoring; the risk also applies to Itvisma, which uses the same vector",
+    "A long-term safety signal the whole AAV field is watching"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "amsokicel-sitc",
+   "kind": "trial",
+   "date": "2026-11-09",
+   "source": "MD Anderson (SITC 2026)",
+   "url": "https://www.mdanderson.org/newsroom/research-newsroom/sitc-2026--ut-md-anderson-highlights-advances-in-cancer-immunoth.h00-159860079.html",
+   "tags": [
+    "io",
+    "cgt",
+    "onc",
+    "research",
+    "modality"
+   ],
+   "title": "SITC 2026: TIL ดัดแปลงยีน amsoki-cel ตอบสนอง 66.7% ในเมลาโนมาที่ดื้อ checkpoint inhibitor",
+   "title_en": "SITC 2026: engineered TIL amsoki-cel shows 66.7% response in checkpoint-refractory melanoma",
+   "key": "TIL ดัดแปลงยีนให้ผลตอบสนอง 66.7% ในเมลาโนมาที่ดื้อ immunotherapy โดยไม่มีพิษจำกัดขนาดยา",
+   "key_en": "Engineered TIL gave a 66.7% response rate in immunotherapy-refractory melanoma with no dose-limiting toxicity",
+   "points": [
+    "amsoki-cel (OBX-115) รวมข้อมูล 2 การศึกษาระยะแรกในผู้ป่วยเมลาโนมาที่ลุกลามหลังใช้ checkpoint inhibitor",
+    "ที่ขนาดยาแนะนำ ORR 66.7% มี complete response 2 ราย",
+    "ผู้ป่วย 37 รายไม่มี dose-limiting toxicity ไม่มีการเสียชีวิตจากยา และไม่ต้องเข้า ICU",
+    "อีกงานคือ SOT201 (PD-1 ร่วมกระตุ้นภูมิ) ควบคุมโรคได้ 63.6% ใน 22 รายที่ผ่านการรักษามาแล้วเฉลี่ย 3 สูตร"
+   ],
+   "points_en": [
+    "amsoki-cel (OBX-115): pooled data from two early trials in melanoma progressing after checkpoint inhibitors",
+    "ORR 66.7% at the recommended Phase 2 dose, with 2 complete responses",
+    "Across 37 patients, no dose-limiting toxicities, treatment-related deaths or ICU admissions",
+    "Also: SOT201 (PD-1 plus immune stimulation) achieved 63.6% disease control in 22 heavily pretreated patients"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "dc-pedglio-apheresis",
+   "kind": "paper",
+   "date": "2026-12-01",
+   "source": "J Clin Apher (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43058036",
+   "tags": [
+    "dc",
+    "cgt",
+    "mfg",
+    "onc",
+    "research"
+   ],
+   "title": "J Clin Apher: บทเรียนการเก็บ monocyte และผลิตวัคซีน dendritic cell WT1 mRNA ในเด็กเป็นมะเร็งสมอง",
+   "title_en": "From vein to vaccine: monocyte apheresis and dendritic cell vaccine manufacturing in children",
+   "key": "งานจริงจากการผลิตวัคซีน dendritic cell ในเด็ก แนะนำให้ monocyte ก่อนเก็บอย่างน้อย 240/μL",
+   "key_en": "Real-world dendritic cell vaccine manufacturing in children recommends a pre-apheresis monocyte count of at least 240/μL",
+   "points": [
+    "Antwerp University Hospital ประเทศเบลเยียม ในการทดลอง ADDICT-pedGLIO (NCT04911621)",
+    "วิเคราะห์เด็ก 10 รายที่เป็น high-grade glioma หรือ DMG เทียบกับผู้ใหญ่ 22 ราย ที่ผลิตวัคซีน DC electroporate WT1 mRNA",
+    "ปริมาณเลือดที่ผ่านเครื่อง อัตราไหล และ monocyte ตั้งต้น สัมพันธ์กับผลผลิต CD14+",
+    "การทำ apheresis ซ้ำหลายรอบเพิ่มผลข้างเคียงและลดประสิทธิภาพ แนะนำใช้สายสวนหลอดเลือดดำส่วนกลางและเฝ้าระวังเกลือแร่"
+   ],
+   "points_en": [
+    "Antwerp University Hospital, Belgium, within the ADDICT-pedGLIO trial (NCT04911621)",
+    "10 children with high-grade glioma or DMG compared with 22 adults; WT1 mRNA-electroporated DC vaccines",
+    "Processed blood volume, flow rate and baseline monocytes correlated with CD14+ yield",
+    "Repeated processing raised adverse events and lowered efficiency; central lines and electrolyte monitoring advised"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "neuroblastoma-mrna-vax",
+   "kind": "paper",
+   "date": "2026-12-07",
+   "source": "Molecular Therapy Oncology / ScienceDaily",
+   "url": "https://sciencedaily.com/releases/2026/12/261201005928.htm",
+   "tags": [
+    "io",
+    "onc",
+    "research",
+    "modality"
+   ],
+   "title": "วัคซีน mRNA เป้า GPC2 ลดขนาดเนื้องอก neuroblastoma ในหนูได้ 70%",
+   "title_en": "mRNA vaccine targeting GPC2 shrinks neuroblastoma tumors by 70% in mice",
+   "key": "วัคซีน mRNA เป้า GPC2 ลดขนาดมะเร็ง neuroblastoma ในหนูได้ 70% แต่ยังไม่ทดสอบในคน",
+   "key_en": "GPC2-targeted mRNA vaccine cut neuroblastoma size by 70% in mice; not yet tested in humans",
+   "points": [
+    "RCSI ไอร์แลนด์ ร่วมกับ Queen’s University Belfast ตีพิมพ์ใน Molecular Therapy Oncology",
+    "ใช้ peptide nanoparticle ที่ประกอบตัวเองห่อ mRNA ของโปรตีน Glypican 2 (GPC2) บนผิวเซลล์มะเร็ง",
+    "ชะลอการเกิดเนื้องอก 10–11 วัน และลดขนาดเนื้องอก 70% ในหนู",
+    "เป็นงานพรีคลินิก ยังต้องพัฒนาต่อก่อนทดสอบในเด็ก"
+   ],
+   "points_en": [
+    "RCSI with Queen’s University Belfast, in Molecular Therapy Oncology",
+    "Self-assembling peptide nanoparticles carry mRNA for Glypican 2 (GPC2), a tumor surface protein",
+    "Delayed tumor onset by 10–11 days and cut tumor size by 70% in mice",
+    "Preclinical only; human testing has not started"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "dc-vaccine-review",
+   "kind": "paper",
+   "date": "2026-07-24",
+   "source": "Frontiers in Immunology",
+   "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1902454/full",
+   "tags": [
+    "dc",
+    "io",
+    "onc",
+    "research",
+    "asia"
+   ],
+   "title": "Frontiers in Immunology: ภาพรวมวัคซีน dendritic cell ในการรักษามะเร็ง",
+   "title_en": "Dendritic cell-based vaccines in cancer immunotherapy: a review",
+   "key": "วัคซีน dendritic cell ปลอดภัยและมีผลในบางมะเร็ง แต่ได้ผลดีที่สุดเมื่อใช้ร่วมกับยาอื่น",
+   "key_en": "Dendritic cell vaccines are safe with activity in some cancers, but work best in combinations",
+   "points": [
+    "รีวิวจาก West China Hospital ครอบคลุมวัคซีน DC 3 แบบ: tumor lysate, neoantigen และ DC-derived vesicles",
+    "DCVax-L ใน glioblastoma รายใหม่: OS มัธยฐาน 19.3 vs 16.5 เดือน, รอดชีวิต 5 ปี 13.0% vs 5.7%",
+    "FDC101 ใน AML (n=20): รอดชีวิต 5 ปี 75%; KSD-101 ในโรคจาก EBV: CR ทั้ง 9 ราย",
+    "ข้อจำกัดคือความหลากหลายของ DC สภาพกดภูมิในเนื้องอก และต้นทุนการผลิตสูง จึงเสนอใช้ร่วมกับเคมีบำบัด รังสี หรือ checkpoint inhibitor"
+   ],
+   "points_en": [
+    "West China Hospital review of three DC platforms: tumor lysate, neoantigen and DC-derived vesicles",
+    "DCVax-L in newly diagnosed GBM: median OS 19.3 vs 16.5 months; 5-year survival 13.0% vs 5.7%",
+    "FDC101 in AML (n=20): 75% 5-year OS; KSD-101 in EBV disease: all 9 patients achieved CR",
+    "Limits include DC heterogeneity, tumor immunosuppression and high manufacturing cost; combinations proposed"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "cellxlife-mayo-dc",
+   "kind": "news",
+   "date": "2026-06-16",
+   "source": "BioPharm International",
+   "url": "https://www.biopharminternational.com/view/cellxlife-licenses-mayo-clinic-fr-alpha-targeting-dendritic-cell-vaccine-ovarian-cancer",
+   "tags": [
+    "dc",
+    "io",
+    "deal",
+    "onc"
+   ],
+   "title": "CellxLife ได้สิทธิ์วัคซีน dendritic cell เป้า FRα ของ Mayo Clinic สำหรับมะเร็งรังไข่",
+   "title_en": "CellxLife licenses Mayo Clinic’s FRα-targeting dendritic cell vaccine for ovarian cancer",
+   "key": "วัคซีน dendritic cell ของ Mayo Clinic สำหรับมะเร็งรังไข่ถูก license ออกเพื่อเดินหน้า Phase 2",
+   "key_en": "Mayo Clinic’s ovarian cancer dendritic cell vaccine licensed out to advance in Phase 2",
+   "points": [
+    "วัคซีน DC จากเซลล์ผู้ป่วยเอง เป้า folate receptor alpha (FRα) ในมะเร็งรังไข่กลับเป็นซ้ำหรือความเสี่ยงสูง",
+    "กลไกคู่: ฆ่าเซลล์ที่มี FRα และกระตุ้น Th17 เพื่อต้าน Treg",
+    "บริษัทอ้าง Phase 1 ราว 40% ปลอดมะเร็งนานอย่างน้อย 10 ปี เทียบเกณฑ์ประวัติราว 10% (ยังไม่มีการตีพิมพ์ยืนยัน)",
+    "อยู่ใน Phase 2 สองการศึกษา ยังไม่ได้รับอนุมัติ"
+   ],
+   "points_en": [
+    "Autologous DC vaccine targeting folate receptor alpha (FRα) in recurrent or high-risk ovarian cancer",
+    "Dual mechanism: kills FRα+ cells and induces Th17 cells that counter Tregs",
+    "Companies cite ~40% of Phase 1 patients cancer-free for 10+ years vs a ~10% benchmark (not peer-reviewed)",
+    "In two Phase 2 trials; not approved"
+   ],
+   "added": "2026-12-08"
   }
  ],
  "calendar": [
