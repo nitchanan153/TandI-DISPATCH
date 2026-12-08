@@ -40,7 +40,8 @@
    "tags": [
     "mab",
     "onc",
-    "research"
+    "research",
+    "modality"
    ],
    "points": [
     "Mosunetuzumab (CD20×CD3 bispecific) + lenalidomide ในมะเร็งต่อมน้ำเหลือง follicular ที่กลับเป็นซ้ำ: ลดความเสี่ยงโรคลุกลาม (HR 0.70) และอัตรา complete response 88.2% เทียบ 64.0%",
@@ -69,7 +70,8 @@
    "tags": [
     "car-t",
     "onc",
-    "research"
+    "research",
+    "modality"
    ],
    "points": [
     "Anito-cel (CAR-T ต้าน BCMA สำหรับ multiple myeloma) จะแสดงข้อมูล iMMagine-1 ติดตามผลอย่างน้อย 18 เดือน และ BLA มีกำหนด PDUFA 23 ธ.ค. 2026",
@@ -98,7 +100,9 @@
    "tags": [
     "car-t",
     "onc",
-    "research"
+    "research",
+    "modality",
+    "asia"
    ],
    "points": [
     "In vivo CAR-T คือการฉีดตัวพาหะยีนเข้าร่างกายให้สร้าง CAR-T เองโดยไม่ต้องเก็บเซลล์ไปผลิตนอกร่างกาย",
@@ -126,7 +130,9 @@
    "title_en": "Lentiviral in vivo CD19 CAR-T in neurologic autoimmune disorders, and the global race",
    "tags": [
     "car-t",
-    "research"
+    "research",
+    "modality",
+    "asia"
    ],
    "points": [
     "งานตีพิมพ์ใน NEJM (ก.ย. 2026) ของ JY231 จาก Shenzhen Genocury ร่วมกับ Tongji Hospital ในผู้ป่วย 16 ราย (MS, MOGAD, myasthenia gravis, myopathy)",
@@ -154,7 +160,8 @@
    "title_en": "CAR T therapy yields healthy pregnancies in autoimmune patients",
    "tags": [
     "car-t",
-    "research"
+    "research",
+    "modality"
    ],
    "points": [
     "รายงานผู้ป่วย 13 ราย 14 การตั้งครรภ์ หลังได้ CAR-T รักษาโรคภูมิต้านตนเอง (8 รายเป็น SLE)",
@@ -183,7 +190,9 @@
    "tags": [
     "mab",
     "fda",
-    "onc"
+    "onc",
+    "modality",
+    "asia"
    ],
    "points": [
     "Summit Therapeutics และ Akeso ได้รับ complete response letter สำหรับ ivonescimab + เคมีบำบัด",
@@ -211,7 +220,8 @@
    "title_en": "Genmab's bispecific combo halves risk of death in Phase 3 head and neck cancer",
    "tags": [
     "mab",
-    "onc"
+    "onc",
+    "modality"
    ],
    "points": [
     "ได้ยามาจากการซื้อ Merus มูลค่า 8 พันล้านดอลลาร์",
@@ -589,7 +599,8 @@
    "title_en": "Sara Brenner named acting FDA commissioner; NIH drafts preprint policy",
    "tags": [
     "lifesci",
-    "fda"
+    "fda",
+    "reg"
    ],
    "points": [
     "HHS ประกาศแต่งตั้ง Sara Brenner เป็นรักษาการกรรมาธิการ FDA ตำแหน่งถาวรยังว่าง",
@@ -616,7 +627,8 @@
    "tags": [
     "car-t",
     "mab",
-    "research"
+    "research",
+    "modality"
    ],
    "points": [
     "ยาใหม่ได้รับอนุมัติเร็วกว่าข้อมูลว่าควรใช้ลำดับใดดีที่สุด",
@@ -645,7 +657,9 @@
    "tags": [
     "car-t",
     "onc",
-    "research"
+    "research",
+    "modality",
+    "asia"
    ],
    "points": [
     "ผู้ป่วย 10 ราย รักษามาแล้วมัธยฐาน 3 สูตร 70% เคยได้ยา 3 กลุ่มหลัก",
@@ -676,7 +690,8 @@
    "tags": [
     "mab",
     "onc",
-    "research"
+    "research",
+    "modality"
    ],
    "points": [
     "Phase 3 (n=563) ผู้ป่วย ES-SCLC ที่ไม่ลุกลามหลังเคมีบำบัดร่วมภูมิคุ้มกันบำบัด",
@@ -703,7 +718,8 @@
    "tags": [
     "mab",
     "onc",
-    "research"
+    "research",
+    "asia"
    ],
    "points": [
     "Phase 3 (n=455) ในจีน มะเร็งปอด nonsquamous ที่ไม่มี EGFR/ALK เทียบกับเคมี + pembrolizumab",
@@ -730,7 +746,8 @@
    "tags": [
     "mab",
     "onc",
-    "research"
+    "research",
+    "modality"
    ],
    "points": [
     "Phase 1/2 (n=52) ผู้ป่วยมะเร็งก้อนที่ดื้อยา checkpoint inhibitor",
@@ -757,7 +774,8 @@
    "tags": [
     "car-t",
     "onc",
-    "research"
+    "research",
+    "modality"
    ],
    "points": [
     "Ori-C101 (GPC3 CAR-T) มะเร็งตับ: ORR 50% และ 66.7% ที่ขนาด RP2D, OS มัธยฐาน 21.4 เดือน",
@@ -839,7 +857,9 @@
    "tags": [
     "mab",
     "onc",
-    "research"
+    "research",
+    "modality",
+    "asia"
    ],
    "points": [
     "จับ GPC3 ที่พบมากในมะเร็งตับ (HCC) และส่งยาฆ่าเซลล์ 2 กลไก",
@@ -893,7 +913,8 @@
    "key_en": "WuXi lifts drug substance capacity 20% to over 600,000 L, adding its first commercial ADC plant",
    "tags": [
     "mfg",
-    "mab"
+    "mab",
+    "asia"
    ],
    "points": [
     "ไซต์เกือบ 70,000 ตร.ม. มีโรงงาน drug substance 3 แห่ง รวมราว 90,000 ลิตร",
@@ -974,7 +995,8 @@
    "key_en": "A flooded Pfizer JV plant could keep injectable chemo in short supply until mid-to-late 2028",
    "tags": [
     "mfg",
-    "onc"
+    "onc",
+    "asia"
    ],
    "points": [
     "โรงงานที่ Ahmedabad ถูกน้ำท่วมเมื่อ 23 ก.ค. 2026 และยังปิดอยู่",
@@ -1039,6 +1061,151 @@
     "Meets rising demand for US-based ADC capacity"
    ],
    "added": "2026-12-08T11"
+  },
+  {
+   "id": "thai-protacar",
+   "kind": "news",
+   "date": "2026-11-27",
+   "source": "Asia Daily",
+   "url": "https://asiadaily.org/news/22006/",
+   "title": "อย. ไทยอนุมัติ PROTACAR ยา CAR-T ตัวแรกที่พัฒนาในประเทศไทย",
+   "title_en": "Thailand approves PROTACAR, its first homegrown CAR-T therapy",
+   "key": "อย. ขึ้นทะเบียน CAR-T ฝีมือคนไทยครั้งแรก คาดราคาถูกลง 3–4 เท่าจากยานำเข้า",
+   "key_en": "Thai FDA registers the first Thai-made CAR-T, expected to cost a third to a quarter of imports",
+   "tags": [
+    "reg",
+    "car-t",
+    "asia",
+    "onc"
+   ],
+   "points": [
+    "พัฒนาโดย Genepeutic Bio ต่อยอดงานวิจัยของมหาวิทยาลัยมหิดล (ศ.นพ.สุรเดช หงส์อิง) ขึ้นทะเบียน 12 พ.ย. 2026",
+    "อนุมัติแบบมีเงื่อนไขสำหรับผู้ป่วยอายุ 4–24 ปี ที่เป็น B-ALL ชนิด CD19 บวก ดื้อยาหรือกลับเป็นซ้ำ",
+    "ตอบสนองเกือบ 100% ภายใน 28 วัน ต้องติดตามความปลอดภัย 15 ปี",
+    "CAR-T นำเข้าราคา 10–20 ล้านบาทต่อราย BDMS ลงทุน 170 ล้านบาท เพิ่มกำลังผลิตจาก 40 เป็น 200 รายต่อปี"
+   ],
+   "points_en": [
+    "Developed by Genepeutic Bio from Mahidol University research (Prof. Suradej Hongeng); registered Nov 12, 2026",
+    "Conditional approval for ages 4–24 with relapsed/refractory CD19+ B-ALL",
+    "Near-100% response within 28 days; 15-year safety follow-up required",
+    "Imported CAR-T costs 10–20M baht per patient; BDMS invests 170M baht to scale from 40 to 200 cases a year"
+   ],
+   "added": "2026-12-08T13"
+  },
+  {
+   "id": "ema-chmp-nov",
+   "kind": "news",
+   "date": "2026-11-13",
+   "source": "EMA",
+   "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026",
+   "title": "EMA (CHMP) แนะนำอนุมัติยาใหม่ 7 ตัว รวมยามะเร็งปอดจากจีน 2 ตัว",
+   "title_en": "EMA CHMP recommends 7 new medicines, including two Chinese lung cancer drugs",
+   "key": "ยามะเร็งปอดจากจีน aumolertinib และ sintilimab ได้ไฟเขียวจาก EMA",
+   "key_en": "Chinese lung cancer drugs aumolertinib and sintilimab win EMA backing",
+   "tags": [
+    "reg",
+    "onc",
+    "asia",
+    "biosim"
+   ],
+   "points": [
+    "ประชุม CHMP 9–12 พ.ย. 2026 แนะนำยาใหม่ 7 ตัว และขยายข้อบ่งใช้ 11 รายการ",
+    "Aumseqa (aumolertinib, EGFR TKI ของ Hansoh) และ Zybrivo (sintilimab, PD-1 ของ Innovent) สำหรับ NSCLC",
+    "มี biosimilar ของ insulin aspart 2 ตัว และยาสามัญ ruxolitinib สำหรับ myelofibrosis"
+   ],
+   "points_en": [
+    "CHMP meeting Nov 9–12, 2026: 7 new medicines and 11 extensions recommended",
+    "Aumseqa (aumolertinib, Hansoh's EGFR TKI) and Zybrivo (sintilimab, Innovent's PD-1) for NSCLC",
+    "Two insulin aspart biosimilars and a generic ruxolitinib for myelofibrosis"
+   ],
+   "added": "2026-12-08T13"
+  },
+  {
+   "id": "samsung-sb27",
+   "kind": "news",
+   "date": "2026-11-06",
+   "source": "Tech Times (SITC 2026)",
+   "url": "https://www.techtimes.com/articles/330213/20261106/samsung-bioepis-puts-keytruda-biosimilar-fda-review-full-phase-3-lung-cancer-trial-data.htm",
+   "title": "Samsung Bioepis ยื่น FDA ขออนุมัติ biosimilar ของ Keytruda (SB27)",
+   "title_en": "Samsung Bioepis puts Keytruda biosimilar SB27 into FDA review",
+   "key": "Biosimilar ของ Keytruda ผ่าน Phase 3 แล้ว สิทธิบัตรหลักในสหรัฐฯ หมด ธ.ค. 2028",
+   "key_en": "Keytruda biosimilar passes Phase 3; the core US patent expires December 2028",
+   "tags": [
+    "biosim",
+    "mab",
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "Phase 3 (n=555) ใน NSCLC: ORR 34.6% เทียบ 37.9% อยู่ในเกณฑ์เทียบเท่า",
+    "ยื่น BLA ครอบคลุม 18 ข้อบ่งใช้ อาจได้ผลตัดสินเร็วสุดไตรมาส 4 ปี 2027",
+    "คู่แข่ง: FYB206 (Formycon/Zydus) FDA รับพิจารณาแล้ว, Celltrion CT-P51, Qilu/Cipla, Amgen และ Sandoz",
+    "Keytruda Qlex ชนิดใต้ผิวหนังมีสิทธิบัตรแยกที่อาจคุ้มครองถึงทศวรรษ 2030"
+   ],
+   "points_en": [
+    "Phase 3 (n=555) in NSCLC: ORR 34.6% vs 37.9%, within the equivalence margin",
+    "BLA covers 18 indications; decision possible as early as Q4 2027",
+    "Rivals: FYB206 (Formycon/Zydus) under FDA review, Celltrion CT-P51, Qilu/Cipla, Amgen and Sandoz",
+    "Subcutaneous Keytruda Qlex has separate patents that may extend into the 2030s"
+   ],
+   "added": "2026-12-08T13"
+  },
+  {
+   "id": "china-outlicensing-nov",
+   "kind": "news",
+   "date": "2026-12-03",
+   "source": "YAFO / BiotoChina",
+   "url": "https://biotochina.org/2026/12/03/2026-nov-yafo-global-biopharma-transactions-report-%E9%9B%85%E6%B3%95%E5%85%A8%E7%90%83%E7%94%9F%E7%89%A9%E5%8C%BB%E8%8D%AF%E4%BA%A4%E6%98%93%E6%9C%88%E6%8A%A5/",
+   "title": "พ.ย. 2026: บริษัทจีนออก license ยาให้ตะวันตก 23 ดีล นำโดย Sino Biopharm–Boehringer 7 พันล้านดอลลาร์",
+   "title_en": "November 2026: 23 China out-licensing deals, led by Sino Biopharm–Boehringer at $7B",
+   "key": "จีนยังเป็นแหล่งยาใหม่ของตะวันตก ดีลใหญ่สุดเดือนนี้มูลค่ารวม 7 พันล้านดอลลาร์",
+   "key_en": "China remains a key source of Western pipelines; the month's top deal is worth $7B",
+   "tags": [
+    "asia",
+    "deal",
+    "modality",
+    "mab"
+   ],
+   "points": [
+    "Sino Biopharmaceutical → Boehringer Ingelheim: ADC และ T-cell engager ล่วงหน้า 358 ล้าน รวม 7,000 ล้านดอลลาร์",
+    "Starna Therapeutics → Pfizer: เทคโนโลยี in vivo CAR-T ล่วงหน้า 330 ล้าน รวม 2,630 ล้านดอลลาร์",
+    "Hansoh → Bayer: HS-20122 ล่วงหน้า 150 ล้าน รวม 3,250 ล้านดอลลาร์",
+    "ดีลที่เกี่ยวกับจีน 37 ดีล เป็น out-licensing 23 ดีล"
+   ],
+   "points_en": [
+    "Sino Biopharmaceutical → Boehringer Ingelheim: ADCs and T-cell engagers, $358M upfront, $7.0B total",
+    "Starna Therapeutics → Pfizer: in vivo CAR-T technology, $330M upfront, $2.63B total",
+    "Hansoh → Bayer: HS-20122, $150M upfront, $3.25B total",
+    "37 China-related deals, 23 of them out-licensing"
+   ],
+   "added": "2026-12-08T13"
+  },
+  {
+   "id": "rlt-net",
+   "kind": "trial",
+   "date": "2026-11-06",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/radioligand-therapy-trials-begin-reshaping-neuroendocrine-tumor-care",
+   "title": "ยา radioligand เริ่มเปลี่ยนการรักษาเนื้องอกระบบประสาทต่อมไร้ท่อ (NET)",
+   "title_en": "Radioligand therapy trials begin reshaping neuroendocrine tumor care",
+   "key": "Actinium-225 dotatate ชนะ Phase 3 ในผู้ป่วยที่ดื้อ lutetium-177 แล้ว",
+   "key_en": "Actinium-225 dotatate wins Phase 3 in patients who progressed after lutetium-177",
+   "tags": [
+    "modality",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "COMPETE: Lu-177 edotreotide PFS 23.9 เทียบ 14.1 เดือน vs everolimus แต่ได้ CRL จาก FDA ส.ค. 2026",
+    "ACTION-1: Ac-225 dotatate (RYZ101) บรรลุ PFS ใน interim analysis หลังดื้อ Lu-177",
+    "NETTER-3 ทดสอบ Lu-177 dotatate เป็นการรักษาแรก และ NET RETREAT ทดสอบการให้ซ้ำ"
+   ],
+   "points_en": [
+    "COMPETE: Lu-177 edotreotide PFS 23.9 vs 14.1 months vs everolimus, but FDA issued a CRL in Aug 2026",
+    "ACTION-1: Ac-225 dotatate (RYZ101) met its PFS endpoint at interim after Lu-177 progression",
+    "NETTER-3 tests first-line Lu-177 dotatate; NET RETREAT tests retreatment"
+   ],
+   "added": "2026-12-08T13"
   }
  ],
  "calendar": [
@@ -1050,7 +1217,8 @@
    "why": "เวทีใหญ่สุดด้านมะเร็งเม็ดเลือด: ข้อมูล CAR-T และ bispecific ใหม่ รวม 23 abstracts จาก Gilead/Kite",
    "why_en": "Biggest hematology meeting: new CAR-T and bispecific data, incl. 23 Gilead/Kite abstracts",
    "source": "Gilead",
-   "url": "https://www.gilead.com/news/news-details/2026/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-portfolio-at-ash-2026"
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-portfolio-at-ash-2026",
+   "type": "conf"
   },
   {
    "date": "2026-12-23",
@@ -1060,7 +1228,8 @@
    "why": "ถ้าอนุมัติจะเป็น BCMA CAR-T ตัวที่ 3 ในสหรัฐฯ มีข้อมูล iMMagine-1 ติดตาม 18 เดือน",
    "why_en": "Would be the third US BCMA CAR-T; backed by 18-month iMMagine-1 data",
    "source": "Gilead",
-   "url": "https://www.gilead.com/news/news-details/2026/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-portfolio-at-ash-2026"
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-portfolio-at-ash-2026",
+   "type": "pdufa"
   },
   {
    "date": "2027-02-27",
@@ -1070,7 +1239,8 @@
    "why": "สูตรร่วมเคมีบำบัดใน REZILIENT3 ลดความเสี่ยงโรคลุกลามครึ่งหนึ่ง (HR 0.50)",
    "why_en": "Combo with chemo halved progression risk in REZILIENT3 (HR 0.50)",
    "source": "Targeted Oncology",
-   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026"
+   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
+   "type": "pdufa"
   },
   {
    "date": "2027-04-09",
@@ -1080,7 +1250,8 @@
    "why": "ยื่นใหม่หลังเคยถูกปฏิเสธ CARES-310 OS 23.8 เทียบ 15.2 เดือน",
    "why_en": "Resubmission; CARES-310 OS 23.8 vs 15.2 months vs sorafenib",
    "source": "Targeted Oncology",
-   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026"
+   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
+   "type": "pdufa"
   },
   {
    "date": "2027-05-30",
@@ -1090,7 +1261,8 @@
    "why": "Priority review: PFS 6.9 เทียบ 3.1 เดือน ในโรคที่มีทางเลือกน้อย",
    "why_en": "Priority review: PFS 6.9 vs 3.1 months in a disease with few options",
    "source": "OncLive",
-   "url": "https://www.onclive.com/view/the-oncfive-top-oncology-articles-for-the-week-of-11-29"
+   "url": "https://www.onclive.com/view/the-oncfive-top-oncology-articles-for-the-week-of-11-29",
+   "type": "pdufa"
   },
   {
    "date": "2027-06-25",
@@ -1100,7 +1272,8 @@
    "why": "VIKTORIA-1 PFS 11.1 เทียบ 5.6 เดือน (HR 0.50)",
    "why_en": "VIKTORIA-1 PFS 11.1 vs 5.6 months (HR 0.50)",
    "source": "Targeted Oncology",
-   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026"
+   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
+   "type": "pdufa"
   },
   {
    "date": "2027-07-18",
@@ -1110,7 +1283,8 @@
    "why": "อาจเปลี่ยนการรักษาแรกจากเคมีเป็นภูมิคุ้มกันบำบัดเดี่ยว PFS 38.2 เทียบ 8.4 เดือน",
    "why_en": "Could replace first-line chemo with immunotherapy alone; PFS 38.2 vs 8.4 months",
    "source": "OncLive",
-   "url": "https://www.onclive.com/view/the-oncfive-top-oncology-articles-for-the-week-of-11-29"
+   "url": "https://www.onclive.com/view/the-oncfive-top-oncology-articles-for-the-week-of-11-29",
+   "type": "pdufa"
   },
   {
    "date": "2027-07-23",
@@ -1120,7 +1294,107 @@
    "why": "ขยายไปผู้ป่วยที่ยังไม่เคยได้ TKI ด้วย ORR 94%",
    "why_en": "Expansion to TKI-naive patients with 94% ORR",
    "source": "OncLive",
-   "url": "https://www.onclive.com/view/the-oncfive-top-oncology-articles-for-the-week-of-11-29"
+   "url": "https://www.onclive.com/view/the-oncfive-top-oncology-articles-for-the-week-of-11-29",
+   "type": "pdufa"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "conf",
+   "tag": "research",
+   "label": "SABCS 2026 มะเร็งเต้านม (ถึง 11 ธ.ค.) San Antonio",
+   "label_en": "SABCS 2026 breast cancer (to Dec 11), San Antonio",
+   "why": "รอดู HORIZON-Breast07 (trastuzumab rezetecan) และผล OS สุดท้ายของ EMBER-3",
+   "why_en": "Watch HORIZON-Breast07 (trastuzumab rezetecan) and final EMBER-3 OS",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/sabcs-2026-preview-breast-cancer-data-to-watch"
+  },
+  {
+   "date": "2027-01-11",
+   "type": "conf",
+   "tag": "deal",
+   "label": "J.P. Morgan Healthcare Conference (ถึง 14 ม.ค.) San Francisco",
+   "label_en": "J.P. Morgan Healthcare Conference (to Jan 14), San Francisco",
+   "why": "เวทีประกาศดีลและแผนปีใหม่ของบริษัทยาใหญ่",
+   "why_en": "Where big pharma announces deals and annual plans",
+   "source": "SabbaticalHomes",
+   "url": "https://www.sabbaticalhomes.com/blog/medicine-life-sciences-conference-calendar"
+  },
+  {
+   "date": "2027-04-02",
+   "type": "conf",
+   "tag": "research",
+   "label": "AACR Annual Meeting 2027 (ถึง 7 เม.ย.) Orlando",
+   "label_en": "AACR Annual Meeting 2027 (to Apr 7), Orlando",
+   "why": "งานวิจัยมะเร็งระยะแรกและข้อมูลยาใหม่ครั้งแรกในคน",
+   "why_en": "Early cancer research and first-in-human data",
+   "source": "AACR",
+   "url": "https://www.aacr.org/meeting/aacr-annual-meeting-2027/"
+  },
+  {
+   "date": "2027-06-04",
+   "type": "conf",
+   "tag": "research",
+   "label": "ASCO Annual Meeting 2027 (ถึง 8 มิ.ย.) Chicago",
+   "label_en": "ASCO Annual Meeting 2027 (to Jun 8), Chicago",
+   "why": "เวทีใหญ่สุดด้านมะเร็ง ผล Phase 3 ที่เปลี่ยนแนวทางรักษา",
+   "why_en": "Biggest oncology meeting; practice-changing Phase 3 data",
+   "source": "SabbaticalHomes",
+   "url": "https://www.sabbaticalhomes.com/blog/medicine-life-sciences-conference-calendar"
+  },
+  {
+   "date": "2027-06-07",
+   "type": "conf",
+   "tag": "deal",
+   "label": "BIO International Convention 2027 (ถึง 10 มิ.ย.)",
+   "label_en": "BIO International Convention 2027 (to Jun 10)",
+   "why": "งานพบปะธุรกิจไบโอเทคใหญ่สุด ดีลด้าน licensing และการผลิต",
+   "why_en": "Largest biotech partnering event for licensing and manufacturing deals",
+   "source": "BIO",
+   "url": "https://convention.bio.org/landing"
+  },
+  {
+   "date": "2027-09-17",
+   "type": "conf",
+   "tag": "research",
+   "label": "ESMO Congress 2027 (ถึง 21 ก.ย.) Barcelona",
+   "label_en": "ESMO Congress 2027 (to Sep 21), Barcelona",
+   "why": "เวทีมะเร็งใหญ่ของยุโรป ปี 2026 มีผล DeLLphi-305 และ OptiTROP-Lung06",
+   "why_en": "Europe's main oncology meeting; 2026 featured DeLLphi-305 and OptiTROP-Lung06",
+   "source": "SabbaticalHomes",
+   "url": "https://www.sabbaticalhomes.com/blog/medicine-life-sciences-conference-calendar"
+  }
+ ],
+ "weekly": [
+  {
+   "id": "2026-w49",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "title": "สรุปสัปดาห์ 1–7 ธ.ค. 2026",
+   "title_en": "Week of Dec 1–7, 2026",
+   "summary": [
+    "FDA อนุมัติ tirabrutinib ยาตัวแรกสำหรับมะเร็งต่อมน้ำเหลืองในสมองที่กลับเป็นซ้ำ ก่อนกำหนด 2 สัปดาห์",
+    "ASH 2026 เปิดผล late-breaking: bispecific mosunetuzumab และ elranatamab ชนะ Phase 3 ในมะเร็งเม็ดเลือด",
+    "Zongertinib ตอบสนอง 78% เป็นยาแรกในมะเร็งปอด HER2 กลายพันธุ์ (ESMO Asia)",
+    "จีนออก license ยาให้ตะวันตก 23 ดีลในเดือน พ.ย. นำโดย Sino Biopharm–Boehringer 7 พันล้านดอลลาร์",
+    "การผลิต: WuXi เพิ่มกำลังผลิต 20% พร้อมโรงงาน ADC และ Merck KGaA ปิดดีล Bio-Techne 11.3 พันล้านดอลลาร์"
+   ],
+   "summary_en": [
+    "FDA approves tirabrutinib, the first drug for relapsed primary CNS lymphoma, two weeks early",
+    "ASH 2026 late-breakers: bispecifics mosunetuzumab and elranatamab win Phase 3 trials in blood cancers",
+    "Zongertinib shows 78% response as first-line therapy in HER2-mutant lung cancer (ESMO Asia)",
+    "China out-licensed 23 deals in November, led by Sino Biopharm–Boehringer at $7B",
+    "Manufacturing: WuXi adds 20% capacity with an ADC plant; Merck KGaA closes its $11.3B Bio-Techne deal"
+   ],
+   "watch": "สัปดาห์หน้า: SABCS (8–11 ธ.ค.) และ ASH 2026 (12–15 ธ.ค.)",
+   "watch_en": "Next week: SABCS (Dec 8–11) and ASH 2026 (Dec 12–15)",
+   "top": [
+    "tirabrutinib-pcnsl",
+    "ash-lba-2026",
+    "zongertinib-beamion",
+    "china-outlicensing-nov",
+    "wuxi-hangzhou-hp",
+    "merck-biotechne"
+   ]
   }
  ]
 }
