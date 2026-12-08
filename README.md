@@ -14,7 +14,7 @@ A bilingual (Thai/English) dashboard of biopharma news, published research and c
 | `manifest.webmanifest`, `icons/` | Lets phones and tablets install the page as an app |
 | `sw.js` | Service worker that shows push notifications |
 | `api/` | Vercel functions for phone notifications (`vapid`, `subscribe`, `notify`) and the view counter (`hit`) |
-| `vercel.json` | Daily cron (01:30 UTC = 08:30 Bangkok) that sends the morning notification |
+| `vercel.json` | Daily cron at 00:30 UTC (07:30 Bangkok) sends the morning notification; a backup run at 01:30 UTC (08:30) sends only if the 07:30 run found no new update |
 
 ## Features
 

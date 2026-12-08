@@ -1,9 +1,32 @@
 {
   "crons": [
-    { "path": "/api/notify", "schedule": "30 1 * * *" }
+    {
+      "path": "/api/notify",
+      "schedule": "30 0 * * *"
+    },
+    {
+      "path": "/api/notify?retry=1",
+      "schedule": "30 1 * * *"
+    }
   ],
   "headers": [
-    { "source": "/sw.js", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] },
-    { "source": "/data.json", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/data.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    }
   ]
 }
