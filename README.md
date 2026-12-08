@@ -13,7 +13,7 @@ A bilingual (Thai/English) dashboard of biopharma news, published research and c
 | `logo.png` | Logo |
 | `manifest.webmanifest`, `icons/` | Lets phones and tablets install the page as an app |
 | `sw.js` | Service worker that shows push notifications |
-| `api/` | Vercel functions for phone notifications (`vapid`, `subscribe`, `notify`) |
+| `api/` | Vercel functions for phone notifications (`vapid`, `subscribe`, `notify`) and the view counter (`hit`) |
 | `vercel.json` | Daily cron (01:30 UTC = 08:30 Bangkok) that sends the morning notification |
 
 ## Features
@@ -55,6 +55,10 @@ On each device, open the site, tap the bell, then **📱 Get alerts on this phon
 Every morning the daily update commits `data.json`; the cron then sends one notification per device with the number of new items and the top key takeaway. It only sends when `data.json` has a new `updated` date.
 
 The notification button stays hidden where `/api` is not available (for example the Claude artifact or a plain static server).
+
+## View counter
+
+On Vercel, the page counts one view per browser session in the same Upstash Redis (`api/hit`) and shows total views, unique visitors (approximate, per browser), today and the last 7 days in the footer, with a 30-day chart. `GET /api/hit` returns the numbers as JSON. No extra setup is needed beyond the Redis connection above.
 
 ## Data format
 
