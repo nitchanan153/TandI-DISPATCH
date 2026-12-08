@@ -535,8 +535,8 @@
    "title": "Merck KGaA ปิดดีลซื้อ Bio-Techne 11.3 พันล้านดอลลาร์ เสริมธุรกิจ cell & gene therapy",
    "title_en": "Merck KGaA closes $11.3B Bio-Techne deal",
    "tags": [
+    "mfg",
     "deal",
-    "lifesci",
     "car-t"
    ],
    "points": [
@@ -544,9 +544,9 @@
     "เสริมธุรกิจ life science ด้าน precision diagnostics, drug discovery และ cell & gene therapy",
     "ได้หุ้น 19.9% ใน Wilson Wolf (ผู้ผลิต G-Rex bioreactor ที่ใช้ผลิต CAR-T) และวางแผนซื้อทั้งหมดหลังปี 2027"
    ],
-   "kind": "news",
+   "kind": "mfg",
    "key": "Merck KGaA ซื้อ Bio-Techne 11.3 พันล้านดอลลาร์ เสริมเครื่องมือผลิต cell therapy",
-   "added": "2026-12-08",
+   "added": "2026-12-08T11",
    "key_en": "Merck KGaA buys Bio-Techne for $11.3B, adding cell therapy manufacturing tools",
    "points_en": [
     "Second-largest acquisition in Merck KGaA's history",
@@ -880,6 +880,165 @@
     "Studied in head and neck, lung, gastric, colorectal, endometrial, urothelial and breast cancers",
     "First clinical data expected H2 2027"
    ]
+  },
+  {
+   "id": "wuxi-hangzhou-hp",
+   "kind": "mfg",
+   "date": "2026-12-01",
+   "source": "Fierce Pharma",
+   "url": "https://www.fiercepharma.com/manufacturing/wuxi-biologics-add-first-commercial-high-potency-plant-hangzhou-site-buyout",
+   "title": "WuXi Biologics ซื้อไซต์ผลิตในหางโจว เพิ่มโรงงานผลิต ADC แบบ high-potency เชิงพาณิชย์แห่งแรก",
+   "title_en": "WuXi Biologics adds first commercial high-potency plant in Hangzhou site buyout",
+   "key": "WuXi เพิ่มกำลังผลิต drug substance 20% เป็นกว่า 600,000 ลิตร พร้อมโรงงาน ADC แห่งแรก",
+   "key_en": "WuXi lifts drug substance capacity 20% to over 600,000 L, adding its first commercial ADC plant",
+   "tags": [
+    "mfg",
+    "mab"
+   ],
+   "points": [
+    "ไซต์เกือบ 70,000 ตร.ม. มีโรงงาน drug substance 3 แห่ง รวมราว 90,000 ลิตร",
+    "โรงงานที่ 3 เป็นโรงงานเชิงพาณิชย์แห่งแรกสำหรับชีววัตถุฤทธิ์สูง เช่น ADC",
+    "เพิ่มสายบรรจุยาปราศจากเชื้อ 3 สาย รวมเครือข่าย drug product 21 แห่ง"
+   ],
+   "points_en": [
+    "Nearly 70,000 m² site with three drug substance plants totaling about 90,000 L",
+    "The third plant is the first commercial facility for high-potency biologics such as ADCs",
+    "Adds three sterile drug product lines, for 21 drug product facilities in total"
+   ],
+   "added": "2026-12-08T11"
+  },
+  {
+   "id": "cart-mfg-consensus",
+   "kind": "mfg",
+   "date": "2026-11-26",
+   "source": "Nature Reviews Bioengineering (ผ่าน Scienmag)",
+   "url": "https://scienmag.com/global-expert-panel-establishes-first-manufacturing-consensus-for-car-t-cell-therapies/",
+   "title": "ฉันทามติผู้เชี่ยวชาญทั่วโลกฉบับแรกด้านการผลิต CAR-T",
+   "title_en": "Global expert panel establishes first manufacturing consensus for CAR-T",
+   "key": "ผู้เชี่ยวชาญ 97.9% แนะใช้ IL-7/IL-15 แทน IL-2 เพื่อให้ CAR-T อยู่ในร่างกายนานขึ้น",
+   "key_en": "97.9% of experts back IL-7/IL-15 over IL-2 to make CAR-T cells persist longer",
+   "tags": [
+    "mfg",
+    "car-t",
+    "research"
+   ],
+   "points": [
+    "เน้นคุณภาพผลิตภัณฑ์ที่ได้ ไม่บังคับให้ทุกโรงงานใช้อุปกรณ์เดียวกัน",
+    "ให้ความสำคัญกับ cellular fitness (เซลล์แบบ stem-like memory) มากกว่าจำนวนเซลล์ที่ได้",
+    "95.7% เห็นว่า potency assay ในหลอดทดลองสัมพันธ์กับผลในคนน้อย ควรใช้เกณฑ์ vector copy number แบบยืดหยุ่นตามความเสี่ยง",
+    "78.7% สนับสนุนการปล่อยล็อตแบบมีเงื่อนไขก่อนผลทดสอบความปราศจากเชื้อครบ"
+   ],
+   "points_en": [
+    "Harmonize product outcomes, not equipment or every process step",
+    "Prioritize cellular fitness (stem-like memory cells) over cell yield",
+    "95.7% say in vitro potency assays correlate poorly with clinical effect; favor risk-based vector copy number limits",
+    "78.7% support conditional batch release on interim sterility results"
+   ],
+   "added": "2026-12-08T11"
+  },
+  {
+   "id": "continuous-control",
+   "kind": "mfg",
+   "date": "2026-11-02",
+   "source": "The Medicine Maker",
+   "url": "https://themedicinemaker.com/issues/2026/articles/november/what-will-it-take-to-control-continuous-biomanufacturing/",
+   "title": "การผลิตชีววัตถุแบบต่อเนื่อง (continuous) ต้องแก้โจทย์ระบบควบคุมก่อน",
+   "title_en": "What will it take to control continuous biomanufacturing?",
+   "key": "การผลิตแบบต่อเนื่องติดที่ระบบควบคุม แนะใช้ model predictive control และ digital twin ทีละขั้น",
+   "key_en": "Continuous biomanufacturing hinges on control; adopt model predictive control and digital twins step by step",
+   "tags": [
+    "mfg",
+    "research"
+   ],
+   "points": [
+    "PID ใช้ได้กับค่าที่วัดง่ายอย่าง pH และอัตราไหล แต่ model predictive control เหมาะกับตัวแปรที่สัมพันธ์กัน",
+    "เซนเซอร์ in-line (PAT) แพงและค่าเพี้ยนได้ soft sensor ช่วยได้แต่ต้องระวังความคลาดเคลื่อน",
+    "แนะนำเริ่มจากตรวจจับความผิดปกติ แล้วค่อยไปสู่การปรับอัตโนมัติหลัง validate"
+   ],
+   "points_en": [
+    "PID suits easy variables like pH and flow; model predictive control handles interacting ones",
+    "In-line PAT sensors are costly and drift; soft sensors help but their errors can mislead control",
+    "Start with deviation detection, move to autonomous adjustment only after validation"
+   ],
+   "added": "2026-12-08T11"
+  },
+  {
+   "id": "pfizer-flood-shortage",
+   "kind": "mfg",
+   "date": "2026-11-02",
+   "source": "CancerNetwork",
+   "url": "https://www.cancernetwork.com/view/flood-damaged-plant-may-prolong-us-chemotherapy-shortages-to-2028",
+   "title": "โรงงานยาเคมีบำบัดในอินเดียถูกน้ำท่วม อาจทำให้สหรัฐฯ ขาดยาถึงปี 2028",
+   "title_en": "Flood-damaged plant may prolong US chemotherapy shortages to 2028",
+   "key": "โรงงานร่วมทุน Pfizer ถูกน้ำท่วม ยาเคมีบำบัดฉีดอาจขาดแคลนถึงกลาง-ปลายปี 2028",
+   "key_en": "A flooded Pfizer JV plant could keep injectable chemo in short supply until mid-to-late 2028",
+   "tags": [
+    "mfg",
+    "onc"
+   ],
+   "points": [
+    "โรงงานที่ Ahmedabad ถูกน้ำท่วมเมื่อ 23 ก.ค. 2026 และยังปิดอยู่",
+    "ส่งผลให้ขาด cytarabine, irinotecan และ bleomycin ชนิดฉีด",
+    "ASHP นับยาขาดแคลนใหม่ 87 รายการใน 9 เดือนแรกของปี 2026 เกือบเท่าทั้งปี 2025"
+   ],
+   "points_en": [
+    "The Ahmedabad plant flooded on July 23, 2026 and remains closed",
+    "Contributing to shortages of injectable cytarabine, irinotecan and bleomycin",
+    "ASHP counted 87 new shortages through Q3 2026, nearly all of 2025's 89"
+   ],
+   "added": "2026-12-08T11"
+  },
+  {
+   "id": "lilly-adc-virginia",
+   "kind": "mfg",
+   "date": "2026-10-22",
+   "source": "Credence Research",
+   "url": "https://www.credenceresearch.com/news/lilly-breaks-ground-5-billion-virginia-antibody-drug-conjugate-plant",
+   "title": "Lilly เริ่มสร้างโรงงาน ADC มูลค่า 5 พันล้านดอลลาร์ในเวอร์จิเนีย",
+   "title_en": "Lilly breaks ground on $5 billion Virginia ADC plant",
+   "key": "โรงงานแรกของ Lilly ที่ผลิตทั้ง API และยาสำเร็จรูป ADC ในที่เดียว",
+   "key_en": "Lilly's first site to make both ADC APIs and finished medicines under one roof",
+   "tags": [
+    "mfg",
+    "mab"
+   ],
+   "points": [
+    "ตั้งที่ Goochland County ใกล้ Richmond",
+    "จ้างงานราว 650 คนเมื่อเปิด และคนงานก่อสร้างราว 1,800 คน",
+    "ลงทุน 40 ล้านดอลลาร์ในศูนย์ฝึกอบรมการผลิตยาขั้นสูง เปิดปี 2028"
+   ],
+   "points_en": [
+    "Located in Goochland County near Richmond",
+    "About 650 jobs at opening and roughly 1,800 construction workers",
+    "$40M for an advanced pharmaceutical manufacturing training center opening in 2028"
+   ],
+   "added": "2026-12-08T11"
+  },
+  {
+   "id": "merck-stlouis-adc",
+   "kind": "mfg",
+   "date": "2026-09-30",
+   "source": "PharmaSource",
+   "url": "https://pharmasource.global/content/news/cdmo-news/merck-opens-e70m-expansion-at-st-louis-adc-manufacturing-center/",
+   "title": "Merck KGaA เปิดส่วนขยาย 70 ล้านยูโร ศูนย์ผลิต ADC ที่ St. Louis",
+   "title_en": "Merck opens €70M expansion at St. Louis ADC manufacturing center",
+   "key": "เพิ่มกำลังผลิต ADC ในสหรัฐฯ จากไซต์ที่เคยรองรับ ADC มาแล้วกว่า 160 แบบ",
+   "key_en": "Adds US ADC capacity at a site that has supported over 160 ADC constructs",
+   "tags": [
+    "mfg",
+    "mab"
+   ],
+   "points": [
+    "พื้นที่ใหม่ราว 3,200 ตร.ม. สำหรับพัฒนากระบวนการ วิเคราะห์ และควบคุมคุณภาพ",
+    "ไซต์นี้รองรับ IND ของ ADC มากกว่า 100 รายการ",
+    "ตอบความต้องการกำลังผลิต ADC ในสหรัฐฯ ที่เพิ่มขึ้น"
+   ],
+   "points_en": [
+    "About 3,200 m² of new space for process, analytical development and QC",
+    "The site has supported more than 100 ADC INDs",
+    "Meets rising demand for US-based ADC capacity"
+   ],
+   "added": "2026-12-08T11"
   }
  ],
  "calendar": [

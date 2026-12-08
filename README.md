@@ -14,7 +14,7 @@ A bilingual (Thai/English) dashboard of biopharma news, published research and c
 
 ## Features
 
-- Tabs: industry news, published research, clinical trials
+- Tabs: industry news, published research, clinical trials, manufacturing technology
 - One-line key takeaway per item, with details on demand
 - Pop-up alert for items added since your last visit
 - Watch calendar (PDUFA dates, congresses) with source links
@@ -38,9 +38,9 @@ The "Ask Claude" box only appears when the page runs as a Claude artifact; elsew
 Each item in `data.json` → `items`:
 
 ```json
-{"id":"kebab-case","kind":"news|paper|trial","date":"YYYY-MM-DD","added":"YYYY-MM-DD",
+{"id":"kebab-case","kind":"news|paper|trial|mfg","date":"YYYY-MM-DD","added":"YYYY-MM-DD",
  "source":"...","url":"https://...","title":"(TH)","title_en":"...",
- "key":"(TH one line)","key_en":"...","tags":["car-t","mab","fda","onc","research","deal","lifesci"],
+ "key":"(TH one line)","key_en":"...","tags":["car-t","mab","fda","onc","research","deal","lifesci","mfg"],
  "points":["(TH)"],"points_en":["..."]}
 ```
 
