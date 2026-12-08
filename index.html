@@ -40,11 +40,10 @@ header p{margin:0;color:#d4e2f3;max-width:62ch}
 @keyframes ring{0%,100%{transform:rotate(0)}10%,30%{transform:rotate(14deg)}20%,40%{transform:rotate(-14deg)}50%{transform:rotate(0)}}
 .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:14px;color:#c8d8ec}
 .meta b{color:#fff;font-weight:600}
-.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding:0 max(5vw,16px)}
-.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.tabs .wrap::-webkit-scrollbar{display:none}
-@media(min-width:1000px){.tabs .wrap{flex-wrap:wrap;overflow:visible}}
-.tab{flex:none;font-weight:600;font-size:15px;color:var(--mut);border-bottom:3px solid transparent;padding:14px 14px 11px;min-height:48px;text-decoration:none}
-.tab[aria-current=page]{color:var(--navy);border-bottom-color:var(--tealsolid)}
+.kinds{display:flex;flex-wrap:wrap;gap:4px;padding:4px;background:var(--bg);border:1px solid var(--rule);border-radius:12px;margin:0 0 14px;width:fit-content;max-width:100%}
+.tab{flex:none;font-weight:600;font-size:15px;color:var(--mut);border-radius:9px;padding:9px 14px;min-height:42px;display:inline-flex;align-items:center;text-decoration:none}
+.tab:hover{background:var(--chip)}
+.tab[aria-current=page]{background:var(--tealsolid);color:#fff}
 .tab small{font-weight:400;margin-left:4px}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:10px;overflow:hidden}
 .kpi{background:var(--bg);padding:14px 16px;border:0;text-align:left;font:inherit;color:inherit;cursor:pointer;min-height:44px}
@@ -128,8 +127,7 @@ footer{font-size:13px;color:var(--mut)}
 @media(max-width:760px){.more{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.tools{width:100%;justify-content:space-between}}
 @media(prefers-reduced-motion:reduce){.pop,.pbox,.plist li,.phead img,.bell.ring svg{animation:none!important;opacity:1;transform:none}}
-.tabs .sep{flex:none;width:1px;background:var(--rule);margin:12px 6px}
-.tab.alt{color:var(--teal)}
+.tab.alt{color:var(--teal)}.tab.alt[aria-current=page]{color:#fff}
 .calhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
 .calhead h2{margin:0}
 .calhead .chips{margin:0}
@@ -198,10 +196,10 @@ footer{font-size:13px;color:var(--mut)}
 <div class="meta"><span><span data-t="upd"></span> <b id="upd">…</b></span><span><span data-t="nxt"></span> <b id="nxt">…</b> 07:40</span><span data-t="src"></span></div>
 </div></header>
 
-<nav class="tabs" aria-label="Topics"><div class="wrap" id="tabs"></div></nav>
 
 <section class="band search" id="find"><div class="wrap">
 <h2 id="findT"></h2>
+<nav class="kinds" id="tabs" aria-label="Types"></nav>
 <div class="row">
 <input type="search" id="q" data-ph="qph">
 <select id="sort"><option value="new" data-t="newest"></option><option value="old" data-t="oldest"></option></select>
@@ -251,12 +249,12 @@ footer{font-size:13px;color:var(--mut)}
 const T={th:{tag:"ข่าว งานวิจัย clinical trials และเทคโนโลยีการผลิตยา ด้าน biopharma, CAR-T, mAb, dendritic cell, cell & gene therapy, immunotherapy และยามะเร็ง สรุปทุกวัน",bell:"แจ้งเตือน",upd:"อัปเดตล่าสุด",nxt:"รอบถัดไป",src:"แหล่ง: NEJM, Nature, EMA, FDA, อย., Fierce, STAT, OncLive และอื่น ๆ",watch:"ปฏิทินที่ต้องจับตา",ref:"แหล่งอ้างอิง",days:n=>`อีก ${n} วัน`,today:"วันนี้",none:"ไม่มีกำหนดการที่จะถึง",calAll:"ทั้งหมด",calP:"วันตัดสินยา (PDUFA)",calC:"งานประชุม",cP:"PDUFA",cC:"งานประชุม",search:"ค้นหาใน",allTopics:"ทุกหัวข้อ",qph:"พิมพ์คีย์เวิร์ด เช่น BCMA, ADC, dendritic cell, gene therapy",newest:"ใหม่สุดก่อน",oldest:"เก่าสุดก่อน",showing:n=>`แสดง ${n} เรื่อง`,empty:"ไม่พบเรื่องที่ตรงกับคำค้น ลองคีย์เวิร์ดอื่น หรือใช้ช่องหาข่าวเพิ่มเติมจากเว็บด้านล่าง",emptySaved:"ยังไม่มีข่าวที่บันทึกไว้ กดปุ่ม บันทึก บนการ์ดข่าวเพื่อเก็บไว้อ่านทีหลัง",detail:n=>`รายละเอียด ${n} ข้อ`,read:"อ่านต้นฉบับ",key:"Key takeaway",save:"บันทึก",saved:"บันทึกแล้ว",moreT:"หาข่าวเพิ่มเติมจากเว็บทั่วโลก",moreN:"พิมพ์หัวข้อ แล้วกดแหล่งที่ต้องการ ระบบจะเปิดผลค้นหาล่าสุดในแท็บใหม่",wph:"เช่น in vivo CAR-T solid tumor",askT:"ถาม Claude จากข้อมูลในหน้านี้",askN:"Claude ตอบจากข่าวและงานวิจัยในหน้านี้และความรู้พื้นฐาน ไม่ได้ค้นเว็บสด",aph:"เช่น สรุปข่าวที่ฉันบันทึกไว้",ask:"ถาม",foot:"ข้อมูลมาจากข่าว วารสาร และข่าวประชาสัมพันธ์ที่เผยแพร่สาธารณะ สรุปเพื่อการติดตามข่าวเท่านั้น ไม่ใช่คำแนะนำทางการแพทย์ กรุณาตรวจสอบรายละเอียดจากลิงก์ต้นฉบับ",close:"ปิด",seenAll:"อ่านแล้วทั้งหมด",popNew:n=>`อัปเดตใหม่ ${n} เรื่อง!`,popSub:"แตะที่ข่าวเพื่ออ่าน key takeaway และรายละเอียด",popNone:"ข่าวล่าสุด",popNoneSub:"ไม่มีข่าวใหม่ตั้งแต่ครั้งก่อน นี่คือรายการล่าสุด",newL:"ใหม่",all:"ทั้งหมด",calMin:"ย่อ ▴",calMax:"ดูทั้งหมด ▾",loadErr:"โหลดข้อมูลไม่สำเร็จ กรุณารีเฟรชหน้าอีกครั้ง",thinking:"กำลังคิด…",nogrant:"ยังไม่ได้อนุญาตให้ถาม Claude",rate:"ถามถี่เกินไป กรุณารอสักครู่",fail:"ถามไม่สำเร็จ กรุณาลองใหม่",sumBtn:"สรุป",sumT:"สรุปข่าว",rDay:"วันนี้",rWeek:"สัปดาห์นี้",rMonth:"เดือนนี้",rCustom:"กำหนดช่วงเอง",from:"ตั้งแต่",to:"ถึง",nItems:n=>`${n} เรื่อง`,edit:"สรุปจากบรรณาธิการ (ทุกวันศุกร์)",hi:"ประเด็นสำคัญ",noItems:"ไม่มีข่าวในช่วงนี้ ลองเลือกช่วงที่กว้างขึ้น",aiBtn:"ให้ Claude เขียนสรุป",aiH:"สรุปโดย Claude",
 VIEWS:{all:"ทั้งหมด",news:"ข่าวอุตสาหกรรม",paper:"งานวิจัยที่ตีพิมพ์",trial:"Clinical Trials",mfg:"เทคโนโลยีการผลิตยา",reg:"กฎระเบียบและการอนุมัติ",biosim:"Biosimilar และสิทธิบัตร",modality:"รูปแบบการรักษาใหม่",asia:"ไทยและเอเชีย",saved:"★ บันทึกไว้"},
 KIND1:{news:"ข่าว",paper:"งานวิจัย",trial:"Clinical trial",mfg:"การผลิตยา"},
-CATS:{"car-t":"CAR-T / เซลล์บำบัด","dc":"Dendritic cell","cgt":"Cell & gene therapy","io":"Immunotherapy","mab":"mAb / Bispecific / ADC","modality":"รูปแบบการรักษาใหม่","fda":"FDA","reg":"กฎระเบียบ / CMC","biosim":"Biosimilar","asia":"ไทยและเอเชีย","onc":"ยามะเร็งอื่น ๆ","research":"งานวิจัย / ประชุมวิชาการ","deal":"ดีล / การลงทุน","mfg":"การผลิตยา","lifesci":"Life science ทั่วไป"},
+CATS:{"car-t":"CAR-T / เซลล์บำบัด","dc":"Dendritic cell","cgt":"Cell & gene therapy","io":"Immunotherapy","mab":"mAb / Bispecific / ADC","modality":"รูปแบบการรักษาใหม่","fda":"FDA","reg":"กฎระเบียบ / การอนุมัติ (FDA, EMA, อย.)","biosim":"Biosimilar","asia":"ไทยและเอเชีย","onc":"ยามะเร็งอื่น ๆ","research":"งานวิจัย / ประชุมวิชาการ","deal":"ดีล / การลงทุน","mfg":"การผลิตยา","lifesci":"Life science ทั่วไป"},
 M:["ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."]},
 en:{tag:"Daily news, research, clinical trials and manufacturing tech in biopharma, CAR-T, mAbs, dendritic cells, cell & gene therapy, immunotherapy and cancer drugs",bell:"Alerts",upd:"Updated",nxt:"Next update",src:"Sources: NEJM, Nature, EMA, FDA, Thai FDA, Fierce, STAT, OncLive and more",watch:"Watch calendar",ref:"Source",days:n=>`in ${n} days`,today:"today",none:"No upcoming events",calAll:"All",calP:"Drug decisions (PDUFA)",calC:"Conferences",cP:"PDUFA",cC:"Conference",search:"Search in ",allTopics:"all topics",qph:"Keyword, e.g. BCMA, ADC, dendritic cell, gene therapy",newest:"Newest first",oldest:"Oldest first",showing:n=>`Showing ${n} items`,empty:"Nothing matches. Try another keyword or search the web below.",emptySaved:"No saved items yet. Tap Save on any card to keep it for later.",detail:n=>`${n} details`,read:"Read source",key:"Key takeaway",save:"Save",saved:"Saved",moreT:"Find more news across the web",moreN:"Type a topic, then pick a source to open its latest results in a new tab",wph:"e.g. in vivo CAR-T solid tumor",askT:"Ask Claude about this page",askN:"Claude answers from the items on this page plus background knowledge; it does not search the live web",aph:"e.g. summarize my saved items",ask:"Ask",foot:"Summarized from public news, journals and press releases for tracking only. Not medical advice. Check details at the original links.",close:"Close",seenAll:"Mark all read",popNew:n=>`${n} new update${n>1?"s":""}!`,popSub:"Tap an item for its key takeaway and details",popNone:"Latest updates",popNoneSub:"Nothing new since your last visit. Here are the latest items",newL:"New",all:"All",calMin:"Collapse ▴",calMax:"Show all ▾",loadErr:"Could not load data. Please refresh.",thinking:"Thinking…",nogrant:"Permission to ask Claude was not granted",rate:"Too many questions, please wait",fail:"Could not get an answer, please retry",sumBtn:"Summary",sumT:"News summary",rDay:"Today",rWeek:"This week",rMonth:"This month",rCustom:"Custom range",from:"From",to:"To",nItems:n=>`${n} item${n===1?"":"s"}`,edit:"Editor\u2019s summary (every Friday)",hi:"Key points",noItems:"No items in this period. Try a wider range.",aiBtn:"Ask Claude to summarize",aiH:"Summary by Claude",
 VIEWS:{all:"All",news:"Industry news",paper:"Published research",trial:"Clinical trials",mfg:"Manufacturing tech",reg:"Regulatory & approvals",biosim:"Biosimilars & patents",modality:"New modalities",asia:"Thailand & Asia",saved:"★ Saved"},
 KIND1:{news:"News",paper:"Research",trial:"Clinical trial",mfg:"Manufacturing"},
-CATS:{"car-t":"CAR-T / cell therapy","dc":"Dendritic cell","cgt":"Cell & gene therapy","io":"Immunotherapy","mab":"mAb / bispecific / ADC","modality":"New modalities","fda":"FDA","reg":"Regulatory / CMC","biosim":"Biosimilars","asia":"Thailand & Asia","onc":"Other cancer drugs","research":"Research / meetings","deal":"Deals / funding","mfg":"Manufacturing","lifesci":"Life science"},
+CATS:{"car-t":"CAR-T / cell therapy","dc":"Dendritic cell","cgt":"Cell & gene therapy","io":"Immunotherapy","mab":"mAb / bispecific / ADC","modality":"New modalities","fda":"FDA","reg":"Regulatory & approvals (FDA, EMA, Thai FDA)","biosim":"Biosimilars","asia":"Thailand & Asia","onc":"Other cancer drugs","research":"Research / meetings","deal":"Deals / funding","mfg":"Manufacturing","lifesci":"Life science"},
 M:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]}};
 const HASH={all:"all",news:"news",paper:"papers",trial:"trials",mfg:"manufacturing",reg:"regulatory",biosim:"biosimilars",modality:"modalities",asia:"asia",saved:"saved",weekly:"weekly"};
 const UNHASH=Object.fromEntries(Object.entries(HASH).map(([k,v])=>[v,k]));
@@ -274,11 +272,11 @@ const F=(o,f)=>lang==="en"?(o[f+"_en"]??o[f]):o[f];
 const title=it=>lang==="en"?(it.title_en||it.title):it.title;
 let DATA={items:[],calendar:[],weekly:[],updated:""},view="all",cat="all",q="",calf="all";
 let saved={};try{saved=JSON.parse(ls.get("bpn")||"{}")}catch(e){}
-if(saved.cat)cat=saved.cat;if(saved.q)q=saved.q;if(saved.calf)calf=saved.calf;
+if(saved.cat)cat=saved.cat==="fda"?"reg":saved.cat;if(saved.q)q=saved.q;if(saved.calf)calf=saved.calf;
 const save=()=>ls.set("bpn",JSON.stringify({cat,q,calf}));
 let SAVED=new Set();try{SAVED=new Set(JSON.parse(ls.get("bpn_saved")||"[]"))}catch(e){}
 const storeSaved=()=>ls.set("bpn_saved",JSON.stringify([...SAVED]));
-const readView=()=>{const h=location.hash.slice(1);if(h==="weekly"){view="all";pendingSum="week";return}view=UNHASH[h]||"all"};let pendingSum=null;
+const readView=()=>{const h=location.hash.slice(1);if(h==="weekly"){view="all";pendingSum="week";return}view=UNHASH[h]||"all";if(TOPICV.includes(view)){cat=view;view="all";save()}};let pendingSum=null;
 let seen=ls.get("bpn_seen"),newIds=new Set();
 const sorted=a=>a.slice().sort((x,y)=>pd(y.date)-pd(x.date));
 
@@ -303,13 +301,12 @@ function markSeen(){seen=DATA.items.reduce((m,i)=>(i.added||"")>m?i.added:m,DATA
 
 function hl(text){const t=esc(text);if(!q.trim())return t;const words=q.trim().split(/\s+/).filter(w=>w.length>1).map(w=>esc(w).replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));if(!words.length)return t;return t.replace(new RegExp("("+words.join("|")+")","gi"),"<mark>$1</mark>")}
 function inView(it,v=view){if(v==="all"||v==="weekly")return true;if(KINDV.includes(v))return it.kind===v;if(v==="reg")return it.tags.includes("reg")||it.tags.includes("fda");if(TOPICV.includes(v))return it.tags.includes(v);if(v==="saved")return SAVED.has(it.id);return true}
-function match(it){if(!inView(it))return false;if(cat==="new"&&!newIds.has(it.id))return false;if(cat!=="all"&&cat!=="new"&&!it.tags.includes(cat))return false;const s=q.trim().toLowerCase();if(!s)return true;const hay=[it.key,it.key_en,it.title,it.title_en,it.source,...it.points,...(it.points_en||[]),...it.tags.map(t=>(T.th.CATS[t]||"")+" "+(T.en.CATS[t]||""))].join(" ").toLowerCase();return s.split(/\s+/).every(w=>hay.includes(w))}
+function match(it){if(!inView(it))return false;if(cat==="new"&&!newIds.has(it.id))return false;if(cat!=="all"&&cat!=="new"&&!(it.tags.includes(cat)||(cat==="reg"&&it.tags.includes("fda"))))return false;const s=q.trim().toLowerCase();if(!s)return true;const hay=[it.key,it.key_en,it.title,it.title_en,it.source,...it.points,...(it.points_en||[]),...it.tags.map(t=>(T.th.CATS[t]||"")+" "+(T.en.CATS[t]||""))].join(" ").toLowerCase();return s.split(/\s+/).every(w=>hay.includes(w))}
 const countV=v=>v==="weekly"?(DATA.weekly||[]).length:DATA.items.filter(i=>inView(i,v)).length;
 
 function renderTop(){
-const tv=v=>`<a class="tab${TOPICV.includes(v)||v==="saved"||v==="weekly"?" alt":""}" href="#${HASH[v]}" aria-current="${view===v?"page":"false"}">${esc(L.VIEWS[v])}<small>${countV(v)}</small></a>`;
-$("tabs").innerHTML=["all",...KINDV].map(tv).join("")+'<span class="sep"></span>'+TOPICV.map(tv).join("")+'<span class="sep"></span>'+["saved"].map(tv).join("");
-{const w=$("tabs"),act=w.querySelector("[aria-current=page]");if(act)w.scrollLeft=act.offsetLeft-w.clientWidth/2+act.offsetWidth/2}
+const tv=v=>`<a class="tab${v==="saved"?" alt":""}" href="#${HASH[v]}" aria-current="${view===v?"page":"false"}">${esc(L.VIEWS[v])}<small>${countV(v)}</small></a>`;
+$("tabs").innerHTML=["all",...KINDV,"saved"].map(tv).join("");
 const it=DATA.items.filter(i=>inView(i)),c=t=>it.filter(x=>x.tags.includes(t)).length;
 const k=[["all",L.VIEWS[view],it.length],["new",L.newL,it.filter(i=>newIds.has(i.id)).length,1],["car-t","CAR-T",c("car-t")],["mab","mAb / ADC",c("mab")],["fda","FDA",c("fda")]];
 $("kpis")&&($("kpis").innerHTML=k.map(([id,l,n,hot])=>`<button class="kpi${hot?" hot":""}" data-c="${id}" aria-pressed="${cat===id}"><div class="n">${n}</div><div class="l">${esc(l)}</div></button>`).join(""));
@@ -319,8 +316,8 @@ const cal=(DATA.calendar||[]).filter(e=>{const end=pd(e.end||e.date);return pd(e
 $("cal").innerHTML=cal.length?cal.map(e=>{const d=pd(e.date),days=Math.round((d-today)/864e5),conf=e.type==="conf";return `<li class="${conf?"conf":days<=21?"soon":""}"><div class="d"><b>${d.getDate()}</b><span>${esc(L.M[d.getMonth()])} ${String(d.getFullYear()).slice(2)}</span></div><div><div class="left">${days<=0?L.today:L.days(days)}<span class="ctype">${conf?L.cC:L.cP}</span></div><div class="lb">${esc(F(e,"label"))}</div>${e.why?`<div class="why">${esc(F(e,"why"))}</div>`:""}${e.url?`<a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">${L.ref}: ${esc(e.source||"link")}</a>`:""}</div></li>`}).join(""):`<li><span class="note">${L.none}</span></li>`;
 {const allc=(DATA.calendar||[]).filter(e=>pd(e.date)>=today||(e.type==="conf"&&pd(e.date)>=new Date(today-4*864e5))).sort((a,b)=>pd(a.date)-pd(b.date)).slice(0,4);$("calnext").innerHTML=allc.map(e=>{const d=pd(e.date),days=Math.round((d-today)/864e5),conf=e.type==="conf";const lab=(lang==="en"?e.label_en:e.label)||e.label||"";return `<button class="${conf?"conf":days<=21?"soon":""}" data-calopen><b>${d.getDate()} ${esc(L.M[d.getMonth()])}</b>${esc(lab.replace(/\s*\(.*?\)/g,"").trim().slice(0,48))}</button>`}).join("");
 $("watch").classList.toggle("min",calMin);const tg=$("caltog");tg.textContent=calMin?L.calMax:L.calMin;tg.setAttribute("aria-expanded",String(!calMin))}
-$("chips").innerHTML=[["all",L.all],["new",L.newL],...Object.entries(L.CATS)].map(([id,l])=>`<button class="chip" data-c="${id}" aria-pressed="${cat===id}">${l}</button>`).join("");
-$("findT").textContent=L.search+(view==="all"?L.allTopics:L.VIEWS[view]);
+$("chips").innerHTML=[["all",L.all],["new",L.newL],...Object.entries(L.CATS).filter(([id])=>id!=="fda")].map(([id,l])=>`<button class="chip" data-c="${id}" aria-pressed="${cat===id}">${l}</button>`).join("");
+{const vn=view==="all"?L.allTopics:L.VIEWS[view];$("findT").textContent=L.search+(lang==="th"&&/^[A-Za-z★]/.test(vn)?" ":"")+vn}
 $("bc").textContent=newIds.size||"";
 }
 const star='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z"/></svg>';
@@ -374,7 +371,7 @@ requestAnimationFrame(()=>{const el=$("c-"+id);if(!el)return;el.scrollIntoView({
 function toFind(){const f=$("find"),t=document.querySelector(".tabs");const y=f.getBoundingClientRect().top+scrollY-(t?t.offsetHeight:0)-8;scrollTo({top:Math.max(0,y),behavior:"smooth"})}
 let goFind=false;
 document.addEventListener("click",e=>{
-const tb=e.target.closest("#tabs .tab");if(tb){if(tb.getAttribute("href")===location.hash||(!location.hash&&tb.getAttribute("href")==="#all")){e.preventDefault();toFind()}else goFind=true;return}
+const tb=e.target.closest("#tabs .tab");if(tb){if(tb.getAttribute("href")===location.hash||(!location.hash&&tb.getAttribute("href")==="#all"))e.preventDefault();return}
 const g=e.target.closest("[data-go]");if(g){go(g.dataset.go);return}
 const s=e.target.closest("[data-save]");if(s){const id=s.dataset.save;SAVED.has(id)?SAVED.delete(id):SAVED.add(id);storeSaved();if(view==="saved")renderAll();else{const on=SAVED.has(id);s.setAttribute("aria-pressed",on);s.innerHTML=star+(on?L.saved:L.save);renderTop()}return}
 const sm=e.target.closest("[data-sm]");if(sm){smode=sm.dataset.sm;$("aiout")&&($("aiout").textContent="");renderSum();return}
