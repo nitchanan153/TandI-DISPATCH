@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T&amp;I Dispatch</title>
+<meta name="claude:search" content="T&amp;I Dispatch แดชบอร์ดข่าวและงานวิจัยล่าสุดด้าน life science, biopharmaceutical, monoclonal antibody, CAR-T และยารักษามะเร็ง สลับภาษาไทยและอังกฤษได้ แยกแท็บข่าวอุตสาหกรรม งานวิจัยที่ตีพิมพ์ และ clinical trials แต่ละเรื่องมี key takeaway หนึ่งบรรทัด มี pop-up แจ้งเตือนข่าวใหม่ ปฏิทิน PDUFA พร้อมลิงก์แหล่งอ้างอิง ช่องค้นหาคีย์เวิร์ด และลิงก์ค้นต่อใน Google News, PubMed และ ClinicalTrials.gov คล้ายจดหมายข่าวอุตสาหกรรมยา">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: clinical newsroom brief, calm and exact, with one moment of drama for new alerts.
+   IDEA: a daily wire-service desk under the shield-and-helix brand mark.
+   PICTURE: the logo mark in the masthead and the alert pop-up whose takeaways cascade in.
+   COLOUR and TYPE: the logo's navy #0b3268 and teal #00a9ab, white ground, coral only for "new"; IBM Plex Sans Thai throughout.
+   LAYOUT: masthead (logo, title, language, bell), tabs, figures, watch calendar with sources, search, feed, web lookup. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1220);--ink:light-dark(#121a2a,#e6ecf4);--mut:light-dark(#566176,#9aa6b8);--rule:light-dark(#e2e7ef,#223047);--card:light-dark(#f5f8fb,#0f1a2c);--navy:light-dark(#0b3268,#7fa6e0);--navybg:#0b3268;--teal:light-dark(#008d8f,#3fd0d2);--tealsolid:#00a9ab;--coral:light-dark(#d2452c,#ff8a73);--chip:light-dark(#e9f1f8,#16233a);--keybg:light-dark(#eaf7f7,#0f2630)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Thai",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--teal)}
+.band{padding:clamp(20px,3.2vw,44px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:linear-gradient(120deg,#0b3268 0%,#0b3268 55%,#0a4f72 100%);color:#fff;padding-bottom:24px}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:16px}
+.logo{flex:none;width:clamp(64px,9vw,92px);aspect-ratio:1;background:#fff;border-radius:22%;padding:6px;box-shadow:0 6px 18px rgb(0 0 0/.25)}
+.logo img{width:100%;height:100%;display:block}
+header h1{font:700 clamp(30px,4.8vw,50px)/1.1 "IBM Plex Sans Thai",system-ui,sans-serif;letter-spacing:-.01em;margin:0 0 6px}
+header p{margin:0;color:#d4e2f3;max-width:62ch}
+.tools{display:flex;gap:10px;align-items:center}
+.lang{display:flex;background:rgb(255 255 255/.12);border-radius:999px;padding:4px}
+.lang button{font:inherit;font-weight:600;font-size:14px;color:#fff;background:none;border:0;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:#0b3268}
+.bell{position:relative;flex:none;font:inherit;font-weight:600;font-size:15px;background:var(--tealsolid);color:#fff;border:0;border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer;display:flex;gap:8px;align-items:center}
+.bell svg{width:20px;height:20px}
+.bell.ring svg{animation:ring 1.2s ease-in-out 3}
+.bell .b{background:#d2452c;color:#fff;border-radius:999px;font-size:13px;min-width:22px;padding:0 6px;text-align:center}
+.bell .b:empty{display:none}
+@keyframes ring{0%,100%{transform:rotate(0)}10%,30%{transform:rotate(14deg)}20%,40%{transform:rotate(-14deg)}50%{transform:rotate(0)}}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:14px;color:#c8d8ec}
+.meta b{color:#fff;font-weight:600}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding:0 max(5vw,16px)}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto}
+.tab{flex:none;font-weight:600;font-size:15px;color:var(--mut);border-bottom:3px solid transparent;padding:14px 14px 11px;min-height:48px;text-decoration:none}
+.tab[aria-current=page]{color:var(--navy);border-bottom-color:var(--tealsolid)}
+.tab small{font-weight:400;margin-left:4px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.kpi{background:var(--bg);padding:14px 16px;border:0;text-align:left;font:inherit;color:inherit;cursor:pointer;min-height:44px}
+.kpi:hover,.kpi[aria-pressed=true]{background:var(--chip)}
+.kpi .n{font:700 32px/1 "IBM Plex Sans Thai";color:var(--navy);font-variant-numeric:tabular-nums}
+.kpi.hot .n{color:var(--coral)}
+.kpi .l{font-size:14px;color:var(--mut);margin-top:4px}
+h2{font:700 21px/1.3 "IBM Plex Sans Thai",system-ui,sans-serif;margin:0 0 12px;color:var(--navy)}
+.watch{margin-top:28px}
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:12px}
+.cal li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:14px;padding:12px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--card)}
+.cal .d{text-align:center;border-radius:8px;background:var(--navybg);color:#fff;padding:6px 4px;align-self:start;line-height:1.15}
+.cal .d b{display:block;font-size:24px}
+.cal .d span{font-size:12px;white-space:nowrap}
+.cal li.soon .d{background:var(--coral)}
+.cal .lb{font-weight:600;font-size:15px}
+.cal .why{font-size:14px;color:var(--mut);margin:2px 0 4px}
+.cal a{font-size:13px;font-weight:500}
+.cal .left{font-size:12px;color:var(--coral);font-weight:600}
+.search{background:var(--card);border-block:1px solid var(--rule)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input[type=search],select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;min-height:44px}
+input[type=search]{flex:1 1 280px}
+:focus-visible{outline:3px solid var(--tealsolid);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{font:inherit;font-size:14px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:999px;padding:7px 14px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--navybg);border-color:var(--navybg);color:#fff}
+.count{font-size:14px;color:var(--mut);margin-top:10px}
+.feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:16px}
+.card{border:1px solid var(--rule);border-radius:12px;padding:16px 18px 12px;background:var(--bg);display:flex;flex-direction:column;scroll-margin-top:64px}
+.card.flash{outline:3px solid var(--coral)}
+.card .top{display:flex;flex-wrap:wrap;gap:6px 8px;font-size:13px;color:var(--mut);align-items:center}
+.card .top time{white-space:nowrap;font-weight:600;color:var(--ink)}
+.tag{font-size:13px;background:var(--chip);color:var(--navy);border-radius:5px;padding:1px 8px}
+.tag.k-news{background:var(--navybg);color:#fff}.tag.k-paper{background:#6b4bb8;color:#fff}.tag.k-trial{background:var(--tealsolid);color:#fff}
+.new{font-size:12px;font-weight:700;background:var(--coral);color:#fff;border-radius:5px;padding:1px 7px}
+.card h3{font:600 17px/1.45 "IBM Plex Sans Thai";margin:10px 0 8px}
+.key{background:var(--keybg);border-left:4px solid var(--tealsolid);border-radius:6px;padding:8px 12px;font-weight:600;font-size:15.5px;line-height:1.5}
+.key span{display:block;font-size:12px;font-weight:600;color:var(--teal)}
+details{margin:10px 0 8px}
+summary{cursor:pointer;color:var(--teal);font-size:14px;font-weight:500;min-height:32px;display:flex;align-items:center}
+details ul{margin:4px 0 0;padding-left:1.2em}
+details li{margin:3px 0;font-size:15px}
+.card .src{margin-top:auto;font-size:14px;border-top:1px solid var(--rule);padding-top:10px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+mark{background:light-dark(#fff1a8,#5a4d00);color:inherit;border-radius:2px}
+.empty{padding:30px;text-align:center;color:var(--mut);border:1px dashed var(--rule);border-radius:12px}
+.more{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--teal);border-radius:8px;text-decoration:none;font-weight:500;font-size:15px}
+.links a:hover{background:var(--chip)}
+.btn{font:inherit;font-weight:600;background:var(--navybg);color:#fff;border:0;border-radius:8px;padding:10px 18px;min-height:44px;cursor:pointer}
+.btn:disabled{opacity:.5;cursor:wait}
+.ans{white-space:pre-wrap;font-size:15px;background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:14px;margin-top:12px;min-height:3em}
+.note{font-size:13px;color:var(--mut)}
+/* pop-up */
+.pop{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:16px;background:rgb(6 16 36/.62);backdrop-filter:blur(4px);animation:fade .25s ease}
+.pop[hidden]{display:none}
+.pbox{width:min(560px,100%);max-height:min(86vh,760px);display:flex;flex-direction:column;background:var(--bg);border-radius:20px;overflow:hidden;box-shadow:0 30px 80px rgb(0 0 0/.45);animation:rise .45s cubic-bezier(.2,1.2,.3,1)}
+.phead{flex:none;position:relative;padding:22px 22px 18px;color:#fff;background:linear-gradient(135deg,#0b3268,#0a5a80 60%,#00a9ab);overflow:hidden}
+.phead::before,.phead::after{content:"";position:absolute;border-radius:50%;border:2px solid rgb(255 255 255/.18)}
+.phead::before{width:220px;height:220px;right:-60px;top:-90px}
+.phead::after{width:140px;height:140px;right:20px;top:-40px;border-color:rgb(255 255 255/.12)}
+.phead .row1{position:relative;display:flex;align-items:center;gap:14px}
+.phead img{width:54px;height:54px;background:#fff;border-radius:14px;padding:4px;flex:none;animation:pulse 1.8s ease-in-out infinite}
+.phead .big{font:700 clamp(26px,5vw,34px)/1.15 "IBM Plex Sans Thai",system-ui,sans-serif}
+.phead .sub{font-size:14px;color:#d6e6f5}
+.plist{list-style:none;margin:0;padding:14px 16px;overflow:auto;display:grid;gap:10px}
+.plist li{opacity:0;transform:translateY(14px);animation:in .4s ease forwards}
+.plist button{font:inherit;color:var(--ink);text-align:left;width:100%;cursor:pointer;background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--tealsolid);border-radius:12px;padding:12px 14px;display:block;transition:transform .15s,box-shadow .15s}
+.plist button:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgb(0 0 0/.12)}
+.plist .k-news{border-left-color:#0b3268}.plist .k-paper{border-left-color:#6b4bb8}
+.plist b{display:block;font-size:15.5px;line-height:1.45;margin:4px 0 2px}
+.plist small{color:var(--mut);font-size:13px}
+.pfoot{flex:none;display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;padding:12px 16px 16px;border-top:1px solid var(--rule)}
+.ghost{font:inherit;font-weight:600;background:none;border:1px solid var(--rule);color:var(--ink);border-radius:8px;min-height:44px;padding:8px 16px;cursor:pointer}
+@keyframes fade{from{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.92)}}
+@keyframes in{to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgb(255 255 255/.55)}50%{box-shadow:0 0 0 10px rgb(255 255 255/0)}}
+footer{font-size:13px;color:var(--mut)}
+@media(max-width:760px){.more{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.tools{width:100%;justify-content:space-between}}
+@media(prefers-reduced-motion:reduce){.pop,.pbox,.plist li,.phead img,.bell.ring svg{animation:none!important;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<div class="mast">
+<div class="brand"><div class="logo"><img src="logo.png" alt="T&amp;I Dispatch logo"></div>
+<div><h1>T&amp;I Dispatch</h1><p data-t="tag"></p></div></div>
+<div class="tools">
+<div class="lang" role="group" aria-label="Language"><button data-lang="th">ไทย</button><button data-lang="en">EN</button></div>
+<button class="bell" id="bell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span data-t="bell"></span><span class="b" id="bc"></span></button>
+</div>
+</div>
+<div class="meta"><span><span data-t="upd"></span> <b id="upd">…</b></span><span><span data-t="nxt"></span> <b id="nxt">…</b> 07:40</span><span data-t="src"></span></div>
+</div></header>
+
+<nav class="tabs" aria-label="Topics"><div class="wrap" id="tabs"></div></nav>
+
+<section class="band"><div class="wrap">
+<div class="kpis" id="kpis"></div>
+<div class="watch"><h2 data-t="watch"></h2><ul class="cal" id="cal"></ul></div>
+</div></section>
+
+<section class="band search" id="find"><div class="wrap">
+<h2 id="findT"></h2>
+<div class="row">
+<input type="search" id="q" data-ph="qph">
+<select id="sort"><option value="new" data-t="newest"></option><option value="old" data-t="oldest"></option></select>
+</div>
+<div class="chips" id="chips"></div>
+<div class="count" id="count"></div>
+</div></section>
+
+<section class="band"><div class="wrap"><div class="feed" id="feed"></div></div></section>
+
+<section class="band search"><div class="wrap more">
+<div>
+<h2 data-t="moreT"></h2>
+<p class="note" style="margin-top:0" data-t="moreN"></p>
+<div class="row"><input type="search" id="wq" data-ph="wph"></div>
+<div class="links" id="links"></div>
+</div>
+<div id="askbox" hidden>
+<h2 data-t="askT"></h2>
+<p class="note" style="margin-top:0" data-t="askN"></p>
+<div class="row"><input type="search" id="aq" data-ph="aph"><button class="btn" id="ask" data-t="ask"></button></div>
+<div class="ans" id="ans" aria-live="polite"></div>
+</div>
+</div></section>
+
+<footer class="band"><div class="wrap" data-t="foot"></div></footer>
+
+<div class="pop" id="pop" hidden><div class="pbox" role="dialog" aria-modal="true" aria-labelledby="pbig">
+<div class="phead"><div class="row1"><img src="logo.png" alt=""><div><div class="big" id="pbig"></div><div class="sub" id="psub"></div></div></div></div>
+<ul class="plist" id="plist"></ul>
+<div class="pfoot"><button class="ghost" id="pclose" data-t="close"></button><button class="btn" id="pseen" data-t="seenAll"></button></div>
+</div></div>
+
+<script>
+{
+const T={th:{tag:"ข่าว งานวิจัยที่ตีพิมพ์ และ clinical trials ด้าน biopharma, CAR-T, mAb และยามะเร็ง สรุปทุกวัน",bell:"แจ้งเตือน",upd:"อัปเดตล่าสุด",nxt:"รอบถัดไป",src:"แหล่ง: NEJM, Nature, Fierce, STAT, BioPharma Dive, OncLive และอื่น ๆ",watch:"ปฏิทินที่ต้องจับตา",why:"ทำไมน่าจับตา",ref:"แหล่งอ้างอิง",days:n=>`อีก ${n} วัน`,today:"วันนี้",none:"ไม่มีกำหนดการที่จะถึง",search:"ค้นหาใน",allTopics:"ทุกหัวข้อ",qph:"พิมพ์คีย์เวิร์ด เช่น BCMA, ADC, NEJM, lymphoma",newest:"ใหม่สุดก่อน",oldest:"เก่าสุดก่อน",showing:n=>`แสดง ${n} เรื่อง`,empty:"ไม่พบเรื่องที่ตรงกับคำค้น ลองคีย์เวิร์ดอื่น หรือใช้ช่องหาข่าวเพิ่มเติมจากเว็บด้านล่าง",detail:n=>`รายละเอียด ${n} ข้อ`,read:"อ่านต้นฉบับ",key:"Key takeaway",moreT:"หาข่าวเพิ่มเติมจากเว็บทั่วโลก",moreN:"พิมพ์หัวข้อ แล้วกดแหล่งที่ต้องการ ระบบจะเปิดผลค้นหาล่าสุดในแท็บใหม่",wph:"เช่น in vivo CAR-T solid tumor",askT:"ถาม Claude จากข้อมูลในหน้านี้",askN:"Claude ตอบจากข่าวและงานวิจัยในหน้านี้และความรู้พื้นฐาน ไม่ได้ค้นเว็บสด",aph:"เช่น สรุปความคืบหน้า in vivo CAR-T",ask:"ถาม",foot:"ข้อมูลมาจากข่าว วารสาร และข่าวประชาสัมพันธ์ที่เผยแพร่สาธารณะ สรุปเพื่อการติดตามข่าวเท่านั้น ไม่ใช่คำแนะนำทางการแพทย์ กรุณาตรวจสอบรายละเอียดจากลิงก์ต้นฉบับ",close:"ปิด",seenAll:"อ่านแล้วทั้งหมด",popNew:n=>`อัปเดตใหม่ ${n} เรื่อง!`,popSub:"แตะที่ข่าวเพื่ออ่าน key takeaway และรายละเอียด",popNone:"ข่าวล่าสุด",popNoneSub:"ไม่มีข่าวใหม่ตั้งแต่ครั้งก่อน นี่คือรายการล่าสุด",newL:"ใหม่",all:"ทั้งหมด",loadErr:"โหลดข้อมูลไม่สำเร็จ กรุณารีเฟรชหน้าอีกครั้ง",thinking:"กำลังคิด…",nogrant:"ยังไม่ได้อนุญาตให้ถาม Claude",rate:"ถามถี่เกินไป กรุณารอสักครู่",fail:"ถามไม่สำเร็จ กรุณาลองใหม่",
+KINDS:{all:"ทั้งหมด",news:"ข่าวอุตสาหกรรม",paper:"งานวิจัยที่ตีพิมพ์",trial:"Clinical Trials"},KIND1:{news:"ข่าว",paper:"งานวิจัย",trial:"Clinical trial"},
+CATS:{"car-t":"CAR-T / เซลล์บำบัด","mab":"mAb / Bispecific / ADC","fda":"FDA / กฎระเบียบ","onc":"ยามะเร็งอื่น ๆ","research":"งานวิจัย / ประชุมวิชาการ","deal":"ดีล / การลงทุน","lifesci":"Life science ทั่วไป"},
+M:["ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."]},
+en:{tag:"Daily news, published research and clinical trials in biopharma, CAR-T, mAbs and cancer drugs",bell:"Alerts",upd:"Updated",nxt:"Next update",src:"Sources: NEJM, Nature, Fierce, STAT, BioPharma Dive, OncLive and more",watch:"Watch calendar",why:"Why it matters",ref:"Source",days:n=>`in ${n} days`,today:"today",none:"No upcoming events",search:"Search in ",allTopics:"all topics",qph:"Keyword, e.g. BCMA, ADC, NEJM, lymphoma",newest:"Newest first",oldest:"Oldest first",showing:n=>`Showing ${n} items`,empty:"Nothing matches. Try another keyword or search the web below.",detail:n=>`${n} details`,read:"Read source",key:"Key takeaway",moreT:"Find more news across the web",moreN:"Type a topic, then pick a source to open its latest results in a new tab",wph:"e.g. in vivo CAR-T solid tumor",askT:"Ask Claude about this page",askN:"Claude answers from the items on this page plus background knowledge; it does not search the live web",aph:"e.g. summarize in vivo CAR-T progress",ask:"Ask",foot:"Summarized from public news, journals and press releases for tracking only. Not medical advice. Check details at the original links.",close:"Close",seenAll:"Mark all read",popNew:n=>`${n} new update${n>1?"s":""}!`,popSub:"Tap an item for its key takeaway and details",popNone:"Latest updates",popNoneSub:"Nothing new since your last visit. Here are the latest items",newL:"New",all:"All",loadErr:"Could not load data. Please refresh.",thinking:"Thinking…",nogrant:"Permission to ask Claude was not granted",rate:"Too many questions, please wait",fail:"Could not get an answer, please retry",
+KINDS:{all:"All",news:"Industry news",paper:"Published research",trial:"Clinical trials"},KIND1:{news:"News",paper:"Research",trial:"Clinical trial"},
+CATS:{"car-t":"CAR-T / cell therapy","mab":"mAb / bispecific / ADC","fda":"FDA / regulatory","onc":"Other cancer drugs","research":"Research / meetings","deal":"Deals / funding","lifesci":"Life science"},
+M:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]}};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const pd=s=>{const [y,m,d]=String(s).split("-").map(Number);return new Date(y,(m||1)-1,d||1)};
+const $=id=>document.getElementById(id);
+const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const ss={get(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}};
+const safeUrl=u=>/^https:\/\//.test(u||"")?u:"#";
+let lang=ls.get("bpn_lang")==="en"?"en":"th",L=T[lang];
+const fd=s=>{const d=pd(s);return lang==="en"?`${L.M[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`:`${d.getDate()} ${L.M[d.getMonth()]} ${String(d.getFullYear()).slice(2)}`};
+const F=(it,f)=>lang==="en"?(it[f+"_en"]??it[f]):it[f];
+const title=it=>lang==="en"?(it.title_en||it.title):it.title;
+let DATA={items:[],calendar:[],updated:""},kind="all",cat="all",q="";
+let saved={};try{saved=JSON.parse(ls.get("bpn")||"{}")}catch(e){}
+if(saved.cat)cat=saved.cat;if(saved.q)q=saved.q;
+const save=()=>ls.set("bpn",JSON.stringify({cat,q}));
+const readKind=()=>{kind=({news:"news",papers:"paper",trials:"trial"})[location.hash.slice(1)]||"all"};
+const hashOf=k=>({news:"news",paper:"papers",trial:"trials"})[k]||"all";
+let seen=ls.get("bpn_seen"),newIds=new Set();
+const sorted=a=>a.slice().sort((x,y)=>pd(y.date)-pd(x.date));
+
+function applyLang(){L=T[lang];document.documentElement.lang=lang;
+document.querySelectorAll("[data-t]").forEach(e=>{const v=L[e.dataset.t];if(typeof v==="string")e.textContent=v});
+document.querySelectorAll("[data-ph]").forEach(e=>{e.placeholder=L[e.dataset.ph];e.setAttribute("aria-label",L[e.dataset.ph])});
+document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
+$("bell").setAttribute("aria-label",L.bell);
+if(DATA.updated){$("upd").textContent=fd(DATA.updated);$("nxt").textContent=DATA.next?fd(DATA.next):"-"}
+}
+function computeNew(){
+if(seen){newIds=new Set(DATA.items.filter(i=>(i.added||"")>seen).map(i=>i.id))}
+else{const lim=pd(DATA.updated||"2000-01-01");lim.setDate(lim.getDate()-7);newIds=new Set(DATA.items.filter(i=>pd(i.date)>=lim).map(i=>i.id))}}
+function openPop(){
+const nl=sorted(DATA.items.filter(i=>newIds.has(i.id)));
+const list=nl.length?nl:sorted(DATA.items).slice(0,8);
+$("pbig").textContent=nl.length?L.popNew(nl.length):L.popNone;
+$("psub").textContent=nl.length?L.popSub:L.popNoneSub;
+$("plist").innerHTML=list.map((i,n)=>`<li style="animation-delay:${.15+n*.07}s"><button class="k-${esc(i.kind)}" data-go="${esc(i.id)}"><span class="tag k-${esc(i.kind)}">${esc(L.KIND1[i.kind]||"")}</span>${newIds.has(i.id)?` <span class="new">${L.newL}</span>`:""}<b>${esc(F(i,"key")||title(i))}</b><small>${esc(fd(i.date))} · ${esc(i.source)}</small></button></li>`).join("");
+$("pseen").hidden=!nl.length;$("pop").hidden=false;$("pclose").focus()}
+const closePop=()=>{$("pop").hidden=true;ss.set("bpn_popped","1")};
+function markSeen(){seen=DATA.updated||"";ls.set("bpn_seen",seen);newIds=new Set();if(cat==="new")cat="all";closePop();renderAll()}
+
+function hl(text){const t=esc(text);if(!q.trim())return t;const words=q.trim().split(/\s+/).filter(w=>w.length>1).map(w=>esc(w).replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));if(!words.length)return t;return t.replace(new RegExp("("+words.join("|")+")","gi"),"<mark>$1</mark>")}
+const inKind=it=>kind==="all"||it.kind===kind;
+function match(it){if(!inKind(it))return false;if(cat==="new"&&!newIds.has(it.id))return false;if(cat!=="all"&&cat!=="new"&&!it.tags.includes(cat))return false;const s=q.trim().toLowerCase();if(!s)return true;const hay=[it.key,it.key_en,it.title,it.title_en,it.source,...it.points,...(it.points_en||[]),...it.tags.map(t=>T.th.CATS[t]+" "+T.en.CATS[t])].join(" ").toLowerCase();return s.split(/\s+/).every(w=>hay.includes(w))}
+
+function renderTop(){
+$("tabs").innerHTML=Object.entries(L.KINDS).map(([k,l])=>`<a class="tab" href="#${hashOf(k)}" aria-current="${kind===k?"page":"false"}">${l}<small>${k==="all"?DATA.items.length:DATA.items.filter(i=>i.kind===k).length}</small></a>`).join("");
+const it=DATA.items.filter(inKind),c=t=>it.filter(x=>x.tags.includes(t)).length;
+const k=[["all",L.KINDS[kind],it.length],["new",L.newL,it.filter(i=>newIds.has(i.id)).length,1],["car-t","CAR-T",c("car-t")],["mab","mAb / ADC",c("mab")],["fda","FDA",c("fda")]];
+$("kpis").innerHTML=k.map(([id,l,n,hot])=>`<button class="kpi${hot?" hot":""}" data-c="${id}" aria-pressed="${cat===id}"><div class="n">${n}</div><div class="l">${l}</div></button>`).join("");
+const today=new Date();today.setHours(0,0,0,0);
+const cal=(DATA.calendar||[]).filter(e=>pd(e.date)>=today).sort((a,b)=>pd(a.date)-pd(b.date));
+$("cal").innerHTML=cal.length?cal.map(e=>{const d=pd(e.date),days=Math.round((d-today)/864e5);return `<li class="${days<=21?"soon":""}"><div class="d"><b>${d.getDate()}</b><span>${esc(L.M[d.getMonth()])} ${String(d.getFullYear()).slice(2)}</span></div><div><div class="left">${days===0?L.today:L.days(days)}</div><div class="lb">${esc(F(e,"label"))}</div>${e.why?`<div class="why">${esc(F(e,"why"))}</div>`:""}${e.url?`<a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">${L.ref}: ${esc(e.source||"link")}</a>`:""}</div></li>`}).join(""):`<li><span class="note">${L.none}</span></li>`;
+$("chips").innerHTML=[["all",L.all],["new",L.newL],...Object.entries(L.CATS)].map(([id,l])=>`<button class="chip" data-c="${id}" aria-pressed="${cat===id}">${l}</button>`).join("");
+$("findT").textContent=L.search+(kind==="all"?L.allTopics:L.KINDS[kind]);
+$("bc").textContent=newIds.size||"";
+}
+function renderFeed(){
+const sort=$("sort").value;
+const list=DATA.items.filter(match).sort((a,b)=>sort==="old"?pd(a.date)-pd(b.date):pd(b.date)-pd(a.date));
+$("count").textContent=L.showing(list.length)+(cat!=="all"?` · ${cat==="new"?L.newL:L.CATS[cat]}`:"");
+$("feed").innerHTML=list.length?list.map(it=>{const pts=F(it,"points")||it.points;return `<article class="card" id="c-${esc(it.id)}">
+<div class="top">${newIds.has(it.id)?`<span class="new">${L.newL}</span>`:""}<span class="tag k-${esc(it.kind)}">${esc(L.KIND1[it.kind]||"")}</span><time>${esc(fd(it.date))}</time>${it.tags.filter(t=>t!=="research").map(t=>`<span class="tag">${esc(L.CATS[t]||t)}</span>`).join("")}</div>
+<h3>${hl(title(it))}</h3>
+<div class="key"><span>${L.key}</span>${hl(F(it,"key")||pts[0]||"")}</div>
+<details${q.trim()?" open":""}><summary>${L.detail(pts.length)}</summary><ul>${pts.map(p=>`<li>${hl(p)}</li>`).join("")}</ul></details>
+<div class="src"><span>${hl(it.source)}</span><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${L.read}</a></div></article>`}).join(""):`<div class="empty">${L.empty}</div>`;
+}
+function renderAll(){applyLang();renderTop();renderFeed()}
+function go(id){closePop();const it=DATA.items.find(i=>i.id===id);if(!it)return;
+if(!match(it)){cat="all";q="";$("q").value="";save()}
+if(!inKind(it)){kind=it.kind;history.replaceState(null,"","#"+hashOf(it.kind))}
+renderAll();
+requestAnimationFrame(()=>{const el=$("c-"+id);if(!el)return;el.scrollIntoView({behavior:"smooth",block:"start"});el.querySelector("details").open=true;el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1800)})}
+document.addEventListener("click",e=>{
+const g=e.target.closest("[data-go]");if(g){go(g.dataset.go);return}
+const lb=e.target.closest("[data-lang]");if(lb){lang=lb.dataset.lang;ls.set("bpn_lang",lang);renderAll();renderLinks();return}
+const b=e.target.closest("[data-c]");if(b){cat=b.dataset.c;save();renderAll();if(b.classList.contains("kpi"))$("find").scrollIntoView({behavior:"smooth"})}});
+$("bell").addEventListener("click",openPop);
+$("pclose").addEventListener("click",closePop);
+$("pseen").addEventListener("click",markSeen);
+$("pop").addEventListener("click",e=>{if(e.target===$("pop"))closePop()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("pop").hidden)closePop()});
+window.addEventListener("hashchange",()=>{readKind();renderAll()});
+$("q").value=q;
+$("q").addEventListener("input",e=>{q=e.target.value;save();renderFeed();$("wq").value=q;renderLinks()});
+$("sort").addEventListener("change",renderFeed);
+
+const SRC=[
+["Google News",s=>"https://news.google.com/search?q="+encodeURIComponent(s+" when:7d")+"&hl=en-US&gl=US&ceid=US:en"],
+["PubMed",s=>"https://pubmed.ncbi.nlm.nih.gov/?term="+encodeURIComponent(s)+"&sort=date"],
+["Europe PMC",s=>"https://europepmc.org/search?query="+encodeURIComponent(s)+"&sortBy=FIRST_PDATE_D%2Bdesc"],
+["ClinicalTrials.gov",s=>"https://clinicaltrials.gov/search?term="+encodeURIComponent(s)],
+["Fierce Biotech",s=>"https://www.google.com/search?q="+encodeURIComponent("site:fiercebiotech.com OR site:fiercepharma.com "+s)+"&tbs=qdr:m"],
+["STAT / Endpoints",s=>"https://www.google.com/search?q="+encodeURIComponent("site:statnews.com OR site:endpts.com "+s)+"&tbs=qdr:m"],
+["FDA",s=>"https://www.google.com/search?q="+encodeURIComponent("site:fda.gov "+s)]];
+function renderLinks(){const s=$("wq").value.trim()||"CAR-T cell therapy";$("links").innerHTML=SRC.map(([n,f])=>`<a href="${esc(f(s))}" target="_blank" rel="noopener">${esc(n)}</a>`).join("")}
+$("wq").addEventListener("input",renderLinks);renderLinks();
+
+readKind();applyLang();
+fetch("data.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+DATA={updated:String(d.updated||""),next:String(d.next_update||""),items:Array.isArray(d.items)?d.items.filter(i=>i&&i.id&&i.title&&Array.isArray(i.points)&&Array.isArray(i.tags)):[],calendar:Array.isArray(d.calendar)?d.calendar:[]};
+computeNew();renderAll();
+if(newIds.size){$("bell").classList.add("ring");if(!ss.get("bpn_popped"))setTimeout(openPop,500)}
+}).catch(()=>{$("feed").innerHTML=`<div class="empty">${L.loadErr}</div>`});
+renderTop();
+
+(async()=>{let sample=null;try{sample=await window.claude?.use?.("sample")}catch(e){}
+if(!sample)return;$("askbox").hidden=false;let ctl=null;
+async function ask(){const qq=$("aq").value.trim();if(!qq)return;if(ctl)ctl.abort();ctl=new AbortController();$("ask").disabled=true;$("ans").textContent=L.thinking;
+const ctx=DATA.items.map(i=>`[${i.date}] (${i.kind}) ${i.title_en||i.title} (${i.source}) ${i.url}\nKey: ${i.key_en||i.key||""}\n- `+(i.points_en||i.points).join("\n- ")).join("\n\n");
+const prompt=`You are an expert in biopharmaceuticals, monoclonal antibodies, CAR-T and cancer drugs. Answer in ${lang==="en"?"English":"Thai"} as short, easy bullet points.\nUse the dashboard items below as the main source and cite source and date when you use one. If you need knowledge beyond them, say clearly it is background knowledge that may be outdated. Never invent news or numbers.\n\nDashboard items:\n${ctx}\n\nQuestion: ${qq}`;
+try{await sample(prompt,{signal:ctl.signal,cache:false,onText:({text})=>{$("ans").textContent=text}})}
+catch(e){$("ans").textContent=e&&e.code==="not_granted"?L.nogrant:e&&e.code==="rate_limited"?L.rate:(e&&e.name==="AbortError"?"":L.fail)}
+finally{$("ask").disabled=false}}
+$("ask").addEventListener("click",ask);$("aq").addEventListener("keydown",e=>{if(e.key==="Enter")ask()});
+})();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,967 @@
+{
+ "updated": "2026-12-08",
+ "next_update": "2026-12-09",
+ "items": [
+  {
+   "id": "tirabrutinib-pcnsl",
+   "date": "2026-12-03",
+   "source": "AJMC / OncLive",
+   "url": "https://www.ajmc.com/view/fda-approves-tirabrutinib-as-first-primary-cns-lymphoma-therapy",
+   "title": "FDA อนุมัติ tirabrutinib (Velexbru) ยาตัวแรกสำหรับมะเร็งต่อมน้ำเหลืองในสมองที่กลับเป็นซ้ำ",
+   "title_en": "FDA approves tirabrutinib as first primary CNS lymphoma therapy",
+   "tags": [
+    "fda",
+    "onc"
+   ],
+   "points": [
+    "ยา BTK inhibitor ชนิดรับประทานวันละครั้ง (480 มก.) ของ Deciphera ในเครือ Ono Pharmaceutical",
+    "ได้รับ accelerated approval สำหรับผู้ใหญ่ที่เป็น primary CNS lymphoma ซึ่งเคยได้รับยามาก่อนอย่างน้อย 1 สูตร รวมถึงสูตร high-dose methotrexate",
+    "อิงข้อมูล Phase 2 PROSPECT (n=47): อัตราตอบสนอง (ORR) 68% และระยะเวลาตอบสนองมัธยฐาน 9.3 เดือน",
+    "อนุมัติก่อนกำหนด PDUFA (18 ธ.ค.) ราว 2 สัปดาห์ และ FDA ยังต้องการผลการศึกษายืนยัน"
+   ],
+   "kind": "news",
+   "key": "FDA อนุมัติยาตัวแรกสำหรับมะเร็งต่อมน้ำเหลืองในสมองที่กลับเป็นซ้ำ ตอบสนอง 68%",
+   "added": "2026-12-08",
+   "key_en": "FDA approves first drug for relapsed primary CNS lymphoma, with a 68% response rate",
+   "points_en": [
+    "Once-daily oral BTK inhibitor (480 mg) from Deciphera, part of Ono Pharmaceutical",
+    "Accelerated approval for adults with PCNSL after at least one prior regimen, including high-dose methotrexate",
+    "Phase 2 PROSPECT (n=47): ORR 68%, median duration of response 9.3 months",
+    "Approved about 2 weeks before its Dec 18 PDUFA date; a confirmatory trial is required"
+   ]
+  },
+  {
+   "id": "ash-lba-2026",
+   "date": "2026-12-07",
+   "source": "Targeted Oncology",
+   "url": "https://targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results",
+   "title": "ASH 2026: ผลงานวิจัย late-breaking Phase 3 ด้านโลหิตวิทยา รวมยา bispecific 2 ตัว",
+   "title_en": "ASH 2026 late-breaking abstracts: Phase 3 trials across hematology",
+   "tags": [
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "Mosunetuzumab (CD20×CD3 bispecific) + lenalidomide ในมะเร็งต่อมน้ำเหลือง follicular ที่กลับเป็นซ้ำ: ลดความเสี่ยงโรคลุกลาม (HR 0.70) และอัตรา complete response 88.2% เทียบ 64.0%",
+    "Elranatamab (BCMA×CD3 bispecific) ใน multiple myeloma (MagnetisMM-32): HR ของ PFS 0.41 และ CR หรือดีกว่า 42.6% เทียบ 7.7%",
+    "ยังมีงานวิจัยด้านโรคเลือดอื่น เช่น etavopivat ในโรคเม็ดเลือดแดงรูปเคียว และ bitopertin ในโรค protoporphyria",
+    "overall survival ของทั้งสองยา bispecific ยังไม่แตกต่างชัดหรือข้อมูลยังไม่ครบ"
+   ],
+   "kind": "trial",
+   "key": "Bispecific 2 ตัว (mosunetuzumab, elranatamab) ชนะ Phase 3 ในมะเร็งเม็ดเลือด ลดความเสี่ยงโรคลุกลาม 30–59%",
+   "added": "2026-12-08",
+   "key_en": "Two bispecifics (mosunetuzumab, elranatamab) win Phase 3 trials in blood cancers, cutting progression risk 30–59%",
+   "points_en": [
+    "Mosunetuzumab (CD20×CD3) + lenalidomide in relapsed follicular lymphoma: HR 0.70 for PFS, CR 88.2% vs 64.0%",
+    "Elranatamab (BCMA×CD3) in myeloma (MagnetisMM-32): PFS HR 0.41, CR or better 42.6% vs 7.7%",
+    "Other LBAs include etavopivat in sickle cell disease and bitopertin in protoporphyria",
+    "Overall survival for both bispecifics is not yet significantly different or still immature"
+   ]
+  },
+  {
+   "id": "kite-ash-anitocel",
+   "date": "2026-11-04",
+   "source": "Gilead (ข่าวประชาสัมพันธ์)",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-portfolio-at-ash-2026",
+   "title": "Gilead/Kite นำเสนอ 23 งานวิจัยที่ ASH 2026 และ anito-cel รอ FDA ตัดสิน 23 ธ.ค.",
+   "title_en": "Gilead and Kite present new data across pipeline at ASH 2026",
+   "tags": [
+    "car-t",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "Anito-cel (CAR-T ต้าน BCMA สำหรับ multiple myeloma) จะแสดงข้อมูล iMMagine-1 ติดตามผลอย่างน้อย 18 เดือน และ BLA มีกำหนด PDUFA 23 ธ.ค. 2026",
+    "Yescarta: ข้อมูลติดตาม 5 ปีจาก ZUMA-12 สนับสนุนการใช้เป็นการรักษาแรกใน large B-cell lymphoma ความเสี่ยงสูง",
+    "KITE-753 (CAR-T ที่จับทั้ง CD19 และ CD20) อัปเดต Phase 1 PALISADES-1",
+    "นำเสนอรวม 23 abstracts (oral 7 เรื่อง) ที่ ASH ครั้งที่ 68 วันที่ 12–15 ธ.ค. 2026"
+   ],
+   "kind": "news",
+   "key": "CAR-T anito-cel สำหรับ myeloma รอ FDA ตัดสิน 23 ธ.ค. 2026",
+   "added": "2026-12-08",
+   "key_en": "BCMA CAR-T anito-cel for myeloma awaits FDA decision on Dec 23, 2026",
+   "points_en": [
+    "Anito-cel will show iMMagine-1 data with at least 18 months of follow-up; BLA PDUFA date Dec 23, 2026",
+    "Yescarta: 5-year ZUMA-12 data support first-line use in high-risk large B-cell lymphoma",
+    "KITE-753 (dual CD19/CD20 CAR-T) updates Phase 1 PALISADES-1",
+    "23 abstracts (7 oral) at the 68th ASH Annual Meeting, Dec 12–15, 2026"
+   ]
+  },
+  {
+   "id": "carsgen-ct1182",
+   "date": "2026-11-22",
+   "source": "BioPharm International",
+   "url": "https://www.biopharminternational.com/view/carsgen-reports-first-clinical-data-for-in-vivo-cd19-cd20-car-t-ct1182-in-relapsed-b-cell-lymphoma",
+   "title": "CARsgen เผยข้อมูลมนุษย์ครั้งแรกของ in vivo CAR-T CT1182 ในมะเร็งต่อมน้ำเหลือง",
+   "title_en": "CARsgen reports first clinical data for in vivo CD19/CD20 CAR-T CT1182",
+   "tags": [
+    "car-t",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "In vivo CAR-T คือการฉีดตัวพาหะยีนเข้าร่างกายให้สร้าง CAR-T เองโดยไม่ต้องเก็บเซลล์ไปผลิตนอกร่างกาย",
+    "ผู้ป่วยประเมินได้ 6 ราย (B-cell NHL ระยะ 4, รักษามาแล้วมัธยฐาน 3 สูตร): complete response 3 ราย และ partial response 2 ราย",
+    "ไม่พบ dose-limiting toxicity และ CRS ระดับ 1 เท่านั้น",
+    "ติดตามผลเพียงราว 3.2 เดือน บริษัทวางแผนยื่นทำ registrational trial ครึ่งแรกปี 2027"
+   ],
+   "kind": "trial",
+   "key": "In vivo CAR-T ตัวแรกของ CARsgen ทำให้ผู้ป่วยมะเร็งต่อมน้ำเหลืองตอบสนอง 5 จาก 6 ราย",
+   "added": "2026-12-08",
+   "key_en": "CARsgen's first in vivo CAR-T produced responses in 5 of 6 lymphoma patients",
+   "points_en": [
+    "In vivo CAR-T delivers the gene vector into the body so CAR-T cells form inside the patient, with no external manufacturing",
+    "6 evaluable patients (stage IV B-cell NHL, median 3 prior lines): 3 complete and 2 partial responses",
+    "No dose-limiting toxicities; CRS grade 1 only",
+    "Median follow-up only ~3.2 months; registrational trial filing planned for H1 2027"
+   ]
+  },
+  {
+   "id": "nejm-invivo-autoimmune",
+   "date": "2026-12-07",
+   "source": "NEJM 2026;395:926 (สรุปโดย China Innopharma)",
+   "url": "https://chinainnopharma.substack.com/p/from-ex-vivo-customization-to-in",
+   "title": "NEJM: in vivo CD19 CAR-T รักษาโรคภูมิต้านตนเองทางระบบประสาท และการแข่งขันระดับโลก",
+   "title_en": "Lentiviral in vivo CD19 CAR-T in neurologic autoimmune disorders, and the global race",
+   "tags": [
+    "car-t",
+    "research"
+   ],
+   "points": [
+    "งานตีพิมพ์ใน NEJM (ก.ย. 2026) ของ JY231 จาก Shenzhen Genocury ร่วมกับ Tongji Hospital ในผู้ป่วย 16 ราย (MS, MOGAD, myasthenia gravis, myopathy)",
+    "ให้ยาครั้งเดียวโดยไม่ต้องให้เคมีบำบัด lymphodepletion ก่อน ไม่พบ ICANS และ CRS ส่วนใหญ่ระดับ 1",
+    "B cell ถูกกำจัดหมดอย่างรวดเร็ว แล้วฟื้นกลับเป็น naive B cell พร้อมอาการโรคดีขึ้นที่ 6 เดือน",
+    "บริษัทใหญ่ลงทุนด้านนี้: Lilly ซื้อ Kelonia, AbbVie ซื้อ Capstan, Kite ซื้อ Interius และ J&J ร่วมมือกับ Sail Biomedicines"
+   ],
+   "kind": "paper",
+   "key": "NEJM: in vivo CAR-T ฉีดครั้งเดียว ไม่ต้องให้เคมีก่อน ได้ผลในโรคภูมิต้านตนเองทางสมอง 16 ราย",
+   "added": "2026-12-08",
+   "key_en": "NEJM: one-dose in vivo CAR-T without chemo conditioning helped 16 patients with neurologic autoimmune disease",
+   "points_en": [
+    "NEJM paper (Sept 2026) on JY231 from Shenzhen Genocury and Tongji Hospital in 16 patients (MS, MOGAD, myasthenia gravis, myopathy)",
+    "Single infusion with no lymphodepletion; no ICANS and mostly grade 1 CRS",
+    "Rapid complete B-cell depletion, then recovery with naive B cells and clinical improvement at 6 months",
+    "Big pharma is investing: Lilly bought Kelonia, AbbVie bought Capstan, Kite bought Interius, J&J partnered with Sail"
+   ]
+  },
+  {
+   "id": "cart-pregnancy",
+   "date": "2026-12-01",
+   "source": "NEJM / ACR Convergence 2026 (ผ่าน WiseVoter)",
+   "url": "https://wisevoter.com/world/2026/12/01/car-t-therapy-healthy-pregnancies-autoimmune-patients",
+   "title": "ผู้ป่วยโรคภูมิต้านตนเองที่ได้ CAR-T ตั้งครรภ์และคลอดทารกสุขภาพดีได้",
+   "title_en": "CAR T therapy yields healthy pregnancies in autoimmune patients",
+   "tags": [
+    "car-t",
+    "research"
+   ],
+   "points": [
+    "รายงานผู้ป่วย 13 ราย 14 การตั้งครรภ์ หลังได้ CAR-T รักษาโรคภูมิต้านตนเอง (8 รายเป็น SLE)",
+    "คลอดแล้ว 7 รายเป็นทารกสุขภาพดี กำลังตั้งครรภ์ 6 ราย ระยะตั้งครรภ์มัธยฐาน 37 สัปดาห์",
+    "ตั้งครรภ์หลังได้ CAR-T มัธยฐาน 16.4 เดือน และไม่พบเซลล์ CAR-T ในทารก 8 รายที่ตรวจ",
+    "เป็นข้อมูลขนาดเล็กเบื้องต้น ยังไม่มีข้อมูลความปลอดภัยระยะยาวของเด็ก"
+   ],
+   "kind": "paper",
+   "key": "หลังได้ CAR-T ผู้ป่วยภูมิต้านตนเองตั้งครรภ์และคลอดทารกสุขภาพดีได้ ไม่พบ CAR-T ในทารก",
+   "added": "2026-12-08",
+   "key_en": "Autoimmune patients treated with CAR-T went on to have healthy pregnancies, with no CAR-T cells found in babies",
+   "points_en": [
+    "13 patients, 14 pregnancies after CAR-T for autoimmune disease (8 with SLE)",
+    "7 healthy deliveries and 6 ongoing pregnancies; median gestation 37 weeks",
+    "Conception a median 16.4 months after CAR-T; no CAR-T cells in 8 tested newborns",
+    "Small, preliminary data; no long-term safety data on the children yet"
+   ]
+  },
+  {
+   "id": "ivonescimab-crl",
+   "date": "2026-11-16",
+   "source": "BioPharm International",
+   "url": "https://www.biopharminternational.com/view/fda-rejects-summit-s-pd-1-vegf-bispecific-ivonescimab-in-egfr-mutated-nsclc-citing-lack-of-survival-benefit",
+   "title": "FDA ปฏิเสธ ivonescimab (PD-1×VEGF bispecific) ในมะเร็งปอด EGFR เพราะไม่มีประโยชน์ด้านการรอดชีวิต",
+   "title_en": "FDA rejects Summit's PD-1×VEGF bispecific ivonescimab in EGFR-mutated NSCLC",
+   "tags": [
+    "mab",
+    "fda",
+    "onc"
+   ],
+   "points": [
+    "Summit Therapeutics และ Akeso ได้รับ complete response letter สำหรับ ivonescimab + เคมีบำบัด",
+    "การศึกษา HARMONi (n=438): PFS 6.8 เทียบ 4.4 เดือน (HR 0.52) ดีขึ้นชัด",
+    "แต่ OS 16.8 เทียบ 14.0 เดือน (HR 0.79, P=0.057) ไม่มีนัยสำคัญ และ FDA ต้องการ OS ที่มีนัยสำคัญ",
+    "ผลข้างเคียงรุนแรงสูงกว่า (28.0% เทียบ 15.1%) ยาได้รับอนุมัติแล้วในจีนแต่ยังไม่ได้ในสหรัฐฯ และยุโรป"
+   ],
+   "kind": "news",
+   "key": "FDA ไม่อนุมัติ ivonescimab เพราะไม่ช่วยให้รอดชีวิตนานขึ้นอย่างมีนัยสำคัญ",
+   "added": "2026-12-08",
+   "key_en": "FDA rejects ivonescimab because it did not significantly extend survival",
+   "points_en": [
+    "Summit Therapeutics and Akeso received a complete response letter for ivonescimab + chemo",
+    "HARMONi (n=438): PFS 6.8 vs 4.4 months (HR 0.52)",
+    "OS 16.8 vs 14.0 months (HR 0.79, P=0.057) was not significant; FDA required an OS benefit",
+    "More serious side effects (28.0% vs 15.1%); approved in China but not in the US or Europe"
+   ]
+  },
+  {
+   "id": "petosemtamab",
+   "date": "2026-10-28",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/biotech/genmabs-head-and-neck-cancer-bispecific-cuts-risk-death-half-ph3",
+   "title": "Petosemtamab (EGFR×LGR5 bispecific) ของ Genmab ลดความเสี่ยงเสียชีวิตครึ่งหนึ่งในมะเร็งศีรษะและลำคอ",
+   "title_en": "Genmab's bispecific combo halves risk of death in Phase 3 head and neck cancer",
+   "tags": [
+    "mab",
+    "onc"
+   ],
+   "points": [
+    "ได้ยามาจากการซื้อ Merus มูลค่า 8 พันล้านดอลลาร์",
+    "Phase 3 LiGeR-HN1: petosemtamab + Keytruda เทียบ Keytruda เดี่ยว ในมะเร็ง HNSCC ที่ PD-L1 บวก",
+    "ลดความเสี่ยงเสียชีวิต 50% (HR 0.50) และโอกาสตอบสนองสูงขึ้น 3.17 เท่า ไม่พบสัญญาณความปลอดภัยใหม่",
+    "กำลังทดสอบอีก 3 Phase 3 ใน HNSCC แนวที่ 2–3 และมะเร็งลำไส้ใหญ่"
+   ],
+   "kind": "trial",
+   "key": "Bispecific EGFR×LGR5 + Keytruda ลดความเสี่ยงเสียชีวิต 50% ในมะเร็งศีรษะและลำคอ",
+   "added": "2026-12-08",
+   "key_en": "EGFR×LGR5 bispecific plus Keytruda halved the risk of death in head and neck cancer",
+   "points_en": [
+    "Genmab gained the drug through its $8B purchase of Merus",
+    "Phase 3 LiGeR-HN1: petosemtamab + Keytruda vs Keytruda alone in PD-L1+ HNSCC",
+    "Risk of death cut 50% (HR 0.50), odds of response 3.17× higher; no new safety signals",
+    "Three more Phase 3 trials in later-line HNSCC and colorectal cancer"
+   ]
+  },
+  {
+   "id": "catalym",
+   "date": "2026-12-02",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/",
+   "title": "CatalYm ระดมทุน 153 ล้านดอลลาร์ พัฒนา visugromab แอนติบอดีต้าน GDF-15",
+   "title_en": "CatalYm raises $153 million for closely watched cancer drug visugromab",
+   "tags": [
+    "mab",
+    "deal",
+    "onc"
+   ],
+   "points": [
+    "Visugromab เป็นแอนติบอดีต้าน GDF-15 โปรตีนที่เนื้องอกใช้กดภูมิคุ้มกัน",
+    "ระดมทุน Series E ราว 153 ล้านดอลลาร์",
+    "ใช้ทำ Phase 2 เพิ่มในมะเร็งตับ (HCC) และภาวะผอมแห้งจากมะเร็ง (cachexia)",
+    "เตรียมเข้าสู่การศึกษา pivotal ต่อจาก Phase 2 ในมะเร็งปอด"
+   ],
+   "kind": "news",
+   "key": "CatalYm ได้ทุน 153 ล้านดอลลาร์ ดันแอนติบอดีต้าน GDF-15 สู่ Phase 2 เพิ่ม",
+   "added": "2026-12-08",
+   "key_en": "CatalYm raises $153M to push its anti-GDF-15 antibody into more Phase 2 trials",
+   "points_en": [
+    "Visugromab is an antibody against GDF-15, a protein tumors use to suppress immunity",
+    "Series E of about $153 million",
+    "Funds new Phase 2 studies in liver cancer (HCC) and cancer cachexia",
+    "Preparing for pivotal trials after Phase 2 lung cancer studies"
+   ]
+  },
+  {
+   "id": "rybrevant-faspro-hnscc",
+   "date": "2026-11-05",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
+   "title": "FDA อนุมัติ amivantamab ชนิดฉีดใต้ผิวหนัง (Rybrevant Faspro) ในมะเร็งศีรษะและลำคอ",
+   "title_en": "Subcutaneous amivantamab approved in recurrent/metastatic HNSCC",
+   "tags": [
+    "mab",
+    "fda",
+    "onc"
+   ],
+   "points": [
+    "Amivantamab เป็น bispecific antibody ต้าน EGFR และ MET ของ J&J ในรูปแบบฉีดใต้ผิวหนัง",
+    "Accelerated approval สำหรับ HNSCC ที่กลับเป็นซ้ำหลังเคมีบำบัด platinum และยา PD-(L)1 (ยกเว้นชนิดที่สัมพันธ์กับ HPV)",
+    "OrigAMI-4 (n=102): ORR 42% และ complete response 15%"
+   ],
+   "kind": "news",
+   "key": "Amivantamab แบบฉีดใต้ผิวหนังได้รับอนุมัติในมะเร็งศีรษะและลำคอ ORR 42%",
+   "added": "2026-12-08",
+   "key_en": "Subcutaneous amivantamab approved in head and neck cancer with a 42% response rate",
+   "points_en": [
+    "J&J's EGFR×MET bispecific antibody in a subcutaneous form",
+    "Accelerated approval for recurrent HNSCC after platinum and PD-(L)1 therapy (excluding HPV-associated)",
+    "OrigAMI-4 (n=102): ORR 42%, complete responses 15%"
+   ]
+  },
+  {
+   "id": "volga-imfinzi-padcev",
+   "date": "2026-11-13",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
+   "title": "FDA อนุมัติ durvalumab + enfortumab vedotin ก่อนและหลังผ่าตัดมะเร็งกระเพาะปัสสาวะ",
+   "title_en": "Durvalumab plus enfortumab vedotin approved in muscle-invasive bladder cancer",
+   "tags": [
+    "mab",
+    "fda",
+    "onc"
+   ],
+   "points": [
+    "รวมแอนติบอดี PD-L1 (Imfinzi) กับ ADC ต้าน Nectin-4 (Padcev)",
+    "สำหรับผู้ป่วยมะเร็งกระเพาะปัสสาวะลุกลามเข้ากล้ามเนื้อที่ใช้ cisplatin ไม่ได้หรือไม่ต้องการ",
+    "VOLGA: EFS ที่ 24 เดือน 63.5% เทียบ 45.1% (HR 0.51) และ OS 78.4% เทียบ 69.4% (HR 0.58)"
+   ],
+   "kind": "news",
+   "key": "Imfinzi + Padcev ลดความเสี่ยงเสียชีวิต 42% ในมะเร็งกระเพาะปัสสาวะที่ใช้ cisplatin ไม่ได้",
+   "added": "2026-12-08",
+   "key_en": "Imfinzi + Padcev cut risk of death 42% in cisplatin-ineligible bladder cancer",
+   "points_en": [
+    "Combines a PD-L1 antibody (Imfinzi) with a Nectin-4 ADC (Padcev)",
+    "For muscle-invasive bladder cancer patients who cannot or will not take cisplatin",
+    "VOLGA: 24-month EFS 63.5% vs 45.1% (HR 0.51); OS 78.4% vs 69.4% (HR 0.58)"
+   ]
+  },
+  {
+   "id": "giredestrant",
+   "date": "2026-11-23",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
+   "title": "Giredestrant (Wilserdly) ได้รับอนุมัติ 2 ข้อบ่งใช้ในมะเร็งเต้านม ER+ ภายในสัปดาห์เดียว",
+   "title_en": "Giredestrant wins two FDA approvals in ER+/HER2− breast cancer",
+   "tags": [
+    "fda",
+    "onc"
+   ],
+   "points": [
+    "เป็นยา oral SERD ของ Roche ได้รับอนุมัติครั้งแรก 16 พ.ย. ร่วมกับ everolimus ในผู้ป่วย ESR1 กลายพันธุ์ระยะลุกลาม",
+    "evERA: PFS มัธยฐาน 10 เทียบ 5.5 เดือน (HR 0.38) ใช้ FoundationOne Liquid CDx เป็น companion diagnostic",
+    "23 พ.ย. อนุมัติเพิ่มเป็นยาเสริมหลังผ่าตัดในมะเร็งระยะ I–III ความเสี่ยงปานกลางถึงสูง",
+    "lidERA: ลดการกลับเป็นซ้ำหรือเสียชีวิต 30% (HR 0.70), iDFS 3 ปี 92.4% เทียบ 89.6%"
+   ],
+   "kind": "news",
+   "key": "Oral SERD giredestrant ได้อนุมัติ 2 ข้อบ่งใช้ในมะเร็งเต้านม ER+ ภายในสัปดาห์เดียว",
+   "added": "2026-12-08",
+   "key_en": "Oral SERD giredestrant wins two ER+ breast cancer approvals in one week",
+   "points_en": [
+    "Roche's oral SERD first approved Nov 16 with everolimus in ESR1-mutated advanced disease",
+    "evERA: median PFS 10 vs 5.5 months (HR 0.38); FoundationOne Liquid CDx as companion diagnostic",
+    "Nov 23: approved as adjuvant therapy in stage I–III intermediate-to-high-risk disease",
+    "lidERA: recurrence or death reduced 30% (HR 0.70); 3-year iDFS 92.4% vs 89.6%"
+   ]
+  },
+  {
+   "id": "sonesitatug",
+   "date": "2026-11-19",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
+   "title": "ADC ต้าน Claudin 18.2 ของ AstraZeneca (sonesitatug vedotin) ได้ priority review",
+   "title_en": "Sonesitatug vedotin BLA granted priority review in CLDN18.2+ gastric cancer",
+   "tags": [
+    "mab",
+    "fda",
+    "onc"
+   ],
+   "points": [
+    "AZD0901 เป็น antibody-drug conjugate จับ CLDN18.2 สำหรับมะเร็งกระเพาะอาหาร รอยต่อ และหลอดอาหาร แนวที่ 2 ขึ้นไป",
+    "CLARITY-Gastric01: OS มัธยฐาน 10.6 เทียบ 6.4 เดือน (HR 0.58)",
+    "คาดว่า FDA จะตัดสินในไตรมาส 2 ปี 2027"
+   ],
+   "kind": "news",
+   "key": "ADC ต้าน CLDN18.2 ยืดชีวิตผู้ป่วยมะเร็งกระเพาะจาก 6.4 เป็น 10.6 เดือน ได้ priority review",
+   "added": "2026-12-08",
+   "key_en": "CLDN18.2 ADC extends gastric cancer survival from 6.4 to 10.6 months and gets priority review",
+   "points_en": [
+    "AZD0901 is a CLDN18.2 antibody-drug conjugate for second-line or later gastric, GEJ and esophageal cancer",
+    "CLARITY-Gastric01: median OS 10.6 vs 6.4 months (HR 0.58)",
+    "FDA decision expected Q2 2027"
+   ]
+  },
+  {
+   "id": "keytruda-endometrial",
+   "date": "2026-11-30",
+   "source": "OncLive",
+   "url": "https://www.onclive.com/view/the-oncfive-top-oncology-articles-for-the-week-of-11-29",
+   "title": "FDA รับพิจารณา Keytruda เดี่ยวเป็นการรักษาแรกในมะเร็งเยื่อบุโพรงมดลูก dMMR",
+   "title_en": "Pembrolizumab sBLAs accepted in frontline dMMR endometrial cancer",
+   "tags": [
+    "mab",
+    "fda",
+    "onc"
+   ],
+   "points": [
+    "ครอบคลุมทั้ง Keytruda ทางหลอดเลือดและ Keytruda Qlex ใต้ผิวหนัง",
+    "KEYNOTE-C93: PFS มัธยฐาน 38.2 เทียบ 8.4 เดือน เมื่อเทียบเคมีบำบัด (HR 0.57)",
+    "ผลข้างเคียงระดับ 3 ขึ้นไปต่ำกว่ามาก (18.1% เทียบ 50.7%)",
+    "กำหนด PDUFA 18 ก.ค. 2027"
+   ],
+   "kind": "news",
+   "key": "Keytruda เดี่ยวยืด PFS เป็น 38.2 เดือน เทียบเคมี 8.4 เดือน ในมะเร็งเยื่อบุโพรงมดลูก dMMR",
+   "added": "2026-12-08",
+   "key_en": "Keytruda alone extends PFS to 38.2 months vs 8.4 with chemo in dMMR endometrial cancer",
+   "points_en": [
+    "Covers both IV Keytruda and subcutaneous Keytruda Qlex",
+    "KEYNOTE-C93: median PFS 38.2 vs 8.4 months vs chemotherapy (HR 0.57)",
+    "Far fewer grade ≥3 side effects (18.1% vs 50.7%)",
+    "PDUFA date July 18, 2027"
+   ]
+  },
+  {
+   "id": "savolitinib",
+   "date": "2026-11-30",
+   "source": "OncLive",
+   "url": "https://www.onclive.com/view/the-oncfive-top-oncology-articles-for-the-week-of-11-29",
+   "title": "Savolitinib + osimertinib ได้ priority review ในมะเร็งปอด EGFR ที่มี MET ผิดปกติ",
+   "title_en": "Savolitinib plus osimertinib granted priority review in MET-driven EGFR NSCLC",
+   "tags": [
+    "fda",
+    "onc"
+   ],
+   "points": [
+    "สำหรับผู้ป่วยที่โรคลุกลามหลังใช้ osimertinib และมี MET overexpression หรือ amplification",
+    "SAFFRON: PFS 7.6 เทียบ 5.4 เดือน (HR 0.55) และ OS 17.8 เทียบ 12.9 เดือน (HR 0.68)",
+    "ORR 51% เทียบ 27% คาดการตัดสินในไตรมาส 2 ปี 2027"
+   ],
+   "kind": "news",
+   "key": "Savolitinib + osimertinib ได้ priority review หลังยืดชีวิตผู้ป่วยมะเร็งปอด EGFR/MET ได้ 5 เดือน",
+   "added": "2026-12-08",
+   "key_en": "Savolitinib + osimertinib gets priority review after adding 5 months of survival in EGFR/MET lung cancer",
+   "points_en": [
+    "For patients progressing after osimertinib with MET overexpression or amplification",
+    "SAFFRON: PFS 7.6 vs 5.4 months (HR 0.55); OS 17.8 vs 12.9 months (HR 0.68)",
+    "ORR 51% vs 27%; decision expected Q2 2027"
+   ]
+  },
+  {
+   "id": "zidesamtinib",
+   "date": "2026-11-30",
+   "source": "OncLive",
+   "url": "https://www.onclive.com/view/the-oncfive-top-oncology-articles-for-the-week-of-11-29",
+   "title": "Zidesamtinib ยื่นขยายข้อบ่งใช้ในมะเร็งปอด ROS1 ที่ยังไม่เคยได้ยา TKI",
+   "title_en": "Zidesamtinib sNDA seeks expansion in TKI-naive ROS1+ NSCLC",
+   "tags": [
+    "fda",
+    "onc"
+   ],
+   "points": [
+    "ARROS-1 ในผู้ป่วยไม่เคยได้ TKI (n=94): ORR 94%, complete response 15%",
+    "ผู้ป่วยมีรอยโรคในสมอง 10 ราย ตอบสนองในสมองทั้งหมด (100%)",
+    "ลดขนาดยาเพียง 11% หยุดยา 1% กำหนด PDUFA 23 ก.ค. 2027"
+   ],
+   "kind": "news",
+   "key": "Zidesamtinib ตอบสนอง 94% ในมะเร็งปอด ROS1 ที่ยังไม่เคยได้ยามุ่งเป้า",
+   "added": "2026-12-08",
+   "key_en": "Zidesamtinib achieves a 94% response rate in ROS1 lung cancer patients new to targeted therapy",
+   "points_en": [
+    "ARROS-1 TKI-naive cohort (n=94): ORR 94%, complete response 15%",
+    "All 10 patients with brain metastases responded intracranially (100%)",
+    "Dose reductions 11%, discontinuation 1%; PDUFA July 23, 2027"
+   ]
+  },
+  {
+   "id": "bezuclastinib",
+   "date": "2026-11-24",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
+   "title": "FDA อนุมัติ bezuclastinib + sunitinib ใน GIST ที่เคยได้ imatinib",
+   "title_en": "Bezuclastinib plus sunitinib approved in previously treated GIST",
+   "tags": [
+    "fda",
+    "onc"
+   ],
+   "points": [
+    "ยา KIT inhibitor (Ekitna) ใช้ร่วมกับ sunitinib",
+    "PEAK Phase 3: PFS มัธยฐาน 16.5 เทียบ 9.2 เดือน (HR 0.50)",
+    "ORR 46% เทียบ 26%"
+   ],
+   "kind": "news",
+   "key": "Bezuclastinib + sunitinib ยืด PFS เกือบเท่าตัวใน GIST",
+   "added": "2026-12-08",
+   "key_en": "Bezuclastinib + sunitinib nearly doubles PFS in GIST",
+   "points_en": [
+    "KIT inhibitor (Ekitna) used with sunitinib",
+    "PEAK Phase 3: median PFS 16.5 vs 9.2 months (HR 0.50)",
+    "ORR 46% vs 26%"
+   ]
+  },
+  {
+   "id": "neladalkib",
+   "date": "2026-11-17",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
+   "title": "Neladalkib ได้รับ accelerated approval ในมะเร็งปอด ALK บวกที่ดื้อยาเดิม",
+   "title_en": "Neladalkib accelerated approval in pretreated ALK+ NSCLC",
+   "tags": [
+    "fda",
+    "onc"
+   ],
+   "points": [
+    "ALK inhibitor รุ่นใหม่ (Nelkarmi) สำหรับผู้ป่วยหลัง alectinib หรือหลัง ALK TKI 2 ชนิดขึ้นไปและเคมีบำบัด",
+    "ALKOVE-1: ORR 49% กลุ่มหลัง alectinib (n=67) และ 32% กลุ่มที่รักษามามาก (n=155)"
+   ],
+   "kind": "news",
+   "key": "ALK inhibitor รุ่นใหม่ได้อนุมัติสำหรับมะเร็งปอดที่ดื้อยาเดิม",
+   "added": "2026-12-08",
+   "key_en": "New ALK inhibitor approved for lung cancer resistant to earlier drugs",
+   "points_en": [
+    "Next-generation ALK inhibitor (Nelkarmi) after alectinib, or after 2+ ALK TKIs and chemotherapy",
+    "ALKOVE-1: ORR 49% post-alectinib (n=67) and 32% in heavily pretreated patients (n=155)"
+   ]
+  },
+  {
+   "id": "sanofi-insmed",
+   "date": "2026-11-24",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
+   "title": "Sanofi ซื้อ Insmed 41 พันล้านดอลลาร์ ดีลใหญ่ที่สุดของปี",
+   "title_en": "Sanofi inks year's biggest biopharma acquisition with $41B Insmed buy",
+   "tags": [
+    "deal",
+    "lifesci"
+   ],
+   "points": [
+    "ราคา 175 ดอลลาร์ต่อหุ้น พรีเมียม 26%",
+    "ใหญ่ที่สุดนับตั้งแต่ Pfizer ซื้อ Seagen 43 พันล้านดอลลาร์ในปี 2023",
+    "ได้ยาโรคปอด Arikayce และ Brinsupri ซึ่ง Insmed คาดยอดขายปี 2026 ราว 1.87 พันล้านดอลลาร์",
+    "คาดปิดดีลครึ่งแรกปี 2027"
+   ],
+   "kind": "news",
+   "key": "Sanofi ซื้อ Insmed 41 พันล้านดอลลาร์ ดีลยาใหญ่สุดของปี 2026",
+   "added": "2026-12-08",
+   "key_en": "Sanofi buys Insmed for $41B, the biggest pharma deal of 2026",
+   "points_en": [
+    "$175 per share, a 26% premium",
+    "Largest since Pfizer's $43B Seagen deal in 2023",
+    "Adds lung drugs Arikayce and Brinsupri; Insmed projects 2026 sales of about $1.87B",
+    "Expected to close in H1 2027"
+   ]
+  },
+  {
+   "id": "merck-biotechne",
+   "date": "2026-12-02",
+   "source": "Becker's Hospital Review",
+   "url": "https://www.beckershospitalreview.com/pharmacy/merck-kgaa-closes-11-3b-bio-techne-deal/",
+   "title": "Merck KGaA ปิดดีลซื้อ Bio-Techne 11.3 พันล้านดอลลาร์ เสริมธุรกิจ cell & gene therapy",
+   "title_en": "Merck KGaA closes $11.3B Bio-Techne deal",
+   "tags": [
+    "deal",
+    "lifesci",
+    "car-t"
+   ],
+   "points": [
+    "เป็นการซื้อกิจการใหญ่อันดับ 2 ในประวัติศาสตร์ของ Merck KGaA",
+    "เสริมธุรกิจ life science ด้าน precision diagnostics, drug discovery และ cell & gene therapy",
+    "ได้หุ้น 19.9% ใน Wilson Wolf (ผู้ผลิต G-Rex bioreactor ที่ใช้ผลิต CAR-T) และวางแผนซื้อทั้งหมดหลังปี 2027"
+   ],
+   "kind": "news",
+   "key": "Merck KGaA ซื้อ Bio-Techne 11.3 พันล้านดอลลาร์ เสริมเครื่องมือผลิต cell therapy",
+   "added": "2026-12-08",
+   "key_en": "Merck KGaA buys Bio-Techne for $11.3B, adding cell therapy manufacturing tools",
+   "points_en": [
+    "Second-largest acquisition in Merck KGaA's history",
+    "Strengthens life science in precision diagnostics, drug discovery and cell & gene therapy",
+    "Gains a 19.9% stake in Wilson Wolf (G-Rex bioreactors used to make CAR-T), with full buyout planned after 2027"
+   ]
+  },
+  {
+   "id": "gilead-genesis",
+   "date": "2026-12-02",
+   "source": "KHIDI USA Weekly Brief",
+   "url": "https://www.khidiusa.org/post/december-7-2026-weekly-us-bio-health-brief",
+   "title": "Gilead ขยายความร่วมมือ AI ค้นหายากับ Genesis Molecular AI",
+   "title_en": "Gilead expands alliance with Genesis Molecular AI",
+   "tags": [
+    "deal",
+    "lifesci"
+   ],
+   "points": [
+    "จ่ายเงินล่วงหน้า 25 ล้านดอลลาร์ เพิ่มเป้าหมายยาอีก 2 รวมเป็น 5 เป้าหมาย",
+    "ค่า milestone รวมสูงสุด 1.3 พันล้านดอลลาร์ บวกค่า royalty",
+    "สะท้อนแนวโน้มบริษัทยาใหญ่ใช้ AI ช่วยค้นหายาใหม่"
+   ],
+   "kind": "news",
+   "key": "Gilead ขยายดีล AI ค้นหายา มูลค่าสูงสุด 1.3 พันล้านดอลลาร์",
+   "added": "2026-12-08",
+   "key_en": "Gilead expands its AI drug discovery deal, worth up to $1.3B",
+   "points_en": [
+    "$25M upfront, two more targets for a total of five",
+    "Up to $1.3B in milestones plus royalties",
+    "Reflects big pharma's growing use of AI in drug discovery"
+   ]
+  },
+  {
+   "id": "fda-leadership",
+   "date": "2026-11-30",
+   "source": "KHIDI USA Weekly Brief",
+   "url": "https://www.khidiusa.org/post/december-7-2026-weekly-us-bio-health-brief",
+   "title": "Sara Brenner เป็นรักษาการกรรมาธิการ FDA และ NIH เตรียมนโยบาย preprint",
+   "title_en": "Sara Brenner named acting FDA commissioner; NIH drafts preprint policy",
+   "tags": [
+    "lifesci",
+    "fda"
+   ],
+   "points": [
+    "HHS ประกาศแต่งตั้ง Sara Brenner เป็นรักษาการกรรมาธิการ FDA ตำแหน่งถาวรยังว่าง",
+    "คาดว่า Jeff Vacirca จะเป็นรองกรรมาธิการด้านยาต้นปี 2027",
+    "NIH จะออกร่างนโยบายให้นักวิจัยที่ได้ทุนเผยแพร่ผลผ่าน preprint server"
+   ],
+   "kind": "news",
+   "key": "FDA ได้รักษาการกรรมาธิการคนใหม่ NIH เตรียมให้เผยแพร่งานวิจัยแบบ preprint",
+   "added": "2026-12-08",
+   "key_en": "FDA gets a new acting commissioner; NIH plans a preprint policy",
+   "points_en": [
+    "HHS named Sara Brenner acting FDA commissioner; the permanent post remains vacant",
+    "Jeff Vacirca expected as deputy commissioner for drugs in early 2027",
+    "NIH will issue a draft policy asking funded researchers to share results via preprints"
+   ]
+  },
+  {
+   "id": "sequencing-review",
+   "date": "2026-10-14",
+   "source": "MDLinx",
+   "url": "https://www.mdlinx.com/article/ash-2026-look-ahead-where-bispecific-and-car-t-sequencing-stands-in-myeloma-and-lymphoma/1xw2w13L6iRmzaNMSVXovn",
+   "title": "บทวิเคราะห์: ควรใช้ CAR-T หรือ bispecific ก่อน ในมะเร็ง myeloma และต่อมน้ำเหลือง",
+   "title_en": "Where bispecific and CAR-T sequencing stands in myeloma and lymphoma",
+   "tags": [
+    "car-t",
+    "mab",
+    "research"
+   ],
+   "points": [
+    "ยาใหม่ได้รับอนุมัติเร็วกว่าข้อมูลว่าควรใช้ลำดับใดดีที่สุด",
+    "ใน myeloma ความเห็นส่วนใหญ่ให้ใช้ CAR-T ก่อน BCMA bispecific ถ้าเข้าถึงได้เท่ากัน และควรเก็บ T cell ก่อนเริ่ม bispecific",
+    "หลังดื้อยาที่จับ BCMA ควรเปลี่ยนเป้าหมาย เช่น cevostamab (FcRH5×CD3) ORR 44.3%",
+    "ศูนย์รักษาต้องพร้อมรับมือ CRS เพราะความเป็นพิษของ CAR-T และ bispecific ไม่เหมือนกัน"
+   ],
+   "kind": "paper",
+   "key": "ใน myeloma ควรใช้ CAR-T ก่อน bispecific ถ้าเข้าถึงได้เท่ากัน",
+   "added": "2026-12-08",
+   "key_en": "In myeloma, use CAR-T before a bispecific when access is equal",
+   "points_en": [
+    "Approvals are outpacing data on the best treatment sequence",
+    "Myeloma consensus favors CAR-T before BCMA bispecifics; collect T cells before starting a bispecific",
+    "After BCMA therapy, switch targets, e.g. cevostamab (FcRH5×CD3) ORR 44.3%",
+    "Centers must be ready for CRS; CAR-T and bispecific toxicities differ"
+   ]
+  },
+  {
+   "id": "iaso206",
+   "date": "2026-09-26",
+   "source": "PR Newswire (IMS 2026)",
+   "url": "https://www.prnewswire.com/news-releases/2026-ims--iaso-bio-presented-first-in-human-data-of-bcma-targeted-in-vivo-car-t-cell-therapy-iaso206-302890813.html",
+   "title": "IASO Bio เผยข้อมูลแรกของ in vivo CAR-T ต้าน BCMA (IASO206) ใน multiple myeloma",
+   "title_en": "IASO Bio presents first-in-human data of BCMA in vivo CAR-T IASO206",
+   "tags": [
+    "car-t",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "ผู้ป่วย 10 ราย รักษามาแล้วมัธยฐาน 3 สูตร 70% เคยได้ยา 3 กลุ่มหลัก",
+    "ตอบสนอง 90% (9/10) รวม stringent CR 3 ราย และ MRD negative 90%",
+    "ไม่พบ DLT และ ICANS CRS ส่วนใหญ่ระดับ 1 นานเฉลี่ย 2.5 วัน",
+    "ข้อมูลจากบริษัท ยังเป็นการศึกษาขนาดเล็ก"
+   ],
+   "kind": "trial",
+   "key": "In vivo CAR-T ต้าน BCMA ตอบสนอง 90% ใน myeloma ไม่มีผลข้างเคียงรุนแรง",
+   "added": "2026-12-08",
+   "key_en": "BCMA in vivo CAR-T shows 90% response in myeloma without serious side effects",
+   "points_en": [
+    "10 patients, median 3 prior lines, 70% triple-class exposed",
+    "90% response (9/10) including 3 stringent CRs; MRD negativity 90%",
+    "No DLTs or ICANS; CRS mostly grade 1, lasting about 2.5 days",
+    "Company data from a small study"
+   ]
+  },
+  {
+   "id": "dellphi-305",
+   "kind": "paper",
+   "date": "2026-10-24",
+   "source": "NEJM (Pérol et al.) / AJMC",
+   "url": "https://www.ajmc.com/view/tarlatamab-plus-durvalumab-cuts-risk-of-death-by-58-as-first-line-maintenance-in-es-sclc",
+   "title": "NEJM: tarlatamab + durvalumab เป็นยาคงสภาพในมะเร็งปอดชนิดเซลล์เล็ก ลดความเสี่ยงเสียชีวิต 58%",
+   "title_en": "DeLLphi-305: tarlatamab plus durvalumab as first-line maintenance in ES-SCLC",
+   "key": "Bispecific DLL3×CD3 ยืดชีวิตมะเร็งปอดเซลล์เล็กจาก 12.7 เป็น 21.1 เดือน",
+   "tags": [
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "Phase 3 (n=563) ผู้ป่วย ES-SCLC ที่ไม่ลุกลามหลังเคมีบำบัดร่วมภูมิคุ้มกันบำบัด",
+    "OS มัธยฐาน 21.1 เทียบ 12.7 เดือน (HR 0.42) และ PFS 7.4 เทียบ 1.9 เดือน",
+    "CRS 49.6% ส่วนใหญ่ระดับ 1–2 และ ICANS 1.1%"
+   ],
+   "added": "2026-12-08",
+   "key_en": "DLL3×CD3 bispecific extends small cell lung cancer survival from 12.7 to 21.1 months",
+   "points_en": [
+    "Phase 3 (n=563) in ES-SCLC without progression after chemo-immunotherapy",
+    "Median OS 21.1 vs 12.7 months (HR 0.42); PFS 7.4 vs 1.9 months",
+    "CRS 49.6%, mostly grade 1–2; ICANS 1.1%"
+   ]
+  },
+  {
+   "id": "optitrop-lung06",
+   "kind": "paper",
+   "date": "2026-10-27",
+   "source": "NEJM / OncLive (ESMO 2026)",
+   "url": "https://www.onclive.com/view/sacituzumab-tirumotecan-plus-pembrolizumab-improves-pfs-in-pd-l1-negative-nonsquamous-nsclc",
+   "title": "NEJM: ADC ต้าน TROP2 (sac-TMT) + pembrolizumab แทนเคมีบำบัดในมะเร็งปอด PD-L1 ลบ",
+   "title_en": "OptiTROP-Lung06: sacituzumab tirumotecan plus pembrolizumab in PD-L1–negative NSCLC",
+   "key": "ADC แทนเคมีบำบัดได้ ยืด PFS จาก 5.7 เป็น 15 เดือน ในมะเร็งปอด PD-L1 ลบ",
+   "tags": [
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "Phase 3 (n=455) ในจีน มะเร็งปอด nonsquamous ที่ไม่มี EGFR/ALK เทียบกับเคมี + pembrolizumab",
+    "PFS มัธยฐาน 15.0 เทียบ 5.7 เดือน (HR 0.49)",
+    "ผลข้างเคียงระดับ 3 ขึ้นไปน้อยกว่า (47.6% เทียบ 60.6%) แต่ OS ยังไม่สมบูรณ์และต้องยืนยันนอกจีน"
+   ],
+   "added": "2026-12-08",
+   "key_en": "ADC replaces chemo, extending PFS from 5.7 to 15 months in PD-L1-negative lung cancer",
+   "points_en": [
+    "Phase 3 (n=455) in China, nonsquamous NSCLC without EGFR/ALK, vs chemo + pembrolizumab",
+    "Median PFS 15.0 vs 5.7 months (HR 0.49)",
+    "Fewer grade ≥3 side effects (47.6% vs 60.6%); OS immature and needs confirmation outside China"
+   ]
+  },
+  {
+   "id": "invikafusp",
+   "kind": "paper",
+   "date": "2026-10-23",
+   "source": "Nature Medicine / EurekAlert",
+   "url": "https://www.eurekalert.org/news-releases/1151534",
+   "title": "Nature Medicine: invikafusp alfa กระตุ้น T cell เฉพาะกลุ่มในมะเร็งที่ดื้อยา checkpoint",
+   "title_en": "Invikafusp alfa, a first-in-class bispecific dual T-cell agonist (START-001)",
+   "key": "ยาโปรตีนกระตุ้น T cell ชนิดใหม่คุมโรคได้ 59% ในมะเร็งที่ดื้อภูมิคุ้มกันบำบัด",
+   "tags": [
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "Phase 1/2 (n=52) ผู้ป่วยมะเร็งก้อนที่ดื้อยา checkpoint inhibitor",
+    "ควบคุมโรคได้ 59.3% ที่ขนาดยาเหมาะสม และก้อนยุบชัดเจน 15%",
+    "ผู้สนับสนุนคือ Marengo Therapeutics ยังต้องศึกษาว่าผู้ป่วยกลุ่มใดได้ประโยชน์"
+   ],
+   "added": "2026-12-08",
+   "key_en": "New T-cell-activating protein controls disease in 59% of immunotherapy-resistant cancers",
+   "points_en": [
+    "Phase 1/2 (n=52) in solid tumors resistant to checkpoint inhibitors",
+    "Disease control 59.3% at optimal doses; meaningful shrinkage in 15%",
+    "Sponsored by Marengo Therapeutics; more work needed to select patients"
+   ]
+  },
+  {
+   "id": "cart-tcrt-solid",
+   "kind": "paper",
+   "date": "2026-10-07",
+   "source": "J Hematol Oncol 2026;19:82 (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13644173",
+   "title": "บทความทบทวน: CAR-T และ TCR-T ในมะเร็งก้อนจากงาน ASCO 2026",
+   "title_en": "Updates in CAR-T and TCR-T therapy for solid tumors from ASCO 2026",
+   "key": "เซลล์บำบัดเริ่มได้ผลในมะเร็งก้อน: CAR-T ต้าน GPC3 ในมะเร็งตับตอบสนองถึง 66.7%",
+   "tags": [
+    "car-t",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "Ori-C101 (GPC3 CAR-T) มะเร็งตับ: ORR 50% และ 66.7% ที่ขนาด RP2D, OS มัธยฐาน 21.4 เดือน",
+    "Anzu-cel (PRAME TCR-T) ใน melanoma ตอบสนอง 56% กำลังทำ Phase 3",
+    "NT-175 (TCR-T ต่อ TP53 R175H) ตอบสนอง 40.9% และ 71% ในมะเร็งตับอ่อน",
+    "กลุ่มตัวอย่างยังเล็ก และ TCR-T ใช้ได้เฉพาะผู้ป่วยที่มี HLA ตรงกัน"
+   ],
+   "added": "2026-12-08",
+   "key_en": "Cell therapies start working in solid tumors: GPC3 CAR-T reaches 66.7% response in liver cancer",
+   "points_en": [
+    "Ori-C101 (GPC3 CAR-T) in liver cancer: ORR 50%, 66.7% at RP2D; median OS 21.4 months",
+    "Anzu-cel (PRAME TCR-T) in melanoma: 56% response, Phase 3 ongoing",
+    "NT-175 (TP53 R175H TCR-T): 40.9% response, 71% in pancreatic cancer",
+    "Small cohorts; TCR-T is limited by HLA matching"
+   ]
+  },
+  {
+   "id": "zongertinib-beamion",
+   "kind": "trial",
+   "date": "2026-12-05",
+   "source": "Boehringer Ingelheim (ESMO Asia 2026)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/05/3415918/0/en/zongertinib-reached-median-pfs-of-16-5-months-in-updated-phase-ib-beamion-lung-1-results-for-her2-mutant-advanced-nsclc-as-first-line-treatment.html",
+   "title": "Zongertinib เป็นยาแรกในมะเร็งปอด HER2 กลายพันธุ์: PFS มัธยฐาน 16.5 เดือน",
+   "title_en": "Zongertinib Beamion LUNG-1 first-line update in HER2-mutant NSCLC",
+   "key": "ยาเม็ดต้าน HER2 ตอบสนอง 78% เป็นยาแรกในมะเร็งปอด HER2 กลายพันธุ์",
+   "tags": [
+    "onc",
+    "research"
+   ],
+   "points": [
+    "Phase Ib ผู้ป่วยไม่เคยรักษา 74 ราย นำเสนอที่ ESMO Asia 5 ธ.ค. 2026",
+    "ORR 78% (CR 11%), ควบคุมโรค 96%",
+    "PFS มัธยฐาน 16.5 เดือน ไม่พบข้อมูลความปลอดภัยใหม่"
+   ],
+   "added": "2026-12-08",
+   "key_en": "Oral HER2 drug shows 78% response as first treatment in HER2-mutant lung cancer",
+   "points_en": [
+    "Phase Ib, 74 treatment-naive patients, presented at ESMO Asia on Dec 5, 2026",
+    "ORR 78% (CR 11%), disease control 96%",
+    "Median PFS 16.5 months; no new safety findings"
+   ]
+  },
+  {
+   "id": "im-1340",
+   "kind": "trial",
+   "date": "2026-12-03",
+   "source": "Clinical Trials Arena",
+   "url": "https://www.clinicaltrialsarena.com/news/immunome-doses-first-patient-in-im-1340-trial/",
+   "title": "Immunome เริ่มให้ยา ADC IM-1340 ในผู้ป่วยรายแรก (Phase 1)",
+   "title_en": "Immunome doses first patient in Phase 1 IM-1340 solid tumour trial",
+   "key": "ADC ใหม่ต่อตัวรับขนส่งที่พบในมะเร็งหลายชนิด เริ่มทดลองในคนแล้ว",
+   "tags": [
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "Payload เป็น topoisomerase I inhibitor (HC74) เป้าหมายยังไม่เปิดเผย",
+    "Phase 1 เพิ่มขนาดยา (NCT07890246) ในมะเร็งลำไส้ใหญ่ ปอด และ neuroendocrine",
+    "เป็น ADC ตัวที่ 2 ของบริษัทที่เข้าสู่คลินิกในปี 2026"
+   ],
+   "added": "2026-12-08",
+   "key_en": "New ADC against a transport receptor found in many cancers enters human testing",
+   "points_en": [
+    "Topoisomerase I inhibitor payload (HC74); target not disclosed",
+    "Phase 1 dose escalation (NCT07890246) in colorectal, lung and neuroendocrine cancers",
+    "The company's second ADC to enter the clinic in 2026"
+   ]
+  },
+  {
+   "id": "ace723",
+   "kind": "trial",
+   "date": "2026-11-05",
+   "source": "Acepodia (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/acepodia-announces-first-patient-dosed-in-phase-1-trial-of-ace723-a-novel-dual-payload-antibody-drug-conjugate-302930382.html",
+   "title": "ADC สองหัวรบ (dual-payload) ACE723 ต้าน GPC3 เริ่ม Phase 1 ในมะเร็งตับ",
+   "title_en": "Acepodia doses first patient with dual-payload ADC ACE723",
+   "key": "ADC แบบใส่ยา 2 ชนิดในโมเลกุลเดียว เริ่มทดสอบในมะเร็งตับ",
+   "tags": [
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "จับ GPC3 ที่พบมากในมะเร็งตับ (HCC) และส่งยาฆ่าเซลล์ 2 กลไก",
+    "ได้รับอนุญาต IND จาก FDA, NMPA จีน และ TFDA ไต้หวัน",
+    "Phase 1 เพิ่มขนาดยาเพื่อหาขนาดที่แนะนำ ผู้ป่วยรายแรกอยู่ในจีน"
+   ],
+   "added": "2026-12-08",
+   "key_en": "Dual-payload ADC carrying two drugs in one molecule begins testing in liver cancer",
+   "points_en": [
+    "Binds GPC3, common in HCC, and delivers two cell-killing payloads",
+    "IND clearances from US FDA, China NMPA and Taiwan TFDA",
+    "Phase 1 dose escalation; first patient dosed in China"
+   ]
+  },
+  {
+   "id": "stro-006",
+   "kind": "trial",
+   "date": "2026-10-21",
+   "source": "Sutro Biopharma",
+   "url": "https://ir.sutrobio.com/press-releases/detail/237/sutro-biopharma-announces-first-patient-dosed-in-phase-1-trial-of-stro-006-a-next-generation-itgb6-targeting-adc-in-advanced-solid-tumors",
+   "title": "Sutro เริ่ม Phase 1 ของ STRO-006 ADC ต้าน integrin β6",
+   "title_en": "Sutro doses first patient with ITGB6-targeting ADC STRO-006",
+   "key": "ADC ต้าน ITGB6 บรรทุก exatecan 8 โมเลกุล ครอบคลุมมะเร็งก้อนหลายชนิด",
+   "tags": [
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "Payload exatecan DAR 8 เชื่อมแบบ site-specific",
+    "ศึกษาในมะเร็งศีรษะและลำคอ ปอด กระเพาะ ลำไส้ใหญ่ เยื่อบุมดลูก กระเพาะปัสสาวะ และเต้านม",
+    "คาดข้อมูลทางคลินิกแรกครึ่งหลังปี 2027"
+   ],
+   "added": "2026-12-08",
+   "key_en": "ITGB6 ADC carrying 8 exatecan payloads targets many solid tumors",
+   "points_en": [
+    "Exatecan payload, DAR 8, site-specific linker",
+    "Studied in head and neck, lung, gastric, colorectal, endometrial, urothelial and breast cancers",
+    "First clinical data expected H2 2027"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-12",
+   "tag": "research",
+   "label": "ASH 2026 Annual Meeting (ถึง 15 ธ.ค.)",
+   "label_en": "ASH 2026 Annual Meeting (to Dec 15)",
+   "why": "เวทีใหญ่สุดด้านมะเร็งเม็ดเลือด: ข้อมูล CAR-T และ bispecific ใหม่ รวม 23 abstracts จาก Gilead/Kite",
+   "why_en": "Biggest hematology meeting: new CAR-T and bispecific data, incl. 23 Gilead/Kite abstracts",
+   "source": "Gilead",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-portfolio-at-ash-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "tag": "car-t",
+   "label": "PDUFA: anito-cel (CAR-T ต้าน BCMA) ใน multiple myeloma",
+   "label_en": "PDUFA: anito-cel (BCMA CAR-T) in multiple myeloma",
+   "why": "ถ้าอนุมัติจะเป็น BCMA CAR-T ตัวที่ 3 ในสหรัฐฯ มีข้อมูล iMMagine-1 ติดตาม 18 เดือน",
+   "why_en": "Would be the third US BCMA CAR-T; backed by 18-month iMMagine-1 data",
+   "source": "Gilead",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-portfolio-at-ash-2026"
+  },
+  {
+   "date": "2027-02-27",
+   "tag": "onc",
+   "label": "PDUFA: zipalertinib เดี่ยว ใน NSCLC EGFR exon 20",
+   "label_en": "PDUFA: zipalertinib monotherapy in EGFR exon 20 NSCLC",
+   "why": "สูตรร่วมเคมีบำบัดใน REZILIENT3 ลดความเสี่ยงโรคลุกลามครึ่งหนึ่ง (HR 0.50)",
+   "why_en": "Combo with chemo halved progression risk in REZILIENT3 (HR 0.50)",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026"
+  },
+  {
+   "date": "2027-04-09",
+   "tag": "onc",
+   "label": "PDUFA: rivoceranib + camrelizumab ใน HCC",
+   "label_en": "PDUFA: rivoceranib + camrelizumab in HCC",
+   "why": "ยื่นใหม่หลังเคยถูกปฏิเสธ CARES-310 OS 23.8 เทียบ 15.2 เดือน",
+   "why_en": "Resubmission; CARES-310 OS 23.8 vs 15.2 months vs sorafenib",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026"
+  },
+  {
+   "date": "2027-05-30",
+   "tag": "onc",
+   "label": "PDUFA: darovasertib + crizotinib ใน uveal melanoma",
+   "label_en": "PDUFA: darovasertib + crizotinib in uveal melanoma",
+   "why": "Priority review: PFS 6.9 เทียบ 3.1 เดือน ในโรคที่มีทางเลือกน้อย",
+   "why_en": "Priority review: PFS 6.9 vs 3.1 months in a disease with few options",
+   "source": "OncLive",
+   "url": "https://www.onclive.com/view/the-oncfive-top-oncology-articles-for-the-week-of-11-29"
+  },
+  {
+   "date": "2027-06-25",
+   "tag": "onc",
+   "label": "PDUFA: gedatolisib ในมะเร็งเต้านม PIK3CA",
+   "label_en": "PDUFA: gedatolisib in PIK3CA-mutant breast cancer",
+   "why": "VIKTORIA-1 PFS 11.1 เทียบ 5.6 เดือน (HR 0.50)",
+   "why_en": "VIKTORIA-1 PFS 11.1 vs 5.6 months (HR 0.50)",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026"
+  },
+  {
+   "date": "2027-07-18",
+   "tag": "mab",
+   "label": "PDUFA: Keytruda ในมะเร็งเยื่อบุโพรงมดลูก dMMR",
+   "label_en": "PDUFA: Keytruda in dMMR endometrial cancer",
+   "why": "อาจเปลี่ยนการรักษาแรกจากเคมีเป็นภูมิคุ้มกันบำบัดเดี่ยว PFS 38.2 เทียบ 8.4 เดือน",
+   "why_en": "Could replace first-line chemo with immunotherapy alone; PFS 38.2 vs 8.4 months",
+   "source": "OncLive",
+   "url": "https://www.onclive.com/view/the-oncfive-top-oncology-articles-for-the-week-of-11-29"
+  },
+  {
+   "date": "2027-07-23",
+   "tag": "onc",
+   "label": "PDUFA: zidesamtinib ใน NSCLC ROS1",
+   "label_en": "PDUFA: zidesamtinib in ROS1 NSCLC",
+   "why": "ขยายไปผู้ป่วยที่ยังไม่เคยได้ TKI ด้วย ORR 94%",
+   "why_en": "Expansion to TKI-naive patients with 94% ORR",
+   "source": "OncLive",
+   "url": "https://www.onclive.com/view/the-oncfive-top-oncology-articles-for-the-week-of-11-29"
+  }
+ ]
+}
