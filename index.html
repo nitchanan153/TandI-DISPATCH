@@ -361,13 +361,16 @@ if(!match(it)){cat="all";q="";$("q").value="";save()}
 if(!inView(it)){view="all";history.replaceState(null,"","#all")}
 renderAll();
 requestAnimationFrame(()=>{const el=$("c-"+id);if(!el)return;el.scrollIntoView({behavior:"smooth",block:"start"});el.querySelector("details").open=true;el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1800)})}
+function toFind(){const f=$("find"),t=document.querySelector(".tabs");const y=f.getBoundingClientRect().top+scrollY-(t?t.offsetHeight:0)-8;scrollTo({top:Math.max(0,y),behavior:"smooth"})}
+let goFind=false;
 document.addEventListener("click",e=>{
+const tb=e.target.closest("#tabs .tab");if(tb){if(tb.getAttribute("href")===location.hash||(!location.hash&&tb.getAttribute("href")==="#all")){e.preventDefault();toFind()}else goFind=true;return}
 const g=e.target.closest("[data-go]");if(g){go(g.dataset.go);return}
 const s=e.target.closest("[data-save]");if(s){const id=s.dataset.save;SAVED.has(id)?SAVED.delete(id):SAVED.add(id);storeSaved();if(view==="saved")renderAll();else{const on=SAVED.has(id);s.setAttribute("aria-pressed",on);s.innerHTML=star+(on?L.saved:L.save);renderTop()}return}
 const sm=e.target.closest("[data-sm]");if(sm){smode=sm.dataset.sm;$("aiout")&&($("aiout").textContent="");renderSum();return}
 const lb=e.target.closest("[data-lang]");if(lb){lang=lb.dataset.lang;ls.set("bpn_lang",lang);renderAll();renderLinks();return}
 const cf=e.target.closest("[data-cal]");if(cf){calf=cf.dataset.cal;save();renderTop();return}
-const b=e.target.closest("[data-c]");if(b){cat=b.dataset.c;save();renderAll();if(b.classList.contains("kpi"))$("find").scrollIntoView({behavior:"smooth"})}});
+const b=e.target.closest("[data-c]");if(b){cat=b.dataset.c;save();renderAll();if(b.classList.contains("kpi"))toFind()}});
 $("bell").addEventListener("click",openPop);
 $("sumbtn").addEventListener("click",()=>openSum());
 $("sclose").addEventListener("click",()=>{$("spop").hidden=true});
@@ -378,7 +381,7 @@ $("pclose").addEventListener("click",closePop);
 $("pseen").addEventListener("click",markSeen);
 $("pop").addEventListener("click",e=>{if(e.target===$("pop"))closePop()});
 document.addEventListener("keydown",e=>{if(e.key!=="Escape")return;if(!$("spop").hidden)$("spop").hidden=true;else if(!$("pop").hidden)closePop()});
-window.addEventListener("hashchange",()=>{readView();renderAll();if(pendingSum&&DATA.items.length){openSum(pendingSum);pendingSum=null}});
+window.addEventListener("hashchange",()=>{readView();renderAll();if(goFind){goFind=false;requestAnimationFrame(toFind)}if(pendingSum&&DATA.items.length){openSum(pendingSum);pendingSum=null}});
 $("q").value=q;
 $("q").addEventListener("input",e=>{q=e.target.value;save();renderFeed();$("wq").value=q;renderLinks()});
 $("sort").addEventListener("change",renderFeed);
