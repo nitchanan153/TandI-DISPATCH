@@ -11,6 +11,10 @@ A bilingual (Thai/English) dashboard of biopharma news, published research and c
 | `index.html` | The whole web app (HTML, CSS, JS in one file) |
 | `data.json` | News, research and trial items plus the watch calendar |
 | `logo.png` | Logo |
+| `manifest.webmanifest`, `icons/` | Lets phones and tablets install the page as an app |
+| `sw.js` | Service worker that shows push notifications |
+| `api/` | Vercel functions for phone notifications (`vapid`, `subscribe`, `notify`) |
+| `vercel.json` | Daily cron (01:30 UTC = 08:30 Bangkok) that sends the morning notification |
 
 ## Features
 
@@ -36,6 +40,22 @@ Then open http://localhost:8000. It also works on GitHub Pages.
 
 The "Ask Claude" box only appears when the page runs as a Claude artifact; elsewhere it stays hidden.
 
+## Phone and iPad notifications (Vercel)
+
+1. Import this repo into Vercel (Add New → Project). No build settings are needed.
+2. In the Vercel project, open **Storage** (or Marketplace) and add **Upstash Redis** (free tier is fine), connected to this project. It adds `KV_REST_API_URL` and `KV_REST_API_TOKEN` automatically.
+3. Redeploy. The first visit creates the VAPID keys and stores them in Redis, so no other secrets are needed. To use your own keys instead, set `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY` and optionally `VAPID_SUBJECT` (a `mailto:` or https URL).
+4. Optional: set `CRON_SECRET` so only Vercel Cron can call `/api/notify`.
+
+On each device, open the site, tap the bell, then **📱 Get alerts on this phone / iPad** and allow notifications. A test notification arrives right away.
+
+- iPhone / iPad: iOS or iPadOS 16.4 or later. Open the site in Safari, tap Share → **Add to Home Screen**, open the app from the Home Screen icon, then turn alerts on there.
+- Android, Windows, macOS: Chrome, Edge, Firefox or Safari work directly in the browser.
+
+Every morning the daily update commits `data.json`; the cron then sends one notification per device with the number of new items and the top key takeaway. It only sends when `data.json` has a new `updated` date.
+
+The notification button stays hidden where `/api` is not available (for example the Claude artifact or a plain static server).
+
 ## Data format
 
 Each item in `data.json` → `items`:
@@ -43,7 +63,7 @@ Each item in `data.json` → `items`:
 ```json
 {"id":"kebab-case","kind":"news|paper|trial|mfg","date":"YYYY-MM-DD","added":"YYYY-MM-DD",
  "source":"...","url":"https://...","title":"(TH)","title_en":"...",
- "key":"(TH one line)","key_en":"...","tags":["car-t","mab","fda","onc","research","deal","lifesci","mfg","reg","biosim","modality","asia"],
+ "key":"(TH one line)","key_en":"...","tags":["car-t","dc","cgt","io","mab","fda","onc","research","deal","lifesci","mfg","reg","biosim","modality","asia"],
  "points":["(TH)"],"points_en":["..."]}
 ```
 

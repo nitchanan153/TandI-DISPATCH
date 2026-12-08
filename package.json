@@ -1,0 +1,9 @@
+{
+  "name": "tandi-dispatch",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "web-push": "^4.0.0"
+  }
+}
