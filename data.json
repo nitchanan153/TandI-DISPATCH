@@ -1533,6 +1533,179 @@
     "In two Phase 2 trials; not approved"
    ],
    "added": "2026-12-08"
+  },
+  {
+   "id": "ostia-sali10-ph2",
+   "kind": "trial",
+   "date": "2026-12-03",
+   "source": "Ostia Sciences / GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3415046/0/en/ostia-sciences-announces-ostia-sali-10-new-oral-probiotic-meets-primary-endpoint-in-phase-2-clinical-gingivitis-study.html",
+   "tags": [
+    "probio",
+    "research"
+   ],
+   "title": "โพรไบโอติกช่องปาก OSTIA SALI-10 ผ่าน primary endpoint ใน Phase 2 โรคเหงือกอักเสบ",
+   "title_en": "Oral probiotic OSTIA SALI-10 meets primary endpoint in Phase 2 gingivitis study",
+   "key": "โพรไบโอติก S. salivarius SALI-10 ลดเลือดออกตามไรฟันได้มากกว่ายาหลอกอย่างมีนัยสำคัญใน Phase 2",
+   "key_en": "S. salivarius SALI-10 significantly cut gum bleeding versus placebo in Phase 2",
+   "points": [
+    "สายพันธุ์ Streptococcus salivarius ที่ผลิต Salivaricin 10 (lantibiotic) ให้เป็นอมยิ้มวันละ 2 ครั้ง",
+    "RCT double-blind 46 ราย ที่ University of Toronto (NCT07256743) ให้หยุดดูแลช่องปาก 3 สัปดาห์เพื่อกระตุ้นเหงือกอักเสบ",
+    "ผลหลัก: bleeding on probing ต่ำกว่ายาหลอกอย่างมีนัยสำคัญ ไม่มีผลข้างเคียงร้ายแรง แต่ยังไม่เปิดตัวเลข effect size",
+    "Stage 2 ดูการเกาะตัวในช่องปากและ microbiome คาดผล Q1 2027"
+   ],
+   "points_en": [
+    "Salivaricin 10-producing Streptococcus salivarius strain, given as lozenges twice daily",
+    "Double-blind RCT, 46 adults, University of Toronto (NCT07256743), with 3 weeks of halted oral hygiene",
+    "Primary endpoint: significantly lower bleeding on probing vs placebo; no serious AEs; effect sizes not disclosed",
+    "Stage 2 on oral colonization and microbiome reads out in Q1 2027"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "probiotic-semaglutide",
+   "kind": "paper",
+   "date": "2026-12-04",
+   "source": "Preprints.org (ยังไม่ผ่าน peer review)",
+   "url": "https://www.preprints.org/manuscript/202612.0541",
+   "tags": [
+    "probio",
+    "research",
+    "lifesci"
+   ],
+   "title": "RCT โพรไบโอติก 4 สายพันธุ์ระหว่างใช้ semaglutide: ไม่ลดอาการข้างเคียงทางเดินอาหาร",
+   "title_en": "Four-strain probiotic during semaglutide therapy: no improvement in GI tolerability",
+   "key": "โพรไบโอติกไม่ช่วยลดผลข้างเคียงทางเดินอาหารจาก semaglutide (48% vs 36%, ไม่ต่างอย่างมีนัยสำคัญ)",
+   "key_en": "Probiotic did not reduce semaglutide GI side effects (48% vs 36%, not significant)",
+   "points": [
+    "RCT double-blind 3 ศูนย์ 102 ราย ผู้มี BMI ≥30 เริ่มโพรไบโอติก 2 สัปดาห์ก่อนเริ่ม semaglutide",
+    "สายพันธุ์ B. lactis, L. reuteri, L. casei, L. rhamnosus",
+    "อาการข้างเคียงทางเดินอาหาร 47.9% vs 36.2% (p=0.301) น้ำหนักลดเฉลี่ยไม่ต่างกัน",
+    "วิเคราะห์ post hoc พบลดน้ำหนัก ≥5% มากกว่า (62.5% vs 41.3%) แต่ต้องยืนยัน และงานนี้ยังไม่ผ่าน peer review"
+   ],
+   "points_en": [
+    "Three-centre double-blind RCT, 102 adults with BMI ≥30; probiotic started 2 weeks before semaglutide",
+    "Strains: B. lactis, L. reuteri, L. casei, L. rhamnosus",
+    "GI adverse events 47.9% vs 36.2% (p=0.301); mean weight change did not differ",
+    "Post hoc ≥5% weight loss 62.5% vs 41.3% needs confirmation; preprint, not peer reviewed"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "pku-engineered-probiotic-mash",
+   "kind": "paper",
+   "date": "2026-12-06",
+   "source": "Cell / The Star (SCMP)",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/could-a-chinese-teams-engineered-probiotic-help-treat-severe-fatty-liver-disease",
+   "tags": [
+    "probio",
+    "research",
+    "asia",
+    "modality"
+   ],
+   "title": "Cell: ทีมปักกิ่งสร้างโพรไบโอติกดัดแปลงพันธุกรรม ฉีดครั้งเดียวลดไขมันพอกตับรุนแรง (MASH) ในหนู",
+   "title_en": "Cell: Peking team’s engineered probiotic alleviates MASH in mice with a single dose",
+   "key": "โพรไบโอติกดัดแปลงยีนให้ครั้งเดียว ลดไขมันในตับ การอักเสบ และพังผืดในหนูที่เป็น MASH",
+   "key_en": "A single dose of an engineered probiotic cut liver fat, inflammation and fibrosis in mice with MASH",
+   "points": [
+    "ทีม Jiang Changtao มหาวิทยาลัยปักกิ่ง ตีพิมพ์คู่ใน Cell",
+    "ทำแผนที่เส้นทางเมแทบอลิซึมของจุลินทรีย์ลำไส้ที่ป้องกัน MASH แล้วใช้เอนไซม์จากแบคทีเรียที่เพิ่งเพาะเลี้ยงได้ใหม่",
+    "โพรไบโอติกเกาะตัวในลำไส้ ให้ครั้งเดียวลดไขมัน การอักเสบ และพังผืดในตับ",
+    "ยังเป็นงานในหนูเท่านั้น"
+   ],
+   "points_en": [
+    "Jiang Changtao’s team at Peking University, twin Cell studies",
+    "Mapped a protective gut microbial pathway and used an enzyme from a newly cultured bacterium",
+    "Gut-colonising strain; one dose reduced liver fat, inflammation and fibrosis",
+    "Mouse data only so far"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "kl-p301-cognition",
+   "kind": "trial",
+   "date": "2026-10-20",
+   "source": "J Alzheimer’s Dis / ScienceAlert",
+   "url": "https://www.sciencealert.com/probiotics-may-protect-from-signs-of-early-cognitive-decline-clinical-trial-finds",
+   "tags": [
+    "probio",
+    "research",
+    "asia"
+   ],
+   "title": "RCT เกาหลี: โพรไบโอติก KL-P301 ลด pTau181 ในผู้สูงอายุที่ความจำเริ่มถดถอย",
+   "title_en": "Korean RCT: probiotic KL-P301 lowers pTau181 in early cognitive impairment",
+   "key": "โพรไบโอติก 3 สายพันธุ์ 24 สัปดาห์ ลด pTau181 ในเลือดและคะแนน CDR ดีขึ้นกว่ายาหลอก",
+   "key_en": "24 weeks of a three-strain probiotic lowered plasma pTau181 and improved CDR scores vs placebo",
+   "points": [
+    "RCT double-blind 24 สัปดาห์ จากกลุ่ม GARD ประเทศเกาหลีใต้ สุ่ม 100 ราย วิเคราะห์ 87 ราย",
+    "KL-P301: B. animalis, L. fermentum, L. brevis",
+    "pTau181 ในเลือดลดลงและคะแนน Clinical Dementia Rating ดีกว่ายาหลอกอย่างมีนัยสำคัญ IL-1β ลดลงมากกว่า",
+    "บทความไม่ได้ให้ตัวเลข effect size ตีพิมพ์ใน Journal of Alzheimer’s Disease"
+   ],
+   "points_en": [
+    "24-week double-blind RCT from Korea’s GARD cohort; 100 randomized, 87 analysed",
+    "KL-P301: B. animalis, L. fermentum, L. brevis",
+    "Plasma pTau181 fell and CDR scores improved significantly vs placebo; IL-1β declined more",
+    "Published in Journal of Alzheimer’s Disease; effect sizes not reported in the article"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "ostia-patent-wo2026178627",
+   "kind": "news",
+   "date": "2026-10-05",
+   "source": "Ostia Sciences / GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/10/05/3374713/0/en/ostia-sciences-publishes-second-international-patent-application-covering-the-sorbitol-switch-that-drives-production-of-phosphorylated-lantibiotics.html",
+   "tags": [
+    "probio",
+    "patent"
+   ],
+   "title": "สิทธิบัตร: Ostia เผยแพร่คำขอ PCT ฉบับที่ 2 คุ้มครองระบบ synbiotic SALI-10 + sorbitol",
+   "title_en": "Patent: Ostia publishes second PCT application covering the SALI-10 + sorbitol synbiotic",
+   "key": "คำขอสิทธิบัตร WO 2026/178627 คุ้มครองการใช้ sorbitol กระตุ้นการผลิต lantibiotic จากโพรไบโอติก SALI-10",
+   "key_en": "WO 2026/178627 covers using sorbitol to boost lantibiotic production by the SALI-10 probiotic",
+   "points": [
+    "คำขอ PCT WO 2026/178627 เผยแพร่ 3 ก.ย. 2026 วันยื่น 19 ก.พ. 2026 สิทธิ์ก่อนวันที่ 28 ก.พ. 2025",
+    "คุ้มครองวิธี การใช้ และองค์ประกอบ S. salivarius SALI-10 คู่กับ sorbitol เป็น synbiotic",
+    "รายงานตรวจค้นจากสำนักสิทธิบัตรแคนาดาชี้ว่ามีขั้นการประดิษฐ์ที่สูงขึ้นในบางข้อถือสิทธิ แต่ไม่ใช่ทุกข้อ และยังไม่ใช่สิทธิบัตรที่ได้รับจดทะเบียน",
+    "เป็นตระกูลสิทธิบัตรที่ 2 ต่อจาก WO 2023/150887 ที่คุ้มครองสายพันธุ์และเปปไทด์"
+   ],
+   "points_en": [
+    "PCT WO 2026/178627 published Sept 3, 2026; filed Feb 19, 2026; priority Feb 28, 2025",
+    "Covers methods, uses and compositions pairing S. salivarius SALI-10 with sorbitol as a synbiotic",
+    "Canadian search report found inventive step for some claims, not all; not yet a granted patent",
+    "Second family after WO 2023/150887, which covers the strain and peptides"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "uconn-synbiotic-grant",
+   "kind": "news",
+   "date": "2026-12-02",
+   "source": "UConn Today",
+   "url": "https://today.uconn.edu/2026/12/new-grant-supports-development-of-pre-and-probiotic-supplement-using-cutting-edge-technology/",
+   "tags": [
+    "probio",
+    "mfg",
+    "lifesci"
+   ],
+   "title": "UConn ได้ทุน USDA 800,000 ดอลลาร์ พัฒนาแคปซูล prebiotic + probiotic แบบไฮโดรเจล",
+   "title_en": "UConn wins $800,000 USDA grant for a hydrogel pre- and probiotic supplement",
+   "key": "ทุน 800,000 ดอลลาร์พัฒนาแคปซูลไฮโดรเจลที่ส่งโพรไบโอติกผ่านกระเพาะไปถึงลำไส้ใหญ่",
+   "key_en": "$800,000 grant to build a hydrogel capsule that carries probiotics past the stomach to the colon",
+   "points": [
+    "ทุนจาก USDA-NIFA 800,000 ดอลลาร์",
+    "prebiotic จาก polysaccharide ของสาหร่ายผ่านกระบวนการไมโครเวฟแบบควบคุม",
+    "ใช้ pasteurization ด้วยสนามไฟฟ้าเพื่อฆ่าเชื้อก่อโรคแต่คงโพรไบโอติกไว้",
+    "เป้าหมายคือให้เชื้อรอดผ่านกระเพาะไปถึงลำไส้ใหญ่"
+   ],
+   "points_en": [
+    "$800,000 from USDA-NIFA",
+    "Prebiotics from seaweed polysaccharides via controlled microwave processing",
+    "Electric-field pasteurization to kill pathogens while keeping probiotics alive",
+    "Goal: survive the stomach and reach the colon intact"
+   ],
+   "added": "2026-12-08"
   }
  ],
  "calendar": [
