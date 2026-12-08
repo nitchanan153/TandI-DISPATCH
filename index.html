@@ -192,6 +192,7 @@ footer{font-size:13px;color:var(--mut)}
 .stat{font:inherit;font-size:13.5px;background:var(--chip);color:var(--navy);border:1px solid transparent;border-radius:999px;padding:6px 12px;min-height:34px;white-space:nowrap;cursor:pointer}
 .stat:hover{border-color:var(--navy)}
 .stat[aria-pressed=true]{background:var(--navybg);color:#fff}
+.stat:disabled{opacity:.45;cursor:default;border-color:transparent}
 .stat b{font-weight:700}
 .sbody h3{font-size:15px;margin:0 0 6px;color:var(--navy)}
 .edit{background:var(--keybg);border-left:4px solid var(--tealsolid);border-radius:8px;padding:10px 12px}
@@ -375,9 +376,9 @@ const [a,b,list]=sumItems();
 $("sbig").textContent=L.sumT;$("ssub").textContent=`${a===b?fd(a):fd(a)+" – "+fd(b)} · ${L.nItems(list.length)}`;
 if(!list.length){$("sbody").innerHTML=`<div class="empty">${L.noItems}</div><div class="aiout" id="aiout"></div>`;$("saibtn").hidden=true;return}
 const kc=k=>list.filter(i=>i.kind===k).length,tc=t=>list.filter(i=>t==="reg"?(i.tags.includes("reg")||i.tags.includes("fda")):i.tags.includes(t)).length;
-const sdefs=[...KINDV.map(k=>["k:"+k,L.VIEWS[k],kc(k)]),...TOPICV.map(t=>["t:"+t,L.VIEWS[t],tc(t)]),...["car-t","dc","cgt","io","probio","patent"].map(t=>["t:"+t,t==="car-t"?"CAR-T":L.CATS[t],tc(t)])].filter(x=>x[2]);
+const sdefs=[...KINDV.map(k=>["k:"+k,L.VIEWS[k],kc(k)]).filter(x=>x[2]),...Object.keys(L.CATS).filter(t=>t!=="fda").map(t=>["t:"+t,L.CATS[t],tc(t)])];
 if(sfilt&&!sdefs.some(x=>x[0]===sfilt))sfilt=null;
-const stats=[["",L.all,list.length],...sdefs].map(([id,l,n])=>`<button class="stat" data-sf="${id}" aria-pressed="${(sfilt||"")===id}">${esc(l)} <b>${n}</b></button>`).join("");
+const stats=[["",L.all,list.length],...sdefs].map(([id,l,n])=>`<button class="stat" data-sf="${id}" aria-pressed="${(sfilt||"")===id}"${n?"":" disabled"}>${esc(l)} <b>${n}</b></button>`).join("");
 const sf=i=>{if(!sfilt)return true;const [ty,v]=sfilt.split(":");return ty==="k"?i.kind===v:(v==="reg"?(i.tags.includes("reg")||i.tags.includes("fda")):i.tags.includes(v))};
 const eds=(DATA.weekly||[]).filter(w=>!(w.end<a||w.start>b)).sort((x,y)=>pd(y.start)-pd(x.start));
 const edHtml=eds.map(w=>`<div class="edit"><h3>${L.edit} · ${esc(F(w,"title"))}</h3><ol>${(F(w,"summary")||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ol>${w.watch?`<div class="watchl" style="margin-top:6px;font-size:14px;font-weight:600;color:var(--coral)">${esc(F(w,"watch"))}</div>`:""}</div>`).join("");
