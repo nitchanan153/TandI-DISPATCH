@@ -169,7 +169,9 @@ footer{font-size:13px;color:var(--mut)}
 .range input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:6px 10px;min-height:40px}
 .sbody{overflow:auto;padding:12px 16px;display:grid;gap:14px}
 .stats{display:flex;flex-wrap:wrap;gap:6px}
-.stat{font-size:13px;background:var(--chip);color:var(--navy);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.stat{font:inherit;font-size:13.5px;background:var(--chip);color:var(--navy);border:1px solid transparent;border-radius:999px;padding:6px 12px;min-height:34px;white-space:nowrap;cursor:pointer}
+.stat:hover{border-color:var(--navy)}
+.stat[aria-pressed=true]{background:var(--navybg);color:#fff}
 .stat b{font-weight:700}
 .sbody h3{font-size:15px;margin:0 0 6px;color:var(--navy)}
 .edit{background:var(--keybg);border-left:4px solid var(--tealsolid);border-radius:8px;padding:10px 12px}
@@ -341,7 +343,8 @@ if(smode==="week"){a.setDate(t.getDate()-((t.getDay()+6)%7))}else if(smode==="mo
 return [iso(a),iso(b)]}
 function inRange(it,a,b){const d=String(it.date||"").slice(0,10),ad=String(it.added||"").slice(0,10);return (d>=a&&d<=b)||(smode==="day"&&ad>=a&&ad<=b)}
 function sumItems(){const [a,b]=rangeOf();return [a,b,sorted(DATA.items.filter(i=>inRange(i,a,b)))]}
-function openSum(m){if(m)smode=m;$("aiout")&&($("aiout").textContent="");$("spop").hidden=false;renderSum();$("sclose").focus()}
+function openSum(m){if(m)smode=m;sfilt=null;$("aiout")&&($("aiout").textContent="");$("spop").hidden=false;renderSum();$("sclose").focus()}
+let sfilt=null;
 function renderSum(){
 $("seg").innerHTML=[["day",L.rDay],["week",L.rWeek],["month",L.rMonth],["custom",L.rCustom]].map(([k,l])=>`<button data-sm="${k}" aria-pressed="${smode===k}">${l}</button>`).join("");
 $("range").hidden=smode!=="custom";
@@ -350,11 +353,14 @@ const [a,b,list]=sumItems();
 $("sbig").textContent=L.sumT;$("ssub").textContent=`${a===b?fd(a):fd(a)+" – "+fd(b)} · ${L.nItems(list.length)}`;
 if(!list.length){$("sbody").innerHTML=`<div class="empty">${L.noItems}</div><div class="aiout" id="aiout"></div>`;$("saibtn").hidden=true;return}
 const kc=k=>list.filter(i=>i.kind===k).length,tc=t=>list.filter(i=>t==="reg"?(i.tags.includes("reg")||i.tags.includes("fda")):i.tags.includes(t)).length;
-const stats=[...KINDV.map(k=>[L.VIEWS[k],kc(k)]),...TOPICV.map(t=>[L.VIEWS[t],tc(t)]),["CAR-T",tc("car-t")]].filter(x=>x[1]).map(([l,n])=>`<span class="stat">${esc(l)} <b>${n}</b></span>`).join("");
+const sdefs=[...KINDV.map(k=>["k:"+k,L.VIEWS[k],kc(k)]),...TOPICV.map(t=>["t:"+t,L.VIEWS[t],tc(t)]),...["car-t","dc","cgt","io"].map(t=>["t:"+t,t==="car-t"?"CAR-T":L.CATS[t],tc(t)])].filter(x=>x[2]);
+if(sfilt&&!sdefs.some(x=>x[0]===sfilt))sfilt=null;
+const stats=[["",L.all,list.length],...sdefs].map(([id,l,n])=>`<button class="stat" data-sf="${id}" aria-pressed="${(sfilt||"")===id}">${esc(l)} <b>${n}</b></button>`).join("");
+const sf=i=>{if(!sfilt)return true;const [ty,v]=sfilt.split(":");return ty==="k"?i.kind===v:(v==="reg"?(i.tags.includes("reg")||i.tags.includes("fda")):i.tags.includes(v))};
 const eds=(DATA.weekly||[]).filter(w=>!(w.end<a||w.start>b)).sort((x,y)=>pd(y.start)-pd(x.start));
 const edHtml=eds.map(w=>`<div class="edit"><h3>${L.edit} · ${esc(F(w,"title"))}</h3><ol>${(F(w,"summary")||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ol>${w.watch?`<div class="watchl" style="margin-top:6px;font-size:14px;font-weight:600;color:var(--coral)">${esc(F(w,"watch"))}</div>`:""}</div>`).join("");
-const groups=KINDV.map(k=>{const g=list.filter(i=>i.kind===k);return g.length?`<div class="grp k-${k}"><h3>${esc(L.VIEWS[k])} (${g.length})</h3><ul>${g.slice(0,10).map(i=>`<li><button data-go="${esc(i.id)}">${esc(F(i,"key")||title(i))}<small>${esc(fd(i.date))} · ${esc(i.source)}</small></button></li>`).join("")}</ul></div>`:""}).join("");
-$("sbody").innerHTML=`<div class="stats">${stats}</div><div class="aiout" id="aiout"></div>${edHtml}<div><h3>${L.hi}</h3></div>${groups}`;
+const groups=KINDV.map(k=>{const g=list.filter(i=>i.kind===k&&sf(i));return g.length?`<div class="grp k-${k}"><h3>${esc(L.VIEWS[k])} (${g.length})</h3><ul>${g.slice(0,sfilt?99:10).map(i=>`<li><button data-go="${esc(i.id)}">${esc(F(i,"key")||title(i))}<small>${esc(fd(i.date))} · ${esc(i.source)}</small></button></li>`).join("")}</ul></div>`:""}).join("");
+$("sbody").innerHTML=`<div class="stats">${stats}</div><div class="aiout" id="aiout"></div>${sfilt?"":edHtml+`<div><h3>${L.hi}</h3></div>`}${groups}`;
 $("saibtn").hidden=!SAMPLE;
 }
 async function aiSum(){if(!SAMPLE)return;const [a,b,list]=sumItems();if(!list.length)return;if(aiCtl)aiCtl.abort();aiCtl=new AbortController();$("saibtn").disabled=true;const out=$("aiout");out.textContent=L.thinking;
@@ -374,6 +380,7 @@ document.addEventListener("click",e=>{
 const tb=e.target.closest("#tabs .tab");if(tb){if(tb.getAttribute("href")===location.hash||(!location.hash&&tb.getAttribute("href")==="#all"))e.preventDefault();return}
 const g=e.target.closest("[data-go]");if(g){go(g.dataset.go);return}
 const s=e.target.closest("[data-save]");if(s){const id=s.dataset.save;SAVED.has(id)?SAVED.delete(id):SAVED.add(id);storeSaved();if(view==="saved")renderAll();else{const on=SAVED.has(id);s.setAttribute("aria-pressed",on);s.innerHTML=star+(on?L.saved:L.save);renderTop()}return}
+const sfb=e.target.closest("[data-sf]");if(sfb){const v=sfb.dataset.sf||null;sfilt=sfilt===v?null:v;renderSum();return}
 const sm=e.target.closest("[data-sm]");if(sm){smode=sm.dataset.sm;$("aiout")&&($("aiout").textContent="");renderSum();return}
 const lb=e.target.closest("[data-lang]");if(lb){lang=lb.dataset.lang;ls.set("bpn_lang",lang);renderAll();renderLinks();return}
 const ct=e.target.closest("#caltog,[data-calopen]");if(ct){calMin=ct.id==="caltog"?!calMin:false;ls.set("bpn_calmin",calMin?"1":"0");renderTop();return}
