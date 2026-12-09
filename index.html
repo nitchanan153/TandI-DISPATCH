@@ -217,7 +217,7 @@ footer{font-size:13px;color:var(--mut)}
 <button class="bell" id="bell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span data-t="bell"></span><span class="b" id="bc"></span></button>
 </div>
 </div>
-<div class="meta"><span><span data-t="upd"></span> <b id="upd">…</b></span><span><span data-t="nxt"></span> <b id="nxt">…</b> 07:40</span><span data-t="src"></span></div>
+<div class="meta"><span><span data-t="upd"></span> <b id="upd">…</b></span><span><span data-t="nxt"></span> <b id="nxt">…</b></span><span data-t="src"></span></div>
 </div></header>
 
 
@@ -310,7 +310,7 @@ document.querySelectorAll("[data-t]").forEach(e=>{const v=L[e.dataset.t];if(type
 document.querySelectorAll("[data-ph]").forEach(e=>{e.placeholder=L[e.dataset.ph];e.setAttribute("aria-label",L[e.dataset.ph])});
 document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
 $("bell").setAttribute("aria-label",L.bell);
-if(DATA.updated){$("upd").textContent=fd(DATA.updated);$("nxt").textContent=DATA.next?fd(DATA.next):"-"}}
+if(DATA.updated){const tm=lang==="en"?"7:00 AM":"07:00 น.",isT=DATA.updated===iso(new Date());$("upd").textContent=(isT?L.today+" ":"")+fd(DATA.updated)+" "+tm;$("nxt").textContent=DATA.next?fd(DATA.next)+" "+tm:"-"}}
 function computeNew(){
 if(seen){newIds=new Set(DATA.items.filter(i=>(i.added||"")>seen).map(i=>i.id))}
 else{const lim=pd(DATA.updated||"2000-01-01");lim.setDate(lim.getDate()-7);newIds=new Set(DATA.items.filter(i=>pd(i.date)>=lim).map(i=>i.id))}}
