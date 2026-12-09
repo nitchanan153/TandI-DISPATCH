@@ -7,6 +7,14 @@
     {
       "path": "/api/notify?retry=1",
       "schedule": "30 1 * * *"
+    },
+    {
+      "path": "/api/notify?run=pm",
+      "schedule": "30 9 * * *"
+    },
+    {
+      "path": "/api/notify?run=pm&retry=1",
+      "schedule": "30 10 * * *"
     }
   ],
   "headers": [

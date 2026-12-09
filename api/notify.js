@@ -1,4 +1,4 @@
-// Runs daily from Vercel Cron (see vercel.json). Sends one push per subscriber when data.json has a new "updated" date.
+// Runs from Vercel Cron (see vercel.json) after each update run (07:00 and 16:00 Bangkok). Sends one push per subscriber when data.json has a new "updated" date + "updated_time".
 import { redis, vapid, sendTo } from "./_store.js";
 
 export default async function handler(req, res) {
@@ -9,10 +9,13 @@ export default async function handler(req, res) {
     const base = process.env.DATA_BASE_URL || `https://${host}`;
     const d = await (await fetch(`${base}/data.json?t=${Date.now()}`)).json();
     const last = await redis("GET", "tandi:last_notified");
-    if (!d.updated || d.updated === last) return res.status(200).json({ sent: 0, reason: "no_new_update", updated: d.updated });
+    const ut = d.updated_time || "07:00";
+    const stamp = `${d.updated} ${ut}`;
+    // Older values were stored as a bare date, which means the 07:00 run.
+    if (!d.updated || stamp === last || (ut === "07:00" && d.updated === last)) return res.status(200).json({ sent: 0, reason: "no_new_update", updated: stamp });
 
-    const fresh = (d.items || []).filter(i => i.added === d.updated).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-    await redis("SET", "tandi:last_notified", d.updated);
+    const fresh = (d.items || []).filter(i => i.added === d.updated && (i.added_time || "07:00") === ut).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+    await redis("SET", "tandi:last_notified", stamp);
     if (!fresh.length) return res.status(200).json({ sent: 0, reason: "no_new_items" });
 
     const top = fresh[0];
@@ -30,7 +33,7 @@ export default async function handler(req, res) {
       else if (r === "gone") { removed++; await redis("HDEL", "tandi:subs", raw[i]); }
       else failed++;
     }
-    res.status(200).json({ sent, removed, failed, items: fresh.length, updated: d.updated });
+    res.status(200).json({ sent, removed, failed, items: fresh.length, updated: stamp });
   } catch (e) {
     res.status(500).json({ error: e.message });
   }

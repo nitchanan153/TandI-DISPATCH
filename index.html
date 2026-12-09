@@ -313,7 +313,7 @@ document.querySelectorAll("[data-t]").forEach(e=>{const v=L[e.dataset.t];if(type
 document.querySelectorAll("[data-ph]").forEach(e=>{e.placeholder=L[e.dataset.ph];e.setAttribute("aria-label",L[e.dataset.ph])});
 document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
 $("bell").setAttribute("aria-label",L.bell);
-if(DATA.updated){const tm=lang==="en"?"7:00 AM":"07:00 น.",isT=DATA.updated===iso(new Date());$("upd").textContent=(isT?L.today+" ":"")+fd(DATA.updated)+" "+tm;$("nxt").textContent=DATA.next?fd(DATA.next)+" "+tm:"-"}}
+if(DATA.updated){const fmt=t=>lang==="en"?(t==="16:00"?"4:00 PM":"7:00 AM"):t+" น.",ut=DATA.updated_time==="16:00"?"16:00":"07:00",isT=DATA.updated===iso(new Date());let nd=pd(DATA.updated),nt="16:00";if(ut==="16:00"){nd.setDate(nd.getDate()+1);nt="07:00"}$("upd").textContent=(isT?L.today+" ":"")+fd(DATA.updated)+" "+fmt(ut);$("nxt").textContent=fd(iso(nd))+" "+fmt(nt)}}
 function computeNew(){
 if(seen){newIds=new Set(DATA.items.filter(i=>(i.added||"")>seen).map(i=>i.id))}
 else{const lim=pd(DATA.updated||"2000-01-01");lim.setDate(lim.getDate()-7);newIds=new Set(DATA.items.filter(i=>pd(i.date)>=lim).map(i=>i.id))}}
@@ -489,7 +489,7 @@ $("wq").addEventListener("input",renderLinks);renderLinks();
 
 readView();applyLang();
 fetch("data.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
-DATA={updated:String(d.updated||""),next:String(d.next_update||""),items:Array.isArray(d.items)?d.items.filter(i=>i&&i.id&&i.title&&Array.isArray(i.points)&&Array.isArray(i.tags)):[],calendar:Array.isArray(d.calendar)?d.calendar:[],weekly:Array.isArray(d.weekly)?d.weekly:[]};
+DATA={updated:String(d.updated||""),updated_time:String(d.updated_time||""),next:String(d.next_update||""),items:Array.isArray(d.items)?d.items.filter(i=>i&&i.id&&i.title&&Array.isArray(i.points)&&Array.isArray(i.tags)):[],calendar:Array.isArray(d.calendar)?d.calendar:[],weekly:Array.isArray(d.weekly)?d.weekly:[]};
 computeNew();renderAll();
 if(pendingSum){openSum(pendingSum);pendingSum=null}else if(newIds.size){$("bell").classList.add("ring");if(!ss.get("bpn_popped"))setTimeout(openPop,500)}
 if(newIds.size)$("bell").classList.add("ring");
