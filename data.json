@@ -28,7 +28,7 @@
    ],
    "points_en": [
     "Deputy PM and Higher Education/Science Minister Yodchanan Wongsawat led a delegation to Oxford's Centre for Tropical Medicine and Global Health on Dec 2–7, 2026.",
-    "The Siam Medica programme aims to make Thailand a centre for discovering new drugs and vaccines, not only a clinical-trial site.",
+    "Siam Medica wants Thailand to invent new drugs and vaccines itself, rather than mainly host trials for others.",
     "The core proposal is organoid research: Thai researchers already read electrical signals from organoids, and testing chips would be designed with specialists and made by TSMC in Taiwan.",
     "The chips could replace some animal-testing stages and serve to test diagnostics and vaccines for tropical diseases.",
     "Talks covered phase 2 of Genomics Thailand under One Health (melioidosis, drug-resistant soil/water bacteria) and local production of automated sample-prep machines with Oxford Nanopore.",
@@ -62,12 +62,12 @@
    ],
    "points_en": [
     "Anixa announced on Dec 8, 2026 after Dr. G. Thomas Budd presented at SABCS 2026 in a cancer-prevention vaccine session.",
-    "The vaccine targets alpha-lactalbumin, expressed in many breast cancers, especially TNBC; developed at Cleveland Clinic and licensed to Anixa.",
+    "Alpha-lactalbumin is found in a large share of breast tumors, TNBC above all; Cleveland Clinic created the vaccine and Anixa holds the licence.",
     "DoD-funded Phase 1 with 35 participants in three cohorts: adjuvant TNBC survivors, high-risk mutation carriers choosing prophylactic mastectomy, and TNBC survivors with residual disease on adjuvant immunotherapy.",
-    "Primary and secondary endpoints met; 74% had a protocol-defined antigen-specific immune response, at all doses and in all cohorts.",
-    "At the MTD the only significant side effect was Grade 1 injection-site reactions in cohorts 1a/1b.",
+    "Both primary and secondary endpoints were reached: 74% of participants developed the protocol-defined antigen-specific immunity, across every dose level and cohort.",
+    "At the maximum tolerated dose, side effects were limited to mild (Grade 1) reactions where the shot was given, seen in cohorts 1a/1b.",
     "Six occurrences or recurrences were reported among 35 participants, with surveillance ongoing; sponsor data, not peer reviewed.",
-    "The first Phase 2 will be neoadjuvant, comparing standard of care with standard of care plus vaccine."
+    "The first Phase 2 will be given before surgery (neoadjuvant) and test usual care alone against usual care with the vaccine added."
    ],
    "added": "2026-12-09"
   },
@@ -83,7 +83,7 @@
     "research"
    ],
    "title": "Neuro-Oncology: กระตุ้น EGFR ด้วย ligand ทำให้ glioblastoma ตอบสนองต่อ checkpoint inhibitor ดีขึ้น",
-   "title_en": "Ligand-driven EGFR activation boosts glioblastoma checkpoint-inhibitor response",
+   "title_en": "Switching on EGFR helps checkpoint inhibitors work in glioblastoma models",
    "key": "กระตุ้น EGFR ที่มีจำนวนยีนเกินใน glioblastoma ช่วยเปิดทางให้ immunotherapy ได้ผลในหนูทดลอง",
    "key_en": "Activating amplified EGFR helped immunotherapy work against glioblastoma in mice",
    "points": [
@@ -96,7 +96,7 @@
     "UT Southwestern team (Amyn Habib), published in Neuro-Oncology",
     "About half of glioblastomas carry extra EGFR copies; activating EGFR switches on STAT1 and draws T cells into tumors",
     "Checkpoint inhibitor plus an EGFR-binding ligand clearly improved survival in a model resistant to either alone",
-    "The same pathway appeared in lung, breast and bladder cancer cells; not yet tested in patients"
+    "Lung, breast and bladder cancer cells showed the same pathway; no patient testing yet"
    ],
    "added": "2026-12-08"
   },
@@ -129,11 +129,11 @@
    ],
    "points_en": [
     "Epkinly (epcoritamab) is a bispecific antibody that draws immune cells to malignant B cells; developed by Genmab and co-owned with AbbVie under a 2020 deal.",
-    "In October 2026 a Phase 3 study in newly diagnosed DLBCL found Epkinly + R-CHOP cut the risk of progression or death nearly in half vs R-CHOP alone.",
+    "In October 2026 a Phase 3 study in newly diagnosed DLBCL found that adding Epkinly to R-CHOP roughly halved the chance of progression or death compared with R-CHOP alone.",
     "A discrepancy was found in interim tumor-progression results; trial monitors advised unblinding after updated results were compiled.",
     "After talks with the FDA the companies are delaying the US filing; the agency asked for an 'additional independent assessment' to confirm the findings, with no new filing date given.",
-    "The correction includes a full-population analysis by a new vendor, while the companies remain blinded.",
-    "Genmab shares fell about 5%; analysts at William Blair, Leerink and TD Cowen called it more of a delay than a major issue and still expect a practice-changing result.",
+    "A new vendor is re-running the analysis across the whole trial population; the companies stay blinded meanwhile.",
+    "Genmab shares fell about 5%; William Blair, Leerink and TD Cowen analysts see a delay rather than a serious problem and still expect a practice-changing result.",
     "Epkinly is already approved in later-line DLBCL (2023) and relapsed/refractory follicular lymphoma (Nov 2025), with $491M sales in the first nine months of 2026."
    ],
    "added": "2026-12-09"
@@ -163,11 +163,11 @@
    ],
    "points_en": [
     "Emil Kakkis, Ultragenyx president and CEO since its 2010 founding, is retiring after 16 years and has left all his roles.",
-    "Kakkis has agreed to lead a new gene therapy startup developing a treatment for Alzheimer's disease; no funding or other details were given.",
+    "Kakkis will head a new startup building a gene therapy for Alzheimer's disease; its funding and other details were not disclosed.",
     "CFO Howard Horn is interim leader while the board searches for a permanent CEO.",
     "Ultragenyx has six approved products, including two gene therapies for ultra-rare diseases, and has sold two priority review vouchers for cash.",
     "An Angelman syndrome candidate failed a pivotal trial earlier in 2026, hitting shares and leading to a second round of job cuts this year.",
-    "Q3 net loss was $118M on $173M revenue; the company says it has a clear path to profitability next year.",
+    "Q3 net loss was $118M on $173M revenue; Ultragenyx expects to turn profitable next year.",
     "A William Blair analyst said the abruptness was surprising and the company could bring in a more commercial CEO."
    ],
    "added": "2026-12-09"
@@ -214,7 +214,7 @@
    "source": "Targeted Oncology",
    "url": "https://targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results",
    "title": "ASH 2026: ผลงานวิจัย late-breaking Phase 3 ด้านโลหิตวิทยา รวมยา bispecific 2 ตัว",
-   "title_en": "ASH 2026 late-breaking abstracts: Phase 3 trials across hematology",
+   "title_en": "Six Phase 3 late-breakers headline ASH 2026",
    "tags": [
     "mab",
     "onc",
@@ -299,7 +299,7 @@
     "onc"
    ],
    "title": "FDA ปรับแนวทางกำกับยา mRNA ก่อน Moderna และ MSD ยื่นวัคซีนมะเร็งเฉพาะบุคคล intismeran",
-   "title_en": "FDA revamps mRNA policies ahead of Moderna and MSD cancer vaccine filing",
+   "title_en": "FDA updates its mRNA review approach as Moderna and MSD prepare a cancer vaccine filing",
    "key": "Moderna และ MSD จะยื่น intismeran วัคซีน mRNA รักษามะเร็งเฉพาะบุคคลต่อ FDA ภายในสิ้นเดือน ธ.ค. 2026",
    "key_en": "Moderna and MSD plan to file the personalized mRNA cancer vaccine intismeran with the FDA by end of December 2026",
    "points": [
@@ -310,8 +310,8 @@
    ],
    "points_en": [
     "Intismeran autogene is a personalized LNP-encapsulated mRNA vaccine co-developed with MSD",
-    "CBER and NIAID will independently validate and compare analytical methods for mRNA-LNP products",
-    "FDA is reviewing safety frameworks and quality standards, and whether existing guidance fits mRNA-LNP products",
+    "CBER and NIAID plan their own testing to check and benchmark analytical methods for mRNA-LNP products",
+    "FDA is re-examining how it judges the safety and quality of mRNA-LNP products and whether current guidance still fits",
     "mRNA CMC expectations will shape review of the first cancer vaccine in this class"
    ],
    "added": "2026-12-08"
@@ -370,7 +370,7 @@
    ],
    "points_en": [
     "Jiang Changtao’s team at Peking University, twin Cell studies",
-    "Mapped a protective gut microbial pathway and used an enzyme from a newly cultured bacterium",
+    "Identified a gut-microbe pathway that protects the liver and built the probiotic using an enzyme from a bacterium cultured for the first time",
     "Gut-colonising strain; one dose reduced liver fat, inflammation and fibrosis",
     "Mouse data only so far"
    ],
@@ -440,10 +440,10 @@
     "ในยุโรป AVT03 ได้รับอนุมัติตั้งแต่ พ.ย. 2025 จำหน่ายผ่าน STADA และ Dr Reddy's"
    ],
    "points_en": [
-    "On Dec 4, 2026 the FDA approved AVT03 as Sybdensi and Fidoncy (denosumab), biosimilars to Amgen's Prolia and Xgeva.",
+    "The FDA approved Alvotech's AVT03 on Dec 4, 2026 under two brand names, Sybdensi and Fidoncy; both are denosumab biosimilars referencing Amgen's Prolia and Xgeva.",
     "A January 2026 CRL cited a July 2025 inspection of Alvotech's Reykjavik site, which also hit golimumab (AVT05) and aflibercept (AVT06).",
     "Alvotech resubmitted in June 2026, FDA closed the inspection in July, and AVT03, AVT05 and AVT06 were all approved on Dec 4.",
-    "Alvotech develops and manufactures; India's Dr Reddy's commercialises exclusively in the US, its first biosimilar sold through its own US infrastructure (May 2024 deal).",
+    "Alvotech handles development and production; India's Dr Reddy's holds exclusive US sales rights and will sell it through its own US network, a first for its biosimilars (deal signed May 2024).",
     "Amgen sued under the BPCIA in New Jersey in November 2025, alleging infringement of 31 US patents on the molecule, compositions and manufacturing; the case is ongoing.",
     "The US already has denosumab biosimilars from Sandoz, Celltrion, Fresenius Kabi, Henlius/Organon, Biocon, Hikma and Accord, some launched after Amgen settlements.",
     "In Europe AVT03 was approved in November 2025 and is sold via STADA and Dr Reddy's."
@@ -475,7 +475,7 @@
     "Pasi Jänne ผู้วิจัยมองว่าเป็นมาตรฐานการรักษาแนวแรกที่ควรเลือก"
    ],
    "points_en": [
-    "Exploratory 5-year data from the Phase 3 FLAURA2 trial (NCT04035486) were presented at ESMO Asia 2026.",
+    "ESMO Asia 2026 featured exploratory 5-year results of FLAURA2 (NCT04035486), a Phase 3 study.",
     "557 untreated advanced NSCLC patients with EGFR exon 19 del or L858R: osimertinib + platinum/pemetrexed (279) vs osimertinib alone (278).",
     "Median OS 47.5 vs 37.6 months, HR 0.72 (28% lower risk of death), up from HR 0.77 in the final OS analysis.",
     "5-year OS 41.0% vs 26.9%; 3-year 63.1% vs 50.9% (median follow-up ~66 months).",
@@ -499,7 +499,7 @@
     "research"
    ],
    "title": "VNX-101 ยีนบำบัดที่ให้ร่างกายผลิต T-cell engager เอง เตรียมนำเสนอข้อมูลในคนครั้งแรกที่ ASH 2026",
-   "title_en": "VNX-101, a single-infusion T-cell engager gene therapy, to present first-in-human data at ASH 2026",
+   "title_en": "Vironexis to show first human data for one-shot gene therapy VNX-101 at ASH 2026",
    "key": "ยีนบำบัด AAV ฉีดครั้งเดียวให้ตับผลิต bispecific CD19×CD3 เอง รายงานโรคสงบแบบ MRD-negative ใน ALL",
    "key_en": "One-dose AAV gene therapy makes the liver produce a CD19×CD3 bispecific; MRD-negative remissions reported in ALL",
    "points": [
@@ -551,7 +551,7 @@
    "source": "AJMC / OncLive",
    "url": "https://www.ajmc.com/view/fda-approves-tirabrutinib-as-first-primary-cns-lymphoma-therapy",
    "title": "FDA อนุมัติ tirabrutinib (Velexbru) ยาตัวแรกสำหรับมะเร็งต่อมน้ำเหลืองในสมองที่กลับเป็นซ้ำ",
-   "title_en": "FDA approves tirabrutinib as first primary CNS lymphoma therapy",
+   "title_en": "Tirabrutinib becomes the first FDA-approved drug for primary CNS lymphoma",
    "tags": [
     "fda",
     "onc"
@@ -588,7 +588,7 @@
    "source": "Clinical Trials Arena",
    "url": "https://www.clinicaltrialsarena.com/news/immunome-doses-first-patient-in-im-1340-trial/",
    "title": "Immunome เริ่มให้ยา ADC IM-1340 ในผู้ป่วยรายแรก (Phase 1)",
-   "title_en": "Immunome doses first patient in Phase 1 IM-1340 solid tumour trial",
+   "title_en": "Immunome starts human testing of ADC IM-1340 in solid tumours",
    "key": "ADC ใหม่ต่อตัวรับขนส่งที่พบในมะเร็งหลายชนิด เริ่มทดลองในคนแล้ว",
    "tags": [
     "mab",
@@ -609,7 +609,7 @@
    "key_en": "New ADC against a transport receptor found in many cancers enters human testing",
    "points_en": [
     "Immunome dosed the first patient in a Phase I of IM-1340 (NCT07890246), an ADC for advanced solid tumors",
-    "It targets an undisclosed transport receptor expressed across solid tumors",
+    "Its target is a transport receptor, not yet named, that many solid tumors express",
     "Payload: Immunome’s HC74 topoisomerase I inhibitor",
     "Open-label, multicenter dose escalation and expansion; endpoints are safety, PK and early activity",
     "Target tumors: colorectal, neuroendocrine, NSCLC and SCLC",
@@ -667,7 +667,7 @@
     "research"
    ],
    "title": "โพรไบโอติกช่องปาก OSTIA SALI-10 ผ่าน primary endpoint ใน Phase 2 โรคเหงือกอักเสบ",
-   "title_en": "Oral probiotic OSTIA SALI-10 meets primary endpoint in Phase 2 gingivitis study",
+   "title_en": "SALI-10 lozenge reduces gum bleeding in Phase 2 gingivitis trial",
    "key": "โพรไบโอติก S. salivarius SALI-10 ลดเลือดออกตามไรฟันได้มากกว่ายาหลอกอย่างมีนัยสำคัญใน Phase 2",
    "key_en": "S. salivarius SALI-10 significantly cut gum bleeding versus placebo in Phase 2",
    "points": [
@@ -711,10 +711,10 @@
     "San Diego-based Alterome raised up to $140M in a Series C led by Boxer Capital, Goldman Sachs Alternatives and Nextech, joined by Deerfield, OrbiMed and others.",
     "Lead drug ALTA3263 binds KRAS directly while sparing HRAS/NRAS, which could reduce rash and mouth/GI inflammation.",
     "The company says it works against KRAS in both 'on' and 'off' states.",
-    "Early data in November: ALTA3263 + cetuximab produced responses in 31% of patients with advanced metastatic colorectal cancer.",
-    "It is also being tested as monotherapy in the most common form of pancreatic cancer.",
+    "In November, early results showed 31% of advanced colorectal cancer patients responded to ALTA3263 with cetuximab.",
+    "A single-agent study is also under way in pancreatic ductal adenocarcinoma, the dominant pancreatic cancer type.",
     "Competition: RevMed's Rasonque was approved in August 2026 in pancreatic cancer (nearly doubled survival vs chemo) but works less well in G12D; Verastem and Erasca are moving to Phase 3.",
-    "About half of colorectal cancers carry a KRAS mutation, yet only one KRAS drug is approved there, and only after two prior lines."
+    "KRAS is mutated in roughly 50% of colorectal tumors, but only one KRAS drug is approved there, and only after two earlier treatments."
    ],
    "added": "2026-12-09"
   },
@@ -762,7 +762,7 @@
    "source": "Becker's Hospital Review",
    "url": "https://www.beckershospitalreview.com/pharmacy/merck-kgaa-closes-11-3b-bio-techne-deal/",
    "title": "Merck KGaA ปิดดีลซื้อ Bio-Techne 11.3 พันล้านดอลลาร์ เสริมธุรกิจ cell & gene therapy",
-   "title_en": "Merck KGaA closes $11.3B Bio-Techne deal",
+   "title_en": "Merck KGaA completes $11.3B takeover of Bio-Techne",
    "tags": [
     "mfg",
     "deal",
@@ -785,9 +785,9 @@
    "key_en": "Merck KGaA buys Bio-Techne for $11.3B, adding cell therapy manufacturing tools",
    "points_en": [
     "Merck KGaA (Darmstadt) closed its Bio-Techne (Minneapolis) acquisition on Dec 2, 2026, at about $11.3 billion enterprise value",
-    "CEO Kai Beckmann called it the second-largest acquisition in Merck KGaA’s history",
+    "CEO Kai Beckmann ranked it as Merck KGaA's second-biggest deal ever",
     "Bio-Techne has 3,000+ employees and 500,000+ products for researchers, biopharma and clinical labs",
-    "Expands Merck’s life science business into precision diagnostics, drug discovery and cell & gene therapy development and manufacturing",
+    "Broadens Merck's life science arm into precision diagnostics, drug discovery tools, and making cell and gene therapies",
     "Includes a 19.9% stake in Wilson Wolf, whose bioreactors make six approved cell therapies",
     "A forward contract lets Merck buy the rest of Wilson Wolf right after end-2027, or earlier on milestones",
     "Expected EBITDA-margin accretive immediately, EPS accretive by year 3, with about $160M annual cost synergies",
@@ -820,9 +820,9 @@
    "points_en": [
     "Gilead expanded its AI drug discovery deal with Genesis Molecular AI on Dec 2, 2026",
     "$25 million upfront and two more targets, for five in total",
-    "Milestones up to $1.3 billion across all targets plus tiered royalties",
+    "Up to $1.3 billion in milestones for all targets combined, plus tiered royalties",
     "Genesis brings foundation models and an agentic orchestration layer from its GEMS platform",
-    "Gilead leads preclinical testing, clinical development and global commercialization",
+    "Gilead takes over from preclinical work onward, including clinical trials and worldwide sales",
     "Reflects big pharma’s target-by-target AI deals: small upfronts, large milestones"
    ]
   },
@@ -891,7 +891,7 @@
    "source": "Menopause (via ByteWire News)",
    "url": "https://bytewire.news/three-strain-probiotic-eases-some-menopause-symptoms-but-not-hot-flashes-in-industry-funded-trial/",
    "title": "โพรไบโอติก 3 สายพันธุ์ช่วยอาการวัยทองบางด้าน แต่ไม่ลดอาการร้อนวูบวาบ (RCT 245 ราย)",
-   "title_en": "Three-strain probiotic eases some menopause symptoms but not hot flashes in 245-woman RCT",
+   "title_en": "Probiotic trial in 245 women: modest menopause relief, no effect on hot flashes",
    "key": "คะแนน Menopause Rating Scale ดีขึ้นมากกว่ายาหลอกราว 1 คะแนน (P=.033) แต่อาการร้อนวูบวาบไม่ต่างกัน",
    "key_en": "Menopause Rating Scale improved ~1 point more than placebo (P=.033), but hot flashes did not differ",
    "tags": [
@@ -992,7 +992,7 @@
    "source": "NEJM / ACR Convergence 2026 (ผ่าน WiseVoter)",
    "url": "https://wisevoter.com/world/2026/12/01/car-t-therapy-healthy-pregnancies-autoimmune-patients",
    "title": "ผู้ป่วยโรคภูมิต้านตนเองที่ได้ CAR-T ตั้งครรภ์และคลอดทารกสุขภาพดีได้",
-   "title_en": "CAR T therapy yields healthy pregnancies in autoimmune patients",
+   "title_en": "Healthy pregnancies reported after CAR-T for autoimmune disease",
    "tags": [
     "car-t",
     "research",
@@ -1020,7 +1020,7 @@
     "Median time from CAR-T to conception was 16.4 months",
     "7 healthy deliveries, 6 ongoing, 1 termination unrelated to disease; median gestation 37 weeks",
     "No disease flares were reported during pregnancy",
-    "CAR-T cells were not detected in any of the 8 newborns tested",
+    "None of the 8 babies tested had detectable CAR-T cells",
     "Limitations: small series without long-term follow-up; pregnancy decisions should involve treating physicians"
    ]
   },
@@ -1031,7 +1031,7 @@
    "source": "Fierce Pharma",
    "url": "https://www.fiercepharma.com/manufacturing/wuxi-biologics-add-first-commercial-high-potency-plant-hangzhou-site-buyout",
    "title": "WuXi Biologics ซื้อไซต์ผลิตในหางโจว เพิ่มโรงงานผลิต ADC แบบ high-potency เชิงพาณิชย์แห่งแรก",
-   "title_en": "WuXi Biologics adds first commercial high-potency plant in Hangzhou site buyout",
+   "title_en": "WuXi Biologics buys Hangzhou site, gaining its first commercial high-potency facility",
    "key": "WuXi เพิ่มกำลังผลิต drug substance 20% เป็นกว่า 600,000 ลิตร พร้อมโรงงาน ADC แห่งแรก",
    "key_en": "WuXi lifts drug substance capacity 20% to over 600,000 L, adding its first commercial ADC plant",
    "tags": [
@@ -1075,7 +1075,7 @@
     "research"
    ],
    "title": "J Clin Apher: บทเรียนการเก็บ monocyte และผลิตวัคซีน dendritic cell WT1 mRNA ในเด็กเป็นมะเร็งสมอง",
-   "title_en": "From vein to vaccine: monocyte apheresis and dendritic cell vaccine manufacturing in children",
+   "title_en": "Collecting monocytes for dendritic cell vaccines in children: lessons from a Belgian centre",
    "key": "งานจริงจากการผลิตวัคซีน dendritic cell ในเด็ก แนะนำให้ monocyte ก่อนเก็บอย่างน้อย 240/μL",
    "key_en": "Real-world dendritic cell vaccine manufacturing in children recommends a pre-apheresis monocyte count of at least 240/μL",
    "points": [
@@ -1300,10 +1300,10 @@
    "points_en": [
     "HHS Secretary Robert F. Kennedy Jr. named Sara Brenner, MD, MPH, acting FDA commissioner on Nov 30, 2026",
     "Kyle Diamantas, acting since Marty Makary resigned in May 2026, departed Dec 4",
-    "The permanent post is still vacant after Heidi Overton’s August nomination was withdrawn in November",
+    "No permanent commissioner yet: Heidi Overton's August nomination was pulled in November",
     "NIH Director Jay Bhattacharya said on Dec 3 that NIH will draft a policy asking funded researchers to post results on eligible preprint servers",
-    "The draft will go out for public comment and builds on NIH’s preprint indexing work",
-    "NIH already requires data management plans and PubMed Central deposit of accepted manuscripts",
+    "The draft will be opened for public comment and extends NIH's existing work indexing preprints",
+    "Existing NIH rules already cover data management plans and posting accepted papers to PubMed Central",
     "Frequent FDA leadership turnover adds policy and review-timing uncertainty for drug developers"
    ]
   },
@@ -1389,7 +1389,7 @@
    "source": "Nature Reviews Bioengineering (ผ่าน Scienmag)",
    "url": "https://scienmag.com/global-expert-panel-establishes-first-manufacturing-consensus-for-car-t-cell-therapies/",
    "title": "ฉันทามติผู้เชี่ยวชาญทั่วโลกฉบับแรกด้านการผลิต CAR-T",
-   "title_en": "Global expert panel establishes first manufacturing consensus for CAR-T",
+   "title_en": "International experts agree first shared standards for making CAR-T",
    "key": "ผู้เชี่ยวชาญ 97.9% แนะใช้ IL-7/IL-15 แทน IL-2 เพื่อให้ CAR-T อยู่ในร่างกายนานขึ้น",
    "key_en": "97.9% of experts back IL-7/IL-15 over IL-2 to make CAR-T cells persist longer",
    "tags": [
@@ -1416,7 +1416,7 @@
     "IL-7/IL-15 (sometimes with IL-21) endorsed at 97.9% over IL-2 alone; expansion of ≤6 days preserves younger phenotypes",
     "The only item without consensus was transduction timing (61.7%); most experienced operators add vector 24–48 h after activation",
     "Release: 93.6% say multi-week sterility tests cause delays; 78.7% support conditional release",
-    "95.7% say in vitro potency assays correlate poorly with in vivo efficacy; a minimum reporting checklist and international registries are proposed"
+    "95.7% think today's lab potency tests poorly predict how CAR-T performs in patients; the panel proposes a minimum reporting checklist and international registries"
    ],
    "added": "2026-12-08"
   },
@@ -1530,7 +1530,7 @@
    "source": "BioPharm International",
    "url": "https://www.biopharminternational.com/view/carsgen-reports-first-clinical-data-for-in-vivo-cd19-cd20-car-t-ct1182-in-relapsed-b-cell-lymphoma",
    "title": "CARsgen เผยข้อมูลมนุษย์ครั้งแรกของ in vivo CAR-T CT1182 ในมะเร็งต่อมน้ำเหลือง",
-   "title_en": "CARsgen reports first clinical data for in vivo CD19/CD20 CAR-T CT1182",
+   "title_en": "CARsgen's in vivo CD19/CD20 CAR-T CT1182 shows early responses in lymphoma",
    "tags": [
     "car-t",
     "onc",
@@ -1672,7 +1672,7 @@
    "source": "BioPharm International",
    "url": "https://www.biopharminternational.com/view/fda-rejects-summit-s-pd-1-vegf-bispecific-ivonescimab-in-egfr-mutated-nsclc-citing-lack-of-survival-benefit",
    "title": "FDA ปฏิเสธ ivonescimab (PD-1×VEGF bispecific) ในมะเร็งปอด EGFR เพราะไม่มีประโยชน์ด้านการรอดชีวิต",
-   "title_en": "FDA rejects Summit's PD-1×VEGF bispecific ivonescimab in EGFR-mutated NSCLC",
+   "title_en": "FDA turns down ivonescimab for EGFR-mutated lung cancer over survival data",
    "tags": [
     "mab",
     "fda",
@@ -1696,12 +1696,12 @@
    "added": "2026-12-08",
    "key_en": "FDA rejects ivonescimab because it did not significantly extend survival",
    "points_en": [
-    "FDA issued a complete response letter for ivonescimab (Summit/Akeso) plus chemo in previously treated EGFR-mutated NSCLC; the first PD-1×VEGF bispecific to seek US approval",
+    "FDA sent Summit/Akeso a complete response letter for ivonescimab with chemo in EGFR-mutated NSCLC after prior treatment; it was the first PD-1×VEGF bispecific to reach a US decision",
     "Reason: no statistically significant overall survival gain; FDA said a PFS benefit alone did not support a favorable benefit-risk",
     "Phase 3 HARMONi (NCT06396065), double-blind, 438 patients: ivonescimab 20 mg/kg vs placebo, each with carboplatin + pemetrexed",
     "Median PFS 6.8 vs 4.4 months (HR 0.52), but OS 16.8 vs 14.0 months (HR 0.79, p=0.057) missed significance",
     "More serious treatment-related AEs (28.0% vs 15.1%) and grade ≥3 treatment-related AEs (50.0% vs 42.2%)",
-    "China approved ivonescimab + chemo for first-line squamous NSCLC in August (HARMONi-6)",
+    "In August China cleared ivonescimab with chemo as first-line treatment for squamous NSCLC (HARMONi-6)",
     "Summit cites five positive Phase 3 studies and will keep developing the drug; it is not approved in the US or Europe",
     "Rival PD-1×VEGF programs include Pfizer’s tivunatamig (from 3SBio), so the FDA’s OS bar matters for the whole class"
    ]
@@ -1847,7 +1847,7 @@
    "source": "Tech Times (SITC 2026)",
    "url": "https://www.techtimes.com/articles/330213/20261106/samsung-bioepis-puts-keytruda-biosimilar-fda-review-full-phase-3-lung-cancer-trial-data.htm",
    "title": "Samsung Bioepis ยื่น FDA ขออนุมัติ biosimilar ของ Keytruda (SB27)",
-   "title_en": "Samsung Bioepis puts Keytruda biosimilar SB27 into FDA review",
+   "title_en": "Samsung Bioepis files Keytruda biosimilar SB27 with the FDA",
    "key": "Biosimilar ของ Keytruda ผ่าน Phase 3 แล้ว สิทธิบัตรหลักในสหรัฐฯ หมด ธ.ค. 2028",
    "key_en": "Keytruda biosimilar passes Phase 3; the core US patent expires December 2028",
    "tags": [
@@ -1868,7 +1868,7 @@
     "Keytruda Qlex แบบฉีดใต้ผิวหนัง (อนุมัติ ก.ย. 2025) มีสิทธิบัตรแยก และนักวิเคราะห์มองว่าการเข้าถึงตลาดผ่าน PBM อาจเป็นอุปสรรคมากกว่ากฎระเบียบ"
    ],
    "points_en": [
-    "Full SB27 Phase 3 data were presented at SITC 2026 (Nov 6), the first full Phase 3 disclosure for any pembrolizumab biosimilar",
+    "Full SB27 Phase 3 results were shown at SITC 2026 (Nov 6), making it the first pembrolizumab biosimilar to publish complete Phase 3 data",
     "Double-blind randomized trial of 555 patients in 14 countries with metastatic non-squamous NSCLC, combined with pemetrexed and carboplatin",
     "Week-24 ORR: SB27 34.6% vs Keytruda 37.9%; 90% CI of the ratio 0.737–1.071, inside the 0.712–1.405 equivalence margin",
     "PFS, duration of response, OS, safety, PK and immunogenicity were comparable; the Phase 1 PK study (n=163) also met its criteria",
@@ -1886,7 +1886,7 @@
    "source": "Targeted Oncology",
    "url": "https://www.targetedonc.com/view/radioligand-therapy-trials-begin-reshaping-neuroendocrine-tumor-care",
    "title": "ยา radioligand เริ่มเปลี่ยนการรักษาเนื้องอกระบบประสาทต่อมไร้ท่อ (NET)",
-   "title_en": "Radioligand therapy trials begin reshaping neuroendocrine tumor care",
+   "title_en": "How new radioligand trials are changing neuroendocrine tumor treatment",
    "key": "Actinium-225 dotatate ชนะ Phase 3 ในผู้ป่วยที่ดื้อ lutetium-177 แล้ว",
    "key_en": "Actinium-225 dotatate wins Phase 3 in patients who progressed after lutetium-177",
    "tags": [
@@ -1905,12 +1905,12 @@
     "NETTER-3 ทดสอบ Lu-177 dotatate เป็นยาแรก และ NET RETREAT ทดสอบการให้ซ้ำ (รับผู้ป่วยแล้วราว 50%) ส่วนลำดับการให้ยาและพิษระยะยาวยังไม่รู้"
    ],
    "points_en": [
-    "Summary of Erik Mittra’s (OHSU) NANETS 2026 talk on how radioligand therapy is reshaping neuroendocrine tumor care",
+    "Summary of a NANETS 2026 talk by Erik Mittra (OHSU) on radioligand therapy's growing role in neuroendocrine tumors",
     "FDA approved two more Lu-177 dotatate products in Sept 2026: Curium’s Bexlutry (on the market) and Lantheus’ Bravnetsa (not yet launched), making three",
-    "COMPETE: Lu-177 edotreotide median PFS 23.9 vs 14.1 months with everolimus (HR 0.67, P=.022); OS difference not significant",
+    "COMPETE: Lu-177 edotreotide gave 23.9 months median PFS against 14.1 for everolimus (HR 0.67, P=.022); OS did not differ significantly",
     "FDA issued edotreotide a CRL in Aug 2026; Mittra said it was unrelated to study design and approval may come within a year",
     "ACTION-1: Ac-225 dotatate (RYZ101) met PFS at interim after Lu-177 progression, the first positive Phase 3 alpha-therapy result here; full data not yet out",
-    "Pb-212 VMT-α-NET (Phase 1/2a): ORR 33% at 5.0 mCi and 50% at 6.0 mCi, 18-month PFS 72%; Phase 3 expected to start by end of 2026",
+    "Pb-212 VMT-α-NET (Phase 1/2a): ORR 33% at 5.0 mCi and 50% at 6.0 mCi, 18-month PFS 72%; Phase 3 due to begin before 2026 ends",
     "Pb-212 DOTAMTATE: ORR 60% in PRRT-naive and 34.6% in PRRT-exposed patients (investigator-assessed)",
     "NETTER-3 tests first-line Lu-177 dotatate and NET RETREAT tests retreatment (~50% enrolled); sequencing and long-term toxicity remain unknown"
    ],
@@ -2037,7 +2037,7 @@
    "source": "The Medicine Maker",
    "url": "https://themedicinemaker.com/issues/2026/articles/november/what-will-it-take-to-control-continuous-biomanufacturing/",
    "title": "การผลิตชีววัตถุแบบต่อเนื่อง (continuous) ต้องแก้โจทย์ระบบควบคุมก่อน",
-   "title_en": "What will it take to control continuous biomanufacturing?",
+   "title_en": "Control is the bottleneck for continuous biomanufacturing",
    "key": "การผลิตแบบต่อเนื่องติดที่ระบบควบคุม แนะใช้ model predictive control และ digital twin ทีละขั้น",
    "key_en": "Continuous biomanufacturing hinges on control; adopt model predictive control and digital twins step by step",
    "tags": [
@@ -2073,7 +2073,7 @@
    "source": "CancerNetwork",
    "url": "https://www.cancernetwork.com/view/flood-damaged-plant-may-prolong-us-chemotherapy-shortages-to-2028",
    "title": "โรงงานยาเคมีบำบัดในอินเดียถูกน้ำท่วม อาจทำให้สหรัฐฯ ขาดยาถึงปี 2028",
-   "title_en": "Flood-damaged plant may prolong US chemotherapy shortages to 2028",
+   "title_en": "Flooded India plant could stretch US chemo shortages into 2028",
    "key": "โรงงานร่วมทุน Pfizer ถูกน้ำท่วม ยาเคมีบำบัดฉีดอาจขาดแคลนถึงกลาง-ปลายปี 2028",
    "key_en": "A flooded Pfizer JV plant could keep injectable chemo in short supply until mid-to-late 2028",
    "tags": [
@@ -2095,7 +2095,7 @@
     "The Zydus Hospira Oncology plant in Ahmedabad, Gujarat, India (a Pfizer–Zydus JV) flooded in monsoon rains on July 23, 2026",
     "It makes 7 million vials a year for the US, Europe, Australia, Japan, Canada and Asia-Pacific",
     "Pfizer’s best case: new supply from the site in mid-to-late 2028",
-    "ASHP links the delays to shortages of cytarabine, irinotecan and bleomycin injections",
+    "ASHP ties the delays to scarce injectable cytarabine, irinotecan and bleomycin",
     "ASHP data through Q3 2026: 87 new shortages, close to all of 2025 (89); 225 active shortages",
     "Pfizer is rerouting supply while the plant is offline",
     "Shortages force hospitals to rework pharmacy automation and EHRs, adding to staffing strain",
@@ -2109,7 +2109,7 @@
    "source": "Fierce Biotech",
    "url": "https://www.fiercebiotech.com/biotech/genmabs-head-and-neck-cancer-bispecific-cuts-risk-death-half-ph3",
    "title": "Petosemtamab (EGFR×LGR5 bispecific) ของ Genmab ลดความเสี่ยงเสียชีวิตครึ่งหนึ่งในมะเร็งศีรษะและลำคอ",
-   "title_en": "Genmab's bispecific combo halves risk of death in Phase 3 head and neck cancer",
+   "title_en": "Petosemtamab plus Keytruda cuts death risk by half in Phase 3 head and neck cancer",
    "tags": [
     "mab",
     "onc",
@@ -2187,7 +2187,7 @@
    "source": "NEJM (Pérol et al.) / AJMC",
    "url": "https://www.ajmc.com/view/tarlatamab-plus-durvalumab-cuts-risk-of-death-by-58-as-first-line-maintenance-in-es-sclc",
    "title": "NEJM: tarlatamab + durvalumab เป็นยาคงสภาพในมะเร็งปอดชนิดเซลล์เล็ก ลดความเสี่ยงเสียชีวิต 58%",
-   "title_en": "DeLLphi-305: tarlatamab plus durvalumab as first-line maintenance in ES-SCLC",
+   "title_en": "DeLLphi-305: adding tarlatamab to durvalumab maintenance extends survival in ES-SCLC",
    "key": "Bispecific DLL3×CD3 ยืดชีวิตมะเร็งปอดเซลล์เล็กจาก 12.7 เป็น 21.1 เดือน",
    "tags": [
     "mab",
@@ -2226,7 +2226,7 @@
    "source": "Nature Medicine / EurekAlert",
    "url": "https://www.eurekalert.org/news-releases/1151534",
    "title": "Nature Medicine: invikafusp alfa กระตุ้น T cell เฉพาะกลุ่มในมะเร็งที่ดื้อยา checkpoint",
-   "title_en": "Invikafusp alfa, a first-in-class bispecific dual T-cell agonist (START-001)",
+   "title_en": "Invikafusp alfa (START-001): a dual T-cell agonist tested in checkpoint-resistant tumors",
    "key": "ยาโปรตีนกระตุ้น T cell ชนิดใหม่คุมโรคได้ 59% ในมะเร็งที่ดื้อภูมิคุ้มกันบำบัด",
    "tags": [
     "mab",
@@ -2265,7 +2265,7 @@
    "source": "Credence Research",
    "url": "https://www.credenceresearch.com/news/lilly-breaks-ground-5-billion-virginia-antibody-drug-conjugate-plant",
    "title": "Lilly เริ่มสร้างโรงงาน ADC มูลค่า 5 พันล้านดอลลาร์ในเวอร์จิเนีย",
-   "title_en": "Lilly breaks ground on $5 billion Virginia ADC plant",
+   "title_en": "Lilly starts building $5B ADC manufacturing site in Virginia",
    "key": "โรงงานแรกของ Lilly ที่ผลิตทั้ง API และยาสำเร็จรูป ADC ในที่เดียว",
    "key_en": "Lilly's first site to make both ADC APIs and finished medicines under one roof",
    "tags": [
@@ -2362,7 +2362,7 @@
    "source": "MDLinx",
    "url": "https://www.mdlinx.com/article/ash-2026-look-ahead-where-bispecific-and-car-t-sequencing-stands-in-myeloma-and-lymphoma/1xw2w13L6iRmzaNMSVXovn",
    "title": "บทวิเคราะห์: ควรใช้ CAR-T หรือ bispecific ก่อน ในมะเร็ง myeloma และต่อมน้ำเหลือง",
-   "title_en": "Where bispecific and CAR-T sequencing stands in myeloma and lymphoma",
+   "title_en": "Ordering bispecifics and CAR-T in myeloma and lymphoma: where things stand before ASH",
    "tags": [
     "car-t",
     "mab",
@@ -2388,7 +2388,7 @@
    "points_en": [
     "A pre-ASH 2026 (Dec 12–15, New Orleans) look at sequencing bispecifics and CAR-T in myeloma and lymphoma",
     "Recent approvals: epcoritamab + R2 in FL (Nov 2025), liso-cel in marginal zone lymphoma (Dec 2025), teclistamab + daratumumab in myeloma (Mar 2026)",
-    "IMWG 2025 favors BCMA CAR-T before a BCMA bispecific when both are suitable and equally accessible",
+    "IMWG's 2025 guidance prefers BCMA CAR-T ahead of a BCMA bispecific if a patient qualifies for both and can get either",
     "With rapid progression, an available bispecific may come first; collect T cells beforehand or allow ≥4 weeks washout before apheresis",
     "After progression on or soon after a BCMA bispecific, switch mechanism or target",
     "Cevostamab (FcRH5×CD3): 44.3% response at the recommended dose, 60.6% in BCMA-naive patients",
@@ -2418,7 +2418,7 @@
    ],
    "points_en": [
     "PCT WO 2026/178627 published Sept 3, 2026; filed Feb 19, 2026; priority Feb 28, 2025",
-    "Covers methods, uses and compositions pairing S. salivarius SALI-10 with sorbitol as a synbiotic",
+    "Claims cover S. salivarius SALI-10 combined with sorbitol as a synbiotic, including methods, uses and compositions",
     "Canadian search report found inventive step for some claims, not all; not yet a granted patent",
     "Second family after WO 2023/150887, which covers the strain and peptides"
    ],
@@ -2504,7 +2504,7 @@
     "onc"
    ],
    "title": "CellxLife ได้สิทธิ์วัคซีน dendritic cell เป้า FRα ของ Mayo Clinic สำหรับมะเร็งรังไข่",
-   "title_en": "CellxLife licenses Mayo Clinic’s FRα-targeting dendritic cell vaccine for ovarian cancer",
+   "title_en": "Mayo Clinic's FRα dendritic cell vaccine for ovarian cancer licensed to CellxLife",
    "key": "วัคซีน dendritic cell ของ Mayo Clinic สำหรับมะเร็งรังไข่ถูก license ออกเพื่อเดินหน้า Phase 2",
    "key_en": "Mayo Clinic’s ovarian cancer dendritic cell vaccine licensed out to advance in Phase 2",
    "points": [
