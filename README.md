@@ -60,6 +60,16 @@ The notification button stays hidden where `/api` is not available (for example 
 
 On Vercel, the page counts one view per browser session in the same Upstash Redis (`api/hit`) and shows total views, unique visitors (approximate, per browser), today and the last 7 days in the footer, with a 30-day chart. `GET /api/hit` returns the numbers as JSON. No extra setup is needed beyond the Redis connection above.
 
+## Automatic updates (no Claude needed)
+
+`.github/workflows/update-news.yml` runs `scripts/update_news.py` on GitHub Actions at about 06:17 and 15:17 Bangkok (GitHub may start a few minutes late). It reads public RSS feeds (FDA, EMA, Fierce, BioPharma Dive, Endpoints, STAT, BioSpace, OncLive, Targeted Oncology, CancerNetwork, CGTLive, BioPharm International, NutraIngredients, Google News searches) and PubMed, tags items by keyword, skips duplicates, prunes old items and past calendar dates, and commits `data.json`. Vercel redeploys and the existing cron sends the 07:30 / 16:30 push alert.
+
+- Key takeaway and details come from the source's own summary text (no AI writing). Thai text is machine translated (free Google Translate endpoint, MyMemory as backup); if both fail the Thai fields keep the English text.
+- On Fridays the afternoon run adds a simple weekly summary built from the week's key takeaways.
+- New PDUFA / conference dates are not added automatically; past ones are removed.
+- `update-log.json` shows which sources worked in the last run. Run it by hand from the repo's Actions tab → Update news → Run workflow, or locally with `python3 scripts/update_news.py`.
+- Edit the `FEEDS`, `PUBMED_QUERIES` and `TAG_RULES` lists at the top of the script to change sources or topics.
+
 ## Data format
 
 Each item in `data.json` → `items`:

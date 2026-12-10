@@ -1,0 +1,51 @@
+name: Update news (no LLM)
+
+on:
+  schedule:
+    # 06:17 and 15:17 Bangkok (23:17 and 08:17 UTC). GitHub can start scheduled runs
+    # 5-30 minutes late, so these start early enough for the 07:30 / 16:30 push alerts.
+    - cron: "17 23 * * *"
+    - cron: "17 8 * * *"
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Run label: 07:00 or 16:00 (empty = by Bangkok time)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths:
+      - scripts/update_news.py
+      - .github/workflows/update-news.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch feeds and write data.json
+        env:
+          SLOT: ${{ github.event.inputs.slot }}
+        run: python3 scripts/update_news.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "nitchanan153"
+          git config user.email "352499193+nitchanan153@users.noreply.github.com"
+          git add data.json update-log.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update $(TZ=Asia/Bangkok date +%F) $(python3 -c "import json;print(json.load(open('data.json'))['updated_time'])") (auto)"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase -X theirs origin main || { git rebase --abort; git reset --hard origin/main; python3 scripts/update_news.py; git add data.json update-log.json; git commit -m "Update (auto, retry)"; }
+          done
+          exit 1
