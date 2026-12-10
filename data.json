@@ -3,33 +3,6 @@
  "next_update": "2026-12-11",
  "items": [
   {
-   "id": "six-takeaways-from-bel-n-garijo-s-pipeline",
-   "kind": "news",
-   "date": "2026-12-10",
-   "added": "2026-12-10",
-   "added_time": "16:00",
-   "source": "Endpoints News",
-   "url": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
-   "title": "ประเด็นสำคัญหกประการจากการตัดท่อส่งก๊าซของ Belén Garijo และการปรับโครงสร้างองค์กรใหม่ที่ Sanofi",
-   "title_en": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
-   "key": "Belén Garijo ไม่ได้มีอารมณ์อ่อนไหวเกี่ยวกับ Sanofi ที่เธอสืบทอดมาเมื่อเดือนพฤษภาคม เมื่อเธอเข้ามารับตำแหน่ง CEO",
-   "key_en": "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO.",
-   "tags": [
-    "onc"
-   ],
-   "points": [
-    "Belén Garijo ไม่ได้มีอารมณ์อ่อนไหวเกี่ยวกับ Sanofi ที่เธอสืบทอดมาเมื่อเดือนพฤษภาคม เมื่อเธอเข้ามารับตำแหน่ง CEO",
-    "การอัปเดตกลยุทธ์ในวันพุธรวมถึงการถอยอย่างเด็ดขาดจากเนื้องอกวิทยาและประสาทวิทยาที่ไม่หายาก โดยกำจัด ...",
-    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO.",
-    "Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ...",
-    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
    "id": "dr-sharma-on-til-and-mri-adapted-neoadjuvant",
    "kind": "news",
    "date": "2026-12-10",
@@ -597,34 +570,6 @@
    "auto": true
   },
   {
-   "id": "sanofi-cuts-16-assets-in-major-r-d",
-   "kind": "news",
-   "date": "2026-12-09",
-   "added": "2026-12-10",
-   "added_time": "16:00",
-   "source": "Endpoints News",
-   "url": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/",
-   "title": "Sanofi ตัดสินทรัพย์ 16 รายการในการยกเครื่อง R&D ครั้งใหญ่ที่ผลักดันด้านเนื้องอกวิทยา ประสาทวิทยา",
-   "title_en": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
-   "key": "ซีอีโอคนใหม่ของ Sanofi สร้างชื่อเสียงอย่างรวดเร็วและจริงจัง",
-   "key_en": "Sanofi's new CEO is swiftly and aggressively making her mark.",
-   "tags": [
-    "onc",
-    "lifesci"
-   ],
-   "points": [
-    "ซีอีโอคนใหม่ของ Sanofi สร้างชื่อเสียงอย่างรวดเร็วและจริงจัง",
-    "ผู้ผลิตยาชาวฝรั่งเศสภายใต้ Belén Garijo กำลังปรับแต่งเครื่องมือการวิจัยและพัฒนา โดยลดสินทรัพย์ไปป์ไลน์ 16 จาก 77 รายการในปีนี้ เนื่องจากหดตัวเหลือน้อยลง ...",
-    "ที่มา: Endpoints News, 09-12-2026 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Sanofi's new CEO is swiftly and aggressively making her mark.",
-    "The French drugmaker under Belén Garijo is fine-tuning its R&D apparatus, slashing 16 of 77 pipeline assets this year as it shrinks to fewer therapeutic ...",
-    "Source: Endpoints News, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
    "id": "merck-kelun-s-adc-sac-tmt-looks-to",
    "kind": "news",
    "date": "2026-12-09",
@@ -648,33 +593,6 @@
    "points_en": [
     "Merck, Kelun’s ADC sac-TMT looks to challenge AZ, Gilead in first-line triple-negative breast cancer.",
     "Source: Fierce Pharma, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "enara-raises-117m-via-big-pharma-backed-series",
-   "kind": "news",
-   "date": "2026-12-09",
-   "added": "2026-12-10",
-   "added_time": "16:00",
-   "source": "Fierce Biotech",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNam1qblY1YnJjSEJKUjdxS1JiMC1mak1haHk4cDJEWmI5UEZUR21odTVfR19yME5NdzBsVGFTcl9ra0QwVnVVUVpxNGZ0OVZldFBfakZCcFh4dDgyYmhvTENxUFdFZjViSk13VGxZTnh6ZEJlclYxUWprMW9SM3ZOQWpsR2hmVFpwejljZnp1MExieDVJMUx1WlRJVVFMeFNfZ1h0TEFyaEk?oc=5",
-   "title": "Enara ระดมทุน 117 ล้านดอลลาร์ผ่านซีรีส์ C ที่ได้รับการสนับสนุนจาก Big Pharma เพื่อนำ TCE แบบเฉพาะเจาะจงเข้าสู่คลินิก",
-   "title_en": "Enara raises $117M via Big Pharma-backed series C to take bispecific TCE into clinic",
-   "key": "Enara ระดมทุน 117 ล้านดอลลาร์ผ่านซีรีส์ C ที่ได้รับการสนับสนุนจาก Big Pharma เพื่อนำ TCE แบบเฉพาะเจาะจงเข้าสู่คลินิก",
-   "key_en": "Enara raises $117M via Big Pharma-backed series C to take bispecific TCE into clinic",
-   "tags": [
-    "mab",
-    "modality",
-    "deal"
-   ],
-   "points": [
-    "Enara ระดมทุน 117 ล้านดอลลาร์ผ่านซีรีส์ C ที่ได้รับการสนับสนุนจาก Big Pharma เพื่อนำ TCE แบบเฉพาะเจาะจงเข้าสู่คลินิก",
-    "ที่มา: Fierce Biotech, 09-12-2026 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Enara raises $117M via Big Pharma-backed series C to take bispecific TCE into clinic.",
-    "Source: Fierce Biotech, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },

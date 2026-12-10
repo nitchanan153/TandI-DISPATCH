@@ -35,7 +35,7 @@ LOG = os.path.join(ROOT, "update-log.json")
 UA = "Mozilla/5.0 (compatible; TI-Dispatch-updater/1.0; +https://ti-dispatch.vercel.app/)"
 BKK = dt.timezone(dt.timedelta(hours=7))
 
-MAX_NEW = int(os.environ.get("MAX_NEW", "15"))
+MAX_NEW = int(os.environ.get("MAX_NEW", "12"))
 PER_SOURCE = 4
 MAX_ITEMS = 120
 
@@ -189,15 +189,25 @@ def norm_url(u):
     return (p.netloc.lower().removeprefix("www.") + p.path.rstrip("/")).lower()
 
 
+STOP = set("the and for with from into over after its new first that this will are has have can not via than more says said amid "
+           "fda approves approval drug drugs biotech pharma cancer phase trial trials data study patients therapy "
+           "treatment company deal plan launch news update".split())
+
+
 def words(t):
-    return set(re.findall(r"[a-z0-9]{3,}", t.lower()))
+    return set(re.findall(r"[a-z0-9$]{3,}", t.lower())) - STOP
 
 
 def similar(a, b):
     wa, wb = words(a), words(b)
     if not wa or not wb:
         return False
-    return len(wa & wb) / len(wa | wb) >= 0.6
+    inter = len(wa & wb)
+    if inter / len(wa | wb) >= 0.6 or (inter >= 3 and inter / min(len(wa), len(wb)) >= 0.5):
+        return True
+    # Same lead company/drug name and at least one more shared word (e.g. "Enara raises $117M ...").
+    fa, fb = (re.findall(r"[a-z0-9$]{3,}", x.lower())[:1] for x in (a, b))
+    return bool(fa) and fa == fb and fa[0] not in STOP and inter >= 2
 
 
 def slug(t):
