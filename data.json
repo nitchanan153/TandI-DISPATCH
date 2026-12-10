@@ -1,7 +1,440 @@
 {
  "updated": "2026-12-10",
- "next_update": "2026-12-10",
+ "next_update": "2026-12-11",
  "items": [
+  {
+   "id": "sobi-bets-up-to-4-4b-on-china",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/sobi-bets-up-to-4-4b-on-chinas-ribo-sirna-partner-to-boehringer-madrigal/",
+   "title": "Sobi เดิมพันสูงถึง $4.4B ใน Ribo ของจีน, siRNA ที่เป็นพันธมิตรกับ Boehringer, Madrigal",
+   "title_en": "Sobi bets up to $4.4B on China’s Ribo, siRNA partner to Boehringer, Madrigal",
+   "key": "Sobi กำลังหันมาใช้เทคโนโลยีชีวภาพ siRNA ที่ได้รับความนิยมในเมืองซูโจว ประเทศจีน เพื่อพัฒนาในด้านโรคหัวใจและเมตาบอลิซึม โรคไต และโลหิตวิทยา",
+   "key_en": "Sobi is turning to a popular siRNA biotech in Suzhou, China, for a broad development spree in cardiometabolic diseases, nephrology and hematology.",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "Sobi กำลังหันมาใช้เทคโนโลยีชีวภาพ siRNA ที่ได้รับความนิยมในเมืองซูโจว ประเทศจีน เพื่อพัฒนาในด้านโรคหัวใจและเมตาบอลิซึม โรคไต และโลหิตวิทยา",
+    "ผู้ผลิตยาสัญชาติสวีเดนรายนี้จ่ายเงินล่วงหน้า 100 ล้านดอลลาร์ให้กับพันธมิตรรายใหม่อย่าง Ribo ...",
+    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Sobi is turning to a popular siRNA biotech in Suzhou, China, for a broad development spree in cardiometabolic diseases, nephrology and hematology.",
+    "The Swedish drugmaker is paying $100 million upfront to its new partner Ribo ...",
+    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "ro-secures-up-to-2b-from-general-catalyst",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/ro-secures-up-to-2b-from-general-catalyst-to-get-more-customers/",
+   "title": "Ro ได้รับเงินสูงสุดถึง 2 พันล้านดอลลาร์จาก General Catalyst เพื่อให้ได้ลูกค้ามากขึ้น",
+   "title_en": "Ro secures up to $2B from General Catalyst to get more customers",
+   "key": "Ro สตาร์ทอัพด้านเทคโนโลยีด้านสุขภาพได้รับเงินทุนสูงถึง 2 พันล้านดอลลาร์จาก General Catalyst เพื่อขับเคลื่อนการเติบโตของลูกค้า ในขณะที่ธุรกิจ GLP-1 กำลังเฟื่องฟู",
+   "key_en": "Health tech startup Ro has secured up to $2 billion in funding from General Catalyst to drive customer growth, as the GLP-1 business booms.",
+   "tags": [
+    "deal"
+   ],
+   "points": [
+    "Ro สตาร์ทอัพด้านเทคโนโลยีด้านสุขภาพได้รับเงินทุนสูงถึง 2 พันล้านดอลลาร์จาก General Catalyst เพื่อขับเคลื่อนการเติบโตของลูกค้า ในขณะที่ธุรกิจ GLP-1 กำลังเฟื่องฟู",
+    "แทนที่จะให้ Ro ล่วงหน้า บริษัทร่วมทุนจะ...",
+    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Health tech startup Ro has secured up to $2 billion in funding from General Catalyst to drive customer growth, as the GLP-1 business booms.",
+    "Instead of giving Ro the sum upfront, the venture firm will ...",
+    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "drug-industry-heavyweights-push-back-against-treasury-rule",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/drug-industry-heavyweights-push-back-against-treasury-rule/",
+   "title": "ยักษ์ใหญ่ในอุตสาหกรรมยาต่อต้านกฎกระทรวงการคลัง",
+   "title_en": "Drug industry heavyweights push back against Treasury rule",
+   "key": "การถกเถียงที่สร้างความแตกแยกตลอดทั้งปีว่าสหรัฐฯ ควรจำกัดข้อตกลงกับบริษัทเทคโนโลยีชีวภาพของจีนหรือไม่ จบลงด้วยกระแสการต่อต้านจากบริษัทยา กลุ่มการค้า และนักลงทุนต่อแผนของฝ่ายบริหารของทรัมป์",
+   "key_en": "A divisive, yearlong debate over whether the US should restrict deals with Chinese biotech companies culminated in a wave of public pushback from pharmaceutical companies, trade groups and investors to the Trump administration's plans.",
+   "tags": [
+    "asia",
+    "lifesci"
+   ],
+   "points": [
+    "การถกเถียงที่สร้างความแตกแยกตลอดทั้งปีว่าสหรัฐฯ ควรจำกัดข้อตกลงกับบริษัทเทคโนโลยีชีวภาพของจีนหรือไม่ จบลงด้วยกระแสการต่อต้านจากบริษัทยา กลุ่มการค้า และนักลงทุนต่อแผนของฝ่ายบริหารของทรัมป์",
+    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "A divisive, yearlong debate over whether the US should restrict deals with Chinese biotech companies culminated in a wave of public pushback from pharmaceutical companies, trade groups and investors to the Trump administration's plans.",
+    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "sacituzumab-tirumotecan-in-untreated-advanced-triple-negative-breast",
+   "kind": "paper",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "N Engl J Med (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43158512/",
+   "title": "Sacituzumab Tirumotecan ในมะเร็งเต้านม Triple-Negative ขั้นสูงที่ไม่ได้รับการรักษา",
+   "title_en": "Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer",
+   "key": "Sacituzumab tirumotecan ซึ่งเป็นคอนจูเกตแอนติบอดี-ยา trophoblast บนผิวเซลล์และแอนติเจน 2 ทิศทาง มีฤทธิ์ทางคลินิกในผู้ป่วยมะเร็งเต้านมชนิด Triple-Negative ขั้นสูงที่ได้รับการรักษาก่อนหน้านี้",
+   "key_en": "Sacituzumab tirumotecan, a trophoblast cell-surface antigen 2-directed antibody-drug conjugate, has clinical activity in patients with previously treated advanced triple-negative breast cancer.",
+   "tags": [
+    "modality",
+    "mab",
+    "onc",
+    "research",
+    "io",
+    "asia"
+   ],
+   "points": [
+    "Sacituzumab tirumotecan ซึ่งเป็นคอนจูเกตแอนติบอดี-ยา trophoblast บนผิวเซลล์และแอนติเจน 2 ทิศทาง มีฤทธิ์ทางคลินิกในผู้ป่วยมะเร็งเต้านมชนิด Triple-Negative ขั้นสูงที่ได้รับการรักษาก่อนหน้านี้",
+    "ในระยะที่ 3 การทดลองแบบ open-label ซึ่งดำเนินการที่ศูนย์ 71 แห่งในจีน เราได้สุ่มผู้ป่วยที่เป็นมะเร็งเต้านม 3 เท่าที่เป็นซ้ำซึ่งไม่ได้รับการรักษา ผ่าตัดออกไม่ได้ หรือแพร่กระจายเป็นลบ 3 ราย ให้รับยา sacituzumab tirumotecan หรือทางเลือกของเคมีบำบัดของผู้วิจัย",
+    "การสุ่มแบบแบ่งชั้นตามช่วงปลอดโรคและการมีหรือไม่มีการแพร่กระจายของตับ",
+    "ผู้ป่วยที่เข้าเกณฑ์มีคะแนนบวกของลิแกนด์ความตายที่ถูกโปรแกรมไว้ 1 (PD-L1) รวมกันน้อยกว่า 10 หรือคะแนน 10 หรือสูงกว่าที่มีการกลับเป็นซ้ำหลังจากการบำบัดด้วยตัวยับยั้ง PD-L1 ที่ถูกโปรแกรมไว้สำหรับโรคระยะเริ่มแรก",
+    "จุดยุติปฐมภูมิคือการรอดชีวิตที่ปราศจากความก้าวหน้า ซึ่งประเมินโดยการทบทวนจากส่วนกลางที่ปกปิดข้อมูลและการรอดชีวิตโดยรวม",
+    "การวิเคราะห์การรอดชีวิตโดยปราศจากการลุกลามขั้นต้นใช้กลยุทธ์เชิงสมมุติฐานในการจัดการกับการบำบัดต้านมะเร็งในภายหลัง",
+    "ที่มา: N Engl J Med (PubMed), 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Sacituzumab tirumotecan, a trophoblast cell-surface antigen 2-directed antibody-drug conjugate, has clinical activity in patients with previously treated advanced triple-negative breast cancer.",
+    "In a phase 3, open-label trial conducted at 71 centers in China, we randomly assigned, in a 1:1 ratio, patients with untreated, unresectable recurrent or metastatic triple-negative breast cancer to receive sacituzumab tirumotecan or investigator's choice of chemotherapy.",
+    "Randomization was stratified according to the disease-free interval and presence or absence of liver metastases.",
+    "Eligible patients had a programmed death ligand 1 (PD-L1) combined positive score of less than 10 or a score of 10 or higher with recurrence after programmed cell death 1 or PD-L1 inhibitor treatment for early-stage disease.",
+    "The primary end points were progression-free survival as assessed by blinded independent central review and overall survival.",
+    "The primary progression-free survival analysis used a hypothetical strategy for handling subsequent anticancer therapy.",
+    "Source: N Engl J Med (PubMed), 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "therapeutic-targets-in-systemic-lupus-erythematosus-integrating-signaling",
+   "kind": "paper",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43157048/",
+   "title": "เป้าหมายการรักษาในโรคลูปัส erythematosus แบบเป็นระบบ: บูรณาการเส้นทางการส่งสัญญาณ การกลายพันธุ์ของยีน และแบบจำลองสัตว์เพื่อการรักษาที่แม่นยำ",
+   "title_en": "Therapeutic targets in systemic lupus erythematosus: integrating signaling pathways, gene mutations, and animal models for precision therapy",
+   "key": "Systemic lupus erythematosus (SLE) เป็นโรคภูมิต้านตนเองเรื้อรังที่มีลักษณะเฉพาะคือการผลิตแอนติบอดีอัตโนมัติ การสะสมของระบบภูมิคุ้มกันที่ซับซ้อน และความเสียหายจากการอักเสบของอวัยวะหลายส่วน",
+   "key_en": "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease characterized by autoantibody production, immune complex deposition, and multi-organ inflammatory damage.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "mab",
+    "reg"
+   ],
+   "points": [
+    "Systemic lupus erythematosus (SLE) เป็นโรคภูมิต้านตนเองเรื้อรังที่มีลักษณะเฉพาะคือการผลิตแอนติบอดีอัตโนมัติ การสะสมของระบบภูมิคุ้มกันที่ซับซ้อน และความเสียหายจากการอักเสบของอวัยวะหลายส่วน",
+    "แม้จะมีการเกิดขึ้นของยาชีวภาพแบบกำหนดเป้าหมาย ซึ่งรวมถึงเบลิมูแมบและแอนนิโฟรลูแมบ แต่ผู้ป่วยจำนวนมากยังคงมีการควบคุมโรคและความเป็นพิษที่เกี่ยวข้องกับการรักษาไม่เพียงพอ",
+    "การทบทวนนี้สังเคราะห์ความรู้ปัจจุบันในโดเมนที่เชื่อมต่อถึงกันสี่โดเมน: เส้นทางการส่งสัญญาณที่สำคัญที่ขับเคลื่อนการเกิดโรค SLE รวมถึง Toll-like receptor (TLR), type I interferon (IFN-I), JAK-STAT, NF-κB และ PI3K-AKT-mTOR; สถาปัตยกรรมทางพันธุกรรมของ SLE โดยเน้นที่ตัวแปรโมโนเจนิกและตำแหน่งความไวที่ระบุโดย GWAS ภูมิทัศน์ที่ขยายตัวของการรักษาแบบกำหนดเป้าหมาย ตั้งแต่ชีววิทยาที่ได้รับอนุมัติและสารยับยั้งโมเลกุลขนาดเล็ก ไปจนถึงกระบวนทัศน์ใหม่ของการบำบัดด้วยเซลล์ CAR-T และแบบจำลองสัตว์ที่เป็นเครื่องมือในการตรวจสอบพรีคลินิก",
+    "ประเด็นหลักของการทบทวนนี้คือความต่อเนื่องเชิงตรรกะที่เชื่อมโยงโดเมนเหล่านี้: การกลายพันธุ์ของยีนที่ทำให้เกิดโรคทำให้เกิดการกระตุ้นที่ผิดปกติของเส้นทางการส่งสัญญาณที่ระบุได้ เส้นทางเหล่านี้สามารถสรุปได้ในแบบจำลองสัตว์ดัดแปลงพันธุกรรม และแบบจำลองดังกล่าวจะแจ้งการพัฒนาอย่างมีเหตุผลของการบำบัดแบบกำหนดเป้าหมาย",
+    "ตลอดทั้งการศึกษา เราจะตรวจสอบว่าหลักฐานมาบรรจบกันที่ใด ขัดแย้งกันที่ใด และยังมีช่องว่างทางความรู้ที่สำคัญอยู่ตรงไหน",
+    "เราสรุปได้ว่าการบูรณาการจีโนม ชีววิทยาวิถีทาง และการสร้างแบบจำลองที่แม่นยำ นำเสนอกรอบการทำงานสำหรับการแบ่งชั้นผู้ป่วยตามจีโนไทป์ กลยุทธ์การรักษาแบบหลายเป้าหมาย และการตรวจสอบพรีคลินิกโดยอาศัยข้อมูลการกลายพันธุ์",
+    "ที่มา: Front Immunol (PubMed), 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease characterized by autoantibody production, immune complex deposition, and multi-organ inflammatory damage.",
+    "Despite the advent of targeted biologics including belimumab and anifrolumab, a substantial proportion of patients continue to experience inadequate disease control and treatment-related toxicity.",
+    "This review synthesizes current knowledge across four interconnected domains: the key signaling pathways driving SLE pathogenesis-including Toll-like receptor (TLR), type I interferon (IFN-I), JAK-STAT, NF-κB, and PI3K-AKT-mTOR; the genetic architecture of SLE, with an emphasis on monogenic variants and GWAS-identified susceptibility loci; the expanding landscape of targeted therapies, from approved biologics and small-molecule inhibitors to the emerging paradigm of CAR-T cell therapy; and the animal models that have been instrumental in preclinical validation.",
+    "A central theme of this review is the logical continuity linking these domains: pathogenic gene mutations drive aberrant activation of identifiable signaling pathways, these pathways can be recapitulated in genetically engineered animal models, and such models in turn inform the rational development of targeted therapeutics.",
+    "Throughout, we examine where the evidence converges, where it conflicts, and where critical knowledge gaps remain.",
+    "We conclude that the integration of genomics, pathway biology, and precision modeling offers a framework for genotype-guided patient stratification, multi-target therapeutic strategies, and mutation-informed preclinical validation.",
+    "Source: Front Immunol (PubMed), 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "trastuzumab-deruxtecan-for-active-brain-metastases-in-her2",
+   "kind": "paper",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "J Clin Oncol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43158273/",
+   "title": "Trastuzumab Deruxtecan สำหรับการแพร่กระจายของสมองในมะเร็งเต้านมระยะลุกลาม HER2-ต่ำ: การทดลองแบบหลายศูนย์ระยะที่ 2",
+   "title_en": "Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metastatic Breast Cancer: A Multicenter Phase II Trial",
+   "key": "มะเร็งเต้านม (BC) เป็นสาเหตุที่พบบ่อยเป็นอันดับสองของการแพร่กระจายของสมอง (BMs) ในเนื้องอกที่เป็นก้อน",
+   "key_en": "Breast cancer (BC) is the second most common cause of brain metastases (BMs) among solid tumors.",
+   "tags": [
+    "modality",
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "มะเร็งเต้านม (BC) เป็นสาเหตุที่พบบ่อยเป็นอันดับสองของการแพร่กระจายของสมอง (BMs) ในเนื้องอกที่เป็นก้อน",
+    "BM มีความสัมพันธ์กับภาระโรคที่สูงและทางเลือกในการรักษามีจำกัด",
+    "ทราสตูซูแมบ เดอรุกเทแคน (T-DXd) คอนจูเกตแอนติบอดี-ยา (T-DXd) แสดงให้เห็นประสิทธิภาพในคนไข้ที่แพร่กระจาย HER2 เชิงบวกด้วย BM ที่ออกฤทธิ์ และโรค HER2 ต่ำ",
+    "T-DXd สามารถแสดงฤทธิ์ทางคลินิกที่เกี่ยวข้องใน BM BC ต่ำของ HER2",
+    "TUXEDO-4 (NCT06048718) เป็นการทดลองระยะที่ 2 ที่ออกแบบโดย Simon แบบหลายศูนย์ แขนเดียว และสองขั้นตอนอย่างเหมาะสมที่สุดอย่างต่อเนื่อง เพื่อประเมิน T-DXd ในผู้ป่วยที่เพิ่งได้รับการวินิจฉัยว่าเป็นโรค BM หรือ BM ซึ่งกำลังดำเนินไปหลังการรักษาก่อนหน้านี้จาก HER2-low BC",
+    "เกณฑ์คุณสมบัติที่สำคัญประกอบด้วยอายุ ≥18 ปี, เอกสารทางจุลพยาธิวิทยา BC, สถานะ HER2 ต่ำ, ECOG PS 0-2, BM ที่แอคทีฟ และโรคที่วัดได้โดยเกณฑ์ RANO-BM",
+    "ที่มา: J Clin Oncol (PubMed), 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Breast cancer (BC) is the second most common cause of brain metastases (BMs) among solid tumors.",
+    "BMs are associated with high disease burden and treatment options are limited.",
+    "The antibody-drug conjugate (ADC) trastuzumab deruxtecan (T-DXd) showed efficacy in patients with metastatic HER2-positive BC with active BMs, and HER2-low disease.",
+    "T-DXd could exhibit relevant clinical activity in HER2-low BC BMs.",
+    "TUXEDO-4 (NCT06048718) is an ongoing, multicenter, single-arm, two-stage optimal Simon's design, phase II trial evaluating T-DXd in patients with newly diagnosed BMs or BMs progressing after prior therapy from HER2-low BC.",
+    "Key eligibility criteria included age ≥18 years, histologically documented BC, HER2-low status, ECOG PS 0-2, active BMs, and measurable disease by RANO-BM criteria.",
+    "Source: J Clin Oncol (PubMed), 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "depth-of-lymphodepletion-measured-by-il-15-as",
+   "kind": "paper",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Blood (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43159311/",
+   "title": "ความลึกของภาวะต่อมน้ำเหลืองขาดเลือด ซึ่งวัดโดย IL-15 ว่าเป็นปัจจัยเสี่ยงที่ปรับเปลี่ยนได้สำหรับพิษต่อระบบประสาทและการเสียชีวิตแบบไม่กลับเป็นซ้ำ",
+   "title_en": "Depth of lymphodepletion, measured by IL-15, as a modifiable risk factor for neurotoxicity and nonrelapse mortality",
+   "key": "ความเป็นพิษต่อระบบประสาทยังคงเป็นภาวะแทรกซ้อนที่สำคัญของการบำบัดด้วยเซลล์ CAR T แต่กลไกเบื้องหลังยังคงไม่เข้าใจและไม่มีการบำบัดเชิงป้องกัน",
+   "key_en": "Neurotoxicity remains a major complication of CAR T cell therapy, yet the underlying mechanisms remain poorly understood and no preventive therapies exist.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "onc"
+   ],
+   "points": [
+    "ความเป็นพิษต่อระบบประสาทยังคงเป็นภาวะแทรกซ้อนที่สำคัญของการบำบัดด้วยเซลล์ CAR T แต่กลไกเบื้องหลังยังคงไม่เข้าใจและไม่มีการบำบัดเชิงป้องกัน",
+    "เราวิเคราะห์ตัวอย่างซีรั่มและน้ำไขสันหลัง (CSF) จากกลุ่ม meta-cohort ของผู้ป่วย 585 รายที่เป็นมะเร็งต่อมน้ำเหลือง B-cell non-Hodgkin ที่รักษาด้วยผลิตภัณฑ์ CAR T ที่ใช้ CD28 axicabtagene ciloleucel (axi-cel)",
+    "โปรตีนยี่สิบหกถูกหาปริมาณด้วยการตรวจวิเคราะห์แบบกำหนดเป้าหมายที่ได้รับการตรวจสอบแล้ว",
+    "กลุ่มประชากรอิสระสองกลุ่ม ผู้ป่วย 54 รายที่ได้รับการรักษาด้วย axi-cel รวมกัน และผู้ป่วย 71 รายที่ได้รับเซลล์ CAR T ที่ใช้ 4-1BB ถูกนำมาใช้ในการตรวจสอบความถูกต้องของการค้นพบที่สำคัญ",
+    "โดยมุ่งเน้นไปที่การวิเคราะห์การแช่ของต่อมน้ำเหลืองก่อน CAR T เราได้ระบุระดับหลังการเกิดลิมโฟเดพลีชั่น, ก่อนการแช่ (วันที่ 0) ระดับ IL-15 ในฐานะตัวชี้วัดทางชีวภาพที่โดดเด่นของความลึกของการเกิดต่อมน้ำเหลืองที่เอื้อต่อความเป็นพิษที่เกี่ยวข้องกับเซลล์ CAR T โดยเฉพาะอย่างยิ่งความเป็นพิษต่อระบบประสาทอย่างรุนแรง",
+    "ด้วยการคัดกรองโปรตีนหลายพันชนิดในกลุ่มย่อยของผู้ป่วย (N = 241) ในวงกว้าง เราแสดงให้เห็นว่า IL-15 เป็นโปรตีนในซีรั่มที่แสดงการเพิ่มขึ้นมากที่สุดหลังภาวะต่อมน้ำเหลืองขาด และขนาดของการเปลี่ยนแปลงขึ้นอยู่กับความเข้มข้นของเคมีบำบัดต่อมน้ำเหลือง",
+    "ที่มา: เลือด (PubMed), 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Neurotoxicity remains a major complication of CAR T cell therapy, yet the underlying mechanisms remain poorly understood and no preventive therapies exist.",
+    "We analyzed serum and cerebrospinal fluid (CSF) samples from a meta-cohort of 585 patients with B-cell non-Hodgkin lymphoma treated with the CD28-based CAR T product axicabtagene ciloleucel (axi-cel).",
+    "Twenty-six proteins were quantified with validated targeted assays.",
+    "Two independent cohorts, 54 patients treated with axi-cel combinations and 71 patients receiving 4-1BB-based CAR T cells, were used for validation of the key findings.",
+    "Focusing on pre-CAR T infusion analytes, we identified post-lymphodepletion, pre-infusion (day 0) IL-15 levels as a dominant biomarker of lymphodepletion depth conducive to CAR T cell-related toxicity, particularly severe neurotoxicity.",
+    "Through large-scale screening of thousands of proteins in a subset of patients (N = 241), we demonstrated that IL-15 was the serum protein showing the greatest increase following lymphodepletion, and the magnitude of change was dependent on lymphodepleting chemotherapy intensity.",
+    "Source: Blood (PubMed), 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "intact-mitochondrial-transfer-drives-metabolic-remodeling-and-improves",
+   "kind": "paper",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Blood (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43159318/",
+   "title": "การถ่ายโอนไมโตคอนเดรียที่สมบูรณ์ช่วยขับเคลื่อนการเปลี่ยนแปลงเมตาบอลิซึมและปรับปรุงประสิทธิภาพการต่อต้านเนื้องอกของเซลล์ CAR-T",
+   "title_en": "Intact mitochondrial transfer drives metabolic remodeling and improves CAR-T cell anti-tumor efficacy",
+   "key": "การบำบัดด้วยทีเซลล์ตัวรับแอนติเจนไคเมอริก (CAR) แสดงให้เห็นกิจกรรมที่สำคัญในช่วงของมะเร็ง แต่ผู้ป่วยจำนวนมากประสบกับความล้มเหลวในการรักษาเนื่องจากการขยายตัวของ CAR-T-cell ที่ไม่ดี การคงอยู่ที่จำกัด และความเหนื่อยล้าจากการทำงาน",
+   "key_en": "Chimeric antigen receptor (CAR) T-cell therapy has shown substantial activity in a range of malignancies, but many patients experience treatment failure because of poor CAR-T-cell expansion, limited persistence, and functional exhaustion.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "onc"
+   ],
+   "points": [
+    "การบำบัดด้วยทีเซลล์ตัวรับแอนติเจนไคเมอริก (CAR) แสดงให้เห็นกิจกรรมที่สำคัญในช่วงของมะเร็ง แต่ผู้ป่วยจำนวนมากประสบกับความล้มเหลวในการรักษาเนื่องจากการขยายตัวของ CAR-T-cell ที่ไม่ดี การคงอยู่ที่จำกัด และความเหนื่อยล้าจากการทำงาน",
+    "เนื่องจากสมรรถภาพของไมโตคอนเดรียเป็นตัวควบคุมหลักของการทำงานของ T-cell เราจึงทดสอบว่าการถ่ายโอนไมโตคอนเดรียที่ไม่บุบสลายด้วยความเย็นจัดสามารถปรับปรุงประสิทธิภาพของ CAR-T-cell ได้หรือไม่",
+    "ด้วยการใช้เทคนิคการแยกไมโตคอนเดรียที่ไม่บุบสลายที่พัฒนาขึ้นเมื่อเร็ว ๆ นี้ เราได้สร้างการเตรียมไมโตคอนเดรียที่อุดมด้วยสภาพสมบูรณ์ (ไมโตคอนเดรียออร์แกเนลล์คอมเพล็กซ์ -Q; MRC-Q) และถ่ายโอนพวกมันไปยังเมาส์ที่ถูกกระตุ้นและทีเซลล์ของมนุษย์ รวมถึงเซลล์ CAR-T ที่ได้มาจากผู้ป่วย",
+    "MRC-Q ถูกทำให้อยู่ภายในอย่างมีประสิทธิผลโดยทีเซลล์ที่ถูกกระตุ้นผ่านกระบวนการที่ขึ้นกับเฮปารานซัลเฟตและคงอยู่ภายในเซลล์โดยปราศจากการเสื่อมสลายของไลโซโซมอย่างมีนัยสำคัญ",
+    "ในเซลล์ CAR-T นั้น MRC-Q จะเพิ่มมวลไมโตคอนเดรีย ศักยภาพของเมมเบรน และออกซิเดชั่นฟอสโฟรีเลชั่น ในขณะที่ลดชนิดออกซิเจนที่เกิดปฏิกิริยาของเซลล์และไมโตคอนเดรีย",
+    "การจัดลำดับ RNA เซลล์เดียวแสดงให้เห็นว่า MRC-Q ตั้งโปรแกรมเซลล์ CAR-T ใหม่ไปสู่สถานะคล้ายหน่วยความจำเซลล์ต้นกำเนิดซึ่งมีคุณลักษณะเฉพาะด้วยสายพันธุ์ออกซิเจนปฏิกิริยาที่ลดลง การส่งสัญญาณ mTORC1 และการแปล mRNA พร้อมการเพิ่มคุณค่าของเซลล์ TCF-1⁺ CAR-T",
+    "ที่มา: เลือด (PubMed), 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Chimeric antigen receptor (CAR) T-cell therapy has shown substantial activity in a range of malignancies, but many patients experience treatment failure because of poor CAR-T-cell expansion, limited persistence, and functional exhaustion.",
+    "Because mitochondrial fitness is a key regulator of T-cell function, we tested whether transfer of cryopreserved intact mitochondria could improve CAR-T-cell efficacy.",
+    "Using the recently developed intact mitochondria isolation technique, we generated intact mitochondria-enriched preparation (mitochondrial organelle complex-Q; MRC-Q) and transferred them into activated mouse and human T cells, including patient-derived CAR-T cells.",
+    "MRC-Q was efficiently internalized by activated T cells through a heparan sulfate-dependent process and persisted intracellularly without substantial lysosomal degradation.",
+    "In CAR-T cells, MRC-Q increased mitochondrial mass, membrane potential, and oxidative phosphorylation while reducing cellular and mitochondrial reactive oxygen species.",
+    "Single-cell RNA sequencing showed that MRC-Q reprogrammed CAR-T cells toward a stem cell memory-like state characterized by reduced reactive oxygen species, mTORC1 signaling, and mRNA translation, with enrichment of TCF-1⁺ CAR-T cells.",
+    "Source: Blood (PubMed), 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "zydus-lifesciences-signs-exclusive-guselkumab-biosimilar-deal",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "scanx.trade",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcllnZnNKTmNaMXpHaTYtNnFYbkhnX3pjcFI2MzRjdk8wakwtMmpKR2R6d09IdWRnZ2VMcEpuU2VObmkwanI0QkdjdG05TmJOYjA2MEd3b2VrNnRQdjFONVlHTGpybEcxNHZJYmVybVVrX0xiNllQUjBxQzNVVkV3Qzlsb2o3YV9ZaG9rQ2lhTWEtY2FURXVhcV9yNXBWSUs1TnM0OHlxRWhYN2xhVUhvd1FJT3l0Tm1WWFE?oc=5",
+   "title": "Zydus Lifesciences ลงนามข้อตกลงพิเศษด้านชีววัตถุคล้ายคลึง guselkumab",
+   "title_en": "Zydus Lifesciences signs exclusive guselkumab biosimilar deal",
+   "key": "Zydus Lifesciences ลงนามข้อตกลงพิเศษด้านชีววัตถุคล้ายคลึง guselkumab",
+   "key_en": "Zydus Lifesciences signs exclusive guselkumab biosimilar deal",
+   "tags": [
+    "biosim",
+    "mab",
+    "deal"
+   ],
+   "points": [
+    "Zydus Lifesciences ลงนามข้อตกลงพิเศษด้านชีววัตถุคล้ายคลึง guselkumab",
+    "ที่มา: scanx.trade, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Zydus Lifesciences signs exclusive guselkumab biosimilar deal.",
+    "Source: scanx.trade, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "partnership-that-delivers-for-customers",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "PharmTech.com",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NUzBIcXpwTDl6OUZ3N2lUcDJoMl8zUHRxM2xEbnBoaDBBekIydVJRM1NsRzk4TExsQkd5Ni1WbkkwcWFHQ3l1V3R2bUNxUzJSaUc4cmNjX1hkbG81XzRxY3dGNlpEakZtOGRWaXF5MTRCUEQwakxHc0tB?oc=5",
+   "title": "ความร่วมมือที่มอบให้กับลูกค้า",
+   "title_en": "Partnership that Delivers for Customers",
+   "key": "ความร่วมมือที่มอบให้กับลูกค้า",
+   "key_en": "Partnership that Delivers for Customers",
+   "tags": [
+    "biosim",
+    "deal"
+   ],
+   "points": [
+    "ความร่วมมือที่มอบให้กับลูกค้า",
+    "ที่มา: PharmTech.com, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Partnership that Delivers for Customers.",
+    "Source: PharmTech.com, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "coins-backlash-grows-as-biotech-warns-of-trillion",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "BioWorld News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmZYUk41X2FTZi1MR1lwYkQ3MlZOWUstaTR5cG1lV08wQlFsYlFwQ3U5OTMtZlNaUHZUaXh0d1NoWk92aGNGOExKUmVtdTIwRXZ6V3JNRS0wa05PWEJfYUkwZVNwWkdUQmw2aWp0bHBELTVUa3U1UHpMXzEwU0ZSeWxKb1hwMXozbXVSUzhTcVRpSHFpcUdxMjJDSGlSbUJIeWxsd2xHYw?oc=5",
+   "title": "ฟันเฟืองของ COINS เติบโตขึ้นเมื่อเทคโนโลยีชีวภาพเตือนถึงการสูญเสียล้านล้านดอลลาร์",
+   "title_en": "COINS backlash grows as biotech warns of trillion-dollar losses",
+   "key": "ฟันเฟืองของ COINS เติบโตขึ้นเมื่อเทคโนโลยีชีวภาพเตือนถึงการสูญเสียล้านล้านดอลลาร์",
+   "key_en": "COINS backlash grows as biotech warns of trillion-dollar losses",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "ฟันเฟืองของ COINS เติบโตขึ้นเมื่อเทคโนโลยีชีวภาพเตือนถึงการสูญเสียล้านล้านดอลลาร์",
+    "ที่มา: ข่าว BioWorld, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "COINS backlash grows as biotech warns of trillion-dollar losses.",
+    "Source: BioWorld News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "a-gene-therapy-biotech-debuts-with-a-mash",
+   "kind": "news",
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
+   "title": "เทคโนโลยีชีวภาพบำบัดด้วยยีนเปิดตัวด้วยการรักษาแบบกำหนดเป้าหมาย MASH",
+   "title_en": "A gene therapy biotech debuts with a MASH-targeting treatment",
+   "key": "Source Bio กำลังสร้างยีนบำบัดที่ช่วยเพิ่มระดับฮอร์โมน FGF21 ได้อย่างคงทน ซึ่งเป็นเป้าหมายของยาที่เป็นจุดสนใจของการเข้าซื้อกิจการด้านเภสัชกรรมของการบำบัดด้วย MASH อย่างน้อยอีกสามครั้งล่าสุด",
+   "key_en": "Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies.",
+   "tags": [
+    "cgt",
+    "deal"
+   ],
+   "points": [
+    "Source Bio กำลังสร้างยีนบำบัดที่ช่วยเพิ่มระดับฮอร์โมน FGF21 ได้อย่างคงทน ซึ่งเป็นเป้าหมายของยาที่เป็นจุดสนใจของการเข้าซื้อกิจการด้านเภสัชกรรมของการบำบัดด้วย MASH อย่างน้อยอีกสามครั้งล่าสุด",
+    "ที่มา: BioPharma Dive, 09-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies.",
+    "Source: BioPharma Dive, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "source-bio-raises-38m-to-reverse-liver-fibrosis",
+   "kind": "news",
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/source-bio-raises-38m-to-reverse-liver-fibrosis-with-gene-therapy/",
+   "title": "Source Bio ระดมทุน 38 ล้านดอลลาร์เพื่อฟื้นฟูการเกิดพังผืดในตับด้วยยีนบำบัด",
+   "title_en": "Source Bio raises $38M to reverse liver fibrosis with gene therapy",
+   "key": "ยีนบำบัดมีรากฐานมาจากโรคที่หายาก แต่การเริ่มต้นล่าสุดในด้านยาที่ทำเพียงครั้งเดียวกำลังมุ่งเป้าไปที่ไวรัสที่ได้รับการออกแบบทางวิศวกรรมไปที่ภาวะตับทั่วไปที่เรียกว่า MASH",
+   "key_en": "Gene therapy’s roots are in rare disease, but the latest startup in the field of one-and-done medicines is aiming its engineered viruses at a common liver condition known as MASH.",
+   "tags": [
+    "cgt",
+    "deal"
+   ],
+   "points": [
+    "ยีนบำบัดมีรากฐานมาจากโรคที่หายาก แต่การเริ่มต้นล่าสุดในด้านยาที่ทำเพียงครั้งเดียวกำลังมุ่งเป้าไปที่ไวรัสที่ได้รับการออกแบบทางวิศวกรรมไปที่ภาวะตับทั่วไปที่เรียกว่า MASH",
+    "Source Bio เปิดตัวเมื่อวันพุธด้วย ...",
+    "ที่มา: Endpoints News, 09-12-2026 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Gene therapy’s roots are in rare disease, but the latest startup in the field of one-and-done medicines is aiming its engineered viruses at a common liver condition known as MASH.",
+    "Source Bio launched Wednesday with ...",
+    "Source: Endpoints News, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "sanofi-cuts-down-drug-pipeline-in-an-r",
+   "kind": "news",
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+   "title": "ซาโนฟี่ลดท่อส่งยาใน 'การรีเซ็ต R&D'",
+   "title_en": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+   "key": "บริษัทกำลังตัดทอนการวิจัยทางคลินิกประมาณหนึ่งในห้า และจะไม่ดำเนินการลงทุนใหม่ในโรคทางสมองทั่วไป และวางแผนที่จะเร่งการทำข้อตกลงในจีน ผู้บริหารกล่าวกับนักวิเคราะห์วอลล์สตรีทเมื่อวันพุธ",
+   "key_en": "The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
+   "tags": [
+    "asia",
+    "lifesci"
+   ],
+   "points": [
+    "บริษัทกำลังตัดทอนการวิจัยทางคลินิกประมาณหนึ่งในห้า และจะไม่ดำเนินการลงทุนใหม่ในโรคทางสมองทั่วไป และวางแผนที่จะเร่งการทำข้อตกลงในจีน ผู้บริหารกล่าวกับนักวิเคราะห์วอลล์สตรีทเมื่อวันพุธ",
+    "ที่มา: BioPharma Dive, 09-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
+    "Source: BioPharma Dive, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
   {
    "id": "enara-ena101-series-c",
    "kind": "news",
@@ -76,6 +509,34 @@
     "Roche's Ocrevus sold CHF 5.3B (~$6.6B) in the first nine months of the year",
     "Roche's oral BTK inhibitor fenebrutinib had positive Phase 3 results and is under FDA review"
    ]
+  },
+  {
+   "id": "russia-has-approved-the-distribution-of-five-types",
+   "kind": "news",
+   "date": "2026-12-08",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZzF6M1hUbWFydnY1SS1GS25GaFRZeFNIZU1ibHdUNzJ5S0ZsNUFJWFRyYzkzUmhjM0JWaUZ3Y2NYQjlTamp2YTZIemZkMU1iRG9rMFlaZDFLaWRlZDVleVc5V2lxeW1leEIzLXltZTRTbF9aRkhuRkh0TE1ybFJXV2pEUmJ1aWpEakE?oc=5",
+   "title": "รัสเซียอนุมัติการจำหน่ายวัคซีนป้องกันมะเร็ง 5 ชนิด",
+   "title_en": "Russia has approved the distribution of five types of cancer vaccines.",
+   "key": "รัสเซียอนุมัติการจำหน่ายวัคซีนป้องกันมะเร็ง 5 ชนิด",
+   "key_en": "Russia has approved the distribution of five types of cancer vaccines.",
+   "tags": [
+    "dc",
+    "io",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "รัสเซียอนุมัติจำหน่ายวัคซีนป้องกันมะเร็ง 5 ชนิดแล้ว..",
+    "ที่มา: Vietnam.vn, 2026-12-08 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Russia has approved the distribution of five types of cancer vaccines..",
+    "Source: Vietnam.vn, 2026-12-08. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
   },
   {
    "id": "cogent-bezuclastinib-sm-rems",
@@ -3300,5 +3761,5 @@
    ]
   }
  ],
- "updated_time": "07:00"
+ "updated_time": "16:00"
 }
