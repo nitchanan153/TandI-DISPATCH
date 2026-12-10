@@ -1,7 +1,7 @@
 {
- "run": "2026-12-10T15:51:34+07:00",
+ "run": "2026-12-10T15:54:55+07:00",
  "slot": "16:00",
- "since": "2026-12-09T15:51+07:00",
+ "since": "2026-12-09T15:54+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -12,14 +12,6 @@
    "ok": true,
    "entries": 8,
    "kept": 0
-  },
-  "FierceBiotech": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
-  },
-  "FiercePharma": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
   },
   "BioPharma Dive": {
    "ok": true,
@@ -41,29 +33,24 @@
    "entries": 4,
    "kept": 0
   },
-  "OncLive": {
+  "Google News: Fierce": {
+   "ok": true,
+   "entries": 58,
+   "kept": 5
+  },
+  "Google News: oncology": {
+   "ok": true,
+   "entries": 100,
+   "kept": 20
+  },
+  "Google News: CGT": {
    "ok": true,
    "entries": 0,
    "kept": 0
   },
-  "Targeted Oncology": {
+  "Google News: manufacturing": {
    "ok": true,
-   "entries": 0,
-   "kept": 0
-  },
-  "CancerNetwork": {
-   "ok": true,
-   "entries": 0,
-   "kept": 0
-  },
-  "CGTLive": {
-   "ok": true,
-   "entries": 0,
-   "kept": 0
-  },
-  "BioPharm International": {
-   "ok": true,
-   "entries": 0,
+   "entries": 5,
    "kept": 0
   },
   "NutraIngredients": {
@@ -73,12 +60,12 @@
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 32,
-   "kept": 8
+   "entries": 31,
+   "kept": 7
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 12,
+   "entries": 13,
    "kept": 4
   },
   "Google News: dendritic cell": {
@@ -87,9 +74,8 @@
    "kept": 5
   },
   "Google News: probiotics": {
-   "ok": true,
-   "entries": 50,
-   "kept": 22
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Google News: biosimilar": {
    "ok": true,
@@ -117,24 +103,24 @@
    "kept": 0
   }
  },
- "candidates": 73,
+ "candidates": 75,
  "added": 15,
  "translation_failures": 0,
  "new_ids": [
-  "sobi-bets-up-to-4-4b-on-china",
-  "a-gene-therapy-biotech-debuts-with-a-mash",
-  "source-bio-raises-38m-to-reverse-liver-fibrosis",
-  "ro-secures-up-to-2b-from-general-catalyst",
-  "drug-industry-heavyweights-push-back-against-treasury-rule",
-  "sanofi-cuts-down-drug-pipeline-in-an-r",
-  "sacituzumab-tirumotecan-in-untreated-advanced-triple-negative-breast",
-  "therapeutic-targets-in-systemic-lupus-erythematosus-integrating-signaling",
-  "trastuzumab-deruxtecan-for-active-brain-metastases-in-her2",
-  "depth-of-lymphodepletion-measured-by-il-15-as",
-  "intact-mitochondrial-transfer-drives-metabolic-remodeling-and-improves",
-  "russia-has-approved-the-distribution-of-five-types",
-  "zydus-lifesciences-signs-exclusive-guselkumab-biosimilar-deal",
-  "partnership-that-delivers-for-customers",
-  "coins-backlash-grows-as-biotech-warns-of-trillion"
+  "six-takeaways-from-bel-n-garijo-s-pipeline",
+  "exclusive-siddhartha-mukherjee-steps-down-as-manas-ceo",
+  "sanofi-gives-up-on-nurix-s-stat6-work",
+  "sanofi-cuts-16-assets-in-major-r-d",
+  "dr-sharma-on-til-and-mri-adapted-neoadjuvant",
+  "keynote-b49-analyses-identify-pd-l1-positive-hr",
+  "merck-kelun-s-adc-sac-tmt-looks-to",
+  "enara-raises-117m-via-big-pharma-backed-series",
+  "dr-pusztai-on-adjuvant-pembrolizumab-in-residual-tnbc",
+  "neoadjuvant-famitinib-plus-camrelizumab-chemo-improves-pcr-rate",
+  "working-up-fatigue-during-checkpoint-inhibitor-therapy",
+  "sac-tmt-famitinib-and-adjuvant-pembrolizumab-headline-tnbc",
+  "biologic-patent-fights-now-end-with-a-launch",
+  "teaching-the-immune-system-to-stop-breast-cancer",
+  "pb019-biosimilar-deal-signed-for-us-and-canada"
  ]
 }

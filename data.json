@@ -3,6 +3,191 @@
  "next_update": "2026-12-11",
  "items": [
   {
+   "id": "six-takeaways-from-bel-n-garijo-s-pipeline",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
+   "title": "ประเด็นสำคัญหกประการจากการตัดท่อส่งก๊าซของ Belén Garijo และการปรับโครงสร้างองค์กรใหม่ที่ Sanofi",
+   "title_en": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
+   "key": "Belén Garijo ไม่ได้มีอารมณ์อ่อนไหวเกี่ยวกับ Sanofi ที่เธอสืบทอดมาเมื่อเดือนพฤษภาคม เมื่อเธอเข้ามารับตำแหน่ง CEO",
+   "key_en": "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO.",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "Belén Garijo ไม่ได้มีอารมณ์อ่อนไหวเกี่ยวกับ Sanofi ที่เธอสืบทอดมาเมื่อเดือนพฤษภาคม เมื่อเธอเข้ามารับตำแหน่ง CEO",
+    "การอัปเดตกลยุทธ์ในวันพุธรวมถึงการถอยอย่างเด็ดขาดจากเนื้องอกวิทยาและประสาทวิทยาที่ไม่หายาก โดยกำจัด ...",
+    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO.",
+    "Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ...",
+    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "dr-sharma-on-til-and-mri-adapted-neoadjuvant",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXpHYzlZaUJoSU0yQ2t4MmFOVWYyMkpKUlNJaUxWWElfaW95emZ5VjNWS3RPX1BGQkNWS3pzMXFvSlN6TEVfZXp5ZHV1X1NEYWpQOVgwNDVmc0xUTExEZnRhNVBrejNvcWhfNXFvTmxtWnBZMGlKRGUtN0RBS3FrWFVyZ3oyTG8teGI5QnhlZkU0d1E3aWk4UFpiMHdUUUdNZWdj?oc=5",
+   "title": "ดร. ชาร์มาเกี่ยวกับการบำบัดด้วยเคมีบำบัด Neoadjuvant ที่ดัดแปลงโดย TIL และ MRI ใน TNBC",
+   "title_en": "Dr Sharma on TIL- and MRI-Adapted Neoadjuvant Chemoimmunotherapy in TNBC",
+   "key": "ดร. ชาร์มาเกี่ยวกับการบำบัดด้วยเคมีบำบัด Neoadjuvant ที่ดัดแปลงโดย TIL และ MRI ใน TNBC",
+   "key_en": "Dr Sharma on TIL- and MRI-Adapted Neoadjuvant Chemoimmunotherapy in TNBC",
+   "tags": [
+    "onc",
+    "cgt",
+    "io"
+   ],
+   "points": [
+    "ดร. ชาร์มาเกี่ยวกับการบำบัดด้วยเคมีบำบัด Neoadjuvant แบบ TIL และ MRI ใน TNBC",
+    "ที่มา: OncLive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Dr Sharma on TIL- and MRI-Adapted Neoadjuvant Chemoimmunotherapy in TNBC.",
+    "Source: OncLive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "keynote-b49-analyses-identify-pd-l1-positive-hr",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQUFMdUJNZWlTYmFCQVNzTWtNb3g5NGdWc2NCS1JsUF93VTA0R0J4SWw4dERkUlpnUWZ3SzAwVWFzeHdYZzFHTXVhbXZDWTN1a3Z5Vm5sMklGWlduNGZHY1JXSkNtdmdlODVDQTI3MF8xWGYxNmVOcHlpbFlGb3ZPbnR6a1M1Z0pXcHdsWHRhSlRFTzFnT1ZWNEVHUGU2Y2dGYzA3NGxKcFZqdWE3V2RaZFNReW81X1pnNzNiVEw4MA?oc=5",
+   "title": "KEYNOTE-B49 การวิเคราะห์ระบุ PD-L1–Positive HR+/HER2– กลุ่มย่อยมะเร็งเต้านมที่ได้รับประโยชน์จาก PFS มากกว่าจากเคมีบำบัด Pembrolizumab Plus",
+   "title_en": "KEYNOTE-B49 Analyses Identify PD-L1–Positive HR+/HER2– Breast Cancer Subgroups With Greater PFS Benefit From Pembrolizumab Plus Chemotherapy",
+   "key": "KEYNOTE-B49 การวิเคราะห์ระบุ PD-L1–Positive HR+/HER2– กลุ่มย่อยมะเร็งเต้านมที่ได้รับประโยชน์จาก PFS มากกว่าจากเคมีบำบัด Pembrolizumab Plus",
+   "key_en": "KEYNOTE-B49 Analyses Identify PD-L1–Positive HR+/HER2– Breast Cancer Subgroups With Greater PFS Benefit From Pembrolizumab Plus Chemotherapy",
+   "tags": [
+    "onc",
+    "io",
+    "mab"
+   ],
+   "points": [
+    "KEYNOTE-B49 วิเคราะห์ระบุ PD-L1–Positive HR+/HER2– กลุ่มย่อยมะเร็งเต้านมที่ได้รับประโยชน์จาก PFS มากกว่าจากเคมีบำบัด Pembrolizumab Plus",
+    "ที่มา: OncLive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "KEYNOTE-B49 Analyses Identify PD-L1–Positive HR+/HER2– Breast Cancer Subgroups With Greater PFS Benefit From Pembrolizumab Plus Chemotherapy.",
+    "Source: OncLive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "dr-pusztai-on-adjuvant-pembrolizumab-in-residual-tnbc",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPblVzQjV5clc5eXlMamR1WjAzZkx2ekNxa21xNXl1djhxOHFzSmt2VWJLcFBkZ2tMbnhfeHQzcjlWRUtUTHFjWmRQVTI2cF84dk5sU0VMeGNhc2k2V1RJUFNySlhqM1hYVGZUSUhPS1dIZklTanJVQlFUOTBYQ3JiWkZBaEZQaWdGOUFxWEJQTEhubFZUTDBScURlMVdZanBkc092dWtIVnljb3JTY0cwY2ozaw?oc=5",
+   "title": "ดร. Pusztai เกี่ยวกับ Adjuvant Pembrolizumab ใน TNBC ที่เหลือหลังจากเคมีบำบัด Neoadjuvant",
+   "title_en": "Dr Pusztai on Adjuvant Pembrolizumab in Residual TNBC After Neoadjuvant Chemotherapy",
+   "key": "ดร. Pusztai เกี่ยวกับ Adjuvant Pembrolizumab ใน TNBC ที่เหลือหลังจากเคมีบำบัด Neoadjuvant",
+   "key_en": "Dr Pusztai on Adjuvant Pembrolizumab in Residual TNBC After Neoadjuvant Chemotherapy",
+   "tags": [
+    "onc",
+    "mab"
+   ],
+   "points": [
+    "ดร. Pusztai เรื่อง Adjuvant Pembrolizumab ใน TNBC ที่เหลือหลังจากเคมีบำบัด Neoadjuvant",
+    "ที่มา: OncLive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Dr Pusztai on Adjuvant Pembrolizumab in Residual TNBC After Neoadjuvant Chemotherapy.",
+    "Source: OncLive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "neoadjuvant-famitinib-plus-camrelizumab-chemo-improves-pcr-rate",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0p5ZjF6d2V2MGdubUw2ZW9tRHVUR0d6azNrWk83bzNqdmU1bUJGNlhYejVGT1FYMnJkeFo3eEtaU1djdnY2dGdlM3o2dVhQTmE2d0RyYjRQaWM2VWMzcGhWckVscktNMDQ1TGx3cEJpREVOTTlvTFM1cVJRWk5mODg3X0doS3p6NldKdWpyaktvNXJXMFdzenRGQVc1SFV2WDRZMDE2eDl4QUx2ZG8xZlJRMA?oc=5",
+   "title": "Neoadjuvant Famitinib Plus Camrelizumab/Chemo ปรับปรุงอัตรา pCR ในระยะที่ II/III TNBC",
+   "title_en": "Neoadjuvant Famitinib Plus Camrelizumab/Chemo Improves pCR Rate in Stage II/III TNBC",
+   "key": "Neoadjuvant Famitinib Plus Camrelizumab/Chemo ปรับปรุงอัตรา pCR ในระยะที่ II/III TNBC",
+   "key_en": "Neoadjuvant Famitinib Plus Camrelizumab/Chemo Improves pCR Rate in Stage II/III TNBC",
+   "tags": [
+    "onc",
+    "mab"
+   ],
+   "points": [
+    "Neoadjuvant Famitinib Plus Camrelizumab/Chemo ปรับปรุงอัตรา pCR ใน TNBC ระยะ II/III",
+    "ที่มา: OncLive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Neoadjuvant Famitinib Plus Camrelizumab/Chemo Improves pCR Rate in Stage II/III TNBC.",
+    "Source: OncLive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "working-up-fatigue-during-checkpoint-inhibitor-therapy",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "CancerNetwork",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb0E2S0xqeXRna0ZOMHZLMTJVeWc1WXRNNm1hUVVKSENBdG15YkttbWVZMXpqbXBwX040WEJmYjhrQk9SUWdYOHBSN1BGTWIwVVlwbnNpVVhkTUJEbnVUakdvWnhlWHVwRTlYNkpNUVZJcGNjTjFEdjVNU1R5YzZLeFppLU9xNmgzeTFlSVY3cjZEX00?oc=5",
+   "title": "ออกกำลังกายเพื่อคลายความเมื่อยล้าระหว่างการบำบัดด้วยสารยับยั้งเช็คพอยต์",
+   "title_en": "Working Up Fatigue During Checkpoint Inhibitor Therapy",
+   "key": "ออกกำลังกายเพื่อคลายความเมื่อยล้าระหว่างการบำบัดด้วยสารยับยั้งเช็คพอยต์",
+   "key_en": "Working Up Fatigue During Checkpoint Inhibitor Therapy",
+   "tags": [
+    "onc",
+    "io"
+   ],
+   "points": [
+    "ออกกำลังกายเพื่อคลายความเมื่อยล้าระหว่างการบำบัดด้วยสารยับยั้งเช็คพอยต์",
+    "ที่มา: CancerNetwork, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Working Up Fatigue During Checkpoint Inhibitor Therapy.",
+    "Source: CancerNetwork, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "sac-tmt-famitinib-and-adjuvant-pembrolizumab-headline-tnbc",
+   "kind": "trial",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Targeted Oncology",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVldWdG0zLTRUUGhuemtPT000aFVkUDAzTDZmd3YyUWktTWFrOXpCV0ZqcHJzeTJ3QldlZFdYX1F1NV9hQnVhcDNOajdfbVFLMGI2dGo2T3JOVHoyMmNhTEFOV0dfMzA4c2tBWGhnc0dKdUFHd3ZpQm85TG93UDFHSXQyaw?oc=5",
+   "title": "Sac-TMT, Famitinib และ Adjuvant Pembrolizumab หัวข้อข่าว TNBC Data ที่ SABCS 2026 เซสชันทั่วไป 1",
+   "title_en": "Sac-TMT, Famitinib, and Adjuvant Pembrolizumab Headline TNBC Data at SABCS 2026 General Session 1",
+   "key": "Sac-TMT, Famitinib และ Adjuvant Pembrolizumab หัวข้อข่าว TNBC Data ที่ SABCS 2026 เซสชันทั่วไป 1",
+   "key_en": "Sac-TMT, Famitinib, and Adjuvant Pembrolizumab Headline TNBC Data at SABCS 2026 General Session 1",
+   "tags": [
+    "onc",
+    "mab"
+   ],
+   "points": [
+    "Sac-TMT, Famitinib และ Adjuvant Pembrolizumab พาดหัวข้อมูล TNBC ที่ SABCS 2026 เซสชันทั่วไปที่ 1",
+    "ที่มา: Targeted Oncology, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Sac-TMT, Famitinib, and Adjuvant Pembrolizumab Headline TNBC Data at SABCS 2026 General Session 1.",
+    "Source: Targeted Oncology, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
    "id": "sobi-bets-up-to-4-4b-on-china",
    "kind": "news",
    "date": "2026-12-10",
@@ -352,6 +537,222 @@
    "points_en": [
     "COINS backlash grows as biotech warns of trillion-dollar losses.",
     "Source: BioWorld News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "exclusive-siddhartha-mukherjee-steps-down-as-manas-ceo",
+   "kind": "news",
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/exclusive-siddhartha-mukherjee-steps-down-as-manas-ceo/",
+   "title": "พิเศษ: Siddhartha Mukherjee ก้าวลงจากตำแหน่ง CEO ของ Manas",
+   "title_en": "Exclusive: Siddhartha Mukherjee steps down as Manas CEO",
+   "key": "แนวคิดสำหรับ Manas AI เกิดขึ้นจากการสนทนาระหว่างรับประทานอาหารค่ำระหว่างแพทย์-นักวิทยาศาสตร์ Siddhartha Mukherjee และเศรษฐีพันล้านด้านเทคโนโลยี Reid Hoffman",
+   "key_en": "The idea for Manas AI emerged out of dinner conversations between physician-scientist Siddhartha Mukherjee and tech billionaire Reid Hoffman.",
+   "tags": [
+    "onc",
+    "lifesci"
+   ],
+   "points": [
+    "แนวคิดสำหรับ Manas AI เกิดขึ้นจากการสนทนาระหว่างรับประทานอาหารค่ำระหว่างแพทย์-นักวิทยาศาสตร์ Siddhartha Mukherjee และเศรษฐีพันล้านด้านเทคโนโลยี Reid Hoffman",
+    "Mukherjee นักเขียนชีวประวัติโรคมะเร็งและผู้ประกอบการด้านเทคโนโลยีชีวภาพเจ้าของรางวัลพูลิตเซอร์ ตกลงที่จะก้าวเข้าสู่ ...",
+    "ที่มา: Endpoints News, 09-12-2026 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The idea for Manas AI emerged out of dinner conversations between physician-scientist Siddhartha Mukherjee and tech billionaire Reid Hoffman.",
+    "Mukherjee, the Pulitzer Prize-winning biographer of cancer and serial biotech entrepreneur, then agreed to step into ...",
+    "Source: Endpoints News, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "sanofi-gives-up-on-nurix-s-stat6-work",
+   "kind": "news",
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/sanofi-gives-up-on-nurixs-stat6-work-dianthus-shares-rise-on-neuropathy-data/",
+   "title": "ซาโนฟี่ยอมแพ้งาน STAT6 ของ Nurix หุ้นของ Dianthus เพิ่มขึ้นจากข้อมูลโรคระบบประสาท",
+   "title_en": "Sanofi gives up on Nurix's STAT6 work; Dianthus' shares rise on neuropathy data",
+   "key": "พร้อมข่าวสารเกี่ยวกับ GSK, MBX Biosciences, Clywedog Therapeutics, Pheno Therapeutics และ Amatica Health",
+   "key_en": "Plus news about GSK, MBX Biosciences, Clywedog Therapeutics, Pheno Therapeutics and Amatica Health.",
+   "tags": [
+    "deal",
+    "lifesci"
+   ],
+   "points": [
+    "พร้อมข่าวสารเกี่ยวกับ GSK, MBX Biosciences, Clywedog Therapeutics, Pheno Therapeutics และ Amatica Health",
+    "Sanofi ยกเลิก STAT6 ของ Nurix Therapeutics: ร้านขายยาฝรั่งเศส ซึ่งปัจจุบันดำเนินการผ่านการเข้าซื้อกิจการในอุตสาหกรรมที่ใหญ่ที่สุดในรอบ 3.5 ปี",
+    "ที่มา: Endpoints News, 09-12-2026 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Plus news about GSK, MBX Biosciences, Clywedog Therapeutics, Pheno Therapeutics and Amatica Health.",
+    "Sanofi ditches Nurix Therapeutics’ STAT6: The French pharma, currently working through the largest industry acquisition in 3.5 years, is",
+    "Source: Endpoints News, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "sanofi-cuts-16-assets-in-major-r-d",
+   "kind": "news",
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/",
+   "title": "Sanofi ตัดสินทรัพย์ 16 รายการในการยกเครื่อง R&D ครั้งใหญ่ที่ผลักดันด้านเนื้องอกวิทยา ประสาทวิทยา",
+   "title_en": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
+   "key": "ซีอีโอคนใหม่ของ Sanofi สร้างชื่อเสียงอย่างรวดเร็วและจริงจัง",
+   "key_en": "Sanofi's new CEO is swiftly and aggressively making her mark.",
+   "tags": [
+    "onc",
+    "lifesci"
+   ],
+   "points": [
+    "ซีอีโอคนใหม่ของ Sanofi สร้างชื่อเสียงอย่างรวดเร็วและจริงจัง",
+    "ผู้ผลิตยาชาวฝรั่งเศสภายใต้ Belén Garijo กำลังปรับแต่งเครื่องมือการวิจัยและพัฒนา โดยลดสินทรัพย์ไปป์ไลน์ 16 จาก 77 รายการในปีนี้ เนื่องจากหดตัวเหลือน้อยลง ...",
+    "ที่มา: Endpoints News, 09-12-2026 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Sanofi's new CEO is swiftly and aggressively making her mark.",
+    "The French drugmaker under Belén Garijo is fine-tuning its R&D apparatus, slashing 16 of 77 pipeline assets this year as it shrinks to fewer therapeutic ...",
+    "Source: Endpoints News, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "merck-kelun-s-adc-sac-tmt-looks-to",
+   "kind": "news",
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Fierce Pharma",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbUpySHF3T2FTYXE2UDcyMmRPX21LLXZIVHdTNHdrNy1DOUpIanpXYXZXUk8xSzAtX3dLcTJ4dzgwZEotQkQyMUwzVFRENjVZeDd0Qk9yelJ4MEVZWDJtbk5mOHp4MWVUNEJtb2V2MTlfcWxhOHFYSGRselpSVG1rS1pKVmZCbVNuMzFGa2tpS0pkTUFOVlNWNWpNMF9oNUZFR0c3RmpjZUx1X2tJLVcxbUJ5N01NWlFKMmw3ZllVeF9kT05jSXc?oc=5",
+   "title": "Merck, ADC sac-TMT ของ Kelun มุ่งท้าทาย AZ, Gilead ในมะเร็งเต้านมที่มีผลลบสามเท่าบรรทัดแรก",
+   "title_en": "Merck, Kelun’s ADC sac-TMT looks to challenge AZ, Gilead in first-line triple-negative breast cancer",
+   "key": "Merck, ADC sac-TMT ของ Kelun มุ่งท้าทาย AZ, Gilead ในมะเร็งเต้านมที่มีผลลบสามเท่าบรรทัดแรก",
+   "key_en": "Merck, Kelun’s ADC sac-TMT looks to challenge AZ, Gilead in first-line triple-negative breast cancer",
+   "tags": [
+    "mab",
+    "modality",
+    "onc"
+   ],
+   "points": [
+    "Merck ซึ่งเป็น ADC sac-TMT ของ Kelun มีเป้าหมายที่จะท้าทาย AZ และ Gilead ในมะเร็งเต้านมที่มีผลลบสามเท่าบรรทัดแรก",
+    "ที่มา: Fierce Pharma, 09-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Merck, Kelun’s ADC sac-TMT looks to challenge AZ, Gilead in first-line triple-negative breast cancer.",
+    "Source: Fierce Pharma, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "enara-raises-117m-via-big-pharma-backed-series",
+   "kind": "news",
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Fierce Biotech",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNam1qblY1YnJjSEJKUjdxS1JiMC1mak1haHk4cDJEWmI5UEZUR21odTVfR19yME5NdzBsVGFTcl9ra0QwVnVVUVpxNGZ0OVZldFBfakZCcFh4dDgyYmhvTENxUFdFZjViSk13VGxZTnh6ZEJlclYxUWprMW9SM3ZOQWpsR2hmVFpwejljZnp1MExieDVJMUx1WlRJVVFMeFNfZ1h0TEFyaEk?oc=5",
+   "title": "Enara ระดมทุน 117 ล้านดอลลาร์ผ่านซีรีส์ C ที่ได้รับการสนับสนุนจาก Big Pharma เพื่อนำ TCE แบบเฉพาะเจาะจงเข้าสู่คลินิก",
+   "title_en": "Enara raises $117M via Big Pharma-backed series C to take bispecific TCE into clinic",
+   "key": "Enara ระดมทุน 117 ล้านดอลลาร์ผ่านซีรีส์ C ที่ได้รับการสนับสนุนจาก Big Pharma เพื่อนำ TCE แบบเฉพาะเจาะจงเข้าสู่คลินิก",
+   "key_en": "Enara raises $117M via Big Pharma-backed series C to take bispecific TCE into clinic",
+   "tags": [
+    "mab",
+    "modality",
+    "deal"
+   ],
+   "points": [
+    "Enara ระดมทุน 117 ล้านดอลลาร์ผ่านซีรีส์ C ที่ได้รับการสนับสนุนจาก Big Pharma เพื่อนำ TCE แบบเฉพาะเจาะจงเข้าสู่คลินิก",
+    "ที่มา: Fierce Biotech, 09-12-2026 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Enara raises $117M via Big Pharma-backed series C to take bispecific TCE into clinic.",
+    "Source: Fierce Biotech, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "biologic-patent-fights-now-end-with-a-launch",
+   "kind": "news",
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Quantisnow",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSFdNem9LMXFNWDg2SHFMSTVvLTBMZjZnMS1jNmc1dG83THZaLVk1aEhVYlJ1OERTeDhvVWJJbFA5bk5pVkE0U1V3Z3puTzFoTkd5RWNzWEtzWEtXeVA4aFg0WE9ScnQwWVdBZzMzT2RoUWRScHNwVndmdXRQSGN2MDl6Tk9kMGo1YTlTbHAyRmhXTFE4RnFrVG5XNlYxcUJWdHRKWFYybmhmdVBzUnZIT1RYMmlHQQ?oc=5",
+   "title": "การต่อสู้ด้านสิทธิบัตรทางชีวภาพจบลงด้วยวันเปิดตัว และแอมเจนถือหนึ่งรายการสำหรับ Opdivo",
+   "title_en": "Biologic patent fights now end with a launch date, and Amgen holds one for Opdivo",
+   "key": "การต่อสู้ด้านสิทธิบัตรทางชีวภาพจบลงด้วยวันเปิดตัว และแอมเจนถือหนึ่งรายการสำหรับ Opdivo",
+   "key_en": "Biologic patent fights now end with a launch date, and Amgen holds one for Opdivo",
+   "tags": [
+    "biosim",
+    "patent"
+   ],
+   "points": [
+    "การต่อสู้ด้านสิทธิบัตรทางชีวภาพจบลงด้วยวันเปิดตัว และแอมเจนถือหนึ่งรายการสำหรับ Opdivo",
+    "ที่มา: ควอนติสโนว์, 09-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Biologic patent fights now end with a launch date, and Amgen holds one for Opdivo.",
+    "Source: Quantisnow, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "teaching-the-immune-system-to-stop-breast-cancer",
+   "kind": "news",
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Onco'Zine",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcDRJWEJPa3JIT1NEWEVnQ1R1MDhPWFhtcTNJSnVIeFRYTnIwQUVLVF9Edl93WFh1Y0hTV3gyNEJvNjV3MXdPSEJwQlJhMndsNTFBeVZwS194WEhLbFhBU0RPQTNuLXMwbkZCbUpqRF9SSmJCcWNDdlhNTWZpbHVQaHZJX3ppdndCelh1SXVKXzJmMG1NaFhzTXR6ODdzSk9jR2czVnVjbUthd3A0ZGFsYWxKUmUyQWdHd2ctS1hiQnF3cmdOdVpScFRvVjJUNVpMLUloNG5ldjVBTjBIRE1lcE5EaW1hUGtsU05rdHV2SGNIeS11Mzl2TnJ3?oc=5",
+   "title": "การสอนระบบภูมิคุ้มกันให้หยุดมะเร็งเต้านมก่อนที่จะเริ่ม - กลยุทธ์วัคซีนสืบสวน 3 ประการที่กำลังเป็นประเด็นสำคัญที่ SABCS 2026",
+   "title_en": "Teaching the Immune System to Stop Breast Cancer Before It Starts - Three Investigational Vaccine Strategies Taking Center Stage at SABCS 2026",
+   "key": "การสอนระบบภูมิคุ้มกันให้หยุดมะเร็งเต้านมก่อนที่จะเริ่ม - กลยุทธ์วัคซีนสืบสวน 3 ประการที่กำลังเป็นประเด็นสำคัญที่ SABCS 2026",
+   "key_en": "Teaching the Immune System to Stop Breast Cancer Before It Starts - Three Investigational Vaccine Strategies Taking Center Stage at SABCS 2026",
+   "tags": [
+    "dc",
+    "onc"
+   ],
+   "points": [
+    "การสอนระบบภูมิคุ้มกันให้หยุดมะเร็งเต้านมก่อนที่จะเริ่ม - กลยุทธ์วัคซีนสืบสวน 3 ประการที่กำลังจะเกิดขึ้นที่ SABCS 2026",
+    "ที่มา: Onco'Zine, 09-12-2026 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Teaching the Immune System to Stop Breast Cancer Before It Starts - Three Investigational Vaccine Strategies Taking Center Stage at SABCS 2026.",
+    "Source: Onco'Zine, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "pb019-biosimilar-deal-signed-for-us-and-canada",
+   "kind": "news",
+   "date": "2026-12-09",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Urban Acres",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rd2JMVVRTdlhFOWxIR2Jvem9KN0FZbVZLNDRXY0xSU2RUTE5oWGw1LUJUX3JhVjBIOWJ5NUZ0TFU4czBPX1MyVk5zZFRDd0hvNnU0RjNzcjE1eGhBVUMxeGNPNVZ2clcxU0dZc3BZWTBJWXdUSXpMdHNn?oc=5",
+   "title": "ข้อตกลงทางชีวภาพ PB019 ลงนามสำหรับสหรัฐอเมริกาและแคนาดา",
+   "title_en": "PB019 biosimilar deal signed for US and Canada",
+   "key": "ข้อตกลงทางชีวภาพ PB019 ลงนามสำหรับสหรัฐอเมริกาและแคนาดา",
+   "key_en": "PB019 biosimilar deal signed for US and Canada",
+   "tags": [
+    "biosim",
+    "deal"
+   ],
+   "points": [
+    "ข้อตกลงทางชีวภาพ PB019 ลงนามสำหรับสหรัฐอเมริกาและแคนาดา",
+    "ที่มา: Urban Acres, 2026-12-09 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "PB019 biosimilar deal signed for US and Canada.",
+    "Source: Urban Acres, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
