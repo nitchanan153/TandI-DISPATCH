@@ -4049,6 +4049,43 @@
  ],
  "weekly": [
   {
+   "id": "2026-w50",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "title": "สรุปสัปดาห์ 7–11 ธ.ค. 2026",
+   "title_en": "Week of Dec 7–11, 2026",
+   "summary": [
+    "SABCS 2026: ADC sac-TMT ของ Merck/Kelun ลงตีพิมพ์ใน NEJM ผล Phase 3 (71 ศูนย์ในจีน) ในมะเร็งเต้านม TNBC ที่ยังไม่เคยรักษา ขึ้นท้าชิง AstraZeneca และ Gilead",
+    "ดีลเด่น: Sobi จ่าย 100 ล้านดอลลาร์ล่วงหน้า (รวมสูงสุด 4.4 พันล้าน) ให้ Ribo บริษัท siRNA ของจีน และ Roche ซื้อ Progentos สูงสุด 1.45 พันล้านดอลลาร์ ได้ยาสร้างไมอีลินสำหรับ MS",
+    "ทีเซลล์บำบัด: neldaleucel (ไม่ดัดแปลงยีน) ให้ ORR 67% ในต่อมน้ำเหลืองที่ 83% เคยได้ CAR-T มาแล้ว และงานใน Blood จากผู้ป่วย axi-cel 585 รายชี้ระดับ IL-15 ก่อนให้ CAR-T บอกความเสี่ยงพิษต่อระบบประสาท",
+    "วัคซีนมะเร็ง: วัคซีนมะเร็งเต้านม alpha-lactalbumin ของ Anixa กระตุ้นภูมิได้ 74% ใน Phase 1 ขณะที่ FDA ปรับแนวทางกำกับ mRNA ก่อนยื่น intismeran",
+    "FDA ให้ Breakthrough Therapy แก่ ADC เป้า DLL3 'zoci' ของ Zai Lab (ORR 39%) แต่ขอ REMS ความปลอดภัยตับก่อนอนุมัติ bezuclastinib ทำหุ้น Cogent ร่วงเกือบ 30%",
+    "AbbVie/Genmab เลื่อนยื่น FDA ยา bispecific Epkinly ใน DLBCL รายใหม่ หลังพบข้อมูลคลาดเคลื่อน และ Enara Bio ระดมทุน 117 ล้านดอลลาร์พัฒนา T-cell engager จาก 'dark genome'",
+    "จีนและไทย: Sanofi ตัดงานวิจัยคลินิกราวหนึ่งในห้าแต่เร่งดีลจีน ขณะที่ไทยหารือ Oxford ผลักดัน 'Siam Medica' ศูนย์ค้นพบยาและวัคซีนด้วย organoid"
+   ],
+   "summary_en": [
+    "SABCS 2026: Merck/Kelun's ADC sac-TMT published Phase 3 results (71 centers in China) in NEJM in untreated advanced TNBC, challenging AstraZeneca and Gilead",
+    "Top deals: Sobi pays $100M upfront (up to $4.4B) to Chinese siRNA biotech Ribo, and Roche buys Progentos for up to $1.45B, adding a myelin-repair MS drug",
+    "T-cell therapy: non-engineered neldaleucel hits 67% ORR in lymphoma where 83% had prior CAR-T, and a Blood study of 585 axi-cel patients links pre-infusion IL-15 to neurotoxicity risk",
+    "Cancer vaccines: Anixa's alpha-lactalbumin breast cancer vaccine drew a 74% immune response in Phase 1, while FDA revamps mRNA policy ahead of the intismeran filing",
+    "FDA grants Breakthrough Therapy to Zai Lab's DLL3 ADC zoci (39% ORR) but asks for a liver-safety REMS before approving bezuclastinib, sending Cogent shares down nearly 30%",
+    "AbbVie/Genmab delay the US filing of bispecific Epkinly in frontline DLBCL after a data discrepancy, and Enara Bio raises $117M for 'dark genome' T-cell engagers",
+    "China and Thailand: Sanofi trims about a fifth of clinical research but will speed China dealmaking, while Thailand courts Oxford for its organoid-based 'Siam Medica' drug and vaccine push"
+   ],
+   "watch": "สัปดาห์หน้า: ASH 2026 (12–15 ธ.ค.) ข้อมูล CAR-T และ bispecific รวม AZD0120 (14 ธ.ค.) และ late-breaking (15 ธ.ค.) ตามด้วย PDUFA anito-cel 23 ธ.ค.",
+   "watch_en": "Next week: ASH 2026 (Dec 12–15) with CAR-T and bispecific data incl. AZD0120 (Dec 14) and late-breakers (Dec 15), then the anito-cel PDUFA on Dec 23",
+   "top": [
+    "sacituzumab-tirumotecan-in-untreated-advanced-triple-negative-breast",
+    "sobi-bets-up-to-4-4b-on-china",
+    "roche-progentos-ms",
+    "neldaleucel-apollo-nhl",
+    "anixa-alpha-lactalbumin-vaccine-sabcs",
+    "zoci-dll3-adc-btd-epnec",
+    "cogent-bezuclastinib-sm-rems",
+    "epkinly-1l-dlbcl-filing-delay"
+   ]
+  },
+  {
    "id": "2026-w49",
    "start": "2026-12-01",
    "end": "2026-12-07",
