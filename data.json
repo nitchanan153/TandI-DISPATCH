@@ -1,7 +1,382 @@
 {
- "updated": "2026-12-10",
- "next_update": "2026-12-11",
+ "updated": "2026-12-11",
+ "next_update": "2026-12-12",
  "items": [
+  {
+   "id": "meeting-highlights-from-the-committee-for-medicinal-products",
+   "kind": "news",
+   "date": "2026-12-11",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "EMA",
+   "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+   "title": "ไฮไลท์การประชุมจากคณะกรรมการผลิตภัณฑ์ยาเพื่อการใช้งานของมนุษย์ (CHMP) 7-10 ธันวาคม 2569",
+   "title_en": "Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2026",
+   "key": "ข้อบ่งใช้ในการรักษา ระบุในผู้ใหญ่ที่มี…, mFlusiva ชื่อสามัญ วัคซีน mRNA ไข้หวัดใหญ่ ผู้ขออนุมัติการตลาด Moderna Biotech Spain S.L.",
+   "key_en": "Therapeutic indication Indicated in adults with primary…, mFlusiva Common name influenza mRNA vaccine Marketing authorisation applicant Moderna Biotech Spain S.L.",
+   "tags": [
+    "reg",
+    "mab",
+    "biosim",
+    "onc"
+   ],
+   "points": [
+    "ข้อบ่งใช้ในการรักษา ระบุในผู้ใหญ่ที่มี…, mFlusiva ชื่อสามัญ วัคซีน mRNA ไข้หวัดใหญ่ ผู้ขออนุมัติการตลาด Moderna Biotech Spain S.L.",
+    "ข้อบ่งใช้ในการรักษา การสร้างภูมิคุ้มกันให้กับ..., Pasatru INN garetosmab ผู้ขออนุมัติการตลาด Regeneron Ireland Designated Activity Company ข้อบ่งใช้ในการรักษา การป้องกันเฮเทอโรโทปิก..., Secorzio INN ชักชวนผู้ขออนุมัติการตลาด Merck Sharp Dohme B.V.",
+    "ข้อบ่งใช้ในการรักษา ระบุไว้ในผู้ใหญ่ที่มีภาวะไขมันในเลือดสูงปฐมภูมิ…, Tachymist INN etripamil ผู้สมัครที่ได้รับอนุญาตทางการตลาด FGK Representative Service GmbH ข้อบ่งใช้ในการรักษาที่บ่งชี้สำหรับการเปลี่ยนแปลงของ paroxysmal…, Talemqi INN taletrectinib ผู้ขออนุมัติการตลาด Eisai GmbH ข้อบ่งชี้ในการรักษาโรค การรักษาผู้ใหญ่ที่มีเซลล์ไม่เล็กขั้นสูงที่เป็นบวก ROS1…, Yorlivi INN กรดโนรูโคลิก ผู้ขออนุมัติการตลาด ดร.",
+    "Falk Pharma GmbH ข้อบ่งใช้ในการรักษา การรักษาท่อน้ำดีอักเสบแข็งปฐมภูมิ…, คำแนะนำเชิงบวกเกี่ยวกับยาชีววัตถุคล้ายคลึงใหม่, Bevqolva INN bevacizumab ผู้ขออนุมัติการตลาด CuraTeQ Biologics s.r.o.",
+    "ข้อบ่งใช้ในการรักษา การรักษาผู้ป่วยผู้ใหญ่ที่มีความก้าวหน้าหรือ... คำแนะนำเชิงบวกเกี่ยวกับส่วนขยายของข้อบ่งใช้ในการรักษา , Aqneursa INN levacetylleucine ผู้ได้รับอนุญาตด้านการตลาด Intrabio Ireland Limited ข้อมูลเพิ่มเติม Aqneursa : pending ECการตัดสินใจ Orphan designation…, Eliquis INN apixaban ผู้ได้รับอนุญาตทางการตลาด Bristol-Myers Squibb Pfizer EEIG ข้อมูลเพิ่มเติม Eliquis : pending ECการตัดสินใจ, Fetcroja INN cefiderocol การอนุญาตทางการตลาด เจ้าของ Shionogi B.V.",
+    "ข้อมูลเพิ่มเติม Fetcroja : รอการตัดสินใจของ EC, Fintepla INN fenfluramine เจ้าของสิทธิ์ทางการตลาด UCB Pharma S.A.",
+    "ที่มา: EMA, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Therapeutic indication Indicated in adults with primary…, mFlusiva Common name influenza mRNA vaccine Marketing authorisation applicant Moderna Biotech Spain S.L.",
+    "Therapeutic indication Immunisation for the…, Pasatru INN garetosmab Marketing authorisation applicant Regeneron Ireland Designated Activity Company Therapeutic indication Prevention of heterotopic…, Secorzio INN enlicitide Marketing authorisation applicant Merck Sharp Dohme B.V.",
+    "Therapeutic indication Indicated in adults with primary hypercholesterolaemia…, Tachymist INN etripamil Marketing authorisation applicant FGK Representative Service GmbH Therapeutic indication Indicated for the conversion of paroxysmal…, Talemqi INN taletrectinib Marketing authorisation applicant Eisai GmbH Therapeutic indication Treatment of adults with ROS1 positive advanced non-small cell…, Yorlivi INN norucholic acid Marketing authorisation applicant Dr.",
+    "Falk Pharma GmbH Therapeutic indication Treatment of primary sclerosing cholangitis…, Positive recommendations on new biosimilar medicines, Bevqolva INN bevacizumab Marketing authorisation applicant CuraTeQ Biologics s.r.o.",
+    "Therapeutic indication Treatment of adult patients with advanced or…, Positive recommendations on extensions of therapeutic indications , Aqneursa INN levacetylleucine Marketing authorisation holder Intrabio Ireland Limited More information Aqneursa : pending EC decision Orphan designation…, Eliquis INN apixaban Marketing authorisation holder Bristol-Myers Squibb Pfizer EEIG More information Eliquis : pending EC decision, Fetcroja INN cefiderocol Marketing authorisation holder Shionogi B.V.",
+    "More information Fetcroja : pending EC decision, Fintepla INN fenfluramine Marketing authorisation holder UCB Pharma S.A.",
+    "Source: EMA, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "new-medicine-for-rare-progressive-bile-duct-disease",
+   "kind": "news",
+   "date": "2026-12-11",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "EMA",
+   "url": "https://www.ema.europa.eu/en/news/new-medicine-rare-progressive-bile-duct-disease-recommended-authorisation",
+   "title": "ยาใหม่สำหรับโรคท่อน้ำดีที่ลุกลามซึ่งพบไม่บ่อยแนะนำให้ได้รับการอนุมัติ",
+   "title_en": "New medicine for rare progressive bile duct disease recommended for authorisation",
+   "key": "EMA แนะนำให้อนุญาตการตลาดแบบมีเงื่อนไขในสหภาพยุโรปสำหรับ Yorlivi (กรดโนรูโคลิก) สำหรับการรักษาผู้ใหญ่ที่มีภาวะเส้นโลหิตตีบปฐมภูมิท่อขนาดใหญ่...",
+   "key_en": "EMA has recommended granting a conditional marketing authorisation in the European Union for Yorlivi (norucholic acid) for treating adults with large-duct primary sclerosing…",
+   "tags": [
+    "reg"
+   ],
+   "points": [
+    "EMA แนะนำให้อนุญาตการตลาดแบบมีเงื่อนไขในสหภาพยุโรปสำหรับ Yorlivi (กรดโนรูโคลิก) สำหรับการรักษาผู้ใหญ่ที่มีภาวะเส้นโลหิตตีบปฐมภูมิท่อขนาดใหญ่...",
+    "ที่มา: EMA, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "EMA has recommended granting a conditional marketing authorisation in the European Union for Yorlivi (norucholic acid) for treating adults with large-duct primary sclerosing…",
+    "Source: EMA, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "pain-biotech-with-assets-from-korea-china-aims",
+   "kind": "news",
+   "date": "2026-12-11",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/pain-biotech-with-assets-from-korea-china-aims-to-outdo-vertexs-journavx-with-195m/",
+   "title": "เทคโนโลยีชีวภาพด้านความเจ็บปวดด้วยสินทรัพย์จากเกาหลี จีนตั้งเป้าที่จะเอาชนะ Journavx ของ Vertex ด้วยเงิน 195 ล้านดอลลาร์",
+   "title_en": "Pain biotech with assets from Korea, China aims to outdo Vertex's Journavx with $195M",
+   "key": "เทคโนโลยีชีวภาพเกี่ยวกับความเจ็บปวดจากทีมงานที่รวบรวมผู้เชี่ยวชาญด้านโรคอ้วน Metsera ระดมทุนได้ 195 ล้านดอลลาร์ในรอบ Series A และ B เมื่อวันศุกร์",
+   "key_en": "A pain biotech from the team that put together the obesity specialist Metsera broke cover on Friday with $195 million in funding across Series A and B rounds.",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "เทคโนโลยีชีวภาพเกี่ยวกับความเจ็บปวดจากทีมงานที่รวบรวมผู้เชี่ยวชาญด้านโรคอ้วน Metsera ระดมทุนได้ 195 ล้านดอลลาร์ในรอบ Series A และ B เมื่อวันศุกร์",
+    "บริษัทที่ตั้งอยู่ในนิวยอร์ค...",
+    "ที่มา: Endpoints News, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "A pain biotech from the team that put together the obesity specialist Metsera broke cover on Friday with $195 million in funding across Series A and B rounds.",
+    "The New York-based company ...",
+    "Source: Endpoints News, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "priothera-gets-90m-for-leukemia-candidate-shelved-by",
+   "kind": "paper",
+   "date": "2026-12-11",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/priothera-gets-90m-for-leukemia-candidate-shelved-by-novartis/",
+   "title": "Priothera ได้รับเงิน 90 ล้านดอลลาร์สำหรับผู้สมัครโรคมะเร็งเม็ดเลือดขาวที่ Novartis เก็บไว้",
+   "title_en": "Priothera gets $90M for leukemia candidate shelved by Novartis",
+   "key": "เทคโนโลยีชีวภาพในดับลินระดมทุนได้อีก 90 ล้านดอลลาร์เพื่อพัฒนายารักษาโรคมะเร็งในเลือดที่ Novartis ใส่ไว้ด้านหลัง",
+   "key_en": "A Dublin-based biotech has raised another $90 million to advance a blood cancer drug that was put on the back burner by Novartis.",
+   "tags": [
+    "onc",
+    "lifesci"
+   ],
+   "points": [
+    "เทคโนโลยีชีวภาพในดับลินระดมทุนได้อีก 90 ล้านดอลลาร์เพื่อพัฒนายารักษาโรคมะเร็งในเลือดที่ Novartis ใส่ไว้ด้านหลัง",
+    "Priothera เปิดตัวเมื่อประมาณหกปีที่แล้วด้วย ...",
+    "ที่มา: Endpoints News, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "A Dublin-based biotech has raised another $90 million to advance a blood cancer drug that was put on the back burner by Novartis.",
+    "Priothera launched about six years ago with a ...",
+    "Source: Endpoints News, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "lipid-kinase-pi5p4k-suppresses-dendritic-cell-driven-anti",
+   "kind": "paper",
+   "date": "2026-12-11",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "Nature (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43161471/",
+   "title": "Lipid kinase PI5P4Kγยับยั้งภูมิคุ้มกันต่อต้านเนื้องอกที่ขับเคลื่อนด้วยเซลล์ dendritic",
+   "title_en": "Lipid kinase PI5P4Kγ suppresses dendritic cell-driven anti-tumour immunity",
+   "key": "การส่งสัญญาณฟอสฟอสโฟอิโนซิไทด์มักมีการควบคุมผิดปกติในมะเร็ง และส่วนประกอบที่เข้ารหัสยีนของเส้นทาง PI3K เป็นหนึ่งในยีนที่กลายพันธุ์โดยทั่วไปในมะเร็ง",
+   "key_en": "Phosphoinositide signalling is frequently dysregulated in cancer, and genes encoding components of PI3K pathways are among the most commonly mutated genes in cancer1.",
+   "tags": [
+    "dc",
+    "io",
+    "research",
+    "modality",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "การส่งสัญญาณฟอสฟอสโฟอิโนซิไทด์มักมีการควบคุมผิดปกติในมะเร็ง และส่วนประกอบที่เข้ารหัสยีนของเส้นทาง PI3K เป็นหนึ่งในยีนที่กลายพันธุ์โดยทั่วไปในมะเร็ง",
+    "แม้ว่าสารยับยั้ง PI3K จะได้รับการอนุมัติทางคลินิก แต่ประสิทธิภาพยังคงจำกัด ซึ่งเป็นแรงจูงใจในการสำรวจโหนดทางเลือกภายในเครือข่ายฟอสโฟอิโนซิไทด์",
+    "ประเภทที่ 2 phosphatidylinositol-5-ฟอสเฟต 4-ไคเนสเป็นตระกูลของไคเนสไขมันที่ได้รับการศึกษาซึ่งควบคุมการเปลี่ยนแปลงของฟอสโฟอิโนซิไทด์โดยมีบทบาทที่กำหนดไว้ไม่ดีในการสร้างภูมิคุ้มกันของเนื้องอก",
+    "ที่นี่เราใช้เครื่องมือทางพันธุกรรมและเภสัชวิทยาแบบใหม่เพื่อระบุบทบาทที่สำคัญของ PI5P4Kγ (เข้ารหัสโดย Pip4k2c) ในการควบคุมภูมิคุ้มกันต่อต้านเนื้องอก",
+    "การลบ Pip4k2c ในเซลล์เดนไดรต์ (DCs) โดยเฉพาะส่งผลให้ภาระของเนื้องอกลดลงอย่างมีนัยสำคัญ ร่วมกับความถี่ที่เพิ่มขึ้นของ DC ในเนื้องอก และการขยายตัวของ CD4+ และ CD8+ เอฟเฟกต์ T เซลล์ที่มีประสิทธิภาพสูง",
+    "เพื่อสำรวจศักยภาพในการรักษาของการกำหนดเป้าหมาย PI5P4Kγ เราได้สร้างตัวย่อยสลายโมเลกุลขนาดเล็กที่คัดเลือกมาอย่างดี และแสดงให้เห็นว่าการย่อยสลาย PI5P4Kγ ภายนอกเพียงอย่างเดียวจะชะลอการเติบโตของเนื้องอกและช่วยเพิ่มภูมิคุ้มกันต่อต้านเนื้องอก",
+    "ที่มา: ธรรมชาติ (PubMed), 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Phosphoinositide signalling is frequently dysregulated in cancer, and genes encoding components of PI3K pathways are among the most commonly mutated genes in cancer1.",
+    "Although PI3K inhibitors have been clinically approved, their efficacy remains limited, motivating the exploration of alternative nodes within the phosphoinositide networks2.",
+    "Type 2 phosphatidylinositol-5-phosphate 4-kinases are a family of understudied lipid kinases that regulate phosphoinositide dynamics with a poorly defined role in tumour immunity.",
+    "Here we use novel genetic and pharmacological tools to identify a critical role for PI5P4Kγ (encoded by Pip4k2c) in regulating anti-tumour immunity.",
+    "Specific deletion of Pip4k2c in dendritic cells (DCs) resulted in a significant reduction in tumour burden, concomitant with an increased frequency of intratumoural DCs and expansion of highly functional CD4+ and CD8+ effector T cells.",
+    "To explore the therapeutic potential of targeting PI5P4Kγ, we generated a highly selective small-molecule degrader and demonstrate that degradation of endogenous PI5P4Kγ alone delays tumour growth and enhances anti-tumour immunity.",
+    "Source: Nature (PubMed), 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "for-epicrispr-s-ceo-fshd-is-personal-now",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/for-epicrisprs-ceo-fshd-is-personal-now-shes-taking-it-public-via-spac/",
+   "title": "สำหรับ CEO ของ Epicrispr แล้ว FSHD ถือเป็นเรื่องส่วนตัว ตอนนี้เธอกำลังเปิดเผยต่อสาธารณะ ในข้อตกลง SPAC",
+   "title_en": "For Epicrispr's CEO, FSHD is personal. Now she's taking it public in a SPAC deal",
+   "key": "Amber Salzman เคยถูกโจมตีด้วยคำขอพัฒนายาในงานปาร์ตี้ครอบครัวของสามีของเธอ",
+   "key_en": "Amber Salzman used to get bombarded with drug development requests at her husband’s family parties.",
+   "tags": [
+    "cgt",
+    "fda",
+    "reg",
+    "deal"
+   ],
+   "points": [
+    "Amber Salzman เคยถูกโจมตีด้วยคำขอพัฒนายาในงานปาร์ตี้ครอบครัวของสามีของเธอ",
+    "ญาติของเขาหลายคนเป็นโรคกล้ามเนื้อเสื่อมบริเวณใบหน้า (FSHD) ซึ่งเป็นโรคสูญเสียกล้ามเนื้อที่ไม่ได้รับการรักษาที่ได้รับการอนุมัติจาก FDA",
+    "พวกเขารู้ว่าซัลซ์มานทำงาน...",
+    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Amber Salzman used to get bombarded with drug development requests at her husband’s family parties.",
+    "Many of his relatives have facioscapulohumeral muscular dystrophy (FSHD), a muscle-wasting disease with no FDA-approved treatments.",
+    "They knew Salzman worked ...",
+    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "voyager-shelves-tau-targeting-alzheimer-s-drug-following",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+   "title": "ยานโวเอเจอร์เก็บยารักษาโรคอัลไซเมอร์ที่มุ่งเป้าไปที่เทาหลังจากผลลัพธ์ที่น่าผิดหวัง",
+   "title_en": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
+   "key": "ยานโวเอเจอร์เก็บยารักษาโรคอัลไซเมอร์ที่มุ่งเป้าไปที่เทาหลังจากผลลัพธ์ที่น่าผิดหวัง",
+   "key_en": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
+   "tags": [
+    "cgt",
+    "mab"
+   ],
+   "points": [
+    "ยานโวเอเจอร์เก็บยารักษาโรคอัลไซเมอร์ที่มุ่งเป้าไปที่เทาหลังจากผลลัพธ์ที่น่าผิดหวัง",
+    "ที่มา: BioPharma Dive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results.",
+    "Source: BioPharma Dive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "bristol-myers-to-buy-blood-disorder-biotech-halia",
+   "kind": "paper",
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/bristol-myers-to-buy-blood-disorder-biotech-halia-for-1-8b/",
+   "title": "Bristol Myers ซื้อเทคโนโลยีชีวภาพเกี่ยวกับโรคเลือด Halia ในราคา 1.8 พันล้านดอลลาร์",
+   "title_en": "Bristol Myers to buy blood disorder biotech Halia for $1.8B",
+   "key": "การช็อปปิ้งช่วงวันหยุดเต็มไปด้วยความผันผวน และ Big Pharma ก็เติมสินค้าลงในรถเข็นด้วยเช่นกัน",
+   "key_en": "Holiday shopping is in full swing, and Big Pharma is filling its cart too.",
+   "tags": [
+    "car-t",
+    "cgt"
+   ],
+   "points": [
+    "การช็อปปิ้งช่วงวันหยุดเต็มไปด้วยความผันผวน และ Big Pharma ก็เติมสินค้าลงในรถเข็นด้วยเช่นกัน",
+    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Holiday shopping is in full swing, and Big Pharma is filling its cart too.",
+    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
+   "title": "Dianthus ท้าทาย Argenx; Cytokinetics จมอยู่กับข้อตกลงความร่วมมือ",
+   "title_en": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+   "key": "ผลการศึกษาใหม่ชี้ให้เห็นแก่นักวิเคราะห์บางคนว่าการบำบัดด้วยภูมิต้านตนเองของ Dianthus อาจเหนือกว่ายา Argenx ที่ได้รับการจับตามองอย่างใกล้ชิด",
+   "key_en": "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine.",
+   "tags": [
+    "research",
+    "deal"
+   ],
+   "points": [
+    "ผลการศึกษาใหม่ชี้ให้เห็นแก่นักวิเคราะห์บางคนว่าการบำบัดด้วยภูมิต้านตนเองของ Dianthus อาจเหนือกว่ายา Argenx ที่ได้รับการจับตามองอย่างใกล้ชิด",
+    "ที่อื่น หุ้นเทคโนโลยีชีวภาพทรุดตัวลง และ GSK ก็ได้ก่อตั้งพันธมิตรทางวิชาการที่สำคัญขึ้น",
+    "ที่มา: BioPharma Dive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine.",
+    "Elsewhere, a biotech’s shares collapsed and GSK formed a major academic alliance.",
+    "Source: BioPharma Dive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "stat-biotech-s-year-of-magical-thinking-held",
+   "kind": "paper",
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/10/biotechs-year-of-magical-thinking-held-paradoxes-and-volatility/?utm_campaign=rss",
+   "title": "สถิติ+: ปีแห่งการคิดมหัศจรรย์ของไบโอเทคมีความขัดแย้งและความผันผวน",
+   "title_en": "STAT+: Biotech’s year of magical thinking held paradoxes and volatility",
+   "key": "ต้องการอยู่เหนือวิทยาศาสตร์และการเมืองที่ขับเคลื่อนเทคโนโลยีชีวภาพในปัจจุบันหรือไม่?",
+   "key_en": "Want to stay on top of the science and politics driving biotech today?",
+   "tags": [
+    "onc",
+    "deal"
+   ],
+   "points": [
+    "ต้องการอยู่เหนือวิทยาศาสตร์และการเมืองที่ขับเคลื่อนเทคโนโลยีชีวภาพในปัจจุบันหรือไม่?",
+    "ลงทะเบียนเพื่อรับจดหมายข่าวเทคโนโลยีชีวภาพของเราในกล่องจดหมายของคุณ",
+    "โอ้ เด็กคนนี้สมควรได้รับรางวัลออสการ์",
+    "(ขออภัยต่อ Nicky Hilton และมหาเศรษฐีทุกหนทุกแห่ง) ความจำเป็นที่ต้องรู้ในเช้าวันนี้ Bristol Myers Squibb กล่าวว่าบริษัทจะซื้อกิจการ Halia Therapeutics ที่เป็นของบริษัทเอกชนในราคาเริ่มต้น 1.8 พันล้านดอลลาร์ ซึ่งเป็นข้อตกลงที่สนับสนุนแนวทางการรักษาโรคเลือดของผู้ผลิตยา",
+    "ยาที่ทันสมัยที่สุดของ Halia ซึ่งยังอยู่ระหว่างการทดสอบกลางระยะ คือการรักษากลุ่มอาการ myelodysplastic ซึ่งเป็นมะเร็งไขกระดูกชนิดหนึ่ง",
+    "การเจริญเติบโตของเอ็มบริโอนอกมดลูกทั้งหมด นักวิทยาศาสตร์กำลังทำงานเพื่อยืดอายุของแบบจำลองเอ็มบริโอที่ได้มาจากสเต็มเซลล์นอกมดลูก",
+    "ที่มา: สถิติ, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Want to stay on top of the science and politics driving biotech today?",
+    "Sign up to get our biotech newsletter in your inbox.",
+    "Oh, this kid deserves an Oscar .",
+    "(Apologies to Nicky Hilton and billionaires everywhere.) The need-to-know this morning Bristol Myers Squibb said it will acquire privately held Halia Therapeutics for an initial $1.8 billion — a deal that bolsters the drugmaker’s pipeline of blood-disease treatments.",
+    "Halia’s most advanced drug, still in mid-stage testing, is a treatment for myelodysplastic syndrome, a type of bone marrow cancer.",
+    "Growing embryos entirely outside the womb Scientists are working to extend the lifespan of stem cell-derived embryo models outside the womb.",
+    "Source: STAT, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "stat-voyager-therapeutics-alzheimer-s-drug-fails-amid",
+   "kind": "trial",
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/?utm_campaign=rss",
+   "title": "สถิติ+: ยาอัลไซเมอร์ของ Voyager Therapeutics ล้มเหลวท่ามกลางโมเมนตัมเทาว์",
+   "title_en": "STAT+: Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
+   "key": "ความพ่ายแพ้เกิดขึ้นท่ามกลางความตื่นเต้นรอบตัวเทาในฐานะเป้าหมายที่เป็นไปได้ในการรักษาโรคอัลไซเมอร์ หลังจากการทดลองบำบัดจากไบโอเจนชะลอการเสื่อมถอยของการรับรู้ในการทดลองระยะที่ 2 โดยมีข้อแม้",
+   "key_en": "The setback comes amid excitement around tau as a potential target to treat Alzheimer’s disease after an experimental therapy from Biogen slowed cognitive decline — with caveats — in a Phase 2 trial .",
+   "tags": [
+    "mab",
+    "reg"
+   ],
+   "points": [
+    "ความพ่ายแพ้เกิดขึ้นท่ามกลางความตื่นเต้นรอบตัวเทาในฐานะเป้าหมายที่เป็นไปได้ในการรักษาโรคอัลไซเมอร์ หลังจากการทดลองบำบัดจากไบโอเจนชะลอการเสื่อมถอยของการรับรู้ในการทดลองระยะที่ 2 โดยมีข้อแม้",
+    "ความหวังก็คือการมุ่งเน้นไปที่เทาว์สามารถปูทางไปสู่คลื่นลูกใหม่ของยาอัลไซเมอร์ หลังจากที่ยาตัวแรกที่ได้รับการอนุมัติสำหรับโรคนี้ ซึ่งจัดการกับโปรตีนชนิดอื่นที่เรียกว่าอะไมลอยด์",
+    "การบำบัดด้วย RNA ที่เรียกว่า diranersen ต่างจากการรักษาด้วย Biogen ซึ่งหมายถึงการลดการผลิตโปรตีนเทา ส่วน Voyager's เป็นแอนติบอดีที่ทำหน้าที่ต่อต้านโปรตีนที่ผลิตในร่างกายแล้ว",
+    "ไปที่ STAT+ เพื่ออ่านเรื่องราวทั้งหมด...",
+    "ที่มา: สถิติ, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The setback comes amid excitement around tau as a potential target to treat Alzheimer’s disease after an experimental therapy from Biogen slowed cognitive decline — with caveats — in a Phase 2 trial .",
+    "The hope is that the focus on tau could pave the way to the next wave of Alzheimer’s drugs after the first approved drugs for the disease, which tackle a different protein called amyloid.",
+    "Unlike Biogen’s treatment, an RNA therapy called diranersen meant to cut production of the protein tau, Voyager’s is an antibody acting against proteins already produced in the body.",
+    "Continue to STAT+ to read the full story…",
+    "Source: STAT, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "stat-health-ai-regulatory-confusion-continues-and-fda",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
+   "title": "STAT+: ความสับสนด้านกฎระเบียบด้าน AI ด้านสุขภาพยังคงดำเนินต่อไป และ FDA เตือนนักการตลาดด้านการดูแลสุขภาพทางไกล GLP-1",
+   "title_en": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+   "key": "คุณกำลังอ่านจดหมายข่าว Health Tech ฉบับเว็บของ STAT คำแนะนำของเราเกี่ยวกับวิธีที่เทคโนโลยีเปลี่ยนแปลงวิทยาศาสตร์เพื่อชีวิต",
+   "key_en": "Y ou’re reading the web edition of STAT’s Health Tech newsletter, our guide to how technology is transforming the life sciences.",
+   "tags": [
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "คุณกำลังอ่านจดหมายข่าว Health Tech ฉบับเว็บของ STAT คำแนะนำของเราเกี่ยวกับวิธีที่เทคโนโลยีเปลี่ยนแปลงวิทยาศาสตร์เพื่อชีวิต",
+    "ลงทะเบียนเพื่อรับสินค้าทางกล่องจดหมายของคุณทุกวันอังคารและพฤหัสบดี",
+    "เป็นช่วงเวลาที่เต็มไปด้วยการเดินทางของปีสำหรับทีมเทคโนโลยีด้านสุขภาพของ STAT",
+    "สัปดาห์ที่แล้ว ฉันอยู่ที่ชิคาโกในการประชุมประจำปีที่ใหญ่ที่สุดของนักรังสีวิทยา, Brittany’s ในออสเตรเลียซึ่งครอบคลุมการประชุมใหญ่ๆ เกี่ยวกับ AI การดูแลสุขภาพ และ Mario’s ในยูทาห์ในการติดตามกฎระเบียบของ AI อย่าพลาดเอกสารของเขาด้านล่างนี้",
+    "หากคุณต้องการแบ่งปันความคิดเห็นของคุณเกี่ยวกับสิ่งที่เกิดขึ้นด้านสุขภาพและ biopharma AI ในปีนี้ วันนี้เป็นวันสุดท้ายในการกรอกบัตรบิงโก AI ด้านสุขภาพของ Brittany",
+    "คุณยังสามารถคาดการณ์สิ่งที่จะเกิดขึ้นในปีหน้าได้ และคำตอบบางส่วนจะแสดงในการพยากรณ์โรค AI ฉบับอนาคตในวันพุธ",
+    "ที่มา: สถิติ, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Y ou’re reading the web edition of STAT’s Health Tech newsletter, our guide to how technology is transforming the life sciences.",
+    "Sign up to get it delivered in your inbox every Tuesday and Thursday.",
+    "It’s a travel-packed time of year for STAT’s health tech team.",
+    "Last week I was in Chicago at the biggest yearly meeting of radiologists, Brittany’s in Australia covering major conferences in health care AI, and Mario’s in Utah tracking AI regulation — don’t miss his dispatch below.",
+    "If you want to share your take on what happened in health and biopharma AI this year, today’s the last day to fill out Brittany’s health AI bingo card .",
+    "You can also make your predictions for what will happen next year, and some answers will feature in future issues of AI Prognosis, on Wednesdays.",
+    "Source: STAT, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
   {
    "id": "dr-sharma-on-til-and-mri-adapted-neoadjuvant",
    "kind": "news",
@@ -3666,200 +4041,6 @@
     "Enrolls ITGB6-expressing tumors: head and neck, NSCLC, esophageal/gastric, colorectal, endometrial, urothelial and breast",
     "Sutro’s second wholly owned ADC in the clinic in under a year; first data expected H2 2027"
    ]
-  },
-  {
-   "id": "kl-p301-cognition",
-   "kind": "trial",
-   "date": "2026-10-20",
-   "source": "J Alzheimer’s Dis / ScienceAlert",
-   "url": "https://www.sciencealert.com/probiotics-may-protect-from-signs-of-early-cognitive-decline-clinical-trial-finds",
-   "tags": [
-    "probio",
-    "research",
-    "asia"
-   ],
-   "title": "RCT เกาหลี: โพรไบโอติก KL-P301 ลด pTau181 ในผู้สูงอายุที่ความจำเริ่มถดถอย",
-   "title_en": "Korean RCT: probiotic KL-P301 lowers pTau181 in early cognitive impairment",
-   "key": "โพรไบโอติก 3 สายพันธุ์ 24 สัปดาห์ ลด pTau181 ในเลือดและคะแนน CDR ดีขึ้นกว่ายาหลอก",
-   "key_en": "24 weeks of a three-strain probiotic lowered plasma pTau181 and improved CDR scores vs placebo",
-   "points": [
-    "RCT double-blind 24 สัปดาห์ จากกลุ่ม GARD ประเทศเกาหลีใต้ สุ่ม 100 ราย วิเคราะห์ 87 ราย",
-    "KL-P301: B. animalis, L. fermentum, L. brevis",
-    "pTau181 ในเลือดลดลงและคะแนน Clinical Dementia Rating ดีกว่ายาหลอกอย่างมีนัยสำคัญ IL-1β ลดลงมากกว่า",
-    "บทความไม่ได้ให้ตัวเลข effect size ตีพิมพ์ใน Journal of Alzheimer’s Disease"
-   ],
-   "points_en": [
-    "24-week double-blind RCT from Korea’s GARD cohort; 100 randomized, 87 analysed",
-    "KL-P301: B. animalis, L. fermentum, L. brevis",
-    "Plasma pTau181 fell and CDR scores improved significantly vs placebo; IL-1β declined more",
-    "Published in Journal of Alzheimer’s Disease; effect sizes not reported in the article"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "sequencing-review",
-   "date": "2026-10-14",
-   "source": "MDLinx",
-   "url": "https://www.mdlinx.com/article/ash-2026-look-ahead-where-bispecific-and-car-t-sequencing-stands-in-myeloma-and-lymphoma/1xw2w13L6iRmzaNMSVXovn",
-   "title": "บทวิเคราะห์: ควรใช้ CAR-T หรือ bispecific ก่อน ในมะเร็ง myeloma และต่อมน้ำเหลือง",
-   "title_en": "Where bispecific and CAR-T sequencing stands in myeloma and lymphoma",
-   "tags": [
-    "car-t",
-    "mab",
-    "research",
-    "modality",
-    "cgt",
-    "io"
-   ],
-   "points": [
-    "บทความมองไปข้างหน้าก่อน ASH 2026 (12–15 ธ.ค. นิวออร์ลีนส์) เรื่องลำดับการใช้ bispecific และ CAR-T ใน myeloma และ lymphoma",
-    "ข้อมูลอนุมัติล่าสุด: epcoritamab + R2 ใน follicular lymphoma (พ.ย. 2025), liso-cel ใน marginal zone lymphoma (ธ.ค. 2025) และ teclistamab + daratumumab ใน myeloma (มี.ค. 2026)",
-    "IMWG 2025 แนะนำให้ใช้ BCMA CAR-T ก่อน BCMA bispecific เมื่อผู้ป่วยเหมาะกับทั้งสองและเข้าถึงได้เท่ากัน",
-    "ถ้าโรคลุกลามเร็ว อาจเริ่ม bispecific ที่หาได้ทันที แต่ถ้ายังหวังใช้ CAR-T ให้เก็บ T cell ก่อน หรือเว้นอย่างน้อย 4 สัปดาห์ก่อน apheresis",
-    "ถ้าโรคลุกลามระหว่างหรือหลัง BCMA bispecific ไม่นาน ควรเปลี่ยนไปใช้กลไกหรือเป้าหมายอื่น",
-    "Cevostamab (FcRH5×CD3) ตอบสนอง 44.3% ที่ขนาดแนะนำ และ 60.6% ในผู้ที่ไม่เคยได้ BCMA",
-    "งานใน Leukemia (ต.ค. 2026) พบ ROR1 สูงขึ้นใน mantle cell lymphoma ที่ดื้อทั้ง BTK inhibitor และ CD19 CAR-T แต่ยังเป็นงานพรีคลินิกขนาดเล็ก",
-    "ผู้เขียนเตือนว่ารูปแบบพิษของ bispecific กับ CAR-T ไม่ควรถือว่าเหมือนกัน ต้องมีระบบเฝ้าระวัง CRS ที่ชัดเจน"
-   ],
-   "kind": "paper",
-   "key": "ใน myeloma ควรใช้ CAR-T ก่อน bispecific ถ้าเข้าถึงได้เท่ากัน",
-   "added": "2026-12-08",
-   "key_en": "In myeloma, use CAR-T before a bispecific when access is equal",
-   "points_en": [
-    "A pre-ASH 2026 (Dec 12–15, New Orleans) look at sequencing bispecifics and CAR-T in myeloma and lymphoma",
-    "Recent approvals: epcoritamab + R2 in FL (Nov 2025), liso-cel in marginal zone lymphoma (Dec 2025), teclistamab + daratumumab in myeloma (Mar 2026)",
-    "IMWG 2025 favors BCMA CAR-T before a BCMA bispecific when both are suitable and equally accessible",
-    "With rapid progression, an available bispecific may come first; collect T cells beforehand or allow ≥4 weeks washout before apheresis",
-    "After progression on or soon after a BCMA bispecific, switch mechanism or target",
-    "Cevostamab (FcRH5×CD3): 44.3% response at the recommended dose, 60.6% in BCMA-naive patients",
-    "A Leukemia study (Oct 2026) found higher ROR1 in MCL resistant to BTK inhibitors and CD19 CAR-T; small and mostly preclinical",
-    "Authors warn bispecific and CAR-T toxicity patterns differ; clear CRS pathways are needed"
-   ]
-  },
-  {
-   "id": "ostia-patent-wo2026178627",
-   "kind": "news",
-   "date": "2026-10-05",
-   "source": "Ostia Sciences / GlobeNewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/10/05/3374713/0/en/ostia-sciences-publishes-second-international-patent-application-covering-the-sorbitol-switch-that-drives-production-of-phosphorylated-lantibiotics.html",
-   "tags": [
-    "probio",
-    "patent"
-   ],
-   "title": "สิทธิบัตร: Ostia เผยแพร่คำขอ PCT ฉบับที่ 2 คุ้มครองระบบ synbiotic SALI-10 + sorbitol",
-   "title_en": "Patent: Ostia publishes second PCT application covering the SALI-10 + sorbitol synbiotic",
-   "key": "คำขอสิทธิบัตร WO 2026/178627 คุ้มครองการใช้ sorbitol กระตุ้นการผลิต lantibiotic จากโพรไบโอติก SALI-10",
-   "key_en": "WO 2026/178627 covers using sorbitol to boost lantibiotic production by the SALI-10 probiotic",
-   "points": [
-    "คำขอ PCT WO 2026/178627 เผยแพร่ 3 ก.ย. 2026 วันยื่น 19 ก.พ. 2026 สิทธิ์ก่อนวันที่ 28 ก.พ. 2025",
-    "คุ้มครองวิธี การใช้ และองค์ประกอบ S. salivarius SALI-10 คู่กับ sorbitol เป็น synbiotic",
-    "รายงานตรวจค้นจากสำนักสิทธิบัตรแคนาดาชี้ว่ามีขั้นการประดิษฐ์ที่สูงขึ้นในบางข้อถือสิทธิ แต่ไม่ใช่ทุกข้อ และยังไม่ใช่สิทธิบัตรที่ได้รับจดทะเบียน",
-    "เป็นตระกูลสิทธิบัตรที่ 2 ต่อจาก WO 2023/150887 ที่คุ้มครองสายพันธุ์และเปปไทด์"
-   ],
-   "points_en": [
-    "PCT WO 2026/178627 published Sept 3, 2026; filed Feb 19, 2026; priority Feb 28, 2025",
-    "Covers methods, uses and compositions pairing S. salivarius SALI-10 with sorbitol as a synbiotic",
-    "Canadian search report found inventive step for some claims, not all; not yet a granted patent",
-    "Second family after WO 2023/150887, which covers the strain and peptides"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "upc-bcma-cart-patent-2seventy-jnj",
-   "kind": "news",
-   "date": "2026-09-08",
-   "source": "Evolve IP",
-   "url": "https://evolve-ip.com/thinking-beyond-the-sequence-car-t-cell-therapy-litigation-at-the-upc-2seventy-bio-v-johnson-johnson-upc_cfi_029-2026/",
-   "title": "คดีสิทธิบัตร CAR-T เป้า BCMA ที่ศาล UPC: 2seventy bio (BMS) ฟ้อง J&J/Legend กรณี Carvykti",
-   "title_en": "BCMA CAR-T patent fight at the UPC: 2seventy bio (BMS) v J&J/Legend over Carvykti",
-   "key": "สิทธิบัตร EP 3689383 ไม่จำกัดลำดับ จึงครอบคลุม CAR-T เป้า BCMA ทุกตัว รวม Carvykti ที่ขายได้ ~1.9 พันล้านดอลลาร์ในปี 2025",
-   "key_en": "EP 3689383 has no sequence limits, covering any anti-BCMA CAR-T including Carvykti (~$1.9B 2025 sales)",
-   "tags": [
-    "patent",
-    "car-t",
-    "cgt",
-    "onc"
-   ],
-   "points": [
-    "คดี 2seventy bio v Johnson & Johnson (UPC_CFI_029/2026) ที่ศาล UPC สาขาบรัสเซลส์ ฟ้องจำเลย 18 บริษัท ได้แก่ J&J, Janssen 13 บริษัท และ Legend Biotech 4 บริษัท",
-    "สิทธิบัตร EP 3689383 (divisional) ได้รับ 31 ธ.ค. 2025 รัฐบาลสหรัฐฯ (NIH) อนุญาตให้ 2seventy ใช้ วันลำดับความสำคัญราว 14 ปีก่อน",
-    "ข้อถือสิทธิ 1 คลุมองค์ประกอบ T cell ที่แสดง CAR ต่อ BCMA เพื่อรักษา multiple myeloma โดยไม่จำกัดลำดับ จึงครอบคลุมทั้ง Abecma และ Carvykti",
-    "Abecma (scFv จากหนู) ขายได้ 427 ล้านดอลลาร์ทั่วโลกในปี 2025 ส่วน Carvykti (VHH จากลามะ 2 โดเมน) ขายได้ราว 1.9 พันล้านดอลลาร์",
-    "มีการคัดค้านที่ EPO ตั้งแต่วันออกสิทธิบัตร และคำฟ้องเพิกถอนแย้งที่ UPC นัดพิจารณา 23 มี.ค. 2027",
-    "ในอังกฤษ Janssen ยื่นเพิกถอนต่อรัฐบาลสหรัฐฯ (ก.พ. 2026) ฝ่ายสหรัฐฯ/2seventy ฟ้องแย้งเรียกค่าเสียหายแทนคำสั่งห้าม นัดพิจารณา มี.ค. 2027",
-    "ผู้เขียนคาดว่าประเด็นหลักจะเป็นขั้นการประดิษฐ์ที่สูงขึ้น (inventive step) และยังไม่มีคำตัดสินในเนื้อหา"
-   ],
-   "points_en": [
-    "2seventy bio v Johnson & Johnson (UPC_CFI_029/2026) at the UPC Brussels Local Division targets 18 defendants: J&J, 13 Janssen companies and 4 Legend Biotech companies.",
-    "Divisional patent EP 3689383, granted Dec 31, 2025, is licensed to 2seventy by the US Government (NIH); priority is about 14 years old.",
-    "Claim 1 covers CAR-T compositions against BCMA for multiple myeloma with no sequence limits, so it reads on both Abecma and Carvykti.",
-    "Abecma (murine scFv) had $427M worldwide sales in 2025; Carvykti (two llama VHH domains) about $1.9B.",
-    "An EPO opposition was filed on grant day, and UPC revocation counterclaims are set for hearing on March 23, 2027.",
-    "In the UK Janssen sued the US to revoke (Feb 2026); the US and 2seventy counterclaimed for damages rather than an injunction, with trial listed for March 2027.",
-    "The author expects inventive step to be the main battleground; no merits decision yet."
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "id": "dc-vaccine-review",
-   "kind": "paper",
-   "date": "2026-07-24",
-   "source": "Frontiers in Immunology",
-   "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1902454/full",
-   "tags": [
-    "dc",
-    "io",
-    "onc",
-    "research",
-    "asia"
-   ],
-   "title": "Frontiers in Immunology: ภาพรวมวัคซีน dendritic cell ในการรักษามะเร็ง",
-   "title_en": "Dendritic cell-based vaccines in cancer immunotherapy: a review",
-   "key": "วัคซีน dendritic cell ปลอดภัยและมีผลในบางมะเร็ง แต่ได้ผลดีที่สุดเมื่อใช้ร่วมกับยาอื่น",
-   "key_en": "Dendritic cell vaccines are safe with activity in some cancers, but work best in combinations",
-   "points": [
-    "รีวิวจาก West China Hospital ครอบคลุมวัคซีน DC 3 แบบ: tumor lysate, neoantigen และ DC-derived vesicles",
-    "DCVax-L ใน glioblastoma รายใหม่: OS มัธยฐาน 19.3 vs 16.5 เดือน, รอดชีวิต 5 ปี 13.0% vs 5.7%",
-    "FDC101 ใน AML (n=20): รอดชีวิต 5 ปี 75%; KSD-101 ในโรคจาก EBV: CR ทั้ง 9 ราย",
-    "ข้อจำกัดคือความหลากหลายของ DC สภาพกดภูมิในเนื้องอก และต้นทุนการผลิตสูง จึงเสนอใช้ร่วมกับเคมีบำบัด รังสี หรือ checkpoint inhibitor"
-   ],
-   "points_en": [
-    "West China Hospital review of three DC platforms: tumor lysate, neoantigen and DC-derived vesicles",
-    "DCVax-L in newly diagnosed GBM: median OS 19.3 vs 16.5 months; 5-year survival 13.0% vs 5.7%",
-    "FDC101 in AML (n=20): 75% 5-year OS; KSD-101 in EBV disease: all 9 patients achieved CR",
-    "Limits include DC heterogeneity, tumor immunosuppression and high manufacturing cost; combinations proposed"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "cellxlife-mayo-dc",
-   "kind": "news",
-   "date": "2026-06-16",
-   "source": "BioPharm International",
-   "url": "https://www.biopharminternational.com/view/cellxlife-licenses-mayo-clinic-fr-alpha-targeting-dendritic-cell-vaccine-ovarian-cancer",
-   "tags": [
-    "dc",
-    "io",
-    "deal",
-    "onc"
-   ],
-   "title": "CellxLife ได้สิทธิ์วัคซีน dendritic cell เป้า FRα ของ Mayo Clinic สำหรับมะเร็งรังไข่",
-   "title_en": "CellxLife licenses Mayo Clinic’s FRα-targeting dendritic cell vaccine for ovarian cancer",
-   "key": "วัคซีน dendritic cell ของ Mayo Clinic สำหรับมะเร็งรังไข่ถูก license ออกเพื่อเดินหน้า Phase 2",
-   "key_en": "Mayo Clinic’s ovarian cancer dendritic cell vaccine licensed out to advance in Phase 2",
-   "points": [
-    "วัคซีน DC จากเซลล์ผู้ป่วยเอง เป้า folate receptor alpha (FRα) ในมะเร็งรังไข่กลับเป็นซ้ำหรือความเสี่ยงสูง",
-    "กลไกคู่: ฆ่าเซลล์ที่มี FRα และกระตุ้น Th17 เพื่อต้าน Treg",
-    "บริษัทอ้าง Phase 1 ราว 40% ปลอดมะเร็งนานอย่างน้อย 10 ปี เทียบเกณฑ์ประวัติราว 10% (ยังไม่มีการตีพิมพ์ยืนยัน)",
-    "อยู่ใน Phase 2 สองการศึกษา ยังไม่ได้รับอนุมัติ"
-   ],
-   "points_en": [
-    "Autologous DC vaccine targeting folate receptor alpha (FRα) in recurrent or high-risk ovarian cancer",
-    "Dual mechanism: kills FRα+ cells and induces Th17 cells that counter Tregs",
-    "Companies cite ~40% of Phase 1 patients cancer-free for 10+ years vs a ~10% benchmark (not peer-reviewed)",
-    "In two Phase 2 trials; not approved"
-   ],
-   "added": "2026-12-08"
   }
  ],
  "calendar": [
@@ -4049,43 +4230,6 @@
  ],
  "weekly": [
   {
-   "id": "2026-w50",
-   "start": "2026-12-07",
-   "end": "2026-12-11",
-   "title": "สรุปสัปดาห์ 7–11 ธ.ค. 2026",
-   "title_en": "Week of Dec 7–11, 2026",
-   "summary": [
-    "SABCS 2026: ADC sac-TMT ของ Merck/Kelun ลงตีพิมพ์ใน NEJM ผล Phase 3 (71 ศูนย์ในจีน) ในมะเร็งเต้านม TNBC ที่ยังไม่เคยรักษา ขึ้นท้าชิง AstraZeneca และ Gilead",
-    "ดีลเด่น: Sobi จ่าย 100 ล้านดอลลาร์ล่วงหน้า (รวมสูงสุด 4.4 พันล้าน) ให้ Ribo บริษัท siRNA ของจีน และ Roche ซื้อ Progentos สูงสุด 1.45 พันล้านดอลลาร์ ได้ยาสร้างไมอีลินสำหรับ MS",
-    "ทีเซลล์บำบัด: neldaleucel (ไม่ดัดแปลงยีน) ให้ ORR 67% ในต่อมน้ำเหลืองที่ 83% เคยได้ CAR-T มาแล้ว และงานใน Blood จากผู้ป่วย axi-cel 585 รายชี้ระดับ IL-15 ก่อนให้ CAR-T บอกความเสี่ยงพิษต่อระบบประสาท",
-    "วัคซีนมะเร็ง: วัคซีนมะเร็งเต้านม alpha-lactalbumin ของ Anixa กระตุ้นภูมิได้ 74% ใน Phase 1 ขณะที่ FDA ปรับแนวทางกำกับ mRNA ก่อนยื่น intismeran",
-    "FDA ให้ Breakthrough Therapy แก่ ADC เป้า DLL3 'zoci' ของ Zai Lab (ORR 39%) แต่ขอ REMS ความปลอดภัยตับก่อนอนุมัติ bezuclastinib ทำหุ้น Cogent ร่วงเกือบ 30%",
-    "AbbVie/Genmab เลื่อนยื่น FDA ยา bispecific Epkinly ใน DLBCL รายใหม่ หลังพบข้อมูลคลาดเคลื่อน และ Enara Bio ระดมทุน 117 ล้านดอลลาร์พัฒนา T-cell engager จาก 'dark genome'",
-    "จีนและไทย: Sanofi ตัดงานวิจัยคลินิกราวหนึ่งในห้าแต่เร่งดีลจีน ขณะที่ไทยหารือ Oxford ผลักดัน 'Siam Medica' ศูนย์ค้นพบยาและวัคซีนด้วย organoid"
-   ],
-   "summary_en": [
-    "SABCS 2026: Merck/Kelun's ADC sac-TMT published Phase 3 results (71 centers in China) in NEJM in untreated advanced TNBC, challenging AstraZeneca and Gilead",
-    "Top deals: Sobi pays $100M upfront (up to $4.4B) to Chinese siRNA biotech Ribo, and Roche buys Progentos for up to $1.45B, adding a myelin-repair MS drug",
-    "T-cell therapy: non-engineered neldaleucel hits 67% ORR in lymphoma where 83% had prior CAR-T, and a Blood study of 585 axi-cel patients links pre-infusion IL-15 to neurotoxicity risk",
-    "Cancer vaccines: Anixa's alpha-lactalbumin breast cancer vaccine drew a 74% immune response in Phase 1, while FDA revamps mRNA policy ahead of the intismeran filing",
-    "FDA grants Breakthrough Therapy to Zai Lab's DLL3 ADC zoci (39% ORR) but asks for a liver-safety REMS before approving bezuclastinib, sending Cogent shares down nearly 30%",
-    "AbbVie/Genmab delay the US filing of bispecific Epkinly in frontline DLBCL after a data discrepancy, and Enara Bio raises $117M for 'dark genome' T-cell engagers",
-    "China and Thailand: Sanofi trims about a fifth of clinical research but will speed China dealmaking, while Thailand courts Oxford for its organoid-based 'Siam Medica' drug and vaccine push"
-   ],
-   "watch": "สัปดาห์หน้า: ASH 2026 (12–15 ธ.ค.) ข้อมูล CAR-T และ bispecific รวม AZD0120 (14 ธ.ค.) และ late-breaking (15 ธ.ค.) ตามด้วย PDUFA anito-cel 23 ธ.ค.",
-   "watch_en": "Next week: ASH 2026 (Dec 12–15) with CAR-T and bispecific data incl. AZD0120 (Dec 14) and late-breakers (Dec 15), then the anito-cel PDUFA on Dec 23",
-   "top": [
-    "sacituzumab-tirumotecan-in-untreated-advanced-triple-negative-breast",
-    "sobi-bets-up-to-4-4b-on-china",
-    "roche-progentos-ms",
-    "neldaleucel-apollo-nhl",
-    "anixa-alpha-lactalbumin-vaccine-sabcs",
-    "zoci-dll3-adc-btd-epnec",
-    "cogent-bezuclastinib-sm-rems",
-    "epkinly-1l-dlbcl-filing-delay"
-   ]
-  },
-  {
    "id": "2026-w49",
    "start": "2026-12-01",
    "end": "2026-12-07",
@@ -4115,6 +4259,40 @@
     "wuxi-hangzhou-hp",
     "merck-biotechne"
    ]
+  },
+  {
+   "id": "2026-w50",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "title": "สรุปสัปดาห์ 7–11 ธ.ค. 2026",
+   "title_en": "Week of Dec 7–11, 2026",
+   "summary": [
+    "อย. ขึ้นทะเบียน CAR-T ฝีมือคนไทยครั้งแรก คาดราคาถูกลง 3–4 เท่าจากยานำเข้า",
+    "In vivo CAR-T ตัวแรกของ CARsgen ทำให้ผู้ป่วยมะเร็งต่อมน้ำเหลืองตอบสนอง 5 จาก 6 ราย",
+    "Enara ได้ 117 ล้านดอลลาร์ นำ ENA101 ซึ่งจับแอนติเจน 'Darkfox' เข้าทดลองในคนได้เร็วสุดไตรมาส 1 ปี 2027",
+    "FDA ไม่อนุมัติ ivonescimab เพราะไม่ช่วยให้รอดชีวิตนานขึ้นอย่างมีนัยสำคัญ",
+    "Biosimilar ของ Keytruda ผ่าน Phase 3 แล้ว สิทธิบัตรหลักในสหรัฐฯ หมด ธ.ค. 2028",
+    "CAR-T anito-cel สำหรับ myeloma รอ FDA ตัดสิน 23 ธ.ค. 2026"
+   ],
+   "summary_en": [
+    "Thai FDA registers the first Thai-made CAR-T, expected to cost a third to a quarter of imports",
+    "CARsgen's first in vivo CAR-T produced responses in 5 of 6 lymphoma patients",
+    "Enara raised $117M to take ENA101, which targets the 'Darkfox' antigen, into the clinic as soon as Q1 2027",
+    "FDA rejects ivonescimab because it did not significantly extend survival",
+    "Keytruda biosimilar passes Phase 3; the core US patent expires December 2028",
+    "BCMA CAR-T anito-cel for myeloma awaits FDA decision on Dec 23, 2026"
+   ],
+   "watch": "สัปดาห์หน้า: ASH 2026 Annual Meeting (ถึง 15 ธ.ค.); PDUFA: anito-cel (CAR-T ต้าน BCMA) ใน multiple myeloma",
+   "watch_en": "Next: ASH 2026 Annual Meeting (to Dec 15); PDUFA: anito-cel (BCMA CAR-T) in multiple myeloma",
+   "top": [
+    "thai-protacar",
+    "carsgen-ct1182",
+    "enara-ena101-series-c",
+    "ivonescimab-crl",
+    "samsung-sb27",
+    "kite-ash-anitocel"
+   ],
+   "auto": true
   }
  ],
  "updated_time": "16:00"

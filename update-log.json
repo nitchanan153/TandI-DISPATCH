@@ -1,7 +1,7 @@
 {
- "run": "2026-12-10T15:54:55+07:00",
+ "run": "2026-12-11T19:00:42+07:00",
  "slot": "16:00",
- "since": "2026-12-09T15:54+07:00",
+ "since": "2026-12-10T04:00+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -10,23 +10,23 @@
   },
   "EMA": {
    "ok": true,
-   "entries": 8,
-   "kept": 0
+   "entries": 10,
+   "kept": 2
   },
   "BioPharma Dive": {
    "ok": true,
    "entries": 10,
-   "kept": 3
+   "kept": 2
   },
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 9
+   "kept": 7
   },
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 0
+   "kept": 4
   },
   "BioSpace": {
    "ok": true,
@@ -35,38 +35,38 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 58,
-   "kept": 5
+   "entries": 55,
+   "kept": 8
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 20
+   "kept": 36
   },
   "Google News: CGT": {
    "ok": true,
-   "entries": 0,
+   "entries": 1,
    "kept": 0
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 5,
+   "entries": 3,
    "kept": 0
   },
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 6
+   "kept": 4
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 31,
-   "kept": 7
+   "entries": 37,
+   "kept": 13
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 13,
-   "kept": 4
+   "entries": 14,
+   "kept": 9
   },
   "Google News: dendritic cell": {
    "ok": true,
@@ -74,13 +74,14 @@
    "kept": 5
   },
   "Google News: probiotics": {
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "entries": 46,
+   "kept": 23
   },
   "Google News: biosimilar": {
    "ok": true,
    "entries": 46,
-   "kept": 10
+   "kept": 23
   },
   "PubMed: car-t": {
    "ok": true,
@@ -89,38 +90,35 @@
   },
   "PubMed: dc": {
    "ok": true,
-   "entries": 0,
-   "kept": 0
+   "entries": 2,
+   "kept": 2
   },
   "PubMed: modality": {
    "ok": true,
-   "entries": 4,
+   "entries": 3,
    "kept": 3
   },
   "PubMed: probio": {
    "ok": true,
-   "entries": 0,
-   "kept": 0
+   "entries": 1,
+   "kept": 1
   }
  },
- "candidates": 75,
- "added": 15,
+ "candidates": 145,
+ "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "six-takeaways-from-bel-n-garijo-s-pipeline",
-  "exclusive-siddhartha-mukherjee-steps-down-as-manas-ceo",
-  "sanofi-gives-up-on-nurix-s-stat6-work",
-  "sanofi-cuts-16-assets-in-major-r-d",
-  "dr-sharma-on-til-and-mri-adapted-neoadjuvant",
-  "keynote-b49-analyses-identify-pd-l1-positive-hr",
-  "merck-kelun-s-adc-sac-tmt-looks-to",
-  "enara-raises-117m-via-big-pharma-backed-series",
-  "dr-pusztai-on-adjuvant-pembrolizumab-in-residual-tnbc",
-  "neoadjuvant-famitinib-plus-camrelizumab-chemo-improves-pcr-rate",
-  "working-up-fatigue-during-checkpoint-inhibitor-therapy",
-  "sac-tmt-famitinib-and-adjuvant-pembrolizumab-headline-tnbc",
-  "biologic-patent-fights-now-end-with-a-launch",
-  "teaching-the-immune-system-to-stop-breast-cancer",
-  "pb019-biosimilar-deal-signed-for-us-and-canada"
+  "meeting-highlights-from-the-committee-for-medicinal-products",
+  "new-medicine-for-rare-progressive-bile-duct-disease",
+  "for-epicrispr-s-ceo-fshd-is-personal-now",
+  "pain-biotech-with-assets-from-korea-china-aims",
+  "voyager-shelves-tau-targeting-alzheimer-s-drug-following",
+  "bristol-myers-to-buy-blood-disorder-biotech-halia",
+  "priothera-gets-90m-for-leukemia-candidate-shelved-by",
+  "dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal",
+  "stat-biotech-s-year-of-magical-thinking-held",
+  "stat-voyager-therapeutics-alzheimer-s-drug-fails-amid",
+  "stat-health-ai-regulatory-confusion-continues-and-fda",
+  "lipid-kinase-pi5p4k-suppresses-dendritic-cell-driven-anti"
  ]
 }
