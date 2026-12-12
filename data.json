@@ -1,7 +1,327 @@
 {
  "updated": "2026-12-12",
- "next_update": "2026-12-12",
+ "next_update": "2026-12-13",
  "items": [
+  {
+   "id": "fda-approves-first-treatment-for-primary-pyruvate-dehydrogenase",
+   "kind": "news",
+   "date": "2026-12-12",
+   "added": "2026-12-12",
+   "added_time": "16:00",
+   "source": "FDA",
+   "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+   "title": "FDA อนุมัติการรักษาครั้งแรกสำหรับภาวะพร่อง pyruvate dehydrogenase Complex หลัก",
+   "title_en": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
+   "key": "FDA อนุมัติการรักษาครั้งแรกสำหรับภาวะพร่อง pyruvate dehydrogenase Complex หลัก",
+   "key_en": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
+   "tags": [
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "FDA อนุมัติการรักษาครั้งแรกสำหรับภาวะขาดไพรูเวตดีไฮโดรจีเนสชนิดปฐมภูมิ",
+    "ที่มา: อย., 2026-12-12. สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency.",
+    "Source: FDA, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "sanofi-s-shakeup-lilly-s-patent-cliff-plans",
+   "kind": "news",
+   "date": "2026-12-12",
+   "added": "2026-12-12",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/sanofis-shakeup-lillys-patent-cliff-plans-and-more/",
+   "title": "การสั่นคลอนของซาโนฟี่; แผนหน้าผาสิทธิบัตรของลิลลี่ และอีกมากมาย",
+   "title_en": "Sanofi's shakeup; Lilly's patent cliff plans; and more",
+   "key": "ยินดีต้อนรับกลับสู่ Endpoints Weekly ฉบับใหม่!",
+   "key_en": "Welcome back to another edition of Endpoints Weekly!",
+   "tags": [
+    "patent"
+   ],
+   "points": [
+    "ยินดีต้อนรับกลับสู่ Endpoints Weekly ฉบับใหม่!",
+    "เรากำลังเข้าใกล้ปีใหม่อย่างรวดเร็ว แต่นั่นไม่ได้หมายความว่าข่าวจะชะลอตัวลง",
+    "ตรวจสอบให้แน่ใจว่าได้ล็อคไว้ใน Endpoints ตลอดเวลา ...",
+    "ที่มา: Endpoints News, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Welcome back to another edition of Endpoints Weekly!",
+    "We're fast approaching the new year but that doesn't mean the news is slowing down.",
+    "Make sure to keep it locked in at Endpoints for all the ...",
+    "Source: Endpoints News, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "stat-myeloma-researchers-are-grappling-with-a-word",
+   "kind": "paper",
+   "date": "2026-12-12",
+   "added": "2026-12-12",
+   "added_time": "16:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
+   "title": "สถิติ+: นักวิจัย Myeloma กำลังต่อสู้กับคำที่ครั้งหนึ่งเคยรู้สึกว่าเข้าถึงไม่ได้: การรักษา",
+   "title_en": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
+   "key": "สิ่งแรกที่ Tyler Beck เล่าถึงการได้ยินจากผู้เชี่ยวชาญด้านเนื้องอกวิทยาของเขาเมื่อพวกเขาพบกันเมื่อปีที่แล้วก็คือ มะเร็งต่อมน้ำเหลืองหลายชนิด “สามารถรักษาให้หายขาดได้” วลีนั้นเปรียบเสมือนเทียนในความมืดขณะที่พ่อลูกสองวัย 36 ปีเดินทางเข้ารับการรักษา...",
+   "key_en": "The first thing Tyler Beck recalled hearing from his oncologist when they met last year was that multiple myeloma was “becoming curable.” That phrase was like a candle in the dark as the 36-year-old father of two journeyed through treatment…",
+   "tags": [
+    "onc",
+    "research"
+   ],
+   "points": [
+    "สิ่งแรกที่ Tyler Beck เล่าถึงการได้ยินจากผู้เชี่ยวชาญด้านเนื้องอกวิทยาของเขาเมื่อพวกเขาพบกันเมื่อปีที่แล้วก็คือ มะเร็งต่อมน้ำเหลืองหลายชนิด “สามารถรักษาให้หายขาดได้” วลีนั้นเปรียบเสมือนเทียนในความมืด ขณะที่พ่อลูกสองวัย 36 ปี เข้ารับการรักษาโรคมะเร็งเม็ดเลือด",
+    "มันเป็นแนวคิดที่ต่างไปจากเดิมอย่างสิ้นเชิง นับตั้งแต่มีการอธิบาย myeloma หลายตัวครั้งแรกเมื่อ 150 ปีก่อน ก็ถือว่ารักษาไม่หายเสมอมา",
+    "เมื่อเดือนกุมภาพันธ์ที่ผ่านมา กลุ่มผู้เชี่ยวชาญด้าน myeloma ได้จัดการประชุมสุดยอดสองวันในไมอามีเพื่อร่างคำจำกัดความแรกของการรักษาใน myeloma",
+    "ในเดือนกันยายน Nikhil Munshi นักวิจัยเกี่ยวกับมะเร็งเนื้องอกที่สถาบันมะเร็ง Dana-Farber ได้นำเสนอคำจำกัดความในการประชุม International Myeloma Society ในสกอตแลนด์",
+    "ตามคำจำกัดความนี้ เพื่อให้ถือว่าหายจากมะเร็งไขกระดูก ผู้ป่วยจะต้องหยุดการรักษาใดๆ เป็นเวลาอย่างน้อยห้าปี และไม่มีโรคที่ตรวจพบได้ใดๆ โดยอิงจากการตรวจด้วยภาพและการทดสอบระดับโมเลกุลในช่วงเวลานั้น",
+    "เมื่อเห็นและนำเสนอว่าความฝันที่เป็นจริง Munshi บอกกับ STAT",
+    "ที่มา: สถิติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The first thing Tyler Beck recalled hearing from his oncologist when they met last year was that multiple myeloma was “becoming curable.” That phrase was like a candle in the dark as the 36-year-old father of two journeyed through treatment for the blood cancer.",
+    "It was also a radical idea: Ever since multiple myeloma was first described 150 years before, it had always been considered incurable.",
+    "Last February, a group of myeloma experts convened for a two-day summit in Miami to draw up the first definition of cure in myeloma.",
+    "In September, Nikhil Munshi, a myeloma researcher at the Dana-Farber Cancer Institute, presented the definition at the International Myeloma Society meeting in Scotland.",
+    "According to this definition , to be considered cured of myeloma, patients must be off any kind of treatment for at least five years and not have any detectable disease based on imaging and molecular tests during that time.",
+    "Seeing and presenting that was a dream come true, Munshi told STAT.",
+    "Source: STAT, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "the-dual-role-of-interleukin-7-in-car",
+   "kind": "paper",
+   "date": "2026-12-12",
+   "added": "2026-12-12",
+   "added_time": "16:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43169108/",
+   "title": "บทบาทคู่ของ interleukin-7 ในการบำบัดเซลล์ CAR-T และการเกิดโรคภูมิต้านตนเอง",
+   "title_en": "The dual role of interleukin-7 in CAR-T cell therapy and autoimmune pathogenesis",
+   "key": "อินเตอร์ลิวคิน-7 (IL-7) เป็นตัวควบคุมส่วนกลางของการพัฒนาทีเซลล์ การอยู่รอด และการเพิ่มจำนวนแบบสภาวะสมดุล",
+   "key_en": "Interleukin-7 (IL-7) is a central regulator of T cell development, survival, and homeostatic proliferation.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "io"
+   ],
+   "points": [
+    "อินเตอร์ลิวคิน-7 (IL-7) เป็นตัวควบคุมส่วนกลางของการพัฒนาทีเซลล์ การอยู่รอด และการเพิ่มจำนวนแบบสภาวะสมดุล",
+    "ในการบำบัดด้วยภูมิคุ้มกันบำบัดและการสร้างภูมิคุ้มกันใหม่ คุณสมบัติเหล่านี้ได้กระตุ้นการใช้กลยุทธ์การส่งสัญญาณที่ออกแบบโดย IL-7 และ IL-7 แบบรีคอมบิแนนท์เพื่อส่งเสริมการฟื้นตัวของทีเซลล์และเพื่อเพิ่มความเหมาะสม, การขยายตัว และการคงอยู่ของไคเมอริกแอนติเจนรีเซพเตอร์ (CAR)-ทีเซลล์",
+    "อย่างไรก็ตาม ผลกระทบทางชีวภาพของ IL-7 ขึ้นอยู่กับบริบทและสามารถขยายออกไปเกินกว่าบทบาทมาตรฐานของมันในการสนับสนุนสภาวะสมดุลของทีเซลล์",
+    "ในโรคข้ออักเสบรูมาตอยด์ (RA) การออกฤทธิ์ที่เพิ่มขึ้นของแกนของรีเซพเตอร์ IL-7/IL-7 (IL-7R) ภายในไขข้ออักเสบมีส่วนเกี่ยวข้องในการกระตุ้นทีเซลล์อักเสบและการกระตุ้นเซลล์ไมอีลอยด์, การจัดหาโมโนไซต์, วิถีทางสร้างหลอดเลือดใหม่ และกลไกที่เกี่ยวข้องกับการก่อกระดูกและความเสียหายของข้อต่อ",
+    "การพึ่งพาบริบทนี้ก่อให้เกิดภาวะที่กลืนไม่เข้าคายไม่ออกในการรักษาสำหรับการบำบัดด้วยเซลล์ CAR-T ในโรคแพ้ภูมิตนเอง: การเสริมการส่งสัญญาณ IL-7 อาจสนับสนุนสมรรถภาพของเซลล์ CAR-T ในขณะที่การยับยั้งอย่างเป็นระบบของ IL-7 / IL-7R อาจลดทอนวงจรการอักเสบที่ทำให้เกิดโรค ในขณะที่อาจรบกวนกลไกที่ขึ้นกับ IL-7 ที่สนับสนุนสมรรถภาพและความคงอยู่ของเซลล์ T ในการรักษา",
+    "ไขข้ออักเสบเรื้อรังจัดให้มีแบบจำลองเนื้อเยื่อที่มีการจัดระเบียบเชิงพื้นที่ซึ่งสามารถตรวจสอบเครือข่ายสโตรมอล ภูมิคุ้มกัน และไซโตไคน์ที่เกี่ยวข้องกับการทำงานของเซลล์ที่ได้รับการออกแบบทางวิศวกรรม",
+    "ที่มา: Front Immunol (PubMed), 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Interleukin-7 (IL-7) is a central regulator of T cell development, survival, and homeostatic proliferation.",
+    "In immunotherapy and immune reconstitution settings, these properties have motivated the use of recombinant IL-7 and IL-7-engineered signaling strategies to promote T cell recovery and to enhance the fitness, expansion, and persistence of chimeric antigen receptor (CAR)-T cells.",
+    "However, the biological effects of IL-7 are context-dependent and can extend beyond its canonical role in supporting T cell homeostasis.",
+    "In rheumatoid arthritis (RA), increased activity of the IL-7/IL-7 receptor (IL-7R) axis within inflamed synovium has been implicated in inflammatory T cell and myeloid cell activation, monocyte recruitment, angiogenic pathways, and mechanisms associated with osteoclast formation and joint damage.",
+    "This context dependence creates a potential therapeutic dilemma for CAR-T cell therapy in autoimmune disease: augmentation of IL-7 signaling may support CAR-T cell fitness, whereas systemic IL-7/IL-7R inhibition might attenuate pathogenic inflammatory circuits while potentially interfering with IL-7-dependent mechanisms that support therapeutic T cell fitness and persistence.",
+    "Chronic synovitis provides a spatially organized tissue model in which stromal, immune, and cytokine networks can be examined in relation to engineered-cell function.",
+    "Source: Front Immunol (PubMed), 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "effects-of-dietary-supplements-on-high-sensitivity-c",
+   "kind": "paper",
+   "date": "2026-12-12",
+   "added": "2026-12-12",
+   "added_time": "16:00",
+   "source": "Nutrients (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43174950/",
+   "title": "ผลของผลิตภัณฑ์เสริมอาหารต่อระดับโปรตีน C-Reactive ความไวสูงในบุคคลที่มีสุขภาพดี: การทบทวนอย่างเป็นระบบและการวิเคราะห์เมตาเครือข่าย",
+   "title_en": "Effects of Dietary Supplements on High-Sensitivity C-Reactive Protein Levels in Healthy Individuals: A Systematic Review and Network Meta-Analysis",
+   "key": "ความเป็นมา: การอักเสบเรื้อรังระดับต่ำมีส่วนเกี่ยวข้องในการพัฒนาโรคหัวใจและหลอดเลือดและโรคเรื้อรังอื่นๆ",
+   "key_en": "Background: Chronic low-grade inflammation is implicated in the development of cardiometabolic and other chronic diseases.",
+   "tags": [
+    "probio",
+    "research",
+    "onc"
+   ],
+   "points": [
+    "ความเป็นมา: การอักเสบเรื้อรังระดับต่ำมีส่วนเกี่ยวข้องในการพัฒนาโรคหัวใจและหลอดเลือดและโรคเรื้อรังอื่นๆ",
+    "วัตถุประสงค์: เพื่อประเมินและเปรียบเทียบผลกระทบของผลิตภัณฑ์เสริมอาหารต่อ hsCRP, CRP และไซโตไคน์ที่ทำให้เกิดการอักเสบอย่างเป็นระบบ รวมถึง interleukin-6 (IL-6) และ Tumor necrosis factor-alpha (TNF-α) ในผู้ใหญ่ที่มีสุขภาพดีโดยใช้การวิเคราะห์เมตาแบบเครือข่าย",
+    "วิธีการ: การทดลองแบบสุ่มที่มีกลุ่มควบคุม (RCT) ที่มีระยะเวลาการแทรกแซงอย่างน้อย 8 สัปดาห์ได้รับการระบุผ่านทาง PubMed, Embase, Cochrane Library และ CINAHL",
+    "บทความที่มีสิทธิ์คือบทความที่ประเมินผลิตภัณฑ์เสริมอาหารเทียบกับยาหลอกหรืออาหารเสริมอื่นๆ ในผู้ใหญ่ที่มีสุขภาพดี",
+    "ผลลัพธ์หลักคือ hsCRP และ CRP; ผลลัพธ์รอง ได้แก่ IL-6 และ TNF-α",
+    "ข้อมูลถูกรวมเข้าด้วยกันโดยใช้การวิเคราะห์เมตาเครือข่ายเอฟเฟกต์แบบสุ่มแบบเบย์ โดยผลลัพธ์แสดงเป็นผลต่างค่าเฉลี่ยถ่วงน้ำหนัก (WMD) โดยมีช่วงเวลาที่น่าเชื่อถือ 95% (CrIs) และจัดอันดับโดยใช้พื้นผิวภายใต้การจัดอันดับสะสม (SUCRA)",
+    "ที่มา: สารอาหาร (PubMed), 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Background: Chronic low-grade inflammation is implicated in the development of cardiometabolic and other chronic diseases.",
+    "Objective: To systematically evaluate and compare the effects of dietary supplements on hsCRP, CRP, and pro-inflammatory cytokines including interleukin-6 (IL-6) and tumor necrosis factor-alpha (TNF-α) in healthy adults using a network meta-analysis.",
+    "Methods: Randomized controlled trials (RCTs) of at least 8-week intervention duration were identified through PubMed, Embase, the Cochrane Library, and CINAHL.",
+    "Eligible articles are those that assessed dietary supplements versus placebo or other supplements in healthy adults.",
+    "Primary outcomes were hsCRP and CRP; secondary outcomes included IL-6 and TNF-α.",
+    "Data were pooled using Bayesian random-effects network meta-analysis, with results expressed as weighted mean differences (WMDs) with 95% credible interval (CrIs) and ranked using surface under the cumulative ranking (SUCRA).",
+    "Source: Nutrients (PubMed), 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "from-dysbiosis-to-functional-ecosystem-failure-in-inflammatory",
+   "kind": "paper",
+   "date": "2026-12-12",
+   "added": "2026-12-12",
+   "added_time": "16:00",
+   "source": "Nutrients (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43174981/",
+   "title": "จากภาวะ Dysbiosis ไปจนถึงความล้มเหลวของระบบนิเวศในการทำงานของโรคลำไส้อักเสบ: กลไกของไมโครไบโอม ตัวชี้วัดทางชีวภาพ การบำบัด และการแพทย์ที่แม่นยำ - การทบทวนเชิงบรรยาย",
+   "title_en": "From Dysbiosis to Functional Ecosystem Failure in Inflammatory Bowel Disease: Microbiome Mechanisms, Biomarkers, Therapeutics, and Precision Medicine-A Narrative Review",
+   "key": "ไมโครไบโอมในลำไส้มีส่วนช่วยในการทำงานของเยื่อบุผิวและภูมิคุ้มกัน แต่การตรวจวัดดังกล่าวมีข้อจำกัดในการใช้งานทางคลินิกในโรคลำไส้อักเสบ (IBD)",
+   "key_en": "The intestinal microbiome contributes to epithelial and immune function, but its measurement has limited clinical application in inflammatory bowel disease (IBD).",
+   "tags": [
+    "probio",
+    "research",
+    "reg"
+   ],
+   "points": [
+    "ไมโครไบโอมในลำไส้มีส่วนช่วยในการทำงานของเยื่อบุผิวและภูมิคุ้มกัน แต่การตรวจวัดดังกล่าวมีข้อจำกัดในการใช้งานทางคลินิกในโรคลำไส้อักเสบ (IBD)",
+    "การทบทวนการบรรยายเชิงวิจารณ์ที่สำคัญนี้จะตรวจสอบกลุ่มประชากรตามรุ่นของมนุษย์ กลไกการทดลอง การแทรกแซงด้านอาหารและจุลินทรีย์ที่มุ่งตรงต่อจุลินทรีย์ และคำแนะนำทางคลินิก",
+    "เราใช้ความล้มเหลวของระบบนิเวศเชิงหน้าที่เป็นสมมติฐานในการเชื่อมโยงการเผาผลาญแบบไม่ใช้ออกซิเจนที่บกพร่อง ผลิตภัณฑ์จุลินทรีย์ที่เปลี่ยนแปลง และความไม่แน่นอนทางนิเวศวิทยาต่อการอักเสบของเยื่อเมือก",
+    "การศึกษาเบื้องต้นและการศึกษาในอนาคตระบุความแตกต่างของจุลินทรีย์ในช่วงใกล้หรือก่อนการวินิจฉัย โดยไม่ระบุสาเหตุของจุลินทรีย์ที่เป็นสากล",
+    "สารตั้งต้นในอาหารมีอิทธิพลต่อปฏิกิริยาเหล่านี้ผ่านการหมัก เมแทบอลิซึมของกรดน้ำดี และการส่งสัญญาณจากทริปโตเฟน การอักเสบสามารถเปลี่ยนเงื่อนไขที่กระบวนการเหล่านี้เกิดขึ้นได้",
+    "ผลการทดลองสนับสนุนผลของสารเมตาบอไลต์ของจุลินทรีย์ต่อวิถีทางของเยื่อบุผิวหรือภูมิคุ้มกัน แต่ยังไม่ได้แปลไปสู่การรักษาที่มีประสิทธิผลอย่างสม่ำเสมอ",
+    "ที่มา: สารอาหาร (PubMed), 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The intestinal microbiome contributes to epithelial and immune function, but its measurement has limited clinical application in inflammatory bowel disease (IBD).",
+    "This critical narrative review examines human cohorts, experimental mechanisms, dietary and microbiota-directed interventions, and clinical guidance.",
+    "We use functional ecosystem failure as a working hypothesis linking impaired anaerobic metabolism, altered microbial products and ecological instability to mucosal inflammation.",
+    "Inception and prospective studies identify microbial differences near or before diagnosis without establishing a universal microbial cause.",
+    "Dietary substrates influence these interactions through fermentation, bile acid metabolism and tryptophan-derived signalling; inflammation can alter the conditions under which these processes occur.",
+    "Experimental findings support effects of microbial metabolites on epithelial or immune pathways but have not consistently translated into effective treatment.",
+    "Source: Nutrients (PubMed), 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "effect-of-probiotic-supplementation-on-postoperative-constipation-following",
+   "kind": "paper",
+   "date": "2026-12-12",
+   "added": "2026-12-12",
+   "added_time": "16:00",
+   "source": "Nutrients (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43174923/",
+   "title": "ผลของการเสริมโปรไบโอติกต่ออาการท้องผูกหลังการผ่าตัดหลังการผ่าตัดกระเพาะอาหารแบบแขน: การทดลองแบบสุ่มที่มีการควบคุมแบบ Triple-Blind",
+   "title_en": "Effect of Probiotic Supplementation on Postoperative Constipation Following Sleeve Gastrectomy: A Triple-Blind Randomized Controlled Trial",
+   "key": "อาการท้องผูกเป็นปัญหาที่พบบ่อยแต่มักถูกประเมินต่ำเกินไปในช่วงระยะเวลาการพักฟื้นช่วงต้นหลังการผ่าตัดกระเพาะอาหารที่ปลอกแขน (SG)",
+   "key_en": "Constipation is a common but often underestimated problem during the early recovery period after sleeve gastrectomy (SG).",
+   "tags": [
+    "probio",
+    "research"
+   ],
+   "points": [
+    "อาการท้องผูกเป็นปัญหาที่พบบ่อยแต่มักถูกประเมินต่ำเกินไปในช่วงระยะเวลาการพักฟื้นช่วงต้นหลังการผ่าตัดกระเพาะอาหารที่ปลอกแขน (SG)",
+    "บทบาทของการเสริมโปรไบโอติกในการป้องกันอาการท้องผูกหลังจาก SG ยังคงเข้าใจได้ไม่ดี",
+    "จุดมุ่งหมายคือเพื่อประเมินว่าการเสริมโปรไบโอติกหลังผ่าตัดช่วยลดอุบัติการณ์ของอาการท้องผูกหลังการผ่าตัด SG หรือไม่",
+    "การทดลองแบบสุ่มที่มีกลุ่มควบคุมด้วยยาหลอกในอนาคต ปกปิด 3 คน มีผู้ป่วยแบบสุ่ม 115 รายที่ได้รับ SG หลัก โดยในจำนวนนี้ 102 ราย (51 รายในแต่ละกลุ่ม) ถูกรวมอยู่ในการวิเคราะห์ตามเกณฑ์วิธี",
+    "ผู้เข้าร่วมได้รับการสุ่มเพื่อรับสูตรโปรไบโอติกที่ประกอบด้วย Lactobacillus plantarum AMT14, Bifidobacterium animalis AMT30 และ Bifidobacterium breve AMT32 หรือยาหลอกเป็นเวลาสามเดือนหลังจาก SG",
+    "จุดสิ้นสุดหลักคืออุบัติการณ์ของอาการท้องผูกหนึ่งเดือนหลังจาก SG",
+    "ที่มา: สารอาหาร (PubMed), 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Constipation is a common but often underestimated problem during the early recovery period after sleeve gastrectomy (SG).",
+    "The role of probiotic supplementation in preventing constipation after SG remains poorly understood.",
+    "The aim was to evaluate whether postoperative probiotic supplementation reduces the incidence of constipation after SG.",
+    "This prospective, triple-blind, randomized, placebo-controlled trial included 115 randomized patients undergoing primary SG, of whom 102 (51 in each group) were included in the per-protocol analysis.",
+    "Participants were randomized to receive either a probiotic formulation containing Lactobacillus plantarum AMT14, Bifidobacterium animalis AMT30, and Bifidobacterium breve AMT32 or placebo for three months after SG.",
+    "The primary endpoint was the incidence of constipation one month after SG.",
+    "Source: Nutrients (PubMed), 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "approved-cd19-car-t-cell-products-and-how",
+   "kind": "paper",
+   "date": "2026-12-12",
+   "added": "2026-12-12",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMEc3TnoxVS1NQjU3cENvSzVHemZfNHJSSUlPaDY0WUV3VmxOdG5KeGo2TlFDcDFmVnNPRFoyS2RhQ1Jsa01YNjA0YmdveHdKalVwVTJsSVJpX3BzVGg5bVVZc0dVczJFWU9OQTQ4S1lwM3R1NTVZaWdTRUwzUXp6ZGhYV3pIZTBlR3ZZTnBZQWNxeHVCQWc?oc=5",
+   "title": "ผลิตภัณฑ์ T-Cell ของ CD19 CAR ที่ได้รับการอนุมัติและวิธีการเลือกผลิตภัณฑ์เหล่านี้",
+   "title_en": "Approved CD19 CAR T-Cell Products and How to Choose Among Them",
+   "key": "ผลิตภัณฑ์ T-Cell ของ CD19 CAR ที่ได้รับการอนุมัติและวิธีการเลือกผลิตภัณฑ์เหล่านี้",
+   "key_en": "Approved CD19 CAR T-Cell Products and How to Choose Among Them",
+   "tags": [
+    "onc",
+    "car-t",
+    "cgt",
+    "reg"
+   ],
+   "points": [
+    "ผลิตภัณฑ์ T-Cell ของ CD19 CAR ที่ได้รับการอนุมัติและวิธีการเลือกผลิตภัณฑ์เหล่านี้",
+    "ที่มา: OncLive, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Approved CD19 CAR T-Cell Products and How to Choose Among Them.",
+    "Source: OncLive, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "biotech-s-2026-ipo-boom-hits-31-listings",
+   "kind": "news",
+   "date": "2026-12-12",
+   "added": "2026-12-12",
+   "added_time": "16:00",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YR0haZXNjM19EcVhRbE1hM2xZRVZRZThxMEtvbndxakU0ZmVUTjZEQlJXTlhKdVd6ZTdEdXVLWEZsMHdxWFZTY2ZaTGs4OTRoTlZIRGRuZmFSa0U?oc=5",
+   "title": "การเสนอขายหุ้น IPO ของบริษัท Biotech ในปี 2569 พุ่งแตะ 31 รายการ เนื่องจาก Sanofi ออกจากวงการเนื้องอกวิทยา และ Sobi จ่ายเงิน 100 ล้านดอลลาร์สำหรับ RNAi ของจีน",
+   "title_en": "Biotech's 2026 IPO Boom Hits 31 Listings as Sanofi Exits Oncology and Sobi Pays $100M for Chinese RNAi",
+   "key": "การเสนอขายหุ้น IPO ของบริษัท Biotech ในปี 2569 พุ่งแตะ 31 รายการ เนื่องจาก Sanofi ออกจากวงการเนื้องอกวิทยา และ Sobi จ่ายเงิน 100 ล้านดอลลาร์สำหรับ RNAi ของจีน",
+   "key_en": "Biotech's 2026 IPO Boom Hits 31 Listings as Sanofi Exits Oncology and Sobi Pays $100M for Chinese RNAi",
+   "tags": [
+    "asia",
+    "deal",
+    "onc"
+   ],
+   "points": [
+    "การเสนอขายหุ้น IPO ของบริษัท Biotech ในปี 2569 พุ่งแตะ 31 รายการ เนื่องจาก Sanofi ออกจากวงการเนื้องอกวิทยา และ Sobi จ่ายเงิน 100 ล้านดอลลาร์สำหรับ RNAi ของจีน",
+    "ที่มา: BigGo Finance, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Biotech's 2026 IPO Boom Hits 31 Listings as Sanofi Exits Oncology and Sobi Pays $100M for Chinese RNAi.",
+    "Source: BigGo Finance, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "rethinking-oncology-innovation-genmab-s-integrated-r-d",
+   "kind": "news",
+   "date": "2026-12-12",
+   "added": "2026-12-12",
+   "added_time": "16:00",
+   "source": "Fierce Pharma",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR2lBdDVNUzRtNVFBbmpnM1dXMFpULWtmS29ZRHA1dkhOdmxuNHJVNzBGYko3RHNnOGRrSHpqOVBQdkp5ZEFhdG44bFZVQ2MwQ21CZ1poTFBtaE83eENyckM0d2ZwaXBmSmtKSVdaYmp4NFpsMDkxZE5walVvMVNXemYyV2paVUFPNkhwbGZsSmFiUzdBSWxIRVd6cHF1UQ?oc=5",
+   "title": "ทบทวนนวัตกรรมด้านเนื้องอกวิทยา: โมเดลการวิจัยและพัฒนาแบบบูรณาการของ Genmab",
+   "title_en": "Rethinking Oncology Innovation: Genmab's Integrated R&D Model",
+   "key": "ทบทวนนวัตกรรมด้านเนื้องอกวิทยา: โมเดลการวิจัยและพัฒนาแบบบูรณาการของ Genmab",
+   "key_en": "Rethinking Oncology Innovation: Genmab's Integrated R&D Model",
+   "tags": [
+    "mab",
+    "onc"
+   ],
+   "points": [
+    "ทบทวนนวัตกรรมด้านเนื้องอกวิทยา: โมเดลการวิจัยและพัฒนาแบบบูรณาการของ Genmab",
+    "ที่มา: Fierce Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Rethinking Oncology Innovation: Genmab's Integrated R&D Model.",
+    "Source: Fierce Pharma, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
   {
    "id": "eu-committee-recommends-against-authorization-for-merck-kgaa",
    "kind": "news",
@@ -283,6 +603,62 @@
     "We highlight the latest advances in the ability of AI to integrate heterogeneous datasets, prioritize candidate strains and functions, improve culturomics and annotation, model microbiome-biotic interactions, optimize fermentation and consortia design, and explore support for clinical decision-making.",
     "Importantly, premature adoption risks embedding the limitations and biases of incomplete datasets, narrowing discovery and overfitting AI applications to currently characterized taxa, functions and use cases.",
     "Source: Gut Microbes (PubMed), 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "fda-grants-fast-track-designation-to-invikafusp-alfa",
+   "kind": "news",
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnp6WXgtT3FxZ25GdUw3LTRra24wckpROFpNaGFBcXdnOGUzZHNXLWpPNjZyZVQ4SkZMa0VWeW1QQmVwMmF6UDh2SUplMXNtUmo3VUxKV3dZMkpjVW15R0ZpTDN6M0NyMjZRUjdVRHlaZnl6b0w0bndsMk81X29nR09hWTdnMGNiaEJmWmptXzltUWRFOWZUai10dTRKRXFuMXBBa3c5N0Jza29mVUJEdFAwUTIyTE5NcDdfNmlqZTA?oc=5",
+   "title": "FDA อนุมัติ Fast Track ให้กับ Invikafusp Alfa Plus Sacituzumab Govitecan ใน First-line PD-L1–Low Metastatic TNBC",
+   "title_en": "FDA Grants Fast Track Designation to Invikafusp Alfa Plus Sacituzumab Govitecan in First-Line PD-L1–Low Metastatic TNBC",
+   "key": "FDA อนุมัติ Fast Track ให้กับ Invikafusp Alfa Plus Sacituzumab Govitecan ใน First-line PD-L1–Low Metastatic TNBC",
+   "key_en": "FDA Grants Fast Track Designation to Invikafusp Alfa Plus Sacituzumab Govitecan in First-Line PD-L1–Low Metastatic TNBC",
+   "tags": [
+    "onc",
+    "io",
+    "mab",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "FDA อนุมัติ Fast Track ให้กับ Invikafusp Alfa Plus Sacituzumab Govitecan ใน First-Line PD-L1–Low Metastatic TNBC",
+    "ที่มา: OncLive, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "FDA Grants Fast Track Designation to Invikafusp Alfa Plus Sacituzumab Govitecan in First-Line PD-L1–Low Metastatic TNBC.",
+    "Source: OncLive, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "car-t-cell-therapy-in-relapsed-or-refractory",
+   "kind": "paper",
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOG8xZmUtSXQxaEZHYUdnOTY5ckIzVWxOOEM1ZVR3ZFJQU2hnQWpudUpfQVpMdVpCTVRUVUlsN3NzS0t4S25KUlp6dDlFZUxpTXZPOWxobUF3c2hEeDRWQjJka2JEUTFfY0tPc0JXV0xEWDBFa0VNMDRnT0RsZmdOLVVfQjRBQzB2NXlqLWdYT3hiSXBJUGtiT29hcE5qTDZsSTBOTWVpbnhrbEdvT2hUcnRQQThMbnVRVWNGX1N4R0RSSTI3UXc?oc=5",
+   "title": "การบำบัดด้วยทีเซลล์ CAR ในมะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์ที่เกิดซ้ำหรือทนไฟ: การระบุผู้ป่วยที่เหมาะสมในเวลาที่เหมาะสม",
+   "title_en": "CAR T-Cell Therapy in Relapsed or Refractory Follicular Lymphoma: Identifying the Right Patient at the Right Time",
+   "key": "การบำบัดด้วยทีเซลล์ CAR ในมะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์ที่เกิดซ้ำหรือทนไฟ: การระบุผู้ป่วยที่เหมาะสมในเวลาที่เหมาะสม",
+   "key_en": "CAR T-Cell Therapy in Relapsed or Refractory Follicular Lymphoma: Identifying the Right Patient at the Right Time",
+   "tags": [
+    "onc",
+    "car-t",
+    "cgt"
+   ],
+   "points": [
+    "การบำบัดด้วยทีเซลล์ CAR ในมะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์ที่เกิดซ้ำหรือดื้อต่อการรักษา: การระบุผู้ป่วยที่เหมาะสมในเวลาที่เหมาะสม",
+    "ที่มา: OncLive, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "CAR T-Cell Therapy in Relapsed or Refractory Follicular Lymphoma: Identifying the Right Patient at the Right Time.",
+    "Source: OncLive, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
@@ -3566,436 +3942,6 @@
     "Phase 3 lidERA (NCT04961996): 30% lower risk of invasive recurrence or death (HR 0.70); 3-year iDFS 92.4% vs 89.6%",
     "The adjuvant label moves an oral SERD from metastatic into early-stage disease"
    ]
-  },
-  {
-   "id": "carsgen-ct1182",
-   "date": "2026-11-22",
-   "source": "BioPharm International",
-   "url": "https://www.biopharminternational.com/view/carsgen-reports-first-clinical-data-for-in-vivo-cd19-cd20-car-t-ct1182-in-relapsed-b-cell-lymphoma",
-   "title": "CARsgen เผยข้อมูลมนุษย์ครั้งแรกของ in vivo CAR-T CT1182 ในมะเร็งต่อมน้ำเหลือง",
-   "title_en": "CARsgen reports first clinical data for in vivo CD19/CD20 CAR-T CT1182",
-   "tags": [
-    "car-t",
-    "onc",
-    "research",
-    "modality",
-    "asia",
-    "cgt",
-    "io"
-   ],
-   "points": [
-    "CT1182 (KJ-C2529) เป็น in vivo CAR-T เป้า CD19/CD20 บนแพลตฟอร์ม CARvivo ของ CARsgen ใช้ viral envelope และ promoter เฉพาะ T cell",
-    "ให้ทางหลอดเลือดดำครั้งเดียว ขนาด 1.2–7.2 × 10⁸ TU โดยไม่ต้องให้เคมีบำบัดเตรียมร่างกาย (lymphodepletion)",
-    "ผู้ป่วยประเมินได้ 6 ราย (DLBCL 5 ราย, mantle cell lymphoma 1 ราย) ทุกรายระยะ IV ผ่านการรักษามาแล้วมัธยฐาน 3 สูตร และ 2 รายเคยได้ T-cell engager",
-    "ตอบสนอง 5 ใน 6 ราย (CR 3, PR 2) หรือราว 83% ติดตามมัธยฐาน 3.2 เดือน ทุกรายยังตอบสนองอยู่",
-    "ความปลอดภัย: ไม่มี DLT ไม่มี ICANS หรือ HLH พบ CRS เฉพาะเกรด 1",
-    "รายที่ไม่ตอบสนองดื้อต่อ T-cell engager มาก่อน และ CAR-T ไม่ขยายตัว บริษัทชี้ว่าเกิดจาก T cell อ่อนล้าและเซลล์มะเร็งสูญเสีย CD20",
-    "เป็นการศึกษาที่แพทย์ริเริ่ม (IIT) ตัดข้อมูล 31 ต.ค. 2026 บริษัทระบุว่ารูปแบบความปลอดภัยเอื้อต่อการให้ยาแบบผู้ป่วยนอก",
-    "แผนต่อไป: หาขนาดยา Phase 2 และยื่นการศึกษา registrational ครึ่งแรกปี 2027 ผล B-cell aplasia ยังชี้ศักยภาพในโรคภูมิต้านตนเอง"
-   ],
-   "kind": "trial",
-   "key": "In vivo CAR-T ตัวแรกของ CARsgen ทำให้ผู้ป่วยมะเร็งต่อมน้ำเหลืองตอบสนอง 5 จาก 6 ราย",
-   "added": "2026-12-08",
-   "key_en": "CARsgen's first in vivo CAR-T produced responses in 5 of 6 lymphoma patients",
-   "points_en": [
-    "CT1182 (KJ-C2529) is a CD19/CD20 in vivo CAR-T on CARsgen’s CARvivo platform, using viral envelopes and T-cell-specific promoters",
-    "Single IV infusion at 1.2–7.2 × 10⁸ TU, with no lymphodepleting chemotherapy",
-    "Six evaluable patients (5 DLBCL, 1 blastoid mantle cell), all stage IV, median 3 prior lines, 2 with prior T-cell engagers",
-    "5 of 6 responded (3 CR, 2 PR; about 83%); median follow-up 3.2 months, all responses ongoing",
-    "Safety: no DLTs, no ICANS or HLH-like events; CRS grade 1 only",
-    "The nonresponder was T-cell-engager refractory with no CAR-T expansion, which the company linked to T-cell exhaustion and CD20 loss",
-    "Investigator-initiated trial, Oct 31, 2026 data cutoff; the company says the profile supports outpatient dosing",
-    "Next: define the Phase 2 dose and file a registrational trial in H1 2027; complete B-cell aplasia suggests autoimmune potential"
-   ]
-  },
-  {
-   "id": "sonesitatug",
-   "date": "2026-11-19",
-   "source": "Targeted Oncology",
-   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
-   "title": "ADC ต้าน Claudin 18.2 ของ AstraZeneca (sonesitatug vedotin) ได้ priority review",
-   "title_en": "Sonesitatug vedotin BLA granted priority review in CLDN18.2+ gastric cancer",
-   "tags": [
-    "mab",
-    "fda",
-    "onc"
-   ],
-   "points": [
-    "FDA รับพิจารณา BLA ของ sonesitatug vedotin (AZD0901, AstraZeneca) พร้อม priority review ประกาศ 19 พ.ย. 2026",
-    "คาดกำหนด PDUFA ในไตรมาส 2 ปี 2027",
-    "เป็น ADC เป้า Claudin 18.2 (CLDN18.2)",
-    "ข้อบ่งใช้ที่ยื่น: มะเร็งกระเพาะอาหาร รอยต่อกระเพาะ-หลอดอาหาร หรือ adenocarcinoma ของหลอดอาหาร ที่มี CLDN18.2 เป็นบวก ในการรักษาลำดับที่ 2 ขึ้นไป",
-    "ข้อมูลจาก Phase 3 CLARITY-Gastric01 (NCT06346392)",
-    "OS มัธยฐาน 10.6 vs 6.4 เดือน เทียบยาที่แพทย์เลือก ลดความเสี่ยงเสียชีวิต 42% (HR 0.58)"
-   ],
-   "kind": "news",
-   "key": "ADC ต้าน CLDN18.2 ยืดชีวิตผู้ป่วยมะเร็งกระเพาะจาก 6.4 เป็น 10.6 เดือน ได้ priority review",
-   "added": "2026-12-08",
-   "key_en": "CLDN18.2 ADC extends gastric cancer survival from 6.4 to 10.6 months and gets priority review",
-   "points_en": [
-    "FDA accepted the BLA for sonesitatug vedotin (AZD0901, AstraZeneca) with priority review, announced Nov 19, 2026",
-    "PDUFA date expected in Q2 2027",
-    "It is a Claudin 18.2 (CLDN18.2)-directed ADC",
-    "Proposed use: second-line or later CLDN18.2-positive gastric, GEJ or esophageal adenocarcinoma",
-    "Based on Phase 3 CLARITY-Gastric01 (NCT06346392)",
-    "Median OS 10.6 vs 6.4 months vs investigator’s choice (HR 0.58)"
-   ]
-  },
-  {
-   "id": "thai-illegal-injectables-raid",
-   "kind": "news",
-   "date": "2026-11-17",
-   "added": "2026-12-10",
-   "added_time": "07:00",
-   "source": "Nation Thailand",
-   "url": "https://www.nationthailand.com/news/general/40073599",
-   "title": "บช.ก. และ อย. บุกค้นคลินิกคลองเตย ผลิตยาฉีดเถื่อนไม่ผ่าน GMP มูลค่ากว่า 10 ล้านบาท",
-   "title_en": "Thai police and FDA raid Bangkok clinic making illegal non-GMP injectables worth THB10M+",
-   "key": "ยึดของกลาง 3,367 รายการ รวมยาฉีดไม่มีทะเบียน 776 ขวด ผสมและบรรจุโดยไม่ฆ่าเชื้อ เสี่ยงติดเชื้อในกระแสเลือด",
-   "key_en": "3,367 items seized, including 776 bottles of unregistered injectables mixed and bottled without sterilization",
-   "tags": [
-    "asia",
-    "reg",
-    "mfg"
-   ],
-   "points": [
-    "กองบังคับการสอบสวนกลาง (บช.ก.) ร่วมกับ อย. บุกค้นคลินิกในเขตคลองเตย กรุงเทพฯ",
-    "ยึดของกลาง 3,367 รายการ มูลค่ากว่า 10 ล้านบาท: ยาฉีดไม่มีทะเบียน 776 ขวด ฉลาก 2,160 ชิ้น และอุปกรณ์ผลิต/บรรจุ 431 รายการ",
-    "ส่วนหนึ่งของคลินิกใช้เป็นห้องแล็บเถื่อน ผสมและบรรจุยาโดยไม่ได้มาตรฐาน GMP และไม่ฆ่าเชื้อ",
-    "ข่าวระบุความเสี่ยงติดเชื้อในกระแสเลือดที่อาจถึงชีวิต",
-    "การสืบสวนเริ่มจากร้านออนไลน์ที่โฆษณายาฉีดไม่มีเลขทะเบียน และดำเนินการมาราว 2 ปี",
-    "ยาส่วนใหญ่อ้างว่าเป็นยานำเข้าด้านผิวพรรณ/ความงาม ขายให้ลูกค้าต่างชาติ คลินิกความงาม และประชาชน",
-    "เจ้าหน้าที่ดำเนินคดีฐานผลิตและขายยาโดยไม่ได้รับอนุญาตและยาไม่ขึ้นทะเบียน (ข่าวไม่ระบุบทลงโทษ)"
-   ],
-   "points_en": [
-    "Thailand's Central Investigation Bureau and Thai FDA raided a clinic in Bangkok's Khlong Toei district",
-    "They seized 3,367 items worth over THB10M: 776 bottles of unregistered injectables, 2,160 labels and 431 production/packaging items",
-    "Part of the clinic was an unauthorized lab mixing and bottling drugs without GMP or sterilization",
-    "The report warns of potentially fatal bloodstream infections",
-    "The probe began with an online shop advertising injectables without registration numbers; the operation ran about two years",
-    "Products were passed off as imported skin and cosmetic treatments, sold to foreign clients, beauty clinics and the public",
-    "Authorities are pursuing charges for unlicensed production and sale of unregistered drugs (penalties not specified)"
-   ]
-  },
-  {
-   "id": "cd70-dc-vaccine-osteosarcoma",
-   "kind": "paper",
-   "date": "2026-11-17",
-   "source": "Cells (MDPI)",
-   "url": "https://www.mdpi.com/2073-4409/15/22/2099",
-   "title": "วัคซีนเซลล์เดนไดรติก cDC1 เป้า CD70 ลดการแพร่กระจายของมะเร็งกระดูกไปปอดในหนู (MD Anderson)",
-   "title_en": "CD70-targeted cDC1 dendritic cell vaccine curbs osteosarcoma lung metastases in mice",
-   "key": "วัคซีน DC ที่ใช้โปรตีน CD70 ลูกผสมได้ผลเทียบวัคซีนจาก tumor lysate โดยไม่ต้องใช้เนื้อเยื่อมะเร็งผู้ป่วย",
-   "key_en": "Recombinant CD70-pulsed DC vaccine matched a tumor-lysate vaccine without needing patient tumor tissue",
-   "tags": [
-    "dc",
-    "io",
-    "onc",
-    "research"
-   ],
-   "points": [
-    "ทีม MD Anderson (Eugenie Kleinerman) ตีพิมพ์ใน Cells 17 พ.ย. 2026",
-    "ผลิต CD103+ cDC1 จากไขกระดูกหนู BALB/c แล้ว pulse ด้วยโปรตีน CD70 ลูกผสม (5 µg/mL) หรือ lysate ร่วมกับ poly I:C 4 ชั่วโมง",
-    "cDC ที่ได้ CD70 เพิ่ม MHC-I/II, CD40, CD80, CD86 เทียบเท่ากลุ่ม lysate และกระตุ้น T cell CD4+/CD8+ ให้แบ่งตัว สร้าง IFNγ และฆ่าเซลล์มะเร็ง",
-    "ในโมเดลป้องกัน วัคซีนลดพื้นที่และจำนวนเนื้องอกในปอดและเพิ่มการรอดชีวิต ส่วนกลุ่มควบคุม CD70-knockdown ไม่มีผล",
-    "ในโมเดลรักษา ลดการแพร่กระจายไปปอดที่เกิดแล้วและเพิ่มการรอดชีวิต พร้อม T cell แทรกในปอดมากขึ้น",
-    "ข้อจำกัด: ข้อมูลในหนูทั้งหมด (n=5–10 ต่อกลุ่ม) ไม่มีวัคซีนโปรตีนควบคุม ไม่ได้กำจัดเนื้องอกหมด และวัดผล immunofluorescence แบบไม่ blind",
-    "ผู้วิจัยเสนอให้ทดสอบเป็นการรักษาเสริมหลังผ่าตัดเนื้องอกในปอด"
-   ],
-   "points_en": [
-    "MD Anderson team (Eugenie Kleinerman) published in Cells on Nov 17, 2026.",
-    "CD103+ cDC1 cells from BALB/c bone marrow were pulsed with recombinant CD70 (5 µg/mL) or lysate plus poly I:C for 4 hours.",
-    "CD70-primed cDCs upregulated MHC-I/II, CD40, CD80, CD86 like lysate-primed cells and drove CD4+/CD8+ T-cell proliferation, IFNγ and tumor killing.",
-    "In a prevention model the vaccine reduced lung tumor area and number and improved survival; the CD70-knockdown control had no effect.",
-    "In a therapy model it reduced established lung metastases and improved survival, with more T cells in the lungs.",
-    "Limitations: mouse-only data (n=5–10 per group), no irrelevant-protein control, no complete eradication, unblinded immunofluorescence.",
-    "The authors suggest testing it as adjuvant therapy after lung metastasectomy."
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "id": "neladalkib",
-   "date": "2026-11-17",
-   "source": "Targeted Oncology",
-   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
-   "title": "Neladalkib ได้รับ accelerated approval ในมะเร็งปอด ALK บวกที่ดื้อยาเดิม",
-   "title_en": "Neladalkib accelerated approval in pretreated ALK+ NSCLC",
-   "tags": [
-    "fda",
-    "onc"
-   ],
-   "points": [
-    "FDA ให้ accelerated approval แก่ neladalkib (Nelkarmi, Nuvalent) ยา TKI ที่จำเพาะต่อ ALK วันที่ 17 พ.ย. 2026",
-    "ข้อบ่งใช้: NSCLC ALK+ ระยะลุกลามที่เคยได้ alectinib หรือเคยได้ ALK TKI ≥2 ตัวร่วมกับเคมีบำบัด platinum",
-    "อิงข้อมูล Phase 1/2 ALKOVE-1 (NCT05384626)",
-    "กลุ่มที่เคยได้ alectinib อย่างเดียว (n=67): ORR 49% และ 52% ของผู้ตอบสนองคงอยู่ ≥1 ปี",
-    "กลุ่มที่เคยได้ TKI ≥2 ตัวและเคมีบำบัด (n=155): ORR 32% และ 51% ของผู้ตอบสนองคงอยู่ ≥1 ปี",
-    "ออกแบบมาให้จำเพาะต่อ ALK เพื่อรับมือการกลายพันธุ์ดื้อยา และต้องมีการศึกษายืนยันประโยชน์ต่อไป"
-   ],
-   "kind": "news",
-   "key": "ALK inhibitor รุ่นใหม่ได้อนุมัติสำหรับมะเร็งปอดที่ดื้อยาเดิม",
-   "added": "2026-12-08",
-   "key_en": "New ALK inhibitor approved for lung cancer resistant to earlier drugs",
-   "points_en": [
-    "FDA granted accelerated approval to neladalkib (Nelkarmi, Nuvalent), an ALK-selective TKI, on Nov 17, 2026",
-    "Indication: ALK+ advanced NSCLC after alectinib, or after ≥2 ALK TKIs plus platinum chemo",
-    "Based on Phase 1/2 ALKOVE-1 (NCT05384626)",
-    "After alectinib only (n=67): ORR 49%; 52% of responders lasted ≥1 year",
-    "After ≥2 TKIs and chemo (n=155): ORR 32%; 51% of responders lasted ≥1 year",
-    "Designed to be ALK-selective against resistance mutations; confirmatory evidence is required"
-   ]
-  },
-  {
-   "id": "ivonescimab-crl",
-   "date": "2026-11-16",
-   "source": "BioPharm International",
-   "url": "https://www.biopharminternational.com/view/fda-rejects-summit-s-pd-1-vegf-bispecific-ivonescimab-in-egfr-mutated-nsclc-citing-lack-of-survival-benefit",
-   "title": "FDA ปฏิเสธ ivonescimab (PD-1×VEGF bispecific) ในมะเร็งปอด EGFR เพราะไม่มีประโยชน์ด้านการรอดชีวิต",
-   "title_en": "FDA rejects Summit's PD-1×VEGF bispecific ivonescimab in EGFR-mutated NSCLC",
-   "tags": [
-    "mab",
-    "fda",
-    "onc",
-    "modality",
-    "asia",
-    "io"
-   ],
-   "points": [
-    "FDA ออก Complete Response Letter ไม่อนุมัติ ivonescimab (Summit/Akeso) ร่วมกับเคมีบำบัดใน NSCLC กลายพันธุ์ EGFR ที่เคยรักษามาแล้ว เป็น PD-1×VEGF bispecific ตัวแรกที่ยื่นขออนุมัติในสหรัฐฯ",
-    "เหตุผล: ไม่มีประโยชน์ด้านอัตรารอดชีวิต (OS) อย่างมีนัยสำคัญ และ FDA เห็นว่าประโยชน์ด้าน PFS อย่างเดียวไม่พอให้สมดุลประโยชน์-ความเสี่ยงเป็นบวก",
-    "การศึกษา Phase 3 HARMONi (NCT06396065) แบบ double-blind ผู้ป่วย 438 ราย เทียบ ivonescimab 20 มก./กก. กับยาหลอก ร่วมกับ carboplatin + pemetrexed",
-    "PFS มัธยฐาน 6.8 vs 4.4 เดือน (HR 0.52) แต่ OS 16.8 vs 14.0 เดือน (HR 0.79, p=0.057) ไม่ถึงเกณฑ์นัยสำคัญ",
-    "ผลข้างเคียงร้ายแรงจากยาสูงกว่า (28.0% vs 15.1%) และผลข้างเคียงเกรด ≥3 จากยา 50.0% vs 42.2%",
-    "จีนอนุมัติ ivonescimab + เคมีบำบัดเป็นการรักษาแรกใน squamous NSCLC แล้วเมื่อ ส.ค. (HARMONi-6)",
-    "Summit ระบุว่ามีผล Phase 3 เป็นบวก 5 การศึกษาและจะพัฒนาต่อ ยายังไม่ได้รับอนุมัติในสหรัฐฯ และยุโรป",
-    "คู่แข่งในกลุ่ม PD-1×VEGF เช่น Pfizer ที่ซื้อสิทธิ์ tivunatamig จาก 3SBio จึงต้องจับตาว่ามาตรฐาน OS ของ FDA จะกระทบทั้งกลุ่ม"
-   ],
-   "kind": "news",
-   "key": "FDA ไม่อนุมัติ ivonescimab เพราะไม่ช่วยให้รอดชีวิตนานขึ้นอย่างมีนัยสำคัญ",
-   "added": "2026-12-08",
-   "key_en": "FDA rejects ivonescimab because it did not significantly extend survival",
-   "points_en": [
-    "FDA issued a complete response letter for ivonescimab (Summit/Akeso) plus chemo in previously treated EGFR-mutated NSCLC; the first PD-1×VEGF bispecific to seek US approval",
-    "Reason: no statistically significant overall survival gain; FDA said a PFS benefit alone did not support a favorable benefit-risk",
-    "Phase 3 HARMONi (NCT06396065), double-blind, 438 patients: ivonescimab 20 mg/kg vs placebo, each with carboplatin + pemetrexed",
-    "Median PFS 6.8 vs 4.4 months (HR 0.52), but OS 16.8 vs 14.0 months (HR 0.79, p=0.057) missed significance",
-    "More serious treatment-related AEs (28.0% vs 15.1%) and grade ≥3 treatment-related AEs (50.0% vs 42.2%)",
-    "China approved ivonescimab + chemo for first-line squamous NSCLC in August (HARMONi-6)",
-    "Summit cites five positive Phase 3 studies and will keep developing the drug; it is not approved in the US or Europe",
-    "Rival PD-1×VEGF programs include Pfizer’s tivunatamig (from 3SBio), so the FDA’s OS bar matters for the whole class"
-   ]
-  },
-  {
-   "id": "volga-imfinzi-padcev",
-   "date": "2026-11-13",
-   "source": "Targeted Oncology",
-   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
-   "title": "FDA อนุมัติ durvalumab + enfortumab vedotin ก่อนและหลังผ่าตัดมะเร็งกระเพาะปัสสาวะ",
-   "title_en": "Durvalumab plus enfortumab vedotin approved in muscle-invasive bladder cancer",
-   "tags": [
-    "mab",
-    "fda",
-    "onc",
-    "io"
-   ],
-   "points": [
-    "FDA อนุมัติ durvalumab (Imfinzi, AstraZeneca) ร่วมกับ enfortumab vedotin (Padcev) วันที่ 13 พ.ย. 2026",
-    "ใช้ในมะเร็งกระเพาะปัสสาวะลุกลามเข้ากล้ามเนื้อ (MIBC) ที่ใช้ cisplatin ไม่ได้หรือปฏิเสธ cisplatin",
-    "สูตร: ให้ยาคู่ก่อนผ่าตัดกระเพาะปัสสาวะ (neoadjuvant) แล้วให้ durvalumab ต่อหลังผ่าตัด (adjuvant)",
-    "อิงข้อมูล Phase 3 VOLGA (NCT04960709) เทียบกับการผ่าตัดอย่างเดียว",
-    "EFS ที่ 24 เดือน 63.5% vs 45.1% ลดความเสี่ยงเกิดเหตุการณ์ 49% (HR 0.51)",
-    "OS ที่ 24 เดือน 78.4% vs 69.4% ลดความเสี่ยงเสียชีวิต 42% (HR 0.58, p=0.003)",
-    "เป็นทางเลือกสำคัญสำหรับผู้ป่วยกลุ่มที่ใช้เคมีบำบัด cisplatin ไม่ได้ ซึ่งเดิมมักได้ผ่าตัดอย่างเดียว"
-   ],
-   "kind": "news",
-   "key": "Imfinzi + Padcev ลดความเสี่ยงเสียชีวิต 42% ในมะเร็งกระเพาะปัสสาวะที่ใช้ cisplatin ไม่ได้",
-   "added": "2026-12-08",
-   "key_en": "Imfinzi + Padcev cut risk of death 42% in cisplatin-ineligible bladder cancer",
-   "points_en": [
-    "FDA approved durvalumab (Imfinzi, AstraZeneca) plus enfortumab vedotin (Padcev) on Nov 13, 2026",
-    "For muscle-invasive bladder cancer in patients ineligible for or declining cisplatin",
-    "Regimen: the pair before radical cystectomy (neoadjuvant), then adjuvant durvalumab",
-    "Based on Phase 3 VOLGA (NCT04960709) vs cystectomy alone",
-    "24-month EFS 63.5% vs 45.1% (HR 0.51)",
-    "24-month OS 78.4% vs 69.4% (HR 0.58, p=0.003)",
-    "A key option for cisplatin-ineligible patients, who often had surgery alone"
-   ]
-  },
-  {
-   "id": "ema-chmp-nov",
-   "kind": "news",
-   "date": "2026-11-13",
-   "source": "EMA",
-   "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026",
-   "title": "EMA (CHMP) แนะนำอนุมัติยาใหม่ 7 ตัว รวมยามะเร็งปอดจากจีน 2 ตัว",
-   "title_en": "EMA CHMP recommends 7 new medicines, including two Chinese lung cancer drugs",
-   "key": "ยามะเร็งปอดจากจีน aumolertinib และ sintilimab ได้ไฟเขียวจาก EMA",
-   "key_en": "Chinese lung cancer drugs aumolertinib and sintilimab win EMA backing",
-   "tags": [
-    "reg",
-    "onc",
-    "asia",
-    "biosim"
-   ],
-   "points": [
-    "การประชุม CHMP วันที่ 9–12 พ.ย. 2026 แนะนำยาใหม่ 7 ตัว และขยายข้อบ่งใช้ 11 รายการ ไม่มีความเห็นเชิงลบต่อยาใหม่ในเดือนนี้",
-    "Aumseqa (aumolertinib ยา EGFR TKI ของ Hansoh) สำหรับมะเร็งปอดชนิด NSCLC ในผู้ใหญ่",
-    "Zybrivo (sintilimab ยา PD-1 ของ Innovent ยื่นผ่าน Fortvita Biologics) สำหรับ NSCLC ชนิด non-squamous",
-    "Baxfendy (baxdrostat ของ AstraZeneca) สำหรับความดันโลหิตสูงในผู้ใหญ่",
-    "ไบโอซิมิลาร์ insulin aspart 2 ตัว (Garzulys และ Donrafylix) สำหรับเบาหวานตั้งแต่อายุ 1 ปี และยาสามัญ fondaparinux กับ ruxolitinib (Krka)",
-    "ขยายข้อบ่งใช้ที่น่าสนใจ: Gazyvaro (obinutuzumab) สำหรับโรคพุ่มพวง SLE และ Isturisa สำหรับ Cushing’s ในเด็กอายุ 6 ปีขึ้นไป รวมถึง Welireg, Talzenna, Sunlenca และ Enflonsia",
-    "ยืนยันการปฏิเสธหลังพิจารณาใหม่ 2 ตัว คือ KemSu (sufentanil/ketamine) และ Meplyffa (arimoclomol สำหรับ Niemann-Pick type C)",
-    "ถอนคำขอ 2 ตัว คือ Amlypave (anselamimab สำหรับ AL amyloidosis ของ Alexion) และ Qezzaqar (catequentinib สำหรับ sarcoma)"
-   ],
-   "points_en": [
-    "CHMP meeting of Nov 9–12, 2026 recommended 7 new medicines and 11 indication extensions, with no negative opinions on new medicines this month",
-    "Aumseqa (aumolertinib, Hansoh’s EGFR TKI) for adult non-small cell lung cancer",
-    "Zybrivo (sintilimab, Innovent’s PD-1, filed via Fortvita Biologics) for non-squamous NSCLC",
-    "Baxfendy (AstraZeneca’s baxdrostat) for adult hypertension",
-    "Two insulin aspart biosimilars (Garzulys, Donrafylix) for diabetes from age 1, plus generic fondaparinux and ruxolitinib (Krka)",
-    "Notable extensions: Gazyvaro (obinutuzumab) for SLE and Isturisa for Cushing’s in children 6+, plus Welireg, Talzenna, Sunlenca and Enflonsia",
-    "Refusals confirmed on re-examination: KemSu (sufentanil/ketamine) and Meplyffa (arimoclomol for Niemann-Pick type C)",
-    "Two withdrawals: Amlypave (Alexion’s anselamimab for AL amyloidosis) and Qezzaqar (catequentinib for sarcoma)"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "zolgensma-tumors",
-   "kind": "news",
-   "date": "2026-11-09",
-   "source": "BioSpace",
-   "url": "https://www.biospace.com/drug-development/novartis-confirms-9-reported-cases-of-tumors-in-patients-treated-with-zolgensma",
-   "tags": [
-    "cgt",
-    "fda",
-    "reg"
-   ],
-   "title": "FDA สอบสวนยีนบำบัด Zolgensma หลังพบเนื้องอก 9 รายในผู้ที่เคยได้รับยา",
-   "title_en": "FDA investigates Novartis’ Zolgensma after 9 tumor cases",
-   "key": "พบเนื้องอก 9 รายหลังรับ Zolgensma โดย 2 รายพบ vector แทรกเข้า DNA แต่ FDA ยังมองว่าประโยชน์มากกว่าความเสี่ยง",
-   "key_en": "Nine tumors after Zolgensma, two with vector integration; FDA still sees benefit outweighing risk",
-   "points": [
-    "Novartis ยืนยันรายงานเนื้องอก 9 รายนับตั้งแต่อนุมัติปี 2019 ในผู้ป่วยที่ได้รับยามากกว่า 6,000 คน",
-    "FDA (แถลงด้านความปลอดภัย 6 พ.ย. 2026) ยืนยัน insertional oncogenesis ที่เกี่ยวกับยีนก่อมะเร็ง GLI1",
-    "3 รายเกี่ยวกับ GLI1 โดย 2 รายพบ DNA ของเวกเตอร์ AAV แทรกในจีโนมพร้อม promoter อยู่หน้าหรือภายใน GLI1",
-    "เนื้องอกพบที่ระบบประสาทส่วนกลาง/ส่วนปลาย บริเวณไขสันหลัง และไต ระยะแฝงในรายที่ยืนยันราว 18-60 เดือน",
-    "ความเสี่ยงครอบคลุมทั้ง Zolgensma (IV) และ Itvisma (ฉีดเข้าไขสันหลัง) เพราะใช้เวกเตอร์และโครงสร้างเดียวกัน แม้ยังไม่พบเนื้องอกหลัง Itvisma",
-    "FDA ยังมองว่าประโยชน์มากกว่าความเสี่ยง แต่กำลังพิจารณาฉลากและการศึกษาติดตามระยะยาว และขอให้เฝ้าระวังเนื้องอก",
-    "เป็นสัญญาณความปลอดภัยระยะยาวที่วงการ AAV จับตา ร่วมกับเหตุการณ์แทรกยีนในโครงการ FBX-101 และ RGX-111 ที่ตีพิมพ์ใน NEJM ปี 2026"
-   ],
-   "points_en": [
-    "Novartis confirmed 9 reported tumors since the 2019 approval among more than 6,000 treated patients",
-    "An FDA safety communication (Nov 6, 2026) confirmed product-related insertional oncogenesis involving the GLI1 oncogene",
-    "Three cases involved GLI1; in two, AAV vector DNA had integrated with the promoter upstream of or within GLI1",
-    "Tumors arose in the central/peripheral nervous system, spinal/paraspinal regions and kidney; latency in confirmed cases was ~18-60 months",
-    "The risk applies to both Zolgensma (IV) and Itvisma (intrathecal), which share the vector and construct, though none has been seen after Itvisma",
-    "FDA still sees benefits outweighing risks but is reviewing labeling and long-term follow-up and asks for tumor monitoring",
-    "A long-term AAV safety signal, alongside integration events in FBX-101 and RGX-111 published in NEJM in 2026"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "amsokicel-sitc",
-   "kind": "trial",
-   "date": "2026-11-09",
-   "source": "MD Anderson (SITC 2026)",
-   "url": "https://www.mdanderson.org/newsroom/research-newsroom/sitc-2026--ut-md-anderson-highlights-advances-in-cancer-immunoth.h00-159860079.html",
-   "tags": [
-    "io",
-    "cgt",
-    "onc",
-    "research",
-    "modality"
-   ],
-   "title": "SITC 2026: TIL ดัดแปลงยีน amsoki-cel ตอบสนอง 66.7% ในเมลาโนมาที่ดื้อ checkpoint inhibitor",
-   "title_en": "SITC 2026: engineered TIL amsoki-cel shows 66.7% response in checkpoint-refractory melanoma",
-   "key": "TIL ดัดแปลงยีนให้ผลตอบสนอง 66.7% ในเมลาโนมาที่ดื้อ immunotherapy โดยไม่มีพิษจำกัดขนาดยา",
-   "key_en": "Engineered TIL gave a 66.7% response rate in immunotherapy-refractory melanoma with no dose-limiting toxicity",
-   "points": [
-    "amsoki-cel (OBX-115) รวมข้อมูล 2 การศึกษาระยะแรกในผู้ป่วยเมลาโนมาที่ลุกลามหลังใช้ checkpoint inhibitor",
-    "ที่ขนาดยาแนะนำ ORR 66.7% มี complete response 2 ราย",
-    "ผู้ป่วย 37 รายไม่มี dose-limiting toxicity ไม่มีการเสียชีวิตจากยา และไม่ต้องเข้า ICU",
-    "อีกงานคือ SOT201 (PD-1 ร่วมกระตุ้นภูมิ) ควบคุมโรคได้ 63.6% ใน 22 รายที่ผ่านการรักษามาแล้วเฉลี่ย 3 สูตร"
-   ],
-   "points_en": [
-    "amsoki-cel (OBX-115): pooled data from two early trials in melanoma progressing after checkpoint inhibitors",
-    "ORR 66.7% at the recommended Phase 2 dose, with 2 complete responses",
-    "Across 37 patients, no dose-limiting toxicities, treatment-related deaths or ICU admissions",
-    "Also: SOT201 (PD-1 plus immune stimulation) achieved 63.6% disease control in 22 heavily pretreated patients"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "biocodex-lbp-platform-beauvais",
-   "kind": "mfg",
-   "date": "2026-11-06",
-   "added": "2026-12-10",
-   "added_time": "07:00",
-   "source": "Biocodex (BioSpace)",
-   "url": "https://www.biospace.com/press-releases/biocodex-invests-15-million-in-a-new-industrial-platform-for-live-biotherapeutic-products",
-   "title": "Biocodex ลงทุน 15 ล้านยูโร สร้างแพลตฟอร์มผลิต live biotherapeutic (LBP) ที่ฝรั่งเศส",
-   "title_en": "Biocodex invests EUR15M in a live biotherapeutic product (LBP) manufacturing platform in France",
-   "key": "แพลตฟอร์ม LBP ที่ Beauvais ผลิตล็อตคลินิกแรกครึ่งแรกปี 2028 และมีกำลังผลิตเชิงพาณิชย์ภายในปี 2030",
-   "key_en": "The Beauvais LBP platform targets first clinical batches in H1 2028 and commercial capacity by 2030",
-   "tags": [
-    "probio",
-    "mfg"
-   ],
-   "points": [
-    "Biocodex บริษัทยาอิสระของฝรั่งเศส ลงทุน 15 ล้านยูโร พัฒนาแพลตฟอร์มอุตสาหกรรมสำหรับ live biotherapeutic products (LBP)",
-    "ใช้อาคารเดิม 900 ตร.ม. ในไซต์ Beauvais ซึ่งผลิตยา 95 ล้านแพ็กต่อปี ส่งกว่า 100 ประเทศ",
-    "LBP คือยาชีวภาพจากจุลินทรีย์มีชีวิต (แบคทีเรียหรือยีสต์) เดี่ยวหรือเป็นกลุ่ม ซึ่งต้องใช้กระบวนการเฉพาะสายพันธุ์ บางชนิดต้องเลี้ยงแบบไร้ออกซิเจน",
-    "ให้บริการตั้งแต่ผลิตล็อตคลินิก ขยายขนาด จนถึงผลิตเชิงพาณิชย์ แก่ไบโอเทคทั่วโลก และโครงการ R&D ของ Biocodex เอง",
-    "มีพันธมิตร 2 รายร่วมแล้ว เป้าหมายโรค: มะเร็ง, IBD, โรคหายากบางชนิด และสุขภาพสตรี",
-    "เริ่มติดตั้งปี 2026 ล็อตคลินิกแรกครึ่งแรกปี 2028 และกำลังผลิตเชิงพาณิชย์ปี 2030"
-   ],
-   "points_en": [
-    "French independent pharma Biocodex is investing EUR15M in an industrial platform for live biotherapeutic products (LBPs)",
-    "It uses an existing 900 sq m building at the Beauvais site, which produces 95M packs a year for 100+ countries",
-    "LBPs are medicines made of live bacteria or yeasts, alone or in consortia, needing strain-specific and sometimes oxygen-free processes",
-    "Services span clinical batches, scale-up and commercial production for biotechs worldwide plus Biocodex's own R&D",
-    "Two partners are already on board; targets include oncology, IBD, certain rare diseases and women's health",
-    "Deployment began in 2026, first clinical batches in H1 2028, commercial capacity by 2030"
-   ]
-  },
-  {
-   "id": "samsung-sb27",
-   "kind": "news",
-   "date": "2026-11-06",
-   "source": "Tech Times (SITC 2026)",
-   "url": "https://www.techtimes.com/articles/330213/20261106/samsung-bioepis-puts-keytruda-biosimilar-fda-review-full-phase-3-lung-cancer-trial-data.htm",
-   "title": "Samsung Bioepis ยื่น FDA ขออนุมัติ biosimilar ของ Keytruda (SB27)",
-   "title_en": "Samsung Bioepis puts Keytruda biosimilar SB27 into FDA review",
-   "key": "Biosimilar ของ Keytruda ผ่าน Phase 3 แล้ว สิทธิบัตรหลักในสหรัฐฯ หมด ธ.ค. 2028",
-   "key_en": "Keytruda biosimilar passes Phase 3; the core US patent expires December 2028",
-   "tags": [
-    "biosim",
-    "mab",
-    "asia",
-    "reg",
-    "io"
-   ],
-   "points": [
-    "ข้อมูลระยะที่ 3 ฉบับเต็มของ SB27 นำเสนอที่ SITC 2026 (6 พ.ย.) เป็นการเปิดเผยข้อมูลระยะที่ 3 เต็มชุดครั้งแรกของไบโอซิมิลาร์ pembrolizumab",
-    "การศึกษาแบบสุ่มปกปิดสองทาง 555 คน ใน 14 ประเทศ ผู้ป่วย NSCLC ชนิด non-squamous ระยะแพร่กระจาย ให้ร่วมกับ pemetrexed และ carboplatin",
-    "ORR ที่สัปดาห์ 24: SB27 34.6% เทียบ Keytruda 37.9% ช่วงเชื่อมั่น 90% ของอัตราส่วน 0.737–1.071 อยู่ในเกณฑ์เทียบเท่า (0.712–1.405)",
-    "PFS, ระยะการตอบสนอง, OS, ความปลอดภัย, PK และภูมิคุ้มกันต่อยาเทียบเคียงกับยาต้นแบบ และการศึกษา PK ระยะที่ 1 (163 คน) ผ่านเกณฑ์",
-    "ยื่น BLA ต่อ FDA ครอบคลุม 18 ข้อบ่งใช้ (เปิดเผย 30 ต.ค.) ผลตัดสินเร็วสุดไตรมาส 4 ปี 2027 และยื่นเกาหลี 16 ข้อบ่งใช้ตั้งแต่ ส.ค.",
-    "Keytruda ยอดขายปี 2025 สูง 31.7 พันล้านดอลลาร์ ราคาในสหรัฐฯ ราว 13,000–14,000 ดอลลาร์ต่อเดือน และสิทธิบัตรหลักสูตร IV หมดอายุ ธ.ค. 2028",
-    "คู่แข่ง: FYB206 (Formycon/Zydus) FDA รับคำขอ 13 ต.ค. คาดผลไตรมาส 3 ปี 2027, Celltrion CT-P51, Qilu QL2107 (ไลเซนส์ให้ Cipla), Amgen และ Sandoz",
-    "Keytruda Qlex แบบฉีดใต้ผิวหนัง (อนุมัติ ก.ย. 2025) มีสิทธิบัตรแยก และนักวิเคราะห์มองว่าการเข้าถึงตลาดผ่าน PBM อาจเป็นอุปสรรคมากกว่ากฎระเบียบ"
-   ],
-   "points_en": [
-    "Full SB27 Phase 3 data were presented at SITC 2026 (Nov 6), the first full Phase 3 disclosure for any pembrolizumab biosimilar",
-    "Double-blind randomized trial of 555 patients in 14 countries with metastatic non-squamous NSCLC, combined with pemetrexed and carboplatin",
-    "Week-24 ORR: SB27 34.6% vs Keytruda 37.9%; 90% CI of the ratio 0.737–1.071, inside the 0.712–1.405 equivalence margin",
-    "PFS, duration of response, OS, safety, PK and immunogenicity were comparable; the Phase 1 PK study (n=163) also met its criteria",
-    "FDA BLA covers 18 indications (disclosed Oct 30), with a decision as early as Q4 2027; a Korean filing for 16 indications went in during August",
-    "Keytruda sold $31.7B in 2025 at a US list price of ~$13,000–14,000 a month; the core IV composition patent expires December 2028",
-    "Rivals: Formycon/Zydus FYB206 (BLA accepted Oct 13, decision ~Q3 2027), Celltrion CT-P51, Qilu QL2107 (licensed to Cipla), Amgen and Sandoz",
-    "Subcutaneous Keytruda Qlex (approved Sept 2025) has its own patents, and analysts say PBM market access may be a bigger hurdle than regulation"
-   ],
-   "added": "2026-12-08"
   }
  ],
  "calendar": [
@@ -4238,5 +4184,5 @@
    "auto": true
   }
  ],
- "updated_time": "07:00"
+ "updated_time": "16:00"
 }

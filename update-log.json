@@ -1,17 +1,17 @@
 {
- "run": "2026-12-12T08:30:22+07:00",
- "slot": "07:00",
- "since": "2026-12-11T04:00+07:00",
+ "run": "2026-12-12T19:18:47+07:00",
+ "slot": "16:00",
+ "since": "2026-12-11T19:00+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
    "entries": 20,
-   "kept": 0
+   "kept": 1
   },
   "EMA": {
    "ok": true,
    "entries": 11,
-   "kept": 3
+   "kept": 1
   },
   "BioPharma Dive": {
    "ok": true,
@@ -21,7 +21,7 @@
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 5
+   "kept": 4
   },
   "STAT": {
    "ok": true,
@@ -35,38 +35,38 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 62,
-   "kept": 11
+   "entries": 66,
+   "kept": 8
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 37
+   "kept": 28
   },
   "Google News: CGT": {
    "ok": true,
-   "entries": 1,
+   "entries": 0,
    "kept": 0
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 2,
-   "kept": 0
+   "entries": 7,
+   "kept": 5
   },
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 2
+   "kept": 1
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 38,
-   "kept": 5
+   "entries": 31,
+   "kept": 2
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 17,
-   "kept": 3
+   "entries": 14,
+   "kept": 1
   },
   "Google News: dendritic cell": {
    "ok": true,
@@ -75,13 +75,13 @@
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 46,
+   "entries": 47,
    "kept": 29
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 43,
-   "kept": 12
+   "entries": 41,
+   "kept": 8
   },
   "PubMed: car-t": {
    "ok": true,
@@ -100,25 +100,25 @@
   },
   "PubMed: probio": {
    "ok": true,
-   "entries": 1,
-   "kept": 1
+   "entries": 4,
+   "kept": 4
   }
  },
- "candidates": 129,
+ "candidates": 113,
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "eu-committee-recommends-against-authorization-for-merck-kgaa",
-  "fda-delays-corcept-s-review-astrazeneca-details-phase",
-  "orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps",
-  "lexicon-aims-for-heart-muscle-disorder-win-for",
-  "this-week-in-charts-the-year-in-biotech",
-  "stat-biontech-s-deal-with-founders-new-startup",
-  "shen-qing-weichang-formula-induces-immunogenic-cell-death",
-  "stage-dependent-timing-of-cd4-t-cell-depletion",
-  "engineering-car-t-cell-therapies-for-glioblastoma-overcoming",
-  "lipid-metabolic-reprogramming-of-immune-cells-in-the",
-  "polo-like-kinase-3-restricts-hiv-1-translation",
-  "biotics-and-artificial-intelligence-from-discovery-to-translation"
+  "fda-approves-first-treatment-for-primary-pyruvate-dehydrogenase",
+  "sanofi-s-shakeup-lilly-s-patent-cliff-plans",
+  "stat-myeloma-researchers-are-grappling-with-a-word",
+  "the-dual-role-of-interleukin-7-in-car",
+  "effects-of-dietary-supplements-on-high-sensitivity-c",
+  "from-dysbiosis-to-functional-ecosystem-failure-in-inflammatory",
+  "effect-of-probiotic-supplementation-on-postoperative-constipation-following",
+  "approved-cd19-car-t-cell-products-and-how",
+  "fda-grants-fast-track-designation-to-invikafusp-alfa",
+  "biotech-s-2026-ipo-boom-hits-31-listings",
+  "car-t-cell-therapy-in-relapsed-or-refractory",
+  "rethinking-oncology-innovation-genmab-s-integrated-r-d"
  ]
 }
