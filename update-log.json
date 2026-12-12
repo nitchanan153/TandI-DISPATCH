@@ -1,7 +1,7 @@
 {
- "run": "2026-12-11T19:00:42+07:00",
- "slot": "16:00",
- "since": "2026-12-10T04:00+07:00",
+ "run": "2026-12-12T08:30:22+07:00",
+ "slot": "07:00",
+ "since": "2026-12-11T04:00+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -10,23 +10,23 @@
   },
   "EMA": {
    "ok": true,
-   "entries": 10,
-   "kept": 2
+   "entries": 11,
+   "kept": 3
   },
   "BioPharma Dive": {
    "ok": true,
    "entries": 10,
-   "kept": 2
+   "kept": 3
   },
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 7
+   "kept": 5
   },
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 4
+   "kept": 2
   },
   "BioSpace": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 55,
-   "kept": 8
+   "entries": 62,
+   "kept": 11
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 36
+   "kept": 37
   },
   "Google News: CGT": {
    "ok": true,
@@ -50,23 +50,23 @@
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 3,
+   "entries": 2,
    "kept": 0
   },
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 4
+   "kept": 2
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 37,
-   "kept": 13
+   "entries": 38,
+   "kept": 5
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 14,
-   "kept": 9
+   "entries": 17,
+   "kept": 3
   },
   "Google News: dendritic cell": {
    "ok": true,
@@ -76,22 +76,22 @@
   "Google News: probiotics": {
    "ok": true,
    "entries": 46,
-   "kept": 23
+   "kept": 29
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 46,
-   "kept": 23
+   "entries": 43,
+   "kept": 12
   },
   "PubMed: car-t": {
    "ok": true,
    "entries": 5,
-   "kept": 3
+   "kept": 4
   },
   "PubMed: dc": {
    "ok": true,
-   "entries": 2,
-   "kept": 2
+   "entries": 4,
+   "kept": 4
   },
   "PubMed: modality": {
    "ok": true,
@@ -104,21 +104,21 @@
    "kept": 1
   }
  },
- "candidates": 145,
+ "candidates": 129,
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "meeting-highlights-from-the-committee-for-medicinal-products",
-  "new-medicine-for-rare-progressive-bile-duct-disease",
-  "for-epicrispr-s-ceo-fshd-is-personal-now",
-  "pain-biotech-with-assets-from-korea-china-aims",
-  "voyager-shelves-tau-targeting-alzheimer-s-drug-following",
-  "bristol-myers-to-buy-blood-disorder-biotech-halia",
-  "priothera-gets-90m-for-leukemia-candidate-shelved-by",
-  "dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal",
-  "stat-biotech-s-year-of-magical-thinking-held",
-  "stat-voyager-therapeutics-alzheimer-s-drug-fails-amid",
-  "stat-health-ai-regulatory-confusion-continues-and-fda",
-  "lipid-kinase-pi5p4k-suppresses-dendritic-cell-driven-anti"
+  "eu-committee-recommends-against-authorization-for-merck-kgaa",
+  "fda-delays-corcept-s-review-astrazeneca-details-phase",
+  "orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps",
+  "lexicon-aims-for-heart-muscle-disorder-win-for",
+  "this-week-in-charts-the-year-in-biotech",
+  "stat-biontech-s-deal-with-founders-new-startup",
+  "shen-qing-weichang-formula-induces-immunogenic-cell-death",
+  "stage-dependent-timing-of-cd4-t-cell-depletion",
+  "engineering-car-t-cell-therapies-for-glioblastoma-overcoming",
+  "lipid-metabolic-reprogramming-of-immune-cells-in-the",
+  "polo-like-kinase-3-restricts-hiv-1-translation",
+  "biotics-and-artificial-intelligence-from-discovery-to-translation"
  ]
 }
