@@ -1,7 +1,317 @@
 {
  "updated": "2026-12-13",
- "next_update": "2026-12-13",
+ "next_update": "2026-12-14",
  "items": [
+  {
+   "id": "five-year-complete-remission-after-repeated-donor-derived",
+   "kind": "paper",
+   "date": "2026-12-13",
+   "added": "2026-12-13",
+   "added_time": "16:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43178184/",
+   "title": "การบรรเทาอาการโดยสมบูรณ์เป็นเวลาห้าปีหลังจากการฉีด T-cell CD19 CAR ที่ได้รับจากผู้บริจาคซ้ำแล้วซ้ำอีกใน B-ALL ที่กำเริบหรือทนไฟ: รายงานผู้ป่วย",
+   "title_en": "Five-year complete remission after repeated donor-derived CD19 CAR T-cell infusions in relapsed/refractory B-ALL: a case report",
+   "key": "มะเร็งเม็ดเลือดขาวเฉียบพลันชนิดลิมโฟบลาสติกชนิดบีเซลล์โครโมโซมลบในฟิลาเดลเฟีย (Ph-negative B-ALL) กำเริบหลังจากการปลูกถ่ายเซลล์ต้นกำเนิดเม็ดเลือด allogeneic (allo-HSCT) มีการพยากรณ์โรคที่น่าหดหู่และตัวเลือกการรักษามี จำกัด อย่างมากเมื่อ blinatumomab ล้มเหลว",
+   "key_en": "Philadelphia chromosome-negative B-cell acute lymphoblastic leukemia (Ph-negative B-ALL) relapsing after allogeneic hematopoietic stem cell transplantation (allo-HSCT) carries a dismal prognosis, and treatment options are extremely limited once blinatumomab fails.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "mab",
+    "onc",
+    "mfg"
+   ],
+   "points": [
+    "มะเร็งเม็ดเลือดขาวเฉียบพลันชนิดลิมโฟบลาสติกชนิดบีเซลล์โครโมโซมลบในฟิลาเดลเฟีย (Ph-negative B-ALL) กำเริบหลังจากการปลูกถ่ายเซลล์ต้นกำเนิดเม็ดเลือด allogeneic (allo-HSCT) มีการพยากรณ์โรคที่น่าหดหู่และตัวเลือกการรักษามี จำกัด อย่างมากเมื่อ blinatumomab ล้มเหลว",
+    "เรารายงานชายอายุ 17 ปีที่มี Ph-negative B-ALL ที่มีความเสี่ยงมาตรฐานซึ่งประสบความสำเร็จในการบรรเทาอาการอย่างสมบูรณ์ (CR) หลังจากการชักนำ VDCLP และรับ HSCT haploidentical จากพี่ชายของเขา",
+    "สิบเดือนหลังการปลูกถ่าย เขาประสบกับไขกระดูกกลับเป็นซ้ำ (ลิมโฟบลาสต์ 98.5%; การเลียนแบบของผู้บริจาค 7.90%)",
+    "การชักนำการกอบกู้ด้วยบลินาตูโมแมบล้มเหลว โดยมีโรคคงตัวและการแสดงออกของ CD19 แบบถาวรในวันที่ 27",
+    "เซลล์ T (CAR T) ของตัวรับแอนติเจน CD19 ที่ได้มาจากผู้บริจาคถูกผลิตจากลิมโฟไซต์ CD3+ ในเลือดของผู้บริจาคดั้งเดิม และถูกฉีดตามลำดับ (1.0 × 105/กก. และ 5.0 × 105/กก.) หลังการผ่าตัดต่อมน้ำเหลืองฟลูดาราบีน/ไซโคลฟอสฟาไมด์",
+    "ผู้ป่วยพัฒนากลุ่มอาการการปลดปล่อยไซโตไคน์ระดับ 2 ซึ่งหายได้ด้วยโทซิลิซูแมบ และโรคเฉียบพลันทางผิวหนังเมื่อเทียบกับโฮสต์ (GVHD) ระดับ 2 ซึ่งตอบสนองต่อการรักษาตามอาการ ไม่มี CRS รุนแรง พิษต่อระบบประสาท หรืออาการอื่น ๆ ที่เกิดขึ้น",
+    "ที่มา: Front Immunol (PubMed), 2026-12-13 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Philadelphia chromosome-negative B-cell acute lymphoblastic leukemia (Ph-negative B-ALL) relapsing after allogeneic hematopoietic stem cell transplantation (allo-HSCT) carries a dismal prognosis, and treatment options are extremely limited once blinatumomab fails.",
+    "We report a 17-year-old male with standard-risk Ph-negative B-ALL who achieved complete remission (CR) after VDCLP induction and underwent haploidentical HSCT from his elder brother.",
+    "Ten months after transplantation, he experienced frank bone marrow relapse (98.5% lymphoblasts; donor chimerism 7.90%).",
+    "Salvage induction with blinatumomab failed, with stable disease and persistent CD19 expression on day 27.",
+    "Donor-derived CD19 chimeric antigen receptor T (CAR T) cells were manufactured from the original donor's peripheral blood CD3+ lymphocytes and infused sequentially (1.0 × 105/kg and 5.0 × 105/kg) after fludarabine/cyclophosphamide lymphodepletion.",
+    "The patient developed grade 2 cytokine release syndrome, which resolved with tocilizumab, and grade 2 acute cutaneous graft-versus-host disease (GVHD), which responded to symptomatic treatment; no severe CRS, neurotoxicity, or other alloreactive manifestations occurred.",
+    "Source: Front Immunol (PubMed), 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "mechanisms-and-improvement-strategies-for-t-cell-exhaustion",
+   "kind": "paper",
+   "date": "2026-12-13",
+   "added": "2026-12-13",
+   "added_time": "16:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43178880/",
+   "title": "กลไกและกลยุทธ์การปรับปรุงสำหรับการอ่อนล้าของทีเซลล์ในการบำบัดการมีส่วนร่วมของทีเซลล์แบบสองจำเพาะ: การทบทวน",
+   "title_en": "Mechanisms and improvement strategies for T-cell exhaustion in bispecific T-cell engager therapy: a review",
+   "key": "BiSpecific T-cell Engagement (TCEs) ซึ่งเปลี่ยนเส้นทาง T Cell ภายนอกเพื่อกำจัดเซลล์เนื้องอกผ่านการกำหนดเป้าหมายแบบคู่ของ CD3 และแอนติเจนที่เกี่ยวข้องกับเนื้องอก (TAAs) ประสบความสำเร็จอย่างน่าทึ่งในด้านมะเร็งทางโลหิตวิทยา",
+   "key_en": "Bispecific T-cell engagers (TCEs), which redirect endogenous T cells to eliminate tumor cells through dual targeting of CD3 and tumor-associated antigens (TAAs), have achieved remarkable success in hematological malignancies.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "io",
+    "mab",
+    "modality"
+   ],
+   "points": [
+    "BiSpecific T-cell Engagement (TCEs) ซึ่งเปลี่ยนเส้นทาง T Cell ภายนอกเพื่อกำจัดเซลล์เนื้องอกผ่านการกำหนดเป้าหมายแบบคู่ของ CD3 และแอนติเจนที่เกี่ยวข้องกับเนื้องอก (TAAs) ประสบความสำเร็จอย่างน่าทึ่งในด้านมะเร็งทางโลหิตวิทยา",
+    "อย่างไรก็ตาม การอ่อนล้าของทีเซลล์ที่ถูกขับเคลื่อนโดยการกระตุ้นแอนติเจนแบบถาวรได้กลายมาเป็นกลไกสำคัญที่อยู่ภายใต้การดื้อต่อการรักษาและการกำเริบของโรคมากขึ้นเรื่อยๆ โดยมีคุณลักษณะพิเศษคือการสูญเสียการทำงานของเอฟเฟกเตอร์ การควบคุมตัวรับที่ยับยั้งเพิ่มขึ้น และการเขียนโปรแกรมใหม่ด้วยการถอดรหัสและอีพิเจเนติกส์ ซึ่งเป็นกระบวนการที่อาจขยายโดยการเชื่อมโยงข้าม CD3 เหนือสรีรวิทยาที่ไม่ใช่ทางสรีรวิทยา ซึ่งเป็นแบบจำลองที่ได้มาจากข้อมูลพรีคลินิกเป็นหลัก",
+    "เราประเมินกลยุทธ์การปรับปรุงโดยใช้แนวทางการแบ่งชั้นตามหลักฐาน และตีความโอกาสในการแปลตามข้อมูลการทดลองที่สำคัญ รวมถึง LimiTec, MajesTEC-3 และ EPCORE FL-1",
+    "เราแยกแยะช่วงระยะเวลาที่ไม่ต้องรักษา (TFIs) ออกจากแผนการรักษาที่มีระยะเวลาตายตัว และหารือเกี่ยวกับการประยุกต์ใช้ที่แตกต่างกันกับมะเร็งทางโลหิตวิทยา ใน multiple myeloma (MM) เราแยกแยะความแตกต่างอย่างชัดเจนของการกดภูมิคุ้มกันของเซลล์ที่ขับเคลื่อนด้วย T-cell อ่อนเพลียจากภาวะภูมิคุ้มกันบกพร่องทางร่างกายรองไปจนถึงการพร่องพลาสมาเซลล์ ซึ่งต้องการกลยุทธ์การบรรเทาที่แตกต่างกัน",
+    "ในการทบทวนเชิงบรรยาย (ไม่เป็นระบบ) หลักฐานจะได้รับการประเมินด้วยป้ายกำกับประเภทการศึกษาที่ชัดเจน กลยุทธ์ที่เสนอจำนวนมากยังคงเป็นแบบพรีคลินิกหรือระยะเริ่มต้น และยังไม่มีการตรวจสอบความถูกต้องในการทดลองแบบสุ่ม",
+    "การทบทวนนี้มีจุดมุ่งหมายเพื่อเป็นข้อมูลอ้างอิงสำหรับการเอาชนะการต้านทาน TCE และการรักษาความสามารถในการต้านเนื้องอกของ T-cell ที่ทนทาน",
+    "ที่มา: Front Immunol (PubMed), 2026-12-13 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Bispecific T-cell engagers (TCEs), which redirect endogenous T cells to eliminate tumor cells through dual targeting of CD3 and tumor-associated antigens (TAAs), have achieved remarkable success in hematological malignancies.",
+    "However, T-cell exhaustion driven by persistent antigen stimulation has increasingly become a major mechanism underlying treatment resistance and relapse, characterized by loss of effector functions, upregulation of inhibitory receptors, and transcriptional-epigenetic reprogramming-a process potentially amplified by supraphysiological, non-physiological CD3 crosslinking, a model derived primarily from preclinical data.",
+    "We evaluate improvement strategies using an evidence-level stratification approach and interpret their translational prospects based on key trial data including LimiTec, MajesTEC-3, and EPCORE FL-1.",
+    "We distinguish treatment-free intervals (TFIs) from fixed-duration regimens and discuss their differential applicability across hematological malignancies; in multiple myeloma (MM), we explicitly distinguish T-cell exhaustion-driven cellular immunosuppression from humoral immunodeficiency secondary to plasma-cell depletion, which require distinct mitigation strategies.",
+    "As a narrative (non-systematic) review, evidence is appraised with explicit study-type labels; many proposed strategies remain preclinical or early-phase, and none has yet been validated in randomized trials.",
+    "This review aims to provide a reference for overcoming TCE resistance and sustaining durable T-cell antitumor capacity.",
+    "Source: Front Immunol (PubMed), 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "head-to-head-comparison-of-lentiviral-and-non",
+   "kind": "paper",
+   "date": "2026-12-13",
+   "added": "2026-12-13",
+   "added_time": "16:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43178020/",
+   "title": "การเปรียบเทียบแบบตัวต่อตัวของเซลล์ CAR-T ที่ใช้ lentiviral และ non-viral mRNA ที่ใช้ anti-CD19 กับCD28ζและโดเมน costimulatory 4-1BBζ ที่ผ่านการตรวจสอบทางคลินิกแล้ว: การประเมิน ในหลอดทดลอง และการสำรวจ ในการศึกษาในสัตว์ทดลอง",
+   "title_en": "Head-to-head comparison of lentiviral and non-viral mRNA-based anti-CD19 CAR-T cells with clinically validated CD28ζ and 4-1BBζ costimulatory domains: in vitro evaluation and exploratory in vivo studies",
+   "key": "การบำบัดด้วย Anti-CD19 CAR-T ยังคงเป็นมาตรฐานทองคำสำหรับการรักษามะเร็งบีเซลล์ที่ดื้อต่อการรักษา/ที่กลับเป็นซ้ำ",
+   "key_en": "Anti-CD19 CAR-T therapy remains the gold standard for the treatment of refractory/relapsed B-cell malignancies.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "onc",
+    "mfg"
+   ],
+   "points": [
+    "การบำบัดด้วย Anti-CD19 CAR-T ยังคงเป็นมาตรฐานทองคำสำหรับการรักษามะเร็งบีเซลล์ที่ดื้อต่อการรักษา/ที่กลับเป็นซ้ำ",
+    "Lentiviral vector (LV) ให้การแสดงออกของไคเมอริกแอนติเจนรีเซพเตอร์ (CAR) ที่เสถียรในระยะยาว แต่มีราคาแพงและใช้เวลานานในการผลิตและมีความเสี่ยงต่อการเกิดการกลายพันธุ์แบบแทรก",
+    "ในทางตรงกันข้าม การส่งมอบ mRNA ที่เข้ารหัส CAR ช่วยให้สามารถแสดงออก CAR ในระดับชั่วคราวแต่สูงขึ้น โดยมีความเสี่ยงต่อความเป็นพิษต่อพันธุกรรมน้อยที่สุด และการผลิตที่เร็วขึ้นอย่างมากและมีราคาถูกลง",
+    "ในการศึกษานี้ เราประเมินโครงสร้าง CAR ต่อต้าน CD19 สองโครงสร้าง (การออกแบบกระดูกสันหลังของกรดอะมิโนที่เหมือนกัน: สัญญาณ GM-CSF เปปไทด์-FMC63 scFv-Whitlow 218 linker-CD8α บานพับ / TM-CD3ζ แตกต่างกันเฉพาะในโดเมน costimulatory - ทั้ง CD28ζ หรือ 4-1BBζ) ส่งผ่านการถ่ายโอน lentiviral, อิเล็กโตรโพเรชัน mRNA หรืออนุภาคนาโนไขมันที่ไม่ได้รับการตกแต่ง (LNP)-mRNA ที่ถูกห่อหุ้ม",
+    "ประเมินประสิทธิภาพของเซลล์ lentiviral CAR-T (LV-CAR-T) ในหลอดทดลอง เทียบกับเนื้องอกหลายเส้น (Nalm-6, Daudi, Raji และ K562) และ ในร่างกาย ในหนู NSG ที่เผยแพร่แบบจำลองมะเร็งเม็ดเลือดขาว Nalm-6",
+    "ด้วยการใช้การออกแบบแกนหลัก CAR ที่เหมือนกัน เราได้ปรับโปรโตคอลการอิเล็กโตรโพเรชัน mRNA ให้เหมาะสมซึ่งบรรลุการแสดงออกของ CAR ในระดับที่สูงขึ้นอย่างเห็นได้ชัด",
+    "ที่มา: Front Immunol (PubMed), 2026-12-13 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Anti-CD19 CAR-T therapy remains the gold standard for the treatment of refractory/relapsed B-cell malignancies.",
+    "Lentiviral vectors (LV) provide stable, long-term chimeric antigen receptor (CAR) expression but are expensive and time-consuming to manufacture and carry a risk of insertional mutagenesis.",
+    "In contrast, delivery of CAR-encoding mRNA enables transient yet higher-level CAR expression with minimal genotoxicity risk and substantially faster, less expensive production.",
+    "In this study, we evaluated two anti-CD19 CAR constructs (identical amino-acid backbone design: GM-CSF signal peptide-FMC63 scFv-Whitlow 218 linker-CD8α hinge/TM-CD3ζ, differing only in the costimulatory domain - either CD28ζ or 4-1BBζ) delivered via lentiviral transduction, mRNA electroporation, or undecorated lipid nanoparticle (LNP)-encapsulated mRNA.",
+    "The potency of lentiviral CAR-T cells (LV-CAR-T) was assessed in vitro against multiple tumor lines (Nalm-6, Daudi, Raji, and K562) and in vivo in an NSG mouse disseminated Nalm-6 leukemia model.",
+    "Using the identical CAR backbone designs, we optimized an mRNA electroporation protocol that achieved a markedly higher level of CAR expression.",
+    "Source: Front Immunol (PubMed), 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "small-molecule-labeled-nanobodies-redirect-adapter-based-anti",
+   "kind": "paper",
+   "date": "2026-12-13",
+   "added": "2026-12-13",
+   "added_time": "16:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43178342/",
+   "title": "นาโนบอดีที่มีป้ายกำกับโมเลกุลขนาดเล็กเปลี่ยนเส้นทางเซลล์ต่อต้าน DNP CAR T ที่ใช้อะแดปเตอร์กับแอนติเจนของเนื้องอกที่เป็นของแข็ง ในหลอดทดลอง",
+   "title_en": "Small molecule-labeled nanobodies redirect adapter-based anti-DNP CAR T cells against solid tumor antigens in vitro",
+   "key": "การบำบัดด้วยทีเซลล์ไคเมอริกแอนติเจนรีเซพเตอร์ (CAR) ที่ใช้อะแดปเตอร์ช่วยให้สามารถกำหนดเป้าหมายแบบโมดูลาร์ของแอนติเจนที่เกี่ยวข้องกับเนื้องอกได้โดยไม่ต้องสร้าง CAR ใหม่สำหรับแต่ละเป้าหมาย",
+   "key_en": "Adapter-based chimeric antigen receptor (CAR) T cell therapy enables modular targeting of tumor-associated antigens without engineering a new CAR for each target.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "mab",
+    "onc"
+   ],
+   "points": [
+    "การบำบัดด้วยทีเซลล์ไคเมอริกแอนติเจนรีเซพเตอร์ (CAR) ที่ใช้อะแดปเตอร์ช่วยให้สามารถกำหนดเป้าหมายแบบโมดูลาร์ของแอนติเจนที่เกี่ยวข้องกับเนื้องอกได้โดยไม่ต้องสร้าง CAR ใหม่สำหรับแต่ละเป้าหมาย",
+    "ในแนวทางนี้ เซลล์ CAR T จดจำโมเลกุลขนาดเล็กที่เชื่อมต่อกับอะแดปเตอร์กำหนดเป้าหมาย ดังนั้นจึงแยกการรับรู้แอนติเจนออกจากวิศวกรรม CAR",
+    "แม้ว่าแอนติบอดีที่มีป้ายกำกับโมเลกุลขนาดเล็กได้เปลี่ยนเส้นทางเซลล์ CAR T เพื่อต่อต้านมะเร็งทางโลหิตวิทยา แต่ประโยชน์ของพวกมันในเนื้องอกที่เป็นของแข็งยังคงไม่ได้รับการสำรวจ",
+    "ยิ่งกว่านั้น แอนติบอดีแบบธรรมดาอาจมีการเข้าถึงอีพิโทปที่จำกัดที่ได้รับอิทธิพลจากโครงสร้างของรีเซพเตอร์, การจับลิแกนด์หรือไดเมอไรเซชัน",
+    "โดเมนที่แปรผันได้มาจากคาเมลิดของแอนติบอดี-สายโซ่หนักเท่านั้น (VHH) และโดเมนรีเซพเตอร์ใหม่ของแอนติเจนที่แปรผันได้มาจากปลาฉลาม (VNAR) จัดให้มีโครงสร้างทางเลือกที่มีขนาดกะทัดรัดที่สามารถจดจำอีพิโทปที่ไม่สามารถเข้าถึงแอนติบอดีทั่วไปได้",
+    "ตัวปรับต่อที่ได้มาจากอูฐและปลาฉลามที่ติดฉลาก DNP ซึ่งรวมถึง 1E7-Fc, 2F12-Fc และ 2H4-Fc, ความเป็นพิษต่อเซลล์ที่ขึ้นกับแอนติเจนเป็นสื่อกลางเพื่อต้านมะเร็งเซลล์สความัสของศีรษะและลำคอที่แสดงออกของ MET และเซลล์มะเร็งปอดที่ไม่ใช่เซลล์ขนาดเล็กตลอดระดับการแสดงออกของ MET",
+    "ที่มา: Front Immunol (PubMed), 2026-12-13 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Adapter-based chimeric antigen receptor (CAR) T cell therapy enables modular targeting of tumor-associated antigens without engineering a new CAR for each target.",
+    "In this approach, CAR T cells recognize a small molecule conjugated to a targeting adapter, thereby decoupling antigen recognition from CAR engineering.",
+    "Although small-molecule-labeled antibodies have redirected CAR T cells against hematologic malignancies, their utility in solid tumors remains underexplored.",
+    "Moreover, conventional antibodies may have limited access to epitopes influenced by receptor conformation, ligand binding, or dimerization.",
+    "Camelid-derived variable domain of a heavy-chain-only antibody (VHH) and shark-derived variable antigen new receptor (VNAR) domains provide compact alternative scaffolds capable of recognizing epitopes inaccessible to conventional antibodies.",
+    "DNP-labeled camelid- and shark-derived adapters, including 1E7-Fc, 2F12-Fc, and 2H4-Fc, mediated antigen-dependent cytotoxicity against MET-expressing head and neck squamous cell carcinoma and non-small cell lung cancer cells across a range of MET expression levels.",
+    "Source: Front Immunol (PubMed), 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "thai-hoteliers-oppose-easing-licence-rules-on-safety",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-13",
+   "added_time": "16:00",
+   "source": "jiji press",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oTUR6bXI0dmF1RjZEeU1YU01WZHh3VGVxWGVqQTN0d2tvVGcydXlvcVQ3SGNQNXdsYnFObmU4U3hiMWsxMlM4OUlGZ3VmRk5SY21OWVNoR2h6NkxaY0NfX2VGdWVrZUUxNFRPeXVB?oc=5",
+   "title": "ผู้ประกอบการโรงแรมไทยคัดค้านการผ่อนคลายกฎใบอนุญาตเพื่อความปลอดภัย",
+   "title_en": "Thai hoteliers oppose easing licence rules on safety grounds",
+   "key": "ผู้ประกอบการโรงแรมไทยคัดค้านการผ่อนคลายกฎใบอนุญาตเพื่อความปลอดภัย",
+   "key_en": "Thai hoteliers oppose easing licence rules on safety grounds",
+   "tags": [
+    "asia"
+   ],
+   "points": [
+    "ผู้ประกอบการโรงแรมไทยคัดค้านการผ่อนคลายกฎใบอนุญาตเพื่อความปลอดภัย",
+    "ที่มา: jiji press, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Thai hoteliers oppose easing licence rules on safety grounds.",
+    "Source: jiji press, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "dr-kaur-on-updated-immagine-1-data-for",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-13",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVVl2T1pZRHBiV05abmV1LVpqenp1WlJwVTYzNnFmbkdXWUdROENNTl80cHprWHBCMnBNTFgzZGd6RHBQTU5TZEFIR3hFQ2g1c0M3aE5mR1gtdGxwSWFsdXo0aWhwVzdIaS1xbUJ2dHowS3psbHY2VHBibmM2UDlHLVR4UG9OcTZWVDJ6dGdrV3R0b2RzWnc5bWc1YkkwWTRtUW5V?oc=5",
+   "title": "ดร. Kaur เกี่ยวกับข้อมูล iMMagine-1 ที่อัปเดตสำหรับ Anito-Cel ใน R/R Multiple Myeloma",
+   "title_en": "Dr Kaur on Updated iMMagine-1 Data for Anito-Cel in R/R Multiple Myeloma",
+   "key": "ดร. Kaur เกี่ยวกับข้อมูล iMMagine-1 ที่อัปเดตสำหรับ Anito-Cel ใน R/R Multiple Myeloma",
+   "key_en": "Dr Kaur on Updated iMMagine-1 Data for Anito-Cel in R/R Multiple Myeloma",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "ดร. Kaur เกี่ยวกับข้อมูล iMMagine-1 ที่อัปเดตสำหรับ Anito-Cel ใน R/R Multiple Myeloma",
+    "ที่มา: OncLive, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Dr Kaur on Updated iMMagine-1 Data for Anito-Cel in R/R Multiple Myeloma.",
+    "Source: OncLive, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "mrna-2808-is-safe-and-elicits-responses-in",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-13",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU3g3TDFmM2VyN0xNUUFaRUtyZmNaLTVWZjFCd3d3b2JjRUQybHhEYXF0N05lQ2J0WG9LMUQ5NHRaU2M5QndZMy14NHkxWDR1cHRyckVBOUlvdlc0ZnI5ckhYN1J4NkJDNmZpdkVTWERpMVdCbmhkanNiQ0VyanFUWVJzRzlDNTMwOUNlcWVjMjljekx0LXpkM0Fua1N3SlBoLXRJb2ZqYS1OelNNV2VQWg?oc=5",
+   "title": "mRNA-2808 มีความปลอดภัยและกระตุ้นการตอบสนองในมะเร็งไขกระดูกหลายเส้นที่ได้รับการบำบัดอย่างหนัก R/R",
+   "title_en": "mRNA-2808 Is Safe and Elicits Responses in Heavily Pretreated, R/R Multiple Myeloma",
+   "key": "mRNA-2808 มีความปลอดภัยและกระตุ้นการตอบสนองในมะเร็งไขกระดูกหลายเส้นที่ได้รับการบำบัดอย่างหนัก R/R",
+   "key_en": "mRNA-2808 Is Safe and Elicits Responses in Heavily Pretreated, R/R Multiple Myeloma",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "mRNA-2808 มีความปลอดภัยและกระตุ้นให้เกิดการตอบสนองในมะเร็งไขกระดูกหลายตัวที่ได้รับการบำบัดอย่างหนัก R/R",
+    "ที่มา: OncLive, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "mRNA-2808 Is Safe and Elicits Responses in Heavily Pretreated, R/R Multiple Myeloma.",
+    "Source: OncLive, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "thai-red-cross-offers-free-dengue-vaccines",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-13",
+   "added_time": "16:00",
+   "source": "Bangkok Post",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTDc2MWpNdDgxWkdGQXdIRWR0S2stSXE1azlKWVBJY1hQQ0l1b05jRXJGdWRzbFR3RlRva3kyOEdqV1g3S0VIemZkS18zdkhFaFpLa2VYS3pjckI0TlFIcTNQVThaRktwcjEtdWlfdW1ZblJlMUI3WF9GSE11WGNvRWNqV1Frcm9UeWIyOE8tRTJpYUJQVE5hNlZSOA?oc=5",
+   "title": "สภากาชาดไทยแจกวัคซีนไข้เลือดออกฟรี",
+   "title_en": "Thai Red Cross offers free dengue vaccines",
+   "key": "สภากาชาดไทยแจกวัคซีนไข้เลือดออกฟรี",
+   "key_en": "Thai Red Cross offers free dengue vaccines",
+   "tags": [
+    "asia",
+    "lifesci"
+   ],
+   "points": [
+    "สภากาชาดไทยแจกวัคซีนไข้เลือดออกฟรี",
+    "ที่มา: บางกอกโพสต์, 2569-12-56 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Thai Red Cross offers free dengue vaccines.",
+    "Source: Bangkok Post, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "biosimilars-offer-a-proven-path-to-lower-drug",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-13",
+   "added_time": "16:00",
+   "source": "RealClearHealth",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTVZQM1MtMEFMdDNJVW94aWY4RGNSMFBFWlFfeVJoVEZ6a3Vhc0ZKMTVEZWxpMnJwTnAteGZDWmF4MVFSb1A1dGxvakloQ0V3T3pXd3dNcXhXZS1UMWxmNTZJUWtzNERyMTJqRWxRS1Z0Ql9XVFFGMFdyWXVXMHdmLXl5OEJVRkhMSHlBWGVyRENzRV90V1dxTGFPa0tDeWl2S3Jyc0VDbFZQNUk?oc=5",
+   "title": "ไบโอซิมิลาร์เป็นแนวทางที่ได้รับการพิสูจน์แล้วในการลดต้นทุนยา",
+   "title_en": "Biosimilars Offer a Proven Path to Lower Drug Costs",
+   "key": "ไบโอซิมิลาร์เป็นแนวทางที่ได้รับการพิสูจน์แล้วในการลดต้นทุนยา",
+   "key_en": "Biosimilars Offer a Proven Path to Lower Drug Costs",
+   "tags": [
+    "biosim",
+    "lifesci"
+   ],
+   "points": [
+    "ไบโอซิมิลาร์เป็นแนวทางที่ได้รับการพิสูจน์แล้วในการลดต้นทุนยา",
+    "ที่มา: RealClearHealth, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Biosimilars Offer a Proven Path to Lower Drug Costs.",
+    "Source: RealClearHealth, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "the-oncfive-top-oncology-articles-for-the-week",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-13",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPel9hSVZUUGw1Z3MyUWxkM2FyclktaXV0dExCYVdnNnpWSUZrSWdSVnBSXzBwQ2s0UjZCSGs4SUw3OTNyVndxdGlHaGlIMHVPNHZfaElYR2RPLVM0dmJoLXNSZTRrQUpVdzYtZkxZVXd1OFFuY3RkRG93VmtYNFBObE5sTW8wODNuU2hJ?oc=5",
+   "title": "The OncFive: บทความด้านเนื้องอกวิทยายอดนิยมประจำสัปดาห์ที่ 12/6",
+   "title_en": "The OncFive: Top Oncology Articles for the Week of 12/6",
+   "key": "The OncFive: บทความด้านเนื้องอกวิทยายอดนิยมประจำสัปดาห์ที่ 12/6",
+   "key_en": "The OncFive: Top Oncology Articles for the Week of 12/6",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "The OncFive: บทความด้านเนื้องอกวิทยายอดนิยมประจำสัปดาห์ที่ 12/6",
+    "ที่มา: OncLive, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The OncFive: Top Oncology Articles for the Week of 12/6.",
+    "Source: OncLive, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
   {
    "id": "long-term-perseus-analysis-supports-mrd-guided-daratumumab",
    "kind": "mfg",
@@ -104,6 +414,56 @@
    "points_en": [
     "Iberdomide Plus Daratumumab/Dexamethasone Improves PFS vs DVd in Previously Treated, Relapsed/Refractory Myeloma.",
     "Source: OncLive, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "abemaciclib-benefit-holds-across-molecular-subtypes-in-high",
+   "kind": "news",
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOanNLT0pCMXVWWm5ranFUOHFRN0tYV0xZcUlWNU1jci0yWGc4V0U4V1VxeWx0VE9aVVBzLW9hcGNxQjRwWlluWmlmLUlSV18yWWI5SXp0c3BKWlN6U25Mc203YVNFZjFNRXV6bF9pcGRiYlppZ0N2dmMwS0tsVzItc1FlOGFKeGhId3dLYmcxVVFyZlB5UWdiRUlIQk5HZlhPazV1N0laUDRiZno1LXdERGRSa0Nfanc?oc=5",
+   "title": "Abemaciclib Benefit ครอบคลุมกลุ่มย่อยระดับโมเลกุลในมะเร็งเต้านมระยะเริ่มแรกที่มี HR+ ที่มีความเสี่ยงสูง",
+   "title_en": "Abemaciclib Benefit Holds Across Molecular Subtypes in High-Risk HR+ Early Breast Cancer",
+   "key": "Abemaciclib Benefit ครอบคลุมกลุ่มย่อยระดับโมเลกุลในมะเร็งเต้านมระยะเริ่มแรกที่มี HR+ ที่มีความเสี่ยงสูง",
+   "key_en": "Abemaciclib Benefit Holds Across Molecular Subtypes in High-Risk HR+ Early Breast Cancer",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "Abemaciclib Benefit ครอบคลุมกลุ่มย่อยระดับโมเลกุลในมะเร็งเต้านมระยะเริ่มแรกที่มี HR+ ที่มีความเสี่ยงสูง",
+    "ที่มา: OncLive, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Abemaciclib Benefit Holds Across Molecular Subtypes in High-Risk HR+ Early Breast Cancer.",
+    "Source: OncLive, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "genmab",
+   "kind": "news",
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "added_time": "16:00",
+   "source": "Fierce Pharma",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSNDdyX3prUXEydlRHdVNBT01ZLXNmOGJvR2l3TGQ3OVRRMnpqdU5DM2pBVUg4VjhBdXpEQW1iTndnYzlaZC1QM3lvZkU3Uy1nMUxrYTVR?oc=5",
+   "title": "เกนมาบ",
+   "title_en": "Genmab",
+   "key": "เกนมาบ",
+   "key_en": "Genmab",
+   "tags": [
+    "mab"
+   ],
+   "points": [
+    "เกนมาบ.",
+    "ที่มา: Fierce Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Genmab.",
+    "Source: Fierce Pharma, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
@@ -3416,418 +3776,6 @@
     "Funds also go toward preparing pivotal trials",
     "The source does not name investors or give new efficacy data"
    ]
-  },
-  {
-   "id": "merck-biotechne",
-   "date": "2026-12-02",
-   "source": "Becker's Hospital Review",
-   "url": "https://www.beckershospitalreview.com/pharmacy/merck-kgaa-closes-11-3b-bio-techne-deal/",
-   "title": "Merck KGaA ปิดดีลซื้อ Bio-Techne 11.3 พันล้านดอลลาร์ เสริมธุรกิจ cell & gene therapy",
-   "title_en": "Merck KGaA closes $11.3B Bio-Techne deal",
-   "tags": [
-    "mfg",
-    "deal",
-    "car-t",
-    "cgt"
-   ],
-   "points": [
-    "Merck KGaA (ดาร์มชตัดท์ เยอรมนี) ปิดดีลซื้อ Bio-Techne (มินนีแอโพลิส) วันที่ 2 ธ.ค. 2026 มูลค่า enterprise ราว 1.13 หมื่นล้านดอลลาร์",
-    "CEO Kai Beckmann ระบุว่าเป็นการซื้อกิจการใหญ่เป็นอันดับ 2 ในประวัติศาสตร์ของ Merck KGaA",
-    "Bio-Techne มีพนักงานกว่า 3,000 คน และสินค้ากว่า 500,000 รายการ สำหรับนักวิจัย บริษัทยา และห้องแล็บคลินิก",
-    "ขยายธุรกิจ life science ของ Merck ไปสู่ precision diagnostics, drug discovery และการพัฒนาและผลิต cell & gene therapy",
-    "ได้หุ้น 19.9% ใน Wilson Wolf ซึ่งเครื่อง bioreactor ของบริษัทใช้ผลิต cell therapy ที่ได้รับอนุมัติแล้ว 6 ตัว",
-    "มีสัญญาซื้อหุ้นที่เหลือของ Wilson Wolf ทันทีหลังสิ้นปี 2027 หรือเร็วกว่านั้นหากถึงเป้าหมายบางข้อ",
-    "คาดเพิ่ม EBITDA margin ทันที เพิ่ม EPS ในปีที่ 3 และประหยัดต้นทุนราว 160 ล้านดอลลาร์ต่อปีภายในปีที่ 3",
-    "หุ้น Bio-Techne ถูกถอนจาก Nasdaq ลูกค้าจะยังไม่เห็นการเปลี่ยนแปลงสินค้าหรือผู้ติดต่อในทันที"
-   ],
-   "kind": "mfg",
-   "key": "Merck KGaA ซื้อ Bio-Techne 11.3 พันล้านดอลลาร์ เสริมเครื่องมือผลิต cell therapy",
-   "added": "2026-12-08",
-   "key_en": "Merck KGaA buys Bio-Techne for $11.3B, adding cell therapy manufacturing tools",
-   "points_en": [
-    "Merck KGaA (Darmstadt) closed its Bio-Techne (Minneapolis) acquisition on Dec 2, 2026, at about $11.3 billion enterprise value",
-    "CEO Kai Beckmann called it the second-largest acquisition in Merck KGaA’s history",
-    "Bio-Techne has 3,000+ employees and 500,000+ products for researchers, biopharma and clinical labs",
-    "Expands Merck’s life science business into precision diagnostics, drug discovery and cell & gene therapy development and manufacturing",
-    "Includes a 19.9% stake in Wilson Wolf, whose bioreactors make six approved cell therapies",
-    "A forward contract lets Merck buy the rest of Wilson Wolf right after end-2027, or earlier on milestones",
-    "Expected EBITDA-margin accretive immediately, EPS accretive by year 3, with about $160M annual cost synergies",
-    "Bio-Techne is delisted from Nasdaq; no immediate changes for customers"
-   ]
-  },
-  {
-   "id": "gilead-genesis",
-   "date": "2026-12-02",
-   "source": "KHIDI USA Weekly Brief",
-   "url": "https://www.khidiusa.org/post/december-7-2026-weekly-us-bio-health-brief",
-   "title": "Gilead ขยายความร่วมมือ AI ค้นหายากับ Genesis Molecular AI",
-   "title_en": "Gilead expands alliance with Genesis Molecular AI",
-   "tags": [
-    "deal",
-    "lifesci"
-   ],
-   "points": [
-    "Gilead ขยายความร่วมมือค้นหายาด้วย AI กับ Genesis Molecular AI ประกาศ 2 ธ.ค. 2026",
-    "Gilead จ่ายเงินล่วงหน้า 25 ล้านดอลลาร์ และเพิ่มเป้าหมายยาอีก 2 ตัว รวมเป็น 5 เป้าหมาย",
-    "ค่า milestone รวมทุกเป้าหมายสูงสุด 1.3 พันล้านดอลลาร์ บวกค่า royalty แบบขั้นบันได",
-    "Genesis ให้ foundation models และระบบ agentic orchestration จากแพลตฟอร์ม GEMS",
-    "Gilead รับผิดชอบการทดสอบพรีคลินิก การพัฒนาทางคลินิก และการจำหน่ายทั่วโลก",
-    "สะท้อนแนวโน้มบริษัทยาใหญ่ทำดีลค้นหายาด้วย AI แบบแบ่งตามเป้าหมาย จ่ายล่วงหน้าน้อยแต่มี milestone สูง"
-   ],
-   "kind": "news",
-   "key": "Gilead ขยายดีล AI ค้นหายา มูลค่าสูงสุด 1.3 พันล้านดอลลาร์",
-   "added": "2026-12-08",
-   "key_en": "Gilead expands its AI drug discovery deal, worth up to $1.3B",
-   "points_en": [
-    "Gilead expanded its AI drug discovery deal with Genesis Molecular AI on Dec 2, 2026",
-    "$25 million upfront and two more targets, for five in total",
-    "Milestones up to $1.3 billion across all targets plus tiered royalties",
-    "Genesis brings foundation models and an agentic orchestration layer from its GEMS platform",
-    "Gilead leads preclinical testing, clinical development and global commercialization",
-    "Reflects big pharma’s target-by-target AI deals: small upfronts, large milestones"
-   ]
-  },
-  {
-   "id": "latus-lts201",
-   "kind": "trial",
-   "date": "2026-12-02",
-   "source": "Latus Bio / BioSpace",
-   "url": "https://www.biospace.com/press-releases/latus-bio-announces-fda-clearance-of-its-ind-application-for-lts-201-an-investigational-msh3-lowering-gene-therapy-for-huntingtons-disease",
-   "tags": [
-    "cgt",
-    "fda",
-    "lifesci"
-   ],
-   "title": "FDA อนุญาต IND ยีนบำบัด LTS-201 ลด MSH3 สำหรับโรคฮันติงตัน",
-   "title_en": "FDA clears IND for LTS-201, an MSH3-lowering gene therapy for Huntington’s disease",
-   "key": "ยีนบำบัด AAV ตัวแรกที่มุ่งลด MSH3 ได้ไฟเขียวเข้า Phase 1/2 ในโรคฮันติงตัน",
-   "key_en": "First AAV gene therapy aimed at lowering MSH3 cleared for a Phase 1/2 Huntington’s trial",
-   "points": [
-    "FDA อนุมัติ IND ของ LTS-201 (AAV.DB3.miMSH3) ของ Latus Bio สำหรับโรคฮันติงตัน (ประกาศ 2 ธ.ค. 2026)",
-    "microRNA ลด MSH3 ซึ่งเป็นตัวขับการขยายตัวของ CAG repeat ในเซลล์ร่างกาย โดยไม่เปลี่ยนระดับโปรตีน HTT ปกติ",
-    "แคปซิด AAV-DB-3 ส่งยีนสู่ medium spiny neuron ในสไตรเอตัมและเซลล์ประสาทชั้น 5/6 ของคอร์เทกซ์ ผ่านการฉีดเข้า globus pallidus ครั้งเดียว",
-    "ในลิง ยาลด MSH3 mRNA ได้ 48-94% ในกว่า 90% ของเซลล์ประสาทเป้าหมาย และการศึกษาพิษวิทยา GLP เสร็จแล้ว",
-    "ตีพิมพ์ข้อมูลพรีคลินิกใน Nature Communications (Simpson et al., 28 ต.ค. 2026)",
-    "เฟส 1/2 (NCT07965763) ในผู้ป่วยระยะมีอาการเริ่มต้น เน้นความปลอดภัย พร้อม biomarker CSF NfL และ MRI ปริมาตร caudate",
-    "เป็น IND ที่สองของ Latus ต่อจาก LTS-101 (Batten CLN2) และยังไม่มียาปรับการดำเนินโรคฮันติงตันที่อนุมัติ"
-   ],
-   "points_en": [
-    "FDA cleared Latus Bio's IND for LTS-201 (AAV.DB3.miMSH3) in Huntington's disease (announced Dec 2, 2026)",
-    "A microRNA lowers MSH3, a driver of somatic CAG repeat expansion, without changing healthy HTT levels",
-    "The AAV-DB-3 capsid targets striatal medium spiny neurons and layer 5/6 cortical neurons via a one-time globus pallidus injection",
-    "In primates it cut MSH3 mRNA 48-94% in over 90% of target neurons; GLP toxicology is complete",
-    "Preclinical data were published in Nature Communications (Simpson et al., Oct 28, 2026)",
-    "Phase 1/2 (NCT07965763) in early symptomatic patients focuses on safety, with CSF NfL and caudate MRI biomarkers",
-    "Latus's second IND after LTS-101 (CLN2 Batten); no disease-modifying Huntington's therapy is approved"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "uconn-synbiotic-grant",
-   "kind": "news",
-   "date": "2026-12-02",
-   "source": "UConn Today",
-   "url": "https://today.uconn.edu/2026/12/new-grant-supports-development-of-pre-and-probiotic-supplement-using-cutting-edge-technology/",
-   "tags": [
-    "probio",
-    "mfg",
-    "lifesci"
-   ],
-   "title": "UConn ได้ทุน USDA 800,000 ดอลลาร์ พัฒนาแคปซูล prebiotic + probiotic แบบไฮโดรเจล",
-   "title_en": "UConn wins $800,000 USDA grant for a hydrogel pre- and probiotic supplement",
-   "key": "ทุน 800,000 ดอลลาร์พัฒนาแคปซูลไฮโดรเจลที่ส่งโพรไบโอติกผ่านกระเพาะไปถึงลำไส้ใหญ่",
-   "key_en": "$800,000 grant to build a hydrogel capsule that carries probiotics past the stomach to the colon",
-   "points": [
-    "ทุนจาก USDA-NIFA 800,000 ดอลลาร์",
-    "prebiotic จาก polysaccharide ของสาหร่ายผ่านกระบวนการไมโครเวฟแบบควบคุม",
-    "ใช้ pasteurization ด้วยสนามไฟฟ้าเพื่อฆ่าเชื้อก่อโรคแต่คงโพรไบโอติกไว้",
-    "เป้าหมายคือให้เชื้อรอดผ่านกระเพาะไปถึงลำไส้ใหญ่"
-   ],
-   "points_en": [
-    "$800,000 from USDA-NIFA",
-    "Prebiotics from seaweed polysaccharides via controlled microwave processing",
-    "Electric-field pasteurization to kill pathogens while keeping probiotics alive",
-    "Goal: survive the stomach and reach the colon intact"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "kabp-probiotic-menopause-rct",
-   "kind": "paper",
-   "date": "2026-12-01",
-   "source": "Menopause (via ByteWire News)",
-   "url": "https://bytewire.news/three-strain-probiotic-eases-some-menopause-symptoms-but-not-hot-flashes-in-industry-funded-trial/",
-   "title": "โพรไบโอติก 3 สายพันธุ์ช่วยอาการวัยทองบางด้าน แต่ไม่ลดอาการร้อนวูบวาบ (RCT 245 ราย)",
-   "title_en": "Three-strain probiotic eases some menopause symptoms but not hot flashes in 245-woman RCT",
-   "key": "คะแนน Menopause Rating Scale ดีขึ้นมากกว่ายาหลอกราว 1 คะแนน (P=.033) แต่อาการร้อนวูบวาบไม่ต่างกัน",
-   "key_en": "Menopause Rating Scale improved ~1 point more than placebo (P=.033), but hot flashes did not differ",
-   "tags": [
-    "probio",
-    "research"
-   ],
-   "points": [
-    "ตีพิมพ์ในวารสาร Menopause วันที่ 1 ธ.ค. 2026 สนับสนุนทุนโดย AB-Biotics (เครือ Kaneka ญี่ปุ่น) และผู้เขียน 5 คนเป็นพนักงานบริษัท",
-    "แคปซูลวันละ 1 พันล้าน CFU ประกอบด้วย L. brevis KABP052, L. plantarum KABP051 และ P. acidilactici KABP021 เทียบกับยาหลอก maltodextrin",
-    "RCT แบบทางไกลในสเปน หญิงอายุ 45–60 ปี 245 ราย (โพรไบโอติก 160, ยาหลอก 85) นาน 3 เดือน ลงทะเบียน NCT06604234 ต่ำกว่าเป้า 300 ราย",
-    "คะแนน Menopause Rating Scale (44 คะแนน) ดีขึ้นมากกว่ายาหลอกราว 1 คะแนน (P=.033) ผู้เขียนระบุว่าเป็นประโยชน์เพิ่มเล็กน้อย",
-    "ดีขึ้นชัดในอาการใจสั่น (P=.002) ปัญหาการนอน (P=.001) และอารมณ์ซึมเศร้า (P=.025) แต่อาการร้อนวูบวาบ (พบ ~87%) ช่องคลอด ปัสสาวะ และทางเดินอาหารไม่ต่างกัน",
-    "ไม่พบผลข้างเคียงร้ายแรง",
-    "ข้อจำกัด: ทุนจากผู้ผลิต ไม่ควบคุมอาหาร ไม่เก็บเลือด/อุจจาระจึงไม่ได้ทดสอบกลไก และต้องการการทำซ้ำโดยอิสระ"
-   ],
-   "points_en": [
-    "Published in Menopause on Dec 1, 2026; funded by AB-Biotics (part of Japan's Kaneka), with five authors employed by the sponsor.",
-    "Daily 1-billion-CFU capsule of L. brevis KABP052, L. plantarum KABP051 and P. acidilactici KABP021 vs maltodextrin placebo.",
-    "Remote RCT in Spain: 245 women aged 45–60 (160 probiotic, 85 placebo) for 3 months, NCT06604234; enrolment fell short of the 300 target.",
-    "Menopause Rating Scale (44 points) improved about 1 point more than placebo (P=.033), described as a modest added benefit.",
-    "Greater gains in heart discomfort (P=.002), sleep problems (P=.001) and depressive mood (P=.025), but no difference in hot flashes (~87% at baseline) or vaginal, urinary or digestive symptoms.",
-    "No serious adverse events were reported.",
-    "Limitations: industry funding, no diet control, no blood or stool samples so mechanisms were untested, and independent replication is needed."
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "id": "jnj-850m-irvine-puerto-rico",
-   "kind": "mfg",
-   "date": "2026-12-01",
-   "source": "PharmTech",
-   "url": "https://www.pharmtech.com/view/manufacturing-investments-roundup-december-2026",
-   "title": "J&J ลงทุนกว่า 850 ล้านดอลลาร์ ยกระดับโรงงานเปอร์โตริโกและ R&D ที่ Irvine",
-   "title_en": "J&J commits over $850M to Puerto Rico manufacturing upgrades and Irvine R&D",
-   "key": "เกือบ 750 ล้านดอลลาร์ลงที่ 3 โรงงานในเปอร์โตริโก สร้างงาน 675+ ตำแหน่ง ส่วนหนึ่งของแผนลงทุนสหรัฐฯ 55 พันล้านดอลลาร์",
-   "key_en": "Nearly $750M goes to three Puerto Rico plants (675+ jobs), part of a $55B US commitment",
-   "tags": [
-    "mfg"
-   ],
-   "points": [
-    "J&J ประกาศ 1 ธ.ค. 2026 ลงทุนรวมกว่า 850 ล้านดอลลาร์ เป็นส่วนหนึ่งของแผนลงทุนในสหรัฐฯ 55 พันล้านดอลลาร์ถึงต้นปี 2029",
-    "เกือบ 750 ล้านดอลลาร์ใช้ยกระดับโรงงานผลิต 3 แห่งในเปอร์โตริโก คาดสร้างงานกว่า 675 ตำแหน่ง",
-    "กว่า 100 ล้านดอลลาร์ขยาย R&D ด้าน electrophysiology ที่ Irvine รัฐแคลิฟอร์เนีย ซึ่งเริ่มก่อสร้างแล้ว",
-    "โรงงานมูลค่า 1 พันล้านดอลลาร์ที่ Montgomery County รัฐเพนซิลเวเนีย ที่ประกาศก่อนหน้า เริ่มเตรียมพื้นที่แล้ว",
-    "ในรอบเดียวกัน WuXi Biologics ซื้อไซต์ DS/DP ที่ Xiaoshan หางโจว เพิ่มกำลังผลิต drug substance ราว 20% พร้อมโรงงาน biologics high-potency",
-    "ACG Capsules ลงทุน 125 ล้านดอลลาร์สร้างโรงงานแคปซูล 125,000 ตร.ฟุต ที่ Guilford County รัฐนอร์ทแคโรไลนา"
-   ],
-   "points_en": [
-    "J&J announced on Dec 1, 2026 more than $850M of investment, part of a $55B US commitment through early 2029.",
-    "Nearly $750M will upgrade three manufacturing facilities in Puerto Rico, expected to create 675+ jobs.",
-    "Over $100M expands electrophysiology R&D in Irvine, California, where construction has begun.",
-    "Site preparation has begun at the previously announced $1B Montgomery County, Pennsylvania plant.",
-    "In the same roundup, WuXi Biologics is buying a Xiaoshan, Hangzhou DS/DP site adding ~20% drug-substance capacity and a high-potency biologics facility.",
-    "ACG Capsules is investing $125M in a 125,000 sq ft capsule plant in Guilford County, North Carolina."
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "id": "umoja-ubvv500-first-patient",
-   "kind": "trial",
-   "date": "2026-12-01",
-   "source": "Umoja Biopharma / BriefGlance",
-   "url": "https://briefglance.com/articles/bypassing-the-lab-umojas-in-vivo-trial-signals-a-cell-therapy-shift",
-   "title": "Umoja ให้ยาผู้ป่วยรายแรกด้วย in vivo CAR-T สองเป้า BCMA x GPRC5D (UB-VV500) ในมัยอีโลมา",
-   "title_en": "Umoja doses first patient with dual BCMA x GPRC5D in vivo CAR-T UB-VV500 in myeloma",
-   "key": "CAR-T สร้างในร่างกายผ่าน lentiviral VivoVec ไม่ต้อง apheresis หรือเคมีบำบัด lymphodepletion ข้อมูลแรกคาดครึ่งหลังปี 2027",
-   "key_en": "In vivo CAR-T via VivoVec lentivirus skips apheresis and lymphodepletion; first data expected 2H 2027",
-   "tags": [
-    "car-t",
-    "cgt",
-    "modality",
-    "io",
-    "onc"
-   ],
-   "points": [
-    "Umoja Biopharma (ซีแอตเทิล) ให้ยาผู้ป่วยรายแรกใน Phase 1 VIRTUOSO-1 ของ UB-VV500 ในมัยอีโลมาที่กลับเป็นซ้ำ/ดื้อยา",
-    "UB-VV500 เป็น in vivo CAR-T ที่จับ BCMA และ/หรือ GPRC5D เพื่อลดการหลบหนีของแอนติเจน",
-    "ใช้ lentiviral vector แพลตฟอร์ม VivoVec ที่มีโปรตีนหลอมรวมช่วยจับ กระตุ้น และ transduce T cell ในร่างกาย",
-    "มีระบบ RACR ที่กระตุ้นด้วย rapamycin ให้แพทย์เร่งการขยายตัวและการอยู่รอดของ CAR-T หลังให้ยา",
-    "ออกแบบให้ไม่ต้อง apheresis ผลิตนอกร่างกาย หรือให้เคมีบำบัด lymphodepletion (เป็นการออกแบบ ยังไม่ใช่ผลทดลอง)",
-    "ทดลองเฉพาะในออสเตรเลียภายใต้ระบบ CTN ของ TGA ได้รับ Orphan Drug Designation จาก FDA",
-    "วางแผนยื่น IND สหรัฐฯ ครึ่งแรกปี 2027 และคาดข้อมูลทางคลินิกแรกครึ่งหลังปี 2027 ผลิต vector ที่โรงงาน CLIMB (77,000 ตร.ฟุต) รัฐโคโลราโด"
-   ],
-   "points_en": [
-    "Seattle-based Umoja dosed the first patient in the Phase 1 VIRTUOSO-1 trial of UB-VV500 in relapsed/refractory multiple myeloma.",
-    "UB-VV500 is an in vivo CAR-T engaging BCMA and/or GPRC5D to limit antigen escape.",
-    "It uses the VivoVec lentiviral platform with a fusion protein that targets, activates and transduces T cells in the body.",
-    "A rapamycin-activated cytokine receptor (RACR) lets physicians drive CAR-T expansion and persistence after infusion.",
-    "Designed to avoid apheresis, ex vivo engineering and lymphodepleting chemo (intended design, not yet trial results).",
-    "Runs in Australia only under the TGA CTN scheme; the product has FDA Orphan Drug Designation.",
-    "A US IND is planned for 1H 2027 and first clinical data in 2H 2027; vector is made at the 77,000 sq ft CLIMB facility in Colorado."
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "id": "cart-pregnancy",
-   "date": "2026-12-01",
-   "source": "NEJM / ACR Convergence 2026 (ผ่าน WiseVoter)",
-   "url": "https://wisevoter.com/world/2026/12/01/car-t-therapy-healthy-pregnancies-autoimmune-patients",
-   "title": "ผู้ป่วยโรคภูมิต้านตนเองที่ได้ CAR-T ตั้งครรภ์และคลอดทารกสุขภาพดีได้",
-   "title_en": "CAR T therapy yields healthy pregnancies in autoimmune patients",
-   "tags": [
-    "car-t",
-    "research",
-    "modality",
-    "cgt"
-   ],
-   "points": [
-    "รายงานเป็นจดหมายใน NEJM เมื่อ ก.ค. 2026 และนำเสนอที่ ACR Convergence วันที่ 30 พ.ย. 2026",
-    "ผู้ป่วยโรคภูมิต้านตนเอง 13 รายที่ได้รับ CAR-T ตั้งครรภ์รวม 14 ครั้ง ในจำนวนนี้ 8 รายเป็นโรค SLE",
-    "ทุกรายได้เคมีบำบัดเตรียมร่างกาย (cyclophosphamide และ fludarabine) ก่อนรับ CAR-T",
-    "ระยะเวลามัธยฐานจากรับ CAR-T ถึงตั้งครรภ์ 16.4 เดือน",
-    "คลอดทารกแข็งแรง 7 ครั้ง กำลังตั้งครรภ์อยู่ 6 ครั้ง และยุติ 1 ครั้งด้วยเหตุผลที่ไม่เกี่ยวกับโรค อายุครรภ์มัธยฐาน 37 สัปดาห์",
-    "ไม่มีรายงานโรคกำเริบระหว่างตั้งครรภ์",
-    "ตรวจทารก 8 ราย ไม่พบ CAR-T cell ในทารกเลย",
-    "ข้อจำกัด: จำนวนน้อยและยังไม่ได้ติดตามระยะยาว จึงยังสรุปความปลอดภัยไม่ได้ การวางแผนตั้งครรภ์ควรปรึกษาแพทย์"
-   ],
-   "kind": "paper",
-   "key": "หลังได้ CAR-T ผู้ป่วยภูมิต้านตนเองตั้งครรภ์และคลอดทารกสุขภาพดีได้ ไม่พบ CAR-T ในทารก",
-   "added": "2026-12-08",
-   "key_en": "Autoimmune patients treated with CAR-T went on to have healthy pregnancies, with no CAR-T cells found in babies",
-   "points_en": [
-    "Reported as NEJM correspondence in July 2026 and presented at ACR Convergence on Nov 30, 2026",
-    "13 autoimmune patients treated with CAR-T had 14 pregnancies; 8 had SLE",
-    "All received cyclophosphamide/fludarabine lymphodepletion before CAR-T",
-    "Median time from CAR-T to conception was 16.4 months",
-    "7 healthy deliveries, 6 ongoing, 1 termination unrelated to disease; median gestation 37 weeks",
-    "No disease flares were reported during pregnancy",
-    "CAR-T cells were not detected in any of the 8 newborns tested",
-    "Limitations: small series without long-term follow-up; pregnancy decisions should involve treating physicians"
-   ]
-  },
-  {
-   "id": "wuxi-hangzhou-hp",
-   "kind": "mfg",
-   "date": "2026-12-01",
-   "source": "Fierce Pharma",
-   "url": "https://www.fiercepharma.com/manufacturing/wuxi-biologics-add-first-commercial-high-potency-plant-hangzhou-site-buyout",
-   "title": "WuXi Biologics ซื้อไซต์ผลิตในหางโจว เพิ่มโรงงานผลิต ADC แบบ high-potency เชิงพาณิชย์แห่งแรก",
-   "title_en": "WuXi Biologics adds first commercial high-potency plant in Hangzhou site buyout",
-   "key": "WuXi เพิ่มกำลังผลิต drug substance 20% เป็นกว่า 600,000 ลิตร พร้อมโรงงาน ADC แห่งแรก",
-   "key_en": "WuXi lifts drug substance capacity 20% to over 600,000 L, adding its first commercial ADC plant",
-   "tags": [
-    "mfg",
-    "mab",
-    "asia"
-   ],
-   "points": [
-    "WuXi Biologics ซื้อไซต์ผลิตทั้ง drug substance และ drug product ใน Hangzhou Biotech Valley ติดสนามบินหางโจว (ประกาศ 1 ธ.ค. 2026) ไม่เปิดเผยผู้ขายและราคา",
-    "พื้นที่ราว 70,000 ตร.ม. มีโรงงาน biologics 3 แห่ง กำลังผลิตรวมราว 90,000 ลิตร",
-    "มีสายบรรจุปลอดเชื้อ 3 สาย (cartridge, prefilled syringe และ vial ทั้งน้ำและผงแห้ง) โดยสาย cartridge เป็นสายแรกของบริษัท",
-    "โรงงานเชิงพาณิชย์แห่งหนึ่งจะเป็นโรงงานแรกของ WuXi Bio ที่ทุ่มให้ biologics ฤทธิ์สูง รวม ADC และ bioconjugate",
-    "โรงงานคลินิก 2 แห่งเพิ่มราว 300 batch ต่อปี ทำให้รับโปรเจกต์คลินิกใหม่ได้ 400 โปรเจกต์ต่อปี โดยแห่งแรกเริ่มปี 2027",
-    "กำลังผลิต drug substance ทั่วโลกของบริษัทเพิ่มราว 20% เป็นกว่า 600,000 ลิตร",
-    "บริษัทมี backlog รวม 25.1 พันล้านดอลลาร์ จากกว่า 1,000 โปรเจกต์ และเพิ่งเซ็นดีลพัฒนา biosimilar สูงสุด 37 ตัวกับ Fresenius",
-    "ก่อนหน้านี้ WuXi XDC ถือหุ้น 60% ใน BioDlink และ WuXi Bio ซื้อสินทรัพย์การผลิตของ Transcenta ในหางโจว"
-   ],
-   "points_en": [
-    "WuXi Biologics bought a drug substance and drug product site in Hangzhou Biotech Valley by the airport (announced Dec 1, 2026); seller and price undisclosed",
-    "About 70,000 m² with three biologics facilities totaling about 90,000 L",
-    "Three sterile lines (cartridges, prefilled syringes, liquid and lyophilized vials); the cartridge line is WuXi Bio’s first",
-    "One commercial facility will be WuXi Bio’s first dedicated to high-potency biologics, including ADCs and bioconjugates",
-    "Two clinical facilities add about 300 batches a year, doubling capacity to 400 new clinical projects; the first starts in 2027",
-    "Global drug substance capacity rises about 20% to over 600,000 L",
-    "Backlog of $25.1 billion across 1,000+ projects; a new deal with Fresenius covers up to 37 biosimilars",
-    "Earlier, WuXi XDC took 60% of BioDlink and WuXi Bio bought Transcenta’s Hangzhou manufacturing assets"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "dc-pedglio-apheresis",
-   "kind": "paper",
-   "date": "2026-12-01",
-   "source": "J Clin Apher (PubMed)",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43058036",
-   "tags": [
-    "dc",
-    "cgt",
-    "mfg",
-    "onc",
-    "research"
-   ],
-   "title": "J Clin Apher: บทเรียนการเก็บ monocyte และผลิตวัคซีน dendritic cell WT1 mRNA ในเด็กเป็นมะเร็งสมอง",
-   "title_en": "From vein to vaccine: monocyte apheresis and dendritic cell vaccine manufacturing in children",
-   "key": "งานจริงจากการผลิตวัคซีน dendritic cell ในเด็ก แนะนำให้ monocyte ก่อนเก็บอย่างน้อย 240/μL",
-   "key_en": "Real-world dendritic cell vaccine manufacturing in children recommends a pre-apheresis monocyte count of at least 240/μL",
-   "points": [
-    "Antwerp University Hospital ประเทศเบลเยียม ในการทดลอง ADDICT-pedGLIO (NCT04911621)",
-    "วิเคราะห์เด็ก 10 รายที่เป็น high-grade glioma หรือ DMG เทียบกับผู้ใหญ่ 22 ราย ที่ผลิตวัคซีน DC electroporate WT1 mRNA",
-    "ปริมาณเลือดที่ผ่านเครื่อง อัตราไหล และ monocyte ตั้งต้น สัมพันธ์กับผลผลิต CD14+",
-    "การทำ apheresis ซ้ำหลายรอบเพิ่มผลข้างเคียงและลดประสิทธิภาพ แนะนำใช้สายสวนหลอดเลือดดำส่วนกลางและเฝ้าระวังเกลือแร่"
-   ],
-   "points_en": [
-    "Antwerp University Hospital, Belgium, within the ADDICT-pedGLIO trial (NCT04911621)",
-    "10 children with high-grade glioma or DMG compared with 22 adults; WT1 mRNA-electroporated DC vaccines",
-    "Processed blood volume, flow rate and baseline monocytes correlated with CD14+ yield",
-    "Repeated processing raised adverse events and lowered efficiency; central lines and electrolyte monitoring advised"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "bayer-hansoh-hs20122-adc",
-   "kind": "news",
-   "date": "2026-11-30",
-   "source": "BioPharma Dive",
-   "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
-   "title": "Bayer จ่าย 150 ล้านดอลลาร์ล่วงหน้า ซื้อสิทธิ์ ADC สองเป้า EGFR/c-MET จาก Hansoh ของจีน",
-   "title_en": "Bayer pays $150M upfront for Hansoh's EGFR/c-MET bispecific ADC",
-   "key": "Bayer จ่าย 150 ล้านดอลลาร์ล่วงหน้า + สูงสุด 3.1 พันล้านดอลลาร์ สำหรับ HS-20122 ADC เป้า EGFR และ c-MET",
-   "key_en": "Bayer pays $150M upfront plus up to $3.1B for HS-20122, an EGFR x c-MET ADC",
-   "tags": [
-    "deal",
-    "asia",
-    "modality",
-    "mab",
-    "onc"
-   ],
-   "points": [
-    "Bayer จ่ายเงินล่วงหน้า 150 ล้านดอลลาร์ให้ Hansoh Pharma (เซี่ยงไฮ้) และอาจจ่ายเพิ่มได้อีกสูงสุด 3.1 พันล้านดอลลาร์",
-    "Bayer ได้สิทธิ์ความเป็นเจ้าของส่วนใหญ่ของยา HS-20122",
-    "HS-20122 เป็น antibody-drug conjugate แบบ 'สองลำกล้อง' ที่จับโปรตีนมะเร็ง EGFR และ c-MET",
-    "Hansoh นำเสนอข้อมูล Phase 1 ในเดือน ต.ค. และมองศักยภาพในเนื้องอกแข็งหลายชนิด รวมถึง NSCLC",
-    "เป็นดีล cross-border licensing ครั้งที่ 6 ของ Hansoh นับตั้งแต่ต้นปี 2025 ตามข้อมูล BioPharma Dive",
-    "ในข่าวเดียวกัน FDA ขยายเวลาพิจารณา povetacicept ของ Vertex (IgA nephropathy) ไปเป็น 28 ก.พ. 2027 และรับคำขอ darovasertib + crizotinib ของ Ideaya (PDUFA 30 พ.ค. 2027)"
-   ],
-   "points_en": [
-    "Bayer pays Shanghai-based Hansoh Pharma $150M upfront, with up to $3.1B more possible.",
-    "Bayer gets most ownership rights to HS-20122.",
-    "HS-20122 is a 'double-barreled' antibody-drug conjugate aimed at EGFR and c-MET.",
-    "Hansoh presented Phase 1 data in October and sees potential in multiple solid tumors including NSCLC.",
-    "It is Hansoh's sixth cross-border licensing deal since the start of 2025, per BioPharma Dive data.",
-    "In the same roundup, FDA extended Vertex's povetacicept (IgA nephropathy) review to Feb 28, 2027, and accepted Ideaya's darovasertib + crizotinib NDA (PDUFA May 30, 2027)."
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "id": "legend-lb2505-invivo-cart",
-   "kind": "trial",
-   "date": "2026-11-30",
-   "source": "NuAxia / Legend Biotech",
-   "url": "https://www.nuaxia.com/post/legend-biotech-doses-first-patient-in-clinical-trial-of-in-vivo-bcma-targeted-car-t-therapy-for-mult",
-   "title": "Legend Biotech ให้ยาผู้ป่วยรายแรกด้วย in vivo CAR-T เป้า BCMA (LB2505) ในจีน",
-   "title_en": "Legend Biotech doses first patient with in vivo BCMA CAR-T LB2505 in China",
-   "key": "LB2505 สร้าง CAR-T ในร่างกายผู้ป่วยมัยอีโลมา เริ่ม Phase 1 (NCT07399444) วันที่ 30 พ.ย. 2026",
-   "key_en": "LB2505 generates CAR-T cells inside myeloma patients; Phase 1 (NCT07399444) dosed Nov 30, 2026",
-   "tags": [
-    "car-t",
-    "cgt",
-    "modality",
-    "asia",
-    "onc"
-   ],
-   "points": [
-    "Legend Biotech ประกาศ 30 พ.ย. 2026 ว่าให้ยาผู้ป่วยรายแรกด้วย LB2505",
-    "LB2505 เป็น in vivo CAR-T เป้า BCMA ออกแบบให้สร้าง CAR-T ภายในร่างกายผู้ป่วยโดยตรง",
-    "เป้าหมายคือลดขั้นตอนการผลิตเซลล์นอกร่างกายแบบ CAR-T autologous ทั่วไป",
-    "เป็นการศึกษา Phase 1 แบบ investigator-initiated, open-label, dose-escalation ในมัยอีโลมาที่กลับเป็นซ้ำ/ดื้อยา ที่ประเทศจีน (NCT07399444)",
-    "วัตถุประสงค์: ความปลอดภัย การทนยา และฤทธิ์ต้านมะเร็งเบื้องต้น",
-    "ยังไม่เปิดเผยชนิด vector/ระบบนำส่ง ขนาดยา หรือข้อมูลก่อนหน้า Legend เป็นผู้พัฒนาร่วม Carvykti กับ J&J"
-   ],
-   "points_en": [
-    "Legend Biotech announced on Nov 30, 2026 that the first patient was dosed with LB2505.",
-    "LB2505 is a BCMA-targeted in vivo CAR-T designed to generate CAR-T cells directly inside the patient.",
-    "It aims to avoid ex vivo manufacturing steps of conventional autologous CAR-T.",
-    "An investigator-initiated, open-label Phase 1 dose-escalation study in relapsed/refractory myeloma in China (NCT07399444).",
-    "Objectives: safety, tolerability and preliminary antitumour activity.",
-    "Vector/delivery platform, doses and prior data were not disclosed; Legend co-developed Carvykti with J&J."
-   ],
-   "added": "2026-12-09"
   }
  ],
  "calendar": [
@@ -4070,5 +4018,5 @@
    "auto": true
   }
  ],
- "updated_time": "07:00"
+ "updated_time": "16:00"
 }
