@@ -1,7 +1,339 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "next_update": "2026-12-14",
  "items": [
+  {
+   "id": "in-vivo-car-t-cell-engineering-delivery-platforms",
+   "kind": "paper",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43178804/",
+   "title": "วิศวกรรมเซลล์ In vivo CAR-T: แพลตฟอร์มการจัดส่ง เภสัชวิทยาของเซลล์ และการแปลทางคลินิก",
+   "title_en": "In vivo CAR-T cell engineering: delivery platforms, cellular pharmacology, and clinical translation",
+   "key": "การบำบัดด้วยทีเซลล์ตัวรับแอนติเจนแบบไคเมอริก (CAR-T) จะสร้างการรับรู้แอนติเจนที่เป็นอิสระต่อเซลล์ที่เข้ากันได้กับเนื้อเยื่อวิทยา (MHC) ที่สำคัญอย่างแข็งขัน ช่วยให้สามารถขยายเซลล์ได้เอง การค้าเนื้อเยื่อ และความทรงจำที่คงทน ซึ่งได้เปลี่ยนแปลงการรักษามะเร็งบีเซลล์และมัลติเพิลมัยอิโลมา",
+   "key_en": "Chimeric antigen receptor T-cell (CAR-T) therapy actively rebuilds major histocompatibility complex (MHC)-independent antigen recognition, enabling autonomous cellular expansion, tissue trafficking, and durable memory that have transformed the treatment of B-cell malignancies and multiple myeloma.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "modality",
+    "onc"
+   ],
+   "points": [
+    "การบำบัดด้วยทีเซลล์ตัวรับแอนติเจนแบบไคเมอริก (CAR-T) จะสร้างการรับรู้แอนติเจนที่เป็นอิสระต่อเซลล์ที่เข้ากันได้กับเนื้อเยื่อวิทยา (MHC) ที่สำคัญอย่างแข็งขัน ช่วยให้สามารถขยายเซลล์ได้เอง การค้าเนื้อเยื่อ และความทรงจำที่คงทน ซึ่งได้เปลี่ยนแปลงการรักษามะเร็งบีเซลล์และมัลติเพิลมัยอิโลมา",
+    "อย่างไรก็ตาม การบำบัดด้วย CAR-T โดยอัตโนมัติแบบเดิมๆ อาศัยกระบวนการทำงานของ ex vivo ตามความต้องการ ซึ่งครอบคลุมกระบวนการเม็ดเลือดขาว การถ่ายโอนยีน การขยาย และการปลดปล่อย ซึ่งทำให้เกิดความล่าช้าในการรักษาอย่างรุนแรง ความแปรปรวนของแบทช์ และการจำกัดการเข้าถึงทั่วโลก",
+    "โดยเฉพาะอย่างยิ่ง พาหะแบบทั่วร่างกายเผชิญกับการแยกตัวของตับอย่างกว้างขวาง, การทรานส์ดักชันของไมอีลอยด์นอกเป้าหมาย, ประสิทธิภาพการโปรแกรมต่ำในทีเซลล์ที่ไม่ถูกกระตุ้น, ภูมิคุ้มกันต้านเวกเตอร์เจ้าบ้าน และช่วงการรักษาที่แคบที่ถูกควบคุมโดยการขยายตัว ในแหล่งกำเนิด ที่ไม่มีการควบคุมโดยไม่มีภาวะต่อมน้ำเหลืองขาด",
+    "ท้ายที่สุด ในขณะที่การสร้างเซลล์ CAR-T ที่ทำงานได้ ในแหล่งกำเนิด มีความเป็นไปได้ทางคลินิก แต่การได้รับความเท่าเทียมกันในการรักษาเพื่อสร้างผลิตภัณฑ์ ex vivo จำเป็นต้องมีการกำหนดเป้าหมายแบบหลีกเลี่ยงภูมิคุ้มกันรุ่นต่อไปและวงจรพันธุกรรมที่ปรับแต่งได้",
+    "แทนที่จะแทนที่รูปแบบ ex vivo อย่างเท่าเทียมกัน แพลตฟอร์ม CAR-T ใน vivo จะเพิ่มประโยชน์ทางคลินิกสูงสุดโดยการปรับการคงอยู่ทางเภสัชจลนศาสตร์ให้สอดคล้องกับสารส่งสารนาโน RNA (mRNA) ของสารส่งสารชั่วคราวทางพยาธิสรีรวิทยาของโรคสำหรับโรคภูมิต้านตนเองและโรคไฟโบรติก ขณะเดียวกันก็สงวนพาหะนำโรคไว้เพื่อการเฝ้าระวังด้านเนื้องอกวิทยาที่คงทน",
+    "ที่มา: Front Immunol (PubMed), 2026-12-14 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Chimeric antigen receptor T-cell (CAR-T) therapy actively rebuilds major histocompatibility complex (MHC)-independent antigen recognition, enabling autonomous cellular expansion, tissue trafficking, and durable memory that have transformed the treatment of B-cell malignancies and multiple myeloma.",
+    "However, conventional autologous CAR-T therapy relies on a bespoke ex vivo workflow-spanning leukapheresis, gene transfer, expansion, and release testing-that imposes severe treatment delays, batch variability, and restricted global access.",
+    "Specifically, systemic vectors face extensive hepatic sequestration, off-target myeloid transduction, low programming efficiency in unstimulated T cells, host anti-vector immunity, and a narrow therapeutic window governed by uncontrolled in situ expansion without lymphodepletion.",
+    "Ultimately, while in situ generation of functional CAR-T cells is clinically feasible, attaining therapeutic equivalence to established ex vivo products necessitates next-generation immune-evasive targeting and tunable genetic circuits.",
+    "Rather than uniformly supplanting ex vivo modalities, in vivo CAR-T platforms will maximize clinical benefit by aligning pharmacokinetic persistence with disease pathophysiology-deploying transient messenger RNA (mRNA) nanocarriers for autoimmune and fibrotic disorders while reserving integrating vectors for durable oncologic surveillance.",
+    "Source: Front Immunol (PubMed), 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "celltrion-s-herzuma-sc-recommended-for-approval-in",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "아시아경제",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jQlY0dm5yV1NVS0h6RkN2TGk0TXFfbUFDdC1YRENJZVY4Z3FLTDh0NHNSdjFudTdleldtLVFuN1M3akJQeTN1MVdpZ1V5ZXY0TzE5SVVETXhUbkVMOEtGNWlyVnc?oc=5",
+   "title": "'Herzuma SC' ของ Celltrion ได้รับการแนะนำสำหรับการอนุมัติในยุโรป... ลดเวลาการบริหารจาก 90 นาทีเหลือ 5 นาที",
+   "title_en": "Celltrion's 'Herzuma SC' Recommended for Approval in Europe... Administration Time Cut from 90 Minutes to 5 Minutes",
+   "key": "'Herzuma SC' ของ Celltrion ได้รับการแนะนำสำหรับการอนุมัติในยุโรป... ลดเวลาการบริหารจาก 90 นาทีเหลือ 5 นาที",
+   "key_en": "Celltrion's 'Herzuma SC' Recommended for Approval in Europe... Administration Time Cut from 90 Minutes to 5 Minutes",
+   "tags": [
+    "biosim",
+    "reg"
+   ],
+   "points": [
+    "'Herzuma SC' ของ Celltrion ได้รับการแนะนำสำหรับการอนุมัติในยุโรป... ลดเวลาการบริหารจาก 90 นาทีเหลือ 5 นาที",
+    "ที่มา: 아시아경제, 2026-12-14. สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Celltrion's 'Herzuma SC' Recommended for Approval in Europe... Administration Time Cut from 90 Minutes to 5 Minutes.",
+    "Source: 아시아경제, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "mangrove-supports-zanubrutinib-rituximab-as-potential-global-standard",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUXBrV3dJaU0wQk1uT0JQTmZETEg3WG8wMnJpODMzWWpzRmtoRmpjQktBYnZOVmtPY3VndkVOX3VZTGlyT1dteUtadjJMejBXZEkzRWY5RkVHd2VHSXJ4QmtUZWJTb25IM28xaVdPUFRWWHhObm54eGlZTXE2ckt6RV9QRjN3Znp5OWNaX190amtFd2pDLUhycHBSOEpXSVlqVGJVaTNhSGlSTnpRZ1YwQ3lfRHRYLV9aMkJwdGln?oc=5",
+   "title": "MANGROVE สนับสนุน Zanubrutinib/Rituximab ให้เป็นมาตรฐานสากลที่มีศักยภาพในผู้ป่วยสูงอายุที่มี MCL ที่ไม่ได้รับการรักษา",
+   "title_en": "MANGROVE Supports Zanubrutinib/Rituximab as Potential Global Standard in Older Patients With Untreated MCL",
+   "key": "MANGROVE สนับสนุน Zanubrutinib/Rituximab ให้เป็นมาตรฐานสากลที่มีศักยภาพในผู้ป่วยสูงอายุที่มี MCL ที่ไม่ได้รับการรักษา",
+   "key_en": "MANGROVE Supports Zanubrutinib/Rituximab as Potential Global Standard in Older Patients With Untreated MCL",
+   "tags": [
+    "onc",
+    "mab"
+   ],
+   "points": [
+    "MANGROVE สนับสนุน Zanubrutinib/Rituximab ให้เป็นมาตรฐานสากลที่มีศักยภาพในผู้ป่วยสูงอายุที่มี MCL ที่ไม่ได้รับการรักษา",
+    "ที่มา: OncLive, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "MANGROVE Supports Zanubrutinib/Rituximab as Potential Global Standard in Older Patients With Untreated MCL.",
+    "Source: OncLive, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "in-vitro-resistance-modeling-reveals-distinct-modes-of",
+   "kind": "paper",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc2hnR0xwQldseTRkekhZZU5GZ0d1YUlrTWFzazVkYUJNVVBRdlczNDdLeHVsM1VwVE5wMFhQWHlna0JkdUREYUV2WlFTNDVkdUxFTEtSeXNHWENaNXVwY0RsdHRhTC1QUnhJWXVQejFtMDBMRnZTbWFwcGJOY3BWal9BRTlzd21mTUJia1BlNzhxck8wZEdFRW12RmMyUkxCU2VMVnU0WQ?oc=5",
+   "title": "การสร้างแบบจำลองความต้านทานภายนอกร่างกายเผยให้เห็นรูปแบบการดำเนินการที่แตกต่างของตัวย่อยสลาย BTK ในมะเร็ง B-Cell",
+   "title_en": "In Vitro Resistance Modeling Reveals Distinct Modes of Action Across BTK Degraders in B-Cell Malignancies",
+   "key": "การสร้างแบบจำลองความต้านทานภายนอกร่างกายเผยให้เห็นรูปแบบการดำเนินการที่แตกต่างของตัวย่อยสลาย BTK ในมะเร็ง B-Cell",
+   "key_en": "In Vitro Resistance Modeling Reveals Distinct Modes of Action Across BTK Degraders in B-Cell Malignancies",
+   "tags": [
+    "onc",
+    "modality"
+   ],
+   "points": [
+    "การสร้างแบบจำลองความต้านทานภายนอกร่างกายเผยให้เห็นรูปแบบการดำเนินการที่แตกต่างกันในกลุ่มผู้ย่อยสลาย BTK ในมะเร็งบีเซลล์",
+    "ที่มา: OncLive, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "In Vitro Resistance Modeling Reveals Distinct Modes of Action Across BTK Degraders in B-Cell Malignancies.",
+    "Source: OncLive, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "u-s-biosimilar-rule-easing-takes-a-big",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "아시아경제",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xWmlLMEFVVEhud1oyNGVGekZGbUVGUUFxNTlZMDZpNjMwd29EZnEwbnJHQURYc3hreUYtcHQtSXZJSGxMYVY1UU5Oamo0SWVGaWN4a1Z1cnZnTkhkS2ZQRk84dFU?oc=5",
+   "title": "การผ่อนคลายกฎชีววัตถุคล้ายคลึงของสหรัฐฯ ถือเป็น 'ก้าวสำคัญ'... ผ่านการพิจารณาของวุฒิสภา",
+   "title_en": "U.S. Biosimilar Rule Easing Takes a 'Big Step'... Passes Senate Floor",
+   "key": "การผ่อนคลายกฎชีววัตถุคล้ายคลึงของสหรัฐฯ ถือเป็น 'ก้าวสำคัญ'... ผ่านการพิจารณาของวุฒิสภา",
+   "key_en": "U.S. Biosimilar Rule Easing Takes a 'Big Step'... Passes Senate Floor",
+   "tags": [
+    "biosim"
+   ],
+   "points": [
+    "การผ่อนคลายกฎชีววัตถุคล้ายคลึงของสหรัฐฯ ถือเป็น 'ก้าวสำคัญ'... ผ่านการพิจารณาของวุฒิสภา",
+    "ที่มา: 아시아경제, 2026-12-14. สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "U.S. Biosimilar Rule Easing Takes a 'Big Step'... Passes Senate Floor.",
+    "Source: 아시아경제, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "neoadjuvant-ipi-nivo-yields-long-term-survival-in",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "CancerNetwork",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeUpPLUI3U2pHaFM5ZncyZUowM1V2T3gwQnJ5NndmLWhxTzljUS14Z0k5c1FucUthZWxWYUlzZnVrNVMxVTlQZmEzQ1EyZlNscnlkdEludTk1MVE2WFJxN2lwanYxMlpIN1RzVVhyRmRhamxnOXdaTXYwMktHTE96QVJXZHhic0J1eVk5VHZ4QzFxZDRwbmxGdkNyM2hjRFdQNFV0VGJlck1wOWItQnFoTGpRQWhHZ2F5MVUw?oc=5",
+   "title": "Neoadjuvant Ipi-Nivo ให้อัตราการรอดชีวิตระยะยาวในมะเร็งลำไส้ใหญ่ dMMR ขั้นสูงเฉพาะที่",
+   "title_en": "Neoadjuvant Ipi-Nivo Yields Long-Term Survival in Locally Advanced dMMR Colon Cancer",
+   "key": "Neoadjuvant Ipi-Nivo ให้อัตราการรอดชีวิตระยะยาวในมะเร็งลำไส้ใหญ่ dMMR ขั้นสูงเฉพาะที่",
+   "key_en": "Neoadjuvant Ipi-Nivo Yields Long-Term Survival in Locally Advanced dMMR Colon Cancer",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "Neoadjuvant Ipi-Nivo ให้อัตราการรอดชีวิตระยะยาวในมะเร็งลำไส้ใหญ่ dMMR ขั้นสูงเฉพาะที่",
+    "ที่มา: CancerNetwork, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Neoadjuvant Ipi-Nivo Yields Long-Term Survival in Locally Advanced dMMR Colon Cancer.",
+    "Source: CancerNetwork, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "stat-fecal-microbiota-capsules-may-cut-risk-of",
+   "kind": "mfg",
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+   "title": "STAT+: แคปซูลไมโครไบโอต้าในอุจจาระอาจลดความเสี่ยงของภาวะแทรกซ้อนในการรักษามะเร็งเลือด",
+   "title_en": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+   "key": "นิวออร์ลีนส์ — เป็นเวลาเจ็ดวันที่ผู้ป่วยในการทดลองทางคลินิกที่ศูนย์มะเร็ง Fred Hutch ได้กลืนแคปซูลปลูกถ่ายจุลินทรีย์ในอุจจาระวันละสามแคปซูล",
+   "key_en": "NEW ORLEANS — For seven days, patients on a clinical trial at the Fred Hutch Cancer Center swallowed three fecal microbiota transplant capsules a day.",
+   "tags": [
+    "probio",
+    "onc",
+    "research",
+    "mfg"
+   ],
+   "points": [
+    "นิวออร์ลีนส์ — เป็นเวลาเจ็ดวันที่ผู้ป่วยในการทดลองทางคลินิกที่ศูนย์มะเร็ง Fred Hutch ได้กลืนแคปซูลปลูกถ่ายจุลินทรีย์ในอุจจาระวันละสามแคปซูล",
+    "เป้าหมายคือเพื่อดูว่าสามารถช่วยป้องกันโรคที่เกิดจากการปลูกถ่ายเซลล์ต้นกำเนิดที่เกิดจากการปลูกถ่ายเซลล์ต้นกำเนิดที่เกิดจากการปลูกถ่ายเซลล์ต้นกำเนิดชนิดรุนแรงเทียบกับโรคโฮสต์ได้หรือไม่ ซึ่งเป็นหนึ่งในภาวะแทรกซ้อนที่น่ากลัวที่สุดของการปลูกถ่ายสเต็มเซลล์ที่เป็นอัลโลจีนิก",
+    "ผลการทดลองที่นำเสนอในการประชุม American Society of Hematology ในเมืองนิวออร์ลีนส์เมื่อวันอาทิตย์ที่ผ่านมา ผู้ที่ได้รับยาปลูกถ่ายไมโครไบโอตาในอุจจาระ (FMT) มีโอกาสเกิดภาวะแทรกซ้อนในระดับที่สูงหรือรุนแรงประมาณครึ่งหนึ่งเมื่อเทียบกับผู้ที่ได้รับยาหลอก",
+    "มิคคาเอล เซเคเรส หัวหน้าแผนกโลหิตวิทยาแห่งศูนย์มะเร็งครบวงจรมหาวิทยาลัยไมอามี ซิลเวสเตอร์ กล่าวว่า นั่นจะเป็นการลดลงอย่างมากของโรคเจ้าบ้าน (GVHD)",
+    "เซเคเรส ซึ่งไม่ได้มีส่วนร่วมในการศึกษาวิจัยนี้ กล่าวเสริมว่า การค้นพบนี้ยังคงต้องได้รับการยืนยันในการทดลองขนาดใหญ่กว่า",
+    "ไปที่ STAT+ เพื่ออ่านเรื่องราวทั้งหมด...",
+    "ที่มา: สถิติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "NEW ORLEANS — For seven days, patients on a clinical trial at the Fred Hutch Cancer Center swallowed three fecal microbiota transplant capsules a day.",
+    "The goal was to see if it could help prevent severe graft versus host disease, one of the most feared complications of allogeneic stem cell transplantation.",
+    "Those who got the fecal microbiota transplant (FMT) pills were roughly half as likely to experience a high grade or severe form of the complication compared to those who got a placebo, according to the trial results presented at the American Society of Hematology meeting in New Orleans on Sunday.",
+    "That would be a major reduction in severe graft versus host disease (GVHD), said Mikkael Sekeres, chief of the division of hematology at the University of Miami Sylvester Comprehensive Cancer Center.",
+    "Sekeres, who did not work on the study, added the finding still needs to be confirmed in larger trials.",
+    "Continue to STAT+ to read the full story…",
+    "Source: STAT, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "aurobindo-unit-s-bevacizumab-biosimilar-bevqolva-gets-positive",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWG5UYnhObDZKRjlqNUN1TzdmWlo1SFZaTWF2WFdZZGlmV1FGS0hpbGE5MXFkWEF3ME5IYmo5Wk8yRHdVRXZyT1JPdUxDbnNfQS1YUDNoQURTWWNZdThLdkhfLXRuR2lDOGFEZDd3TUVfYmVSRkw4Y0ROb2N2dmJTY2tzdlBNQ0dwaDBZTQ?oc=5",
+   "title": "Bevacizumab Biosimilar Bevqolva ของหน่วย Aurobindo ได้รับความเห็นเชิงบวกจากคณะกรรมการ EMA",
+   "title_en": "Aurobindo Unit's Bevacizumab Biosimilar Bevqolva Gets Positive EMA Committee Opinion",
+   "key": "Bevacizumab Biosimilar Bevqolva ของหน่วย Aurobindo ได้รับความเห็นเชิงบวกจากคณะกรรมการ EMA",
+   "key_en": "Aurobindo Unit's Bevacizumab Biosimilar Bevqolva Gets Positive EMA Committee Opinion",
+   "tags": [
+    "biosim",
+    "mab",
+    "reg"
+   ],
+   "points": [
+    "Bevacizumab Biosimilar Bevqolva ของหน่วย Aurobindo ได้รับความเห็นเชิงบวกจากคณะกรรมการ EMA",
+    "ที่มา: ไวเซโวเตอร์, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Aurobindo Unit's Bevacizumab Biosimilar Bevqolva Gets Positive EMA Committee Opinion.",
+    "Source: Wisevoter, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "eirgenix-submits-u-s-bla-for-eg1206a-pertuzumab",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "TipRanks",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjFjSm9RWXBobDdfVk16SUNBMUZYUW9xM3FnSGE0YWdvbExiUWI3MkRQSzhQQnpOemhxa0NoOHlVU0k2SDNfYktaZ1pQQjk2ZEhqN1QyNmI4b3VsVGdmVk1QQVczQjBTNnQxdW9ITFNkU3J5WFBwdjhjZlY0STJycTJLRVJwazlOWTNneWhaSVYtVkZZUjhzLVRCWDBocTZzNFQyNERNWEU1TTlQRzZR?oc=5",
+   "title": "EirGenix ยื่นคำขอ BLA ของสหรัฐฯ สำหรับผลิตภัณฑ์ชีววัตถุคล้ายคลึง EG1206A Pertuzumab",
+   "title_en": "EirGenix Submits U.S. BLA for EG1206A Pertuzumab Biosimilar",
+   "key": "EirGenix ยื่นคำขอ BLA ของสหรัฐฯ สำหรับผลิตภัณฑ์ชีววัตถุคล้ายคลึง EG1206A Pertuzumab",
+   "key_en": "EirGenix Submits U.S. BLA for EG1206A Pertuzumab Biosimilar",
+   "tags": [
+    "biosim",
+    "mab"
+   ],
+   "points": [
+    "EirGenix ยื่น BLA ของสหรัฐอเมริกาสำหรับผลิตภัณฑ์ชีววัตถุคล้ายคลึง EG1206A Pertuzumab",
+    "ที่มา: TipRanks, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "EirGenix Submits U.S. BLA for EG1206A Pertuzumab Biosimilar.",
+    "Source: TipRanks, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "ash-novartis-long-term-bet-inhibitor-data-banish",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "Fierce Biotech",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdnZDckFzemVHeWt6c1FhS0MyeFh6WHZMTmNydWVKT29BdHYxT1RkazR1eVlUODR4MWF1TlZmUXF6TGxjTHAwQ2pEbFJxN3NXWmVpUFkyaGpzMjhIZ1RYcGJJZmFQdGsyelpVWm5aMWdfNHhWU3p4M1JmSllsTDl3SHdmSWQzcnpSNTJpenVsaFhabXdKUjlHeFNWRmpWTWh6Z2Q5SXhfUzlDcFJEMGpucWY4Wm1xbDNET0NTQQ?oc=5",
+   "title": "ASH: ข้อมูลตัวยับยั้ง BET ระยะยาวของโนวาร์ติสขจัดความกังวลเรื่องความเป็นพิษก่อนการอนุมัติ",
+   "title_en": "ASH: Novartis’ long-term BET inhibitor data banish toxicity concerns ahead of approval push",
+   "key": "ASH: ข้อมูลตัวยับยั้ง BET ระยะยาวของโนวาร์ติสขจัดความกังวลเรื่องความเป็นพิษก่อนการอนุมัติ",
+   "key_en": "ASH: Novartis’ long-term BET inhibitor data banish toxicity concerns ahead of approval push",
+   "tags": [
+    "reg"
+   ],
+   "points": [
+    "ASH: ข้อมูลตัวยับยั้ง BET ระยะยาวของโนวาร์ติสขจัดความกังวลเรื่องความเป็นพิษก่อนการอนุมัติ",
+    "ที่มา: Fierce Biotech, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "ASH: Novartis’ long-term BET inhibitor data banish toxicity concerns ahead of approval push.",
+    "Source: Fierce Biotech, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "two-chinese-among-three-arrested-in-fathers-for",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "jiji press",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fMjZfN0JrVEhTR1dBY004Y0V3eVVfQlpSUTNLVEp1emk1MkNCSzBBQm5HbHc0c3lLLXNBTkxkQTk0ZzVFT3ZmMEVUTEI4OWUxRmpfNmFvdlpFTXNUcFVVMExqRm0yOFBqemlnX0lB?oc=5",
+   "title": "ชาวจีนสองคนในสามคนถูกจับกุมใน 'Father for Hire' และการสอบสวนที่ได้รับการเสนอชื่อ",
+   "title_en": "Two Chinese among three arrested in ‘Fathers for Hire’ and nominee probe",
+   "key": "ชาวจีนสองคนในสามคนถูกจับกุมใน 'Father for Hire' และการสอบสวนที่ได้รับการเสนอชื่อ",
+   "key_en": "Two Chinese among three arrested in ‘Fathers for Hire’ and nominee probe",
+   "tags": [
+    "asia"
+   ],
+   "points": [
+    "ชาวจีนสองคนในสามคนถูกจับกุมใน 'Father for Hire' และการสอบสวนที่ได้รับการเสนอชื่อ",
+    "ที่มา: jiji press, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Two Chinese among three arrested in ‘Fathers for Hire’ and nominee probe.",
+    "Source: jiji press, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "planning-ahead-partners-prepare-to-finance-and-deliver",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "World Health Organization (WHO)",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbnZXdFBlMURlMHczY0pvSjMwVHI5Z0RkX2pFRkpEYjhMRlY1TUlYMlp4YnduS3U2bGZEaHlsYlZNOGJPT0llWXI0T3dKUGlzSER1WUVXVHlHcGZHRTMyZmpyN0FxZ3FzMk1hYU9lQWxDeHBkTkVwR2hhTzgtUWhseDlZVk4yWXctSmZsMTZkMmU5RnNJeW8zY1RXajZaczBRS0ZYS3hsdnpJTjVSTmlJWmJXRUhKQXJ5SzJFd1lINVJTZkxma1E?oc=5",
+   "title": "การวางแผนล่วงหน้า: พันธมิตรเตรียมจัดหาเงินทุนและส่งมอบวัคซีนวัณโรคใหม่",
+   "title_en": "Planning ahead: partners prepare to finance and deliver new TB vaccines",
+   "key": "การวางแผนล่วงหน้า: พันธมิตรเตรียมจัดหาเงินทุนและส่งมอบวัคซีนวัณโรคใหม่",
+   "key_en": "Planning ahead: partners prepare to finance and deliver new TB vaccines",
+   "tags": [
+    "asia",
+    "lifesci"
+   ],
+   "points": [
+    "การวางแผนล่วงหน้า: พันธมิตรเตรียมจัดหาเงินทุนและส่งมอบวัคซีนวัณโรคใหม่",
+    "ที่มา: องค์การอนามัยโลก (WHO), 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Planning ahead: partners prepare to finance and deliver new TB vaccines.",
+    "Source: World Health Organization (WHO), 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
   {
    "id": "five-year-complete-remission-after-repeated-donor-derived",
    "kind": "paper",
@@ -3360,422 +3692,6 @@
     "Supply-chain vulnerability evaluations are required for critical medicines, alongside the Critical Medicines Act",
     "Regulatory sandboxes apply from Dec 24, 2026, plus a transferable data-exclusivity voucher for priority antimicrobials (EMA consultation to Jan 31, 2027)"
    ]
-  },
-  {
-   "id": "alvotech-drreddys-denosumab-us",
-   "kind": "news",
-   "date": "2026-12-04",
-   "source": "Pearce IP",
-   "url": "https://www.pearceip.law/2026/12/04/alvotech-dr-reddys-denosumab-biosimilars-approved-in-us/",
-   "title": "FDA อนุมัติไบโอซิมิลาร์ denosumab ของ Alvotech/Dr Reddy's แต่วันวางตลาดยังติดคดีสิทธิบัตร 31 ฉบับของ Amgen",
-   "title_en": "FDA approves Alvotech/Dr Reddy's denosumab biosimilars; launch clouded by Amgen patent suit",
-   "key": "อนุมัติ Sybdensi/Fidoncy วันที่ 4 ธ.ค. 2026 แต่ Amgen ฟ้องละเมิดสิทธิบัตร 31 ฉบับ ทำให้ยังไม่มีวันวางตลาด",
-   "key_en": "Sybdensi/Fidoncy approved Dec 4, 2026, but Amgen's 31-patent BPCIA suit leaves launch timing uncertain",
-   "tags": [
-    "biosim",
-    "patent",
-    "mab",
-    "fda",
-    "reg",
-    "asia"
-   ],
-   "points": [
-    "วันที่ 4 ธ.ค. 2026 FDA อนุมัติ AVT03 ในชื่อ Sybdensi และ Fidoncy (denosumab) ไบโอซิมิลาร์ของ Prolia และ Xgeva ของ Amgen",
-    "FDA เคยออก Complete Response Letter ม.ค. 2026 จากการตรวจโรงงาน Reykjavik ของ Alvotech (ก.ค. 2025) ซึ่งกระทบ golimumab (AVT05) และ aflibercept (AVT06) ด้วย",
-    "Alvotech ยื่นใหม่ มิ.ย. 2026 FDA ปิดการตรวจโรงงาน ก.ค. 2026 และ AVT03, AVT05, AVT06 ได้รับอนุมัติพร้อมกันวันที่ 4 ธ.ค.",
-    "Alvotech พัฒนาและผลิต ส่วน Dr Reddy's (อินเดีย) ขายแต่เพียงผู้เดียวในสหรัฐฯ ผ่านทีมขายของตัวเองเป็นครั้งแรก ตามข้อตกลง พ.ค. 2024",
-    "Amgen ฟ้องตาม BPCIA ที่ศาลรัฐ New Jersey เมื่อ พ.ย. 2025 อ้างละเมิดสิทธิบัตรสหรัฐฯ 31 ฉบับ ครอบคลุมตัวยา สูตร และวิธีผลิต คดียังดำเนินอยู่",
-    "สหรัฐฯ มีไบโอซิมิลาร์ denosumab แล้วหลายราย เช่น Sandoz, Celltrion, Fresenius Kabi, Henlius/Organon, Biocon, Hikma และ Accord ซึ่งบางรายวางตลาดได้หลังตกลงกับ Amgen",
-    "ในยุโรป AVT03 ได้รับอนุมัติตั้งแต่ พ.ย. 2025 จำหน่ายผ่าน STADA และ Dr Reddy's"
-   ],
-   "points_en": [
-    "On Dec 4, 2026 the FDA approved AVT03 as Sybdensi and Fidoncy (denosumab), biosimilars to Amgen's Prolia and Xgeva.",
-    "A January 2026 CRL cited a July 2025 inspection of Alvotech's Reykjavik site, which also hit golimumab (AVT05) and aflibercept (AVT06).",
-    "Alvotech resubmitted in June 2026, FDA closed the inspection in July, and AVT03, AVT05 and AVT06 were all approved on Dec 4.",
-    "Alvotech develops and manufactures; India's Dr Reddy's commercialises exclusively in the US, its first biosimilar sold through its own US infrastructure (May 2024 deal).",
-    "Amgen sued under the BPCIA in New Jersey in November 2025, alleging infringement of 31 US patents on the molecule, compositions and manufacturing; the case is ongoing.",
-    "The US already has denosumab biosimilars from Sandoz, Celltrion, Fresenius Kabi, Henlius/Organon, Biocon, Hikma and Accord, some launched after Amgen settlements.",
-    "In Europe AVT03 was approved in November 2025 and is sold via STADA and Dr Reddy's."
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "id": "flaura2-5yr-os",
-   "kind": "trial",
-   "date": "2026-12-04",
-   "source": "CancerNetwork",
-   "url": "https://www.cancernetwork.com/view/osimertinib-regimen-yields-meaningful-5-year-survival-in-egfr-mutated-nsclc",
-   "title": "FLAURA2 ติดตาม 5 ปี: osimertinib + เคมีบำบัด ผู้ป่วย 41% ยังมีชีวิต เทียบ 27% เมื่อใช้ยาเดี่ยว",
-   "title_en": "FLAURA2 5-year: 41% alive with osimertinib plus chemo vs 27% with osimertinib alone",
-   "key": "มัธยฐานการรอดชีวิต 47.5 เทียบ 37.6 เดือน (HR 0.72) ในมะเร็งปอด EGFR กลายพันธุ์",
-   "key_en": "Median OS 47.5 vs 37.6 months (HR 0.72) in EGFR-mutated NSCLC",
-   "tags": [
-    "onc",
-    "research",
-    "asia"
-   ],
-   "points": [
-    "ข้อมูล exploratory 5 ปีของ Phase 3 FLAURA2 (NCT04035486) นำเสนอที่ ESMO Asia 2026",
-    "ผู้ป่วย 557 ราย NSCLC ระยะลุกลามที่มี EGFR exon 19 deletion หรือ L858R ยังไม่เคยรักษา: osimertinib + platinum/pemetrexed (279) เทียบ osimertinib เดี่ยว (278)",
-    "มัธยฐาน OS 47.5 เดือน เทียบ 37.6 เดือน HR 0.72 (ลดความเสี่ยงเสียชีวิต 28%) จากเดิม HR 0.77 ในการวิเคราะห์ OS สุดท้าย",
-    "อัตรารอดชีวิต 5 ปี 41.0% เทียบ 26.9% และ 3 ปี 63.1% เทียบ 50.9% (ติดตามมัธยฐาน ~66 เดือน)",
-    "ผลข้างเคียงเกรด ≥3 73% เทียบ 36% ส่วนใหญ่จากเคมีบำบัด หยุด osimertinib เพราะผลข้างเคียง 13% เทียบ 8%",
-    "ILD/ปอดอักเสบ 3.3% ในกลุ่มยาผสม (เสียชีวิต 0.4%) ไม่พบสัญญาณความปลอดภัยใหม่",
-    "Pasi Jänne ผู้วิจัยมองว่าเป็นมาตรฐานการรักษาแนวแรกที่ควรเลือก"
-   ],
-   "points_en": [
-    "Exploratory 5-year data from the Phase 3 FLAURA2 trial (NCT04035486) were presented at ESMO Asia 2026.",
-    "557 untreated advanced NSCLC patients with EGFR exon 19 del or L858R: osimertinib + platinum/pemetrexed (279) vs osimertinib alone (278).",
-    "Median OS 47.5 vs 37.6 months, HR 0.72 (28% lower risk of death), up from HR 0.77 in the final OS analysis.",
-    "5-year OS 41.0% vs 26.9%; 3-year 63.1% vs 50.9% (median follow-up ~66 months).",
-    "Grade ≥3 AEs 73% vs 36%, mostly chemo-related; osimertinib discontinuation for AEs 13% vs 8%.",
-    "ILD/pneumonitis 3.3% in the combination arm (0.4% fatal); no new safety signals.",
-    "Investigator Pasi Jänne calls the regimen the preferred first-line standard of care."
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "id": "vnx101-ash",
-   "kind": "trial",
-   "date": "2026-12-04",
-   "source": "Vironexis / BioSpace",
-   "url": "https://www.biospace.com/press-releases/vironexis-announces-oral-presentation-of-interim-first-in-human-data-on-vnx-101-a-single-infusion-t-cell-engager-gene-therapy-at-the-68th-ash-annual-meeting",
-   "tags": [
-    "cgt",
-    "io",
-    "onc",
-    "modality",
-    "research"
-   ],
-   "title": "VNX-101 ยีนบำบัดที่ให้ร่างกายผลิต T-cell engager เอง เตรียมนำเสนอข้อมูลในคนครั้งแรกที่ ASH 2026",
-   "title_en": "VNX-101, a single-infusion T-cell engager gene therapy, to present first-in-human data at ASH 2026",
-   "key": "ยีนบำบัด AAV ฉีดครั้งเดียวให้ตับผลิต bispecific CD19×CD3 เอง รายงานโรคสงบแบบ MRD-negative ใน ALL",
-   "key_en": "One-dose AAV gene therapy makes the liver produce a CD19×CD3 bispecific; MRD-negative remissions reported in ALL",
-   "points": [
-    "VNX-101 ใช้ AAV ทางกระแสเลือดให้ร่างกายผลิต GP101 ซึ่งเป็น bispecific T-cell engager จับ CD19 และ CD3",
-    "เป้าหมายคือมะเร็งเม็ดเลือด CD19+ ที่กลับเป็นซ้ำหรือดื้อยา เริ่มจาก ALL",
-    "บริษัทระบุว่าเห็นโรคสงบลึกแบบ MRD-negative อย่างรวดเร็ว แต่ยังไม่เปิดตัวเลข",
-    "นำเสนอปากเปล่าที่ ASH วันที่ 12 ธ.ค. 2026 โดย Nicholas Short จาก MD Anderson"
-   ],
-   "points_en": [
-    "VNX-101 uses systemic AAV to make the body produce GP101, a CD19×CD3 T-cell engager",
-    "Targets relapsed/refractory CD19+ blood cancers, starting with ALL",
-    "Company reports rapid, deep MRD-negative remissions but has not released numbers",
-    "Oral presentation at ASH on Dec 12, 2026, by Nicholas Short of MD Anderson"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "probiotic-semaglutide",
-   "kind": "paper",
-   "date": "2026-12-04",
-   "source": "Preprints.org (ยังไม่ผ่าน peer review)",
-   "url": "https://www.preprints.org/manuscript/202612.0541",
-   "tags": [
-    "probio",
-    "research",
-    "lifesci"
-   ],
-   "title": "RCT โพรไบโอติก 4 สายพันธุ์ระหว่างใช้ semaglutide: ไม่ลดอาการข้างเคียงทางเดินอาหาร",
-   "title_en": "Four-strain probiotic during semaglutide therapy: no improvement in GI tolerability",
-   "key": "โพรไบโอติกไม่ช่วยลดผลข้างเคียงทางเดินอาหารจาก semaglutide (48% vs 36%, ไม่ต่างอย่างมีนัยสำคัญ)",
-   "key_en": "Probiotic did not reduce semaglutide GI side effects (48% vs 36%, not significant)",
-   "points": [
-    "RCT double-blind 3 ศูนย์ 102 ราย ผู้มี BMI ≥30 เริ่มโพรไบโอติก 2 สัปดาห์ก่อนเริ่ม semaglutide",
-    "สายพันธุ์ B. lactis, L. reuteri, L. casei, L. rhamnosus",
-    "อาการข้างเคียงทางเดินอาหาร 47.9% vs 36.2% (p=0.301) น้ำหนักลดเฉลี่ยไม่ต่างกัน",
-    "วิเคราะห์ post hoc พบลดน้ำหนัก ≥5% มากกว่า (62.5% vs 41.3%) แต่ต้องยืนยัน และงานนี้ยังไม่ผ่าน peer review"
-   ],
-   "points_en": [
-    "Three-centre double-blind RCT, 102 adults with BMI ≥30; probiotic started 2 weeks before semaglutide",
-    "Strains: B. lactis, L. reuteri, L. casei, L. rhamnosus",
-    "GI adverse events 47.9% vs 36.2% (p=0.301); mean weight change did not differ",
-    "Post hoc ≥5% weight loss 62.5% vs 41.3% needs confirmation; preprint, not peer reviewed"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "dcvax-l-ltfu-closed",
-   "kind": "trial",
-   "date": "2026-12-03",
-   "added": "2026-12-10",
-   "added_time": "07:00",
-   "source": "CancerNetwork",
-   "url": "https://www.cancernetwork.com/view/dcvax-l-phase-3-trial-closes-long-term-survival-follow-up-in-glioblastoma",
-   "title": "ปิดการติดตามระยะยาวเฟส 3 วัคซีนเดนไดรติกเซลล์ DCVax-L ในมะเร็งสมอง GBM",
-   "title_en": "DCVax-L Phase 3 closes long-term survival follow-up in glioblastoma",
-   "key": "47 จาก 331 คนรอดเกิน 5 ปี และ 19 คนยังมีชีวิตที่ 11-15 ปีหลังผ่าตัด ขณะ MHRA อังกฤษยังพิจารณาทะเบียน",
-   "key_en": "47 of 331 patients survived over 5 years and 19 were alive at 11-15 years; UK MHRA review is ongoing",
-   "tags": [
-    "dc",
-    "io",
-    "onc",
-    "cgt"
-   ],
-   "points": [
-    "Northwest Biotherapeutics ปิดการติดตามระยะยาวของเฟส 3 DCVax-L (NCT00045968) เมื่อ 2 ธ.ค. 2026 ราว 11 ปีหลังรับผู้ป่วยรายสุดท้าย",
-    "DCVax-L คือวัคซีนเดนไดรติกเซลล์ของผู้ป่วยเองที่โหลดด้วย tumor lysate",
-    "สุ่ม 331 คน GBM วินิจฉัยใหม่ 2:1 (232 vs 99) ใน 94 ศูนย์ 4 ประเทศ แต่กลุ่มยาหลอกส่วนใหญ่ข้ามมารับวัคซีน",
-    "47 คนรอดชีวิตเกิน 5 ปี และ 19 คนรายงานว่ายังมีชีวิตที่ 11-15 ปีหลังผ่าตัด (ข้อมูลเบื้องต้น)",
-    "ผล JAMA Oncology 2023: median OS 19.3 vs 16.5 เดือนเทียบกลุ่มควบคุมภายนอก (HR 0.80) และรอด 5 ปี 13.0% vs 5.7%",
-    "ข้อจำกัด: ใช้กลุ่มควบคุมภายนอกแทนกลุ่มยาหลอก ซึ่งถูกวิจารณ์ด้านความน่าเชื่อถือ",
-    "MHRA ของอังกฤษกำลังพิจารณาคำขอทะเบียน DCVax-L แยกจากการปิดติดตามนี้"
-   ],
-   "points_en": [
-    "Northwest Biotherapeutics closed long-term follow-up of the DCVax-L Phase 3 (NCT00045968) on Dec 2, 2026, about 11 years after last enrollment",
-    "DCVax-L is an autologous tumor lysate-loaded dendritic cell vaccine",
-    "331 newly diagnosed GBM patients were randomized 2:1 (232 vs 99) at 94 sites in 4 countries; most placebo patients crossed over",
-    "47 patients survived more than 5 years, and 19 were reported alive 11-15 years after surgery (preliminary)",
-    "JAMA Oncology 2023: median OS 19.3 vs 16.5 months vs external controls (HR 0.80); 5-year survival 13.0% vs 5.7%",
-    "Caveat: efficacy relied on external rather than concurrent placebo controls, a source of criticism",
-    "The UK MHRA is reviewing the DCVax-L marketing application, separately from this closure"
-   ]
-  },
-  {
-   "id": "heat-killed-lactobacillus-sle-rct",
-   "kind": "paper",
-   "date": "2026-12-03",
-   "added": "2026-12-10",
-   "added_time": "07:00",
-   "source": "Inflammopharmacology (PubMed)",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43130681/",
-   "title": "RCT: โพรไบโอติกชนิดเชื้อตาย (heat-killed Lactobacillus) ลดความรุนแรงโรค SLE",
-   "title_en": "RCT: heat-killed Lactobacillus lowers lupus (SLE) disease activity",
-   "key": "เสริม heat-killed Lactobacillus LB 12 สัปดาห์ ลด SLEDAI-2K (P=0.038) และโปรตีนในปัสสาวะจาก 37.6 เหลือ 17.6",
-   "key_en": "12 weeks of heat-killed Lactobacillus LB lowered SLEDAI-2K (P=0.038) and urine protein ratio from 37.6 to 17.6",
-   "tags": [
-    "probio",
-    "research"
-   ],
-   "points": [
-    "การทดลองแบบสุ่ม open-label 12 สัปดาห์ จาก Ain Shams University ประเทศอียิปต์ (NCT05433857)",
-    "ผู้ป่วย SLE อายุ 18-65 ปี ที่ SLEDAI-2K มากกว่า 4 แบ่งเป็นกลุ่มได้ heat-killed Lactobacillus LB ร่วมยามาตรฐาน (n=20) กับยามาตรฐานอย่างเดียว (n=20)",
-    "กลุ่มโพรไบโอติกมี SLEDAI-2K ต่ำกว่าอย่างมีนัยสำคัญ (P=0.038) และคุณภาพชีวิต SLEQOL ดีขึ้น (P=0.017)",
-    "คะแนนปวด SF-MPQ ลดลง (P=0.011)",
-    "เฉพาะกลุ่มโพรไบโอติก: urine protein/creatinine ลดจาก 37.63 เป็น 17.6 (P=0.010) และ ESR ลดจาก 39.5 เป็น 27.5 (P=0.005)",
-    "ค่าทางซีรัมวิทยาไม่ต่างกันระหว่างกลุ่ม",
-    "ข้อจำกัด: ขนาดเล็ก 40 คน ไม่ปกปิด และติดตามเพียง 12 สัปดาห์ ผู้วิจัยเสนอเป็นการรักษาเสริม (postbiotic) ที่ปลอดภัย"
-   ],
-   "points_en": [
-    "A 12-week open-label randomized trial from Ain Shams University, Egypt (NCT05433857)",
-    "Adults 18-65 with SLE and SLEDAI-2K above 4 got heat-killed Lactobacillus LB plus standard care (n=20) or standard care alone (n=20)",
-    "The probiotic group had significantly lower SLEDAI-2K (P=0.038) and better SLEQOL quality of life (P=0.017)",
-    "SF-MPQ pain scores fell (P=0.011)",
-    "In the probiotic group only, urine protein/creatinine fell from 37.63 to 17.6 (P=0.010) and ESR from 39.5 to 27.5 (P=0.005)",
-    "Serological activity was comparable between groups",
-    "Caveats: small (40 patients), open-label and only 12 weeks; authors propose it as a safe adjunct (postbiotic)"
-   ]
-  },
-  {
-   "id": "tirabrutinib-pcnsl",
-   "date": "2026-12-03",
-   "source": "AJMC / OncLive",
-   "url": "https://www.ajmc.com/view/fda-approves-tirabrutinib-as-first-primary-cns-lymphoma-therapy",
-   "title": "FDA อนุมัติ tirabrutinib (Velexbru) ยาตัวแรกสำหรับมะเร็งต่อมน้ำเหลืองในสมองที่กลับเป็นซ้ำ",
-   "title_en": "FDA approves tirabrutinib as first primary CNS lymphoma therapy",
-   "tags": [
-    "fda",
-    "onc"
-   ],
-   "points": [
-    "Tirabrutinib (Velexbru) เป็นยา BTK inhibitor ชนิดรับประทานวันละครั้ง (480 มก.) ของ Deciphera ในเครือ Ono Pharmaceutical",
-    "FDA ให้ accelerated approval วันที่ 3 ธ.ค. 2026 พร้อมสถานะยากำพร้า (orphan drug) อนุมัติก่อนกำหนด PDUFA 18 ธ.ค. ราว 2 สัปดาห์",
-    "ข้อบ่งใช้: ผู้ใหญ่ที่เป็น primary CNS lymphoma (PCNSL) ซึ่งเคยได้รับยามาแล้วอย่างน้อย 1 สูตร รวมถึงสูตร high-dose methotrexate",
-    "ข้อมูลหลักจาก Part A ของ Phase 2 PROSPECT (NCT04947319) ผู้ป่วย 47 ราย: อัตราตอบสนอง (ORR) 68% ระยะเวลาตอบสนองมัธยฐาน 9.3 เดือน",
-    "ผลข้างเคียงที่พบ ≥15%: ผื่น หกล้ม อ่อนเพลีย ปวดศีรษะ คลื่นไส้ ท้องผูก ท้องเสีย อาเจียน เวียนศีรษะ และติดเชื้อทางเดินปัสสาวะ",
-    "ฉลากเตือนเรื่องการติดเชื้อ ผื่นรุนแรง เม็ดเลือดต่ำ เลือดออก ตับอักเสบ มะเร็งชนิดใหม่ และอันตรายต่อทารกในครรภ์",
-    "สหรัฐฯ มีผู้ป่วย PCNSL รายใหม่ราว 1,500 รายต่อปี และกลุ่มที่กลับเป็นซ้ำหรือดื้อยามีทางเลือกการรักษาน้อยมาก",
-    "ต้องมีการศึกษายืนยันประโยชน์ (IGNITE) ยานี้ได้รับอนุมัติในญี่ปุ่นตั้งแต่ปี 2020 และในเกาหลีใต้และไต้หวันแล้ว และเป็นผลิตภัณฑ์ตัวที่ 3 ของ Ono ในสหรัฐฯ หลังซื้อ Deciphera ด้วยมูลค่า 2.4 พันล้านดอลลาร์"
-   ],
-   "kind": "news",
-   "key": "FDA อนุมัติยาตัวแรกสำหรับมะเร็งต่อมน้ำเหลืองในสมองที่กลับเป็นซ้ำ ตอบสนอง 68%",
-   "added": "2026-12-08",
-   "key_en": "FDA approves first drug for relapsed primary CNS lymphoma, with a 68% response rate",
-   "points_en": [
-    "Tirabrutinib (Velexbru) is a once-daily oral BTK inhibitor (480 mg) from Deciphera, part of Ono Pharmaceutical",
-    "FDA granted accelerated approval on Dec 3, 2026, with orphan drug designation, about 2 weeks before the Dec 18 PDUFA date",
-    "Indication: adults with primary CNS lymphoma (PCNSL) after at least one prior regimen, including a high-dose methotrexate regimen",
-    "Based on Part A of Phase 2 PROSPECT (NCT04947319), 47 patients: ORR 68%, median duration of response 9.3 months",
-    "Adverse reactions in ≥15%: rash, fall, fatigue, headache, nausea, constipation, diarrhea, vomiting, dizziness and urinary tract infection",
-    "Label warnings: infections, severe skin reactions, low blood counts, bleeding, liver injury, second cancers and embryo-fetal harm",
-    "About 1,500 new US PCNSL cases per year; relapsed or refractory disease has few options",
-    "A confirmatory trial (IGNITE) is required. The drug has been approved in Japan since 2020 and in South Korea and Taiwan; it is Ono’s third US product after its $2.4B Deciphera buy"
-   ]
-  },
-  {
-   "id": "im-1340",
-   "kind": "trial",
-   "date": "2026-12-03",
-   "source": "Clinical Trials Arena",
-   "url": "https://www.clinicaltrialsarena.com/news/immunome-doses-first-patient-in-im-1340-trial/",
-   "title": "Immunome เริ่มให้ยา ADC IM-1340 ในผู้ป่วยรายแรก (Phase 1)",
-   "title_en": "Immunome doses first patient in Phase 1 IM-1340 solid tumour trial",
-   "key": "ADC ใหม่ต่อตัวรับขนส่งที่พบในมะเร็งหลายชนิด เริ่มทดลองในคนแล้ว",
-   "tags": [
-    "mab",
-    "onc",
-    "research"
-   ],
-   "points": [
-    "Immunome ให้ยาผู้ป่วยรายแรกใน Phase I ของ IM-1340 (NCT07890246) ADC สำหรับมะเร็งก้อนระยะลุกลาม",
-    "เป้าหมายเป็นตัวรับขนส่ง (transport receptor) ที่ยังไม่เปิดเผย ซึ่งพบในมะเร็งก้อนหลายชนิด",
-    "Payload คือ HC74 ยายับยั้ง topoisomerase I ของ Immunome",
-    "การศึกษาแบบ open-label หลายศูนย์ มีทั้งช่วงเพิ่มขนาดยาและช่วงขยาย วัดความปลอดภัย PK และฤทธิ์ต้านมะเร็งเบื้องต้น",
-    "กลุ่มมะเร็งเป้าหมาย: ลำไส้ใหญ่ neuroendocrine NSCLC และ SCLC",
-    "ในสัตว์ทดลองให้ยาครั้งเดียวทำให้ก้อนมะเร็งยุบได้",
-    "เป็น ADC ตัวที่ 2 ของบริษัทที่เข้าสู่คลินิกในปี 2026 ต่อจาก IM-1617 (มิ.ย.) และยังมี IM-1021 (ROR1)",
-    "ยา varegacestat ของบริษัทอยู่ระหว่างการพิจารณาของ FDA และ EMA"
-   ],
-   "added": "2026-12-08",
-   "key_en": "New ADC against a transport receptor found in many cancers enters human testing",
-   "points_en": [
-    "Immunome dosed the first patient in a Phase I of IM-1340 (NCT07890246), an ADC for advanced solid tumors",
-    "It targets an undisclosed transport receptor expressed across solid tumors",
-    "Payload: Immunome’s HC74 topoisomerase I inhibitor",
-    "Open-label, multicenter dose escalation and expansion; endpoints are safety, PK and early activity",
-    "Target tumors: colorectal, neuroendocrine, NSCLC and SCLC",
-    "Single doses caused tumor regressions in animal models",
-    "Immunome’s second ADC to enter the clinic in 2026, after IM-1617 (June); IM-1021 (ROR1) is also clinical",
-    "Its varegacestat is under FDA and EMA review"
-   ]
-  },
-  {
-   "id": "china-outlicensing-nov",
-   "kind": "news",
-   "date": "2026-12-03",
-   "source": "YAFO / BiotoChina",
-   "url": "https://biotochina.org/2026/12/03/2026-nov-yafo-global-biopharma-transactions-report-%E9%9B%85%E6%B3%95%E5%85%A8%E7%90%83%E7%94%9F%E7%89%A9%E5%8C%BB%E8%8D%AF%E4%BA%A4%E6%98%93%E6%9C%88%E6%8A%A5/",
-   "title": "พ.ย. 2026: บริษัทจีนออก license ยาให้ตะวันตก 23 ดีล นำโดย Sino Biopharm–Boehringer 7 พันล้านดอลลาร์",
-   "title_en": "November 2026: 23 China out-licensing deals, led by Sino Biopharm–Boehringer at $7B",
-   "key": "จีนยังเป็นแหล่งยาใหม่ของตะวันตก ดีลใหญ่สุดเดือนนี้มูลค่ารวม 7 พันล้านดอลลาร์",
-   "key_en": "China remains a key source of Western pipelines; the month's top deal is worth $7B",
-   "tags": [
-    "asia",
-    "deal",
-    "modality",
-    "mab"
-   ],
-   "points": [
-    "เดือน พ.ย. 2026 มีดีลไลเซนส์และความร่วมมือด้านยาทั่วโลก 122 ดีล เกี่ยวกับจีน 37 ดีล แบ่งเป็นขายสิทธิ์ออกนอกประเทศ 23 ดีล และในประเทศ 14 ดีล",
-    "ดีลใหญ่สุด: Sino Biopharmaceutical → Boehringer Ingelheim ด้าน ADC และ T-cell engager ค่าแรกเข้า 358 ล้านดอลลาร์ มูลค่ารวม 7 พันล้านดอลลาร์",
-    "Starna Therapeutics → Pfizer: เทคโนโลยี in vivo CAR-T ด้านภูมิคุ้มกันและมะเร็ง ค่าแรกเข้า 330 ล้าน รวม 2.63 พันล้านดอลลาร์",
-    "Hansoh → Bayer: HS-20122 สำหรับเนื้องอกชนิดก้อน (ระยะที่ 1) ค่าแรกเข้า 150 ล้าน รวม 3.25 พันล้านดอลลาร์",
-    "OBI Pharma → Novartis: แพลตฟอร์ม ADC และ payload ใหม่ รวม 2 พันล้านดอลลาร์ และ Hinova → Evommune: HP570 รวม 1.1 พันล้านดอลลาร์",
-    "ดีลอื่นที่น่าสนใจ: Minghui → ASKA (MHB018A โรคตาจากไทรอยด์ ระยะที่ 3), Qyuns → Caldera (bispecific IL-17×TL1A) และ Brise → AbbVie (ยาไมเกรน)",
-    "M&A นอกจีนเดือนนี้มี Sanofi ซื้อ Insmed มูลค่ารวม 41 พันล้านดอลลาร์ และ J&J ซื้อ IBI324 จาก Ollin รวม 3.325 พันล้านดอลลาร์",
-    "modality ที่เด่นคือ ADC, T-cell engager, bispecific, in vivo CAR-T และดีลที่ใช้ AI ค้นหายา (รายงานไม่ได้เขียนวิเคราะห์แนวโน้มเอง)"
-   ],
-   "points_en": [
-    "November 2026 saw 122 biopharma licensing and collaboration deals worldwide; 37 were China-related, 23 out-licensing and 14 domestic",
-    "Top deal: Sino Biopharmaceutical → Boehringer Ingelheim for ADCs and T-cell engagers, $358M upfront and $7B total",
-    "Starna Therapeutics → Pfizer: in vivo CAR-T for immunology and oncology, $330M upfront, $2.63B total",
-    "Hansoh → Bayer: HS-20122 for solid tumors (Phase 1), $150M upfront, $3.25B total",
-    "OBI Pharma → Novartis: ADC platform and new payloads, $2B total; Hinova → Evommune: HP570, $1.1B total",
-    "Other notable deals: Minghui → ASKA (MHB018A for thyroid eye disease, Phase 3), Qyuns → Caldera (IL-17×TL1A bispecific), Brise → AbbVie (migraine)",
-    "M&A outside China included Sanofi–Insmed at $41B total and J&J buying IBI324 from Ollin for $3.325B total",
-    "Standout modalities: ADCs, T-cell engagers, bispecifics, in vivo CAR-T and AI-driven discovery (the report itself offers no trend analysis)"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "ostia-sali10-ph2",
-   "kind": "trial",
-   "date": "2026-12-03",
-   "source": "Ostia Sciences / GlobeNewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/03/3415046/0/en/ostia-sciences-announces-ostia-sali-10-new-oral-probiotic-meets-primary-endpoint-in-phase-2-clinical-gingivitis-study.html",
-   "tags": [
-    "probio",
-    "research"
-   ],
-   "title": "โพรไบโอติกช่องปาก OSTIA SALI-10 ผ่าน primary endpoint ใน Phase 2 โรคเหงือกอักเสบ",
-   "title_en": "Oral probiotic OSTIA SALI-10 meets primary endpoint in Phase 2 gingivitis study",
-   "key": "โพรไบโอติก S. salivarius SALI-10 ลดเลือดออกตามไรฟันได้มากกว่ายาหลอกอย่างมีนัยสำคัญใน Phase 2",
-   "key_en": "S. salivarius SALI-10 significantly cut gum bleeding versus placebo in Phase 2",
-   "points": [
-    "สายพันธุ์ Streptococcus salivarius ที่ผลิต Salivaricin 10 (lantibiotic) ให้เป็นอมยิ้มวันละ 2 ครั้ง",
-    "RCT double-blind 46 ราย ที่ University of Toronto (NCT07256743) ให้หยุดดูแลช่องปาก 3 สัปดาห์เพื่อกระตุ้นเหงือกอักเสบ",
-    "ผลหลัก: bleeding on probing ต่ำกว่ายาหลอกอย่างมีนัยสำคัญ ไม่มีผลข้างเคียงร้ายแรง แต่ยังไม่เปิดตัวเลข effect size",
-    "Stage 2 ดูการเกาะตัวในช่องปากและ microbiome คาดผล Q1 2027"
-   ],
-   "points_en": [
-    "Salivaricin 10-producing Streptococcus salivarius strain, given as lozenges twice daily",
-    "Double-blind RCT, 46 adults, University of Toronto (NCT07256743), with 3 weeks of halted oral hygiene",
-    "Primary endpoint: significantly lower bleeding on probing vs placebo; no serious AEs; effect sizes not disclosed",
-    "Stage 2 on oral colonization and microbiome reads out in Q1 2027"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "alterome-series-c-kras",
-   "kind": "news",
-   "date": "2026-12-02",
-   "source": "BioPharma Dive",
-   "url": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
-   "title": "Alterome ระดมทุน Series C สูงสุด 140 ล้านดอลลาร์ พัฒนายา KRAS รุ่นใหม่",
-   "title_en": "Alterome raises up to $140M for a next-generation KRAS drug",
-   "key": "ALTA3263 + cetuximab ให้อัตราตอบสนอง 31% ในมะเร็งลำไส้ใหญ่ระยะลุกลาม",
-   "key_en": "ALTA3263 plus cetuximab produced 31% responses in advanced colorectal cancer",
-   "tags": [
-    "deal",
-    "onc"
-   ],
-   "points": [
-    "Alterome Therapeutics (ซานดิเอโก) ระดมทุน Series C สูงสุด 140 ล้านดอลลาร์ นำโดย Boxer Capital, Goldman Sachs Alternatives และ Nextech ร่วมกับ Deerfield, OrbiMed และอีกหลายราย",
-    "ยาหลัก ALTA3263 จับ KRAS โดยตรง และไม่จับ HRAS/NRAS ซึ่งอาจลดผลข้างเคียงอย่างผื่นและการอักเสบในปาก/ทางเดินอาหาร",
-    "บริษัทระบุว่ายาทำงานได้ทั้ง KRAS สถานะ 'on' และ 'off'",
-    "ข้อมูลระยะแรกเดือน พ.ย.: ALTA3263 + cetuximab ให้การตอบสนอง 31% ในผู้ป่วยมะเร็งลำไส้ใหญ่ระยะลุกลาม/แพร่กระจาย",
-    "กำลังทดสอบเป็นยาเดี่ยวในมะเร็งตับอ่อนชนิดที่พบบ่อยที่สุดด้วย",
-    "คู่แข่ง: Rasonque ของ Revolution Medicines ได้รับอนุมัติ ส.ค. 2026 ในมะเร็งตับอ่อน (รอดชีวิตเกือบสองเท่าเทียบเคมีบำบัด) แต่ได้ผลน้อยกว่าใน KRAS G12D ส่วน Verastem และ Erasca กำลังเข้าสู่ Phase 3",
-    "มะเร็งลำไส้ใหญ่ราวครึ่งหนึ่งมีการกลายพันธุ์ KRAS แต่มียาเป้า KRAS อนุมัติเพียงตัวเดียว และใช้ได้หลังการรักษา 2 สูตร"
-   ],
-   "points_en": [
-    "San Diego-based Alterome raised up to $140M in a Series C led by Boxer Capital, Goldman Sachs Alternatives and Nextech, joined by Deerfield, OrbiMed and others.",
-    "Lead drug ALTA3263 binds KRAS directly while sparing HRAS/NRAS, which could reduce rash and mouth/GI inflammation.",
-    "The company says it works against KRAS in both 'on' and 'off' states.",
-    "Early data in November: ALTA3263 + cetuximab produced responses in 31% of patients with advanced metastatic colorectal cancer.",
-    "It is also being tested as monotherapy in the most common form of pancreatic cancer.",
-    "Competition: RevMed's Rasonque was approved in August 2026 in pancreatic cancer (nearly doubled survival vs chemo) but works less well in G12D; Verastem and Erasca are moving to Phase 3.",
-    "About half of colorectal cancers carry a KRAS mutation, yet only one KRAS drug is approved there, and only after two prior lines."
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "id": "catalym",
-   "date": "2026-12-02",
-   "source": "STAT",
-   "url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/",
-   "title": "CatalYm ระดมทุน 153 ล้านดอลลาร์ พัฒนา visugromab แอนติบอดีต้าน GDF-15",
-   "title_en": "CatalYm raises $153 million for closely watched cancer drug visugromab",
-   "tags": [
-    "mab",
-    "deal",
-    "onc",
-    "io"
-   ],
-   "points": [
-    "CatalYm บริษัทจากมิวนิกและซานฟรานซิสโก ระดมทุน Series E ราว 153 ล้านดอลลาร์ (2 ธ.ค. 2026)",
-    "Visugromab เป็นแอนติบอดีเป้า GDF-15 โปรตีนที่กดการทำงานของภูมิคุ้มกันและพบสูงในมะเร็งหลายชนิด",
-    "แนวคิดคือปลดล็อก GDF-15 เพื่อให้เนื้องอกตอบสนองต่อ immunotherapy ได้ดีขึ้น",
-    "เงินรอบก่อนขนาดใกล้เคียงกันใช้ทำ Phase 2 สองการศึกษาใน NSCLC คนละกลุ่ม",
-    "เงินรอบใหม่ใช้ทำ Phase 2 เพิ่มอีก 2 การศึกษา ในมะเร็งตับ (HCC) และภาวะ cachexia จากมะเร็ง",
-    "Cachexia ทำให้น้ำหนักลดและทนการรักษามะเร็งได้ยากขึ้น จึงเป็นอีกข้อบ่งใช้ที่น่าจับตาของยาเป้า GDF-15",
-    "เงินส่วนหนึ่งใช้เตรียมการศึกษา pivotal",
-    "ข่าวต้นทางไม่ได้ระบุชื่อนักลงทุนหรือข้อมูลประสิทธิผลใหม่"
-   ],
-   "kind": "news",
-   "key": "CatalYm ได้ทุน 153 ล้านดอลลาร์ ดันแอนติบอดีต้าน GDF-15 สู่ Phase 2 เพิ่ม",
-   "added": "2026-12-08",
-   "key_en": "CatalYm raises $153M to push its anti-GDF-15 antibody into more Phase 2 trials",
-   "points_en": [
-    "CatalYm (Munich and San Francisco) raised about $153 million in a Series E (Dec 2, 2026)",
-    "Visugromab targets GDF-15, an immune-dampening protein highly expressed in many cancers",
-    "The idea is to lift GDF-15 suppression so tumors respond better to immunotherapy",
-    "A similar-sized prior round funded two Phase 2 NSCLC studies in different settings",
-    "The new money funds two more Phase 2s: hepatocellular carcinoma and cancer cachexia",
-    "Cachexia causes weight loss and makes treatment harder to tolerate, a second use for GDF-15 blockade",
-    "Funds also go toward preparing pivotal trials",
-    "The source does not name investors or give new efficacy data"
-   ]
   }
  ],
  "calendar": [
@@ -4018,5 +3934,5 @@
    "auto": true
   }
  ],
- "updated_time": "16:00"
+ "updated_time": "07:00"
 }

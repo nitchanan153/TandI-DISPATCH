@@ -1,7 +1,7 @@
 {
- "run": "2026-12-13T16:59:02+07:00",
- "slot": "16:00",
- "since": "2026-12-12T16:59+07:00",
+ "run": "2026-12-14T06:45:28+07:00",
+ "slot": "07:00",
+ "since": "2026-12-13T04:00+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -21,12 +21,12 @@
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 3
+   "kept": 1
   },
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 2
+   "kept": 3
   },
   "BioSpace": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 62,
-   "kept": 5
+   "entries": 44,
+   "kept": 2
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 11
+   "kept": 12
   },
   "Google News: CGT": {
    "ok": true,
@@ -60,28 +60,28 @@
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 15,
-   "kept": 3
+   "entries": 13,
+   "kept": 5
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 12,
+   "entries": 9,
    "kept": 0
   },
   "Google News: dendritic cell": {
    "ok": true,
    "entries": 3,
-   "kept": 3
+   "kept": 2
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 48,
-   "kept": 31
+   "entries": 47,
+   "kept": 30
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 28,
-   "kept": 1
+   "entries": 30,
+   "kept": 4
   },
   "PubMed: car-t": {
    "ok": true,
@@ -108,17 +108,17 @@
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "five-year-complete-remission-after-repeated-donor-derived",
-  "mechanisms-and-improvement-strategies-for-t-cell-exhaustion",
-  "head-to-head-comparison-of-lentiviral-and-non",
-  "small-molecule-labeled-nanobodies-redirect-adapter-based-anti",
-  "thai-hoteliers-oppose-easing-licence-rules-on-safety",
-  "dr-kaur-on-updated-immagine-1-data-for",
-  "mrna-2808-is-safe-and-elicits-responses-in",
-  "thai-red-cross-offers-free-dengue-vaccines",
-  "biosimilars-offer-a-proven-path-to-lower-drug",
-  "the-oncfive-top-oncology-articles-for-the-week",
-  "abemaciclib-benefit-holds-across-molecular-subtypes-in-high",
-  "genmab"
+  "stat-fecal-microbiota-capsules-may-cut-risk-of",
+  "in-vivo-car-t-cell-engineering-delivery-platforms",
+  "aurobindo-unit-s-bevacizumab-biosimilar-bevqolva-gets-positive",
+  "celltrion-s-herzuma-sc-recommended-for-approval-in",
+  "mangrove-supports-zanubrutinib-rituximab-as-potential-global-standard",
+  "in-vitro-resistance-modeling-reveals-distinct-modes-of",
+  "eirgenix-submits-u-s-bla-for-eg1206a-pertuzumab",
+  "u-s-biosimilar-rule-easing-takes-a-big",
+  "neoadjuvant-ipi-nivo-yields-long-term-survival-in",
+  "ash-novartis-long-term-bet-inhibitor-data-banish",
+  "two-chinese-among-three-arrested-in-fathers-for",
+  "planning-ahead-partners-prepare-to-finance-and-deliver"
  ]
 }
