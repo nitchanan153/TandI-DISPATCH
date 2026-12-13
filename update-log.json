@@ -1,7 +1,7 @@
 {
- "run": "2026-12-12T19:18:47+07:00",
- "slot": "16:00",
- "since": "2026-12-11T19:00+07:00",
+ "run": "2026-12-13T07:05:13+07:00",
+ "slot": "07:00",
+ "since": "2026-12-12T04:00+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -11,22 +11,22 @@
   "EMA": {
    "ok": true,
    "entries": 11,
-   "kept": 1
+   "kept": 0
   },
   "BioPharma Dive": {
    "ok": true,
    "entries": 10,
-   "kept": 3
+   "kept": 0
   },
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 4
+   "kept": 3
   },
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 2
+   "kept": 3
   },
   "BioSpace": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 66,
-   "kept": 8
+   "entries": 63,
+   "kept": 6
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 28
+   "kept": 15
   },
   "Google News: CGT": {
    "ok": true,
@@ -50,18 +50,18 @@
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 7,
-   "kept": 5
+   "entries": 5,
+   "kept": 0
   },
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 1
+   "kept": 0
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 31,
-   "kept": 2
+   "entries": 24,
+   "kept": 0
   },
   "Google News: China licensing": {
    "ok": true,
@@ -70,18 +70,18 @@
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 6,
+   "entries": 5,
    "kept": 5
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 47,
-   "kept": 29
+   "entries": 48,
+   "kept": 30
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 41,
-   "kept": 8
+   "entries": 30,
+   "kept": 5
   },
   "PubMed: car-t": {
    "ok": true,
@@ -104,21 +104,21 @@
    "kept": 4
   }
  },
- "candidates": 113,
+ "candidates": 84,
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "fda-approves-first-treatment-for-primary-pyruvate-dehydrogenase",
-  "sanofi-s-shakeup-lilly-s-patent-cliff-plans",
-  "stat-myeloma-researchers-are-grappling-with-a-word",
-  "the-dual-role-of-interleukin-7-in-car",
-  "effects-of-dietary-supplements-on-high-sensitivity-c",
-  "from-dysbiosis-to-functional-ecosystem-failure-in-inflammatory",
-  "effect-of-probiotic-supplementation-on-postoperative-constipation-following",
-  "approved-cd19-car-t-cell-products-and-how",
-  "fda-grants-fast-track-designation-to-invikafusp-alfa",
-  "biotech-s-2026-ipo-boom-hits-31-listings",
-  "car-t-cell-therapy-in-relapsed-or-refractory",
-  "rethinking-oncology-innovation-genmab-s-integrated-r-d"
+  "ash26-j-j-touts-talvey-tecvayli-combination-data",
+  "ash26-beone-outlines-phase-3-win-for-brukinsa",
+  "efti-plus-pembrolizumab-holds-17-6-month-median",
+  "long-term-perseus-analysis-supports-mrd-guided-daratumumab",
+  "ash-as-bispecifics-surge-bms-bets-oral-zenbexus",
+  "daratumumab-improves-os-in-high-risk-smoldering-myeloma",
+  "frontline-ramantamig-triplet-yields-deep-responses-in-transplant",
+  "iberdomide-plus-daratumumab-dexamethasone-improves-pfs-vs-dvd",
+  "targeted-onc-immunotherapy-biomarkers-and-cancer-pathways",
+  "experimental-vaccine-slowed-tumor-growth-in-mouse-models",
+  "alvotech-alvo-wins-fda-approvals-is-the-stock",
+  "can-an-oral-btk-inhibitor-control-lymphoma-in"
  ]
 }
