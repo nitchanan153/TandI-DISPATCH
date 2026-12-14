@@ -1,7 +1,7 @@
 {
- "run": "2026-12-14T15:54:07+07:00",
+ "run": "2026-12-14T16:03:34+07:00",
  "slot": "16:00",
- "since": "2026-12-13T15:54+07:00",
+ "since": "2026-12-13T16:03+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -53,6 +53,36 @@
    "entries": 3,
    "kept": 0
   },
+  "Nature": {
+   "ok": true,
+   "entries": 75,
+   "kept": 0
+  },
+  "Nature Biotechnology": {
+   "ok": true,
+   "entries": 8,
+   "kept": 0
+  },
+  "Nature Medicine": {
+   "ok": true,
+   "entries": 8,
+   "kept": 0
+  },
+  "Nature Reviews Drug Discovery": {
+   "ok": true,
+   "entries": 8,
+   "kept": 0
+  },
+  "Nature Cancer": {
+   "ok": true,
+   "entries": 8,
+   "kept": 0
+  },
+  "Nature Immunology": {
+   "ok": true,
+   "entries": 8,
+   "kept": 0
+  },
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
@@ -80,7 +110,7 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 31,
+   "entries": 33,
    "kept": 11
   },
   "PubMed: car-t": {
@@ -108,17 +138,17 @@
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "the-t-cells-responded-why-did-the-mrna",
-  "celltrion-rises-27-as-south-korea-s-kospi",
-  "mrd-guided-acalabrutinib-venetoclax-elicits-response-comparable-to",
-  "celltrion-s-5-minute-breast-cancer-injection-clears",
-  "review-finds-elastin-like-polypeptide-vaccines-remain-preclinical",
-  "thai-traditional-medicine-dept-urges-local-herbs-to",
-  "the-gummy-factories-what-asia-s-contract-makers",
-  "k-wellness-wave-latest-export-updates-from-kolmar",
-  "stocks-to-watch-today-dec-14-sun-pharma",
-  "onclive-clinical-oncology-news-cancer-expert-insights",
-  "lords-mark-industries-wins-first-in-india-manufacturing",
-  "review-maps-how-tumors-evade-immunotherapy-and-how"
+  "trial-protocol-tests-microbiota-transplant-in-advanced-colorectal",
+  "small-study-links-cholangiocarcinoma-with-distinct-biliary-microbiome",
+  "fecal-microbiota-transplantation-helps-prevent-severe-gvhd-after",
+  "maat-pharma-extends-cash-runway-into-march-2027",
+  "gastric-microbes-show-distinct-roles-in-cancer-models",
+  "a-microbiome-framework-could-guide-immunotherapy-trials-but",
+  "can-a-healthier-gut-help-fight-cancer-texas",
+  "japanese-pickle-waste-has-probiotic-effects-on-broiler",
+  "bringing-probiotics-into-everyday-foods-with-lp299v",
+  "from-bengaluru-to-10-international-markets-how-three",
+  "biome-australia-asx-bio-asx-listed-probiotics-group",
+  "wrinkled-peas-may-improve-post-meal-blood-sugar"
  ]
 }
