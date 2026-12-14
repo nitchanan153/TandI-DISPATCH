@@ -1,0 +1,870 @@
+{
+ "note": "Items older than 30 days (kept up to 90 days; dc/probio/patent up to 180 days). Loaded by index.html after data.json.",
+ "updated": "2026-12-14",
+ "items": [
+  {
+   "id": "ema-chmp-nov",
+   "kind": "news",
+   "date": "2026-11-13",
+   "source": "EMA",
+   "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026",
+   "title": "EMA (CHMP) แนะนำอนุมัติยาใหม่ 7 ตัว รวมยามะเร็งปอดจากจีน 2 ตัว",
+   "title_en": "EMA CHMP recommends 7 new medicines, including two Chinese lung cancer drugs",
+   "key": "ยามะเร็งปอดจากจีน aumolertinib และ sintilimab ได้ไฟเขียวจาก EMA",
+   "key_en": "Chinese lung cancer drugs aumolertinib and sintilimab win EMA backing",
+   "tags": [
+    "reg",
+    "onc",
+    "asia",
+    "biosim"
+   ],
+   "points": [
+    "การประชุม CHMP วันที่ 9–12 พ.ย. 2026 แนะนำยาใหม่ 7 ตัว และขยายข้อบ่งใช้ 11 รายการ ไม่มีความเห็นเชิงลบต่อยาใหม่ในเดือนนี้",
+    "Aumseqa (aumolertinib ยา EGFR TKI ของ Hansoh) สำหรับมะเร็งปอดชนิด NSCLC ในผู้ใหญ่",
+    "Zybrivo (sintilimab ยา PD-1 ของ Innovent ยื่นผ่าน Fortvita Biologics) สำหรับ NSCLC ชนิด non-squamous",
+    "Baxfendy (baxdrostat ของ AstraZeneca) สำหรับความดันโลหิตสูงในผู้ใหญ่",
+    "ไบโอซิมิลาร์ insulin aspart 2 ตัว (Garzulys และ Donrafylix) สำหรับเบาหวานตั้งแต่อายุ 1 ปี และยาสามัญ fondaparinux กับ ruxolitinib (Krka)",
+    "ขยายข้อบ่งใช้ที่น่าสนใจ: Gazyvaro (obinutuzumab) สำหรับโรคพุ่มพวง SLE และ Isturisa สำหรับ Cushing’s ในเด็กอายุ 6 ปีขึ้นไป รวมถึง Welireg, Talzenna, Sunlenca และ Enflonsia",
+    "ยืนยันการปฏิเสธหลังพิจารณาใหม่ 2 ตัว คือ KemSu (sufentanil/ketamine) และ Meplyffa (arimoclomol สำหรับ Niemann-Pick type C)",
+    "ถอนคำขอ 2 ตัว คือ Amlypave (anselamimab สำหรับ AL amyloidosis ของ Alexion) และ Qezzaqar (catequentinib สำหรับ sarcoma)"
+   ],
+   "points_en": [
+    "CHMP meeting of Nov 9–12, 2026 recommended 7 new medicines and 11 indication extensions, with no negative opinions on new medicines this month",
+    "Aumseqa (aumolertinib, Hansoh’s EGFR TKI) for adult non-small cell lung cancer",
+    "Zybrivo (sintilimab, Innovent’s PD-1, filed via Fortvita Biologics) for non-squamous NSCLC",
+    "Baxfendy (AstraZeneca’s baxdrostat) for adult hypertension",
+    "Two insulin aspart biosimilars (Garzulys, Donrafylix) for diabetes from age 1, plus generic fondaparinux and ruxolitinib (Krka)",
+    "Notable extensions: Gazyvaro (obinutuzumab) for SLE and Isturisa for Cushing’s in children 6+, plus Welireg, Talzenna, Sunlenca and Enflonsia",
+    "Refusals confirmed on re-examination: KemSu (sufentanil/ketamine) and Meplyffa (arimoclomol for Niemann-Pick type C)",
+    "Two withdrawals: Amlypave (Alexion’s anselamimab for AL amyloidosis) and Qezzaqar (catequentinib for sarcoma)"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "zolgensma-tumors",
+   "kind": "news",
+   "date": "2026-11-09",
+   "source": "BioSpace",
+   "url": "https://www.biospace.com/drug-development/novartis-confirms-9-reported-cases-of-tumors-in-patients-treated-with-zolgensma",
+   "tags": [
+    "cgt",
+    "fda",
+    "reg"
+   ],
+   "title": "FDA สอบสวนยีนบำบัด Zolgensma หลังพบเนื้องอก 9 รายในผู้ที่เคยได้รับยา",
+   "title_en": "FDA investigates Novartis’ Zolgensma after 9 tumor cases",
+   "key": "พบเนื้องอก 9 รายหลังรับ Zolgensma โดย 2 รายพบ vector แทรกเข้า DNA แต่ FDA ยังมองว่าประโยชน์มากกว่าความเสี่ยง",
+   "key_en": "Nine tumors after Zolgensma, two with vector integration; FDA still sees benefit outweighing risk",
+   "points": [
+    "Novartis ยืนยันรายงานเนื้องอก 9 รายนับตั้งแต่อนุมัติปี 2019 ในผู้ป่วยที่ได้รับยามากกว่า 6,000 คน",
+    "FDA (แถลงด้านความปลอดภัย 6 พ.ย. 2026) ยืนยัน insertional oncogenesis ที่เกี่ยวกับยีนก่อมะเร็ง GLI1",
+    "3 รายเกี่ยวกับ GLI1 โดย 2 รายพบ DNA ของเวกเตอร์ AAV แทรกในจีโนมพร้อม promoter อยู่หน้าหรือภายใน GLI1",
+    "เนื้องอกพบที่ระบบประสาทส่วนกลาง/ส่วนปลาย บริเวณไขสันหลัง และไต ระยะแฝงในรายที่ยืนยันราว 18-60 เดือน",
+    "ความเสี่ยงครอบคลุมทั้ง Zolgensma (IV) และ Itvisma (ฉีดเข้าไขสันหลัง) เพราะใช้เวกเตอร์และโครงสร้างเดียวกัน แม้ยังไม่พบเนื้องอกหลัง Itvisma",
+    "FDA ยังมองว่าประโยชน์มากกว่าความเสี่ยง แต่กำลังพิจารณาฉลากและการศึกษาติดตามระยะยาว และขอให้เฝ้าระวังเนื้องอก",
+    "เป็นสัญญาณความปลอดภัยระยะยาวที่วงการ AAV จับตา ร่วมกับเหตุการณ์แทรกยีนในโครงการ FBX-101 และ RGX-111 ที่ตีพิมพ์ใน NEJM ปี 2026"
+   ],
+   "points_en": [
+    "Novartis confirmed 9 reported tumors since the 2019 approval among more than 6,000 treated patients",
+    "An FDA safety communication (Nov 6, 2026) confirmed product-related insertional oncogenesis involving the GLI1 oncogene",
+    "Three cases involved GLI1; in two, AAV vector DNA had integrated with the promoter upstream of or within GLI1",
+    "Tumors arose in the central/peripheral nervous system, spinal/paraspinal regions and kidney; latency in confirmed cases was ~18-60 months",
+    "The risk applies to both Zolgensma (IV) and Itvisma (intrathecal), which share the vector and construct, though none has been seen after Itvisma",
+    "FDA still sees benefits outweighing risks but is reviewing labeling and long-term follow-up and asks for tumor monitoring",
+    "A long-term AAV safety signal, alongside integration events in FBX-101 and RGX-111 published in NEJM in 2026"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "amsokicel-sitc",
+   "kind": "trial",
+   "date": "2026-11-09",
+   "source": "MD Anderson (SITC 2026)",
+   "url": "https://www.mdanderson.org/newsroom/research-newsroom/sitc-2026--ut-md-anderson-highlights-advances-in-cancer-immunoth.h00-159860079.html",
+   "tags": [
+    "io",
+    "cgt",
+    "onc",
+    "research",
+    "modality"
+   ],
+   "title": "SITC 2026: TIL ดัดแปลงยีน amsoki-cel ตอบสนอง 66.7% ในเมลาโนมาที่ดื้อ checkpoint inhibitor",
+   "title_en": "SITC 2026: engineered TIL amsoki-cel shows 66.7% response in checkpoint-refractory melanoma",
+   "key": "TIL ดัดแปลงยีนให้ผลตอบสนอง 66.7% ในเมลาโนมาที่ดื้อ immunotherapy โดยไม่มีพิษจำกัดขนาดยา",
+   "key_en": "Engineered TIL gave a 66.7% response rate in immunotherapy-refractory melanoma with no dose-limiting toxicity",
+   "points": [
+    "amsoki-cel (OBX-115) รวมข้อมูล 2 การศึกษาระยะแรกในผู้ป่วยเมลาโนมาที่ลุกลามหลังใช้ checkpoint inhibitor",
+    "ที่ขนาดยาแนะนำ ORR 66.7% มี complete response 2 ราย",
+    "ผู้ป่วย 37 รายไม่มี dose-limiting toxicity ไม่มีการเสียชีวิตจากยา และไม่ต้องเข้า ICU",
+    "อีกงานคือ SOT201 (PD-1 ร่วมกระตุ้นภูมิ) ควบคุมโรคได้ 63.6% ใน 22 รายที่ผ่านการรักษามาแล้วเฉลี่ย 3 สูตร"
+   ],
+   "points_en": [
+    "amsoki-cel (OBX-115): pooled data from two early trials in melanoma progressing after checkpoint inhibitors",
+    "ORR 66.7% at the recommended Phase 2 dose, with 2 complete responses",
+    "Across 37 patients, no dose-limiting toxicities, treatment-related deaths or ICU admissions",
+    "Also: SOT201 (PD-1 plus immune stimulation) achieved 63.6% disease control in 22 heavily pretreated patients"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "samsung-sb27",
+   "kind": "news",
+   "date": "2026-11-06",
+   "source": "Tech Times (SITC 2026)",
+   "url": "https://www.techtimes.com/articles/330213/20261106/samsung-bioepis-puts-keytruda-biosimilar-fda-review-full-phase-3-lung-cancer-trial-data.htm",
+   "title": "Samsung Bioepis ยื่น FDA ขออนุมัติ biosimilar ของ Keytruda (SB27)",
+   "title_en": "Samsung Bioepis puts Keytruda biosimilar SB27 into FDA review",
+   "key": "Biosimilar ของ Keytruda ผ่าน Phase 3 แล้ว สิทธิบัตรหลักในสหรัฐฯ หมด ธ.ค. 2028",
+   "key_en": "Keytruda biosimilar passes Phase 3; the core US patent expires December 2028",
+   "tags": [
+    "biosim",
+    "mab",
+    "asia",
+    "reg",
+    "io"
+   ],
+   "points": [
+    "ข้อมูลระยะที่ 3 ฉบับเต็มของ SB27 นำเสนอที่ SITC 2026 (6 พ.ย.) เป็นการเปิดเผยข้อมูลระยะที่ 3 เต็มชุดครั้งแรกของไบโอซิมิลาร์ pembrolizumab",
+    "การศึกษาแบบสุ่มปกปิดสองทาง 555 คน ใน 14 ประเทศ ผู้ป่วย NSCLC ชนิด non-squamous ระยะแพร่กระจาย ให้ร่วมกับ pemetrexed และ carboplatin",
+    "ORR ที่สัปดาห์ 24: SB27 34.6% เทียบ Keytruda 37.9% ช่วงเชื่อมั่น 90% ของอัตราส่วน 0.737–1.071 อยู่ในเกณฑ์เทียบเท่า (0.712–1.405)",
+    "PFS, ระยะการตอบสนอง, OS, ความปลอดภัย, PK และภูมิคุ้มกันต่อยาเทียบเคียงกับยาต้นแบบ และการศึกษา PK ระยะที่ 1 (163 คน) ผ่านเกณฑ์",
+    "ยื่น BLA ต่อ FDA ครอบคลุม 18 ข้อบ่งใช้ (เปิดเผย 30 ต.ค.) ผลตัดสินเร็วสุดไตรมาส 4 ปี 2027 และยื่นเกาหลี 16 ข้อบ่งใช้ตั้งแต่ ส.ค.",
+    "Keytruda ยอดขายปี 2025 สูง 31.7 พันล้านดอลลาร์ ราคาในสหรัฐฯ ราว 13,000–14,000 ดอลลาร์ต่อเดือน และสิทธิบัตรหลักสูตร IV หมดอายุ ธ.ค. 2028",
+    "คู่แข่ง: FYB206 (Formycon/Zydus) FDA รับคำขอ 13 ต.ค. คาดผลไตรมาส 3 ปี 2027, Celltrion CT-P51, Qilu QL2107 (ไลเซนส์ให้ Cipla), Amgen และ Sandoz",
+    "Keytruda Qlex แบบฉีดใต้ผิวหนัง (อนุมัติ ก.ย. 2025) มีสิทธิบัตรแยก และนักวิเคราะห์มองว่าการเข้าถึงตลาดผ่าน PBM อาจเป็นอุปสรรคมากกว่ากฎระเบียบ"
+   ],
+   "points_en": [
+    "Full SB27 Phase 3 data were presented at SITC 2026 (Nov 6), the first full Phase 3 disclosure for any pembrolizumab biosimilar",
+    "Double-blind randomized trial of 555 patients in 14 countries with metastatic non-squamous NSCLC, combined with pemetrexed and carboplatin",
+    "Week-24 ORR: SB27 34.6% vs Keytruda 37.9%; 90% CI of the ratio 0.737–1.071, inside the 0.712–1.405 equivalence margin",
+    "PFS, duration of response, OS, safety, PK and immunogenicity were comparable; the Phase 1 PK study (n=163) also met its criteria",
+    "FDA BLA covers 18 indications (disclosed Oct 30), with a decision as early as Q4 2027; a Korean filing for 16 indications went in during August",
+    "Keytruda sold $31.7B in 2025 at a US list price of ~$13,000–14,000 a month; the core IV composition patent expires December 2028",
+    "Rivals: Formycon/Zydus FYB206 (BLA accepted Oct 13, decision ~Q3 2027), Celltrion CT-P51, Qilu QL2107 (licensed to Cipla), Amgen and Sandoz",
+    "Subcutaneous Keytruda Qlex (approved Sept 2025) has its own patents, and analysts say PBM market access may be a bigger hurdle than regulation"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "rlt-net",
+   "kind": "trial",
+   "date": "2026-11-06",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/radioligand-therapy-trials-begin-reshaping-neuroendocrine-tumor-care",
+   "title": "ยา radioligand เริ่มเปลี่ยนการรักษาเนื้องอกระบบประสาทต่อมไร้ท่อ (NET)",
+   "title_en": "Radioligand therapy trials begin reshaping neuroendocrine tumor care",
+   "key": "Actinium-225 dotatate ชนะ Phase 3 ในผู้ป่วยที่ดื้อ lutetium-177 แล้ว",
+   "key_en": "Actinium-225 dotatate wins Phase 3 in patients who progressed after lutetium-177",
+   "tags": [
+    "modality",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "สรุปจากการบรรยายของ Erik Mittra (OHSU) ที่ NANETS 2026 ว่ายาแร่รังสีกำลังเปลี่ยนการรักษาเนื้องอกระบบประสาทต่อมไร้ท่อ (NET)",
+    "FDA อนุมัติ Lu-177 dotatate เพิ่มอีก 2 ตัวใน ก.ย. 2026 คือ Bexlutry (Curium วางขายแล้ว) และ Bravnetsa (Lantheus ยังไม่วางขาย) รวมเป็น 3 ผลิตภัณฑ์",
+    "COMPETE: Lu-177 edotreotide มี PFS มัธยฐาน 23.9 เทียบ 14.1 เดือนกับ everolimus (HR 0.67, P=.022) แต่ OS ไม่ต่างอย่างมีนัยสำคัญ",
+    "FDA ออก CRL ให้ edotreotide ใน ส.ค. 2026 โดยผู้บรรยายระบุว่าไม่เกี่ยวกับการออกแบบการศึกษา และคาดว่าอาจอนุมัติภายในปีหน้า",
+    "ACTION-1: Ac-225 dotatate (RYZ101) ผ่าน PFS ที่การวิเคราะห์ระหว่างทาง ในผู้ป่วยที่โรคลุกลามหลังใช้ Lu-177 เป็นผลบวกระยะที่ 3 ครั้งแรกของยารังสีแอลฟาในกลุ่มนี้ แต่ยังไม่เปิดข้อมูลเต็ม",
+    "Pb-212 VMT-α-NET (ระยะ 1/2a): ORR 33% ที่ 5.0 mCi และ 50% ที่ 6.0 mCi, PFS 18 เดือน 72% และคาดเริ่มระยะที่ 3 ภายในสิ้นปี 2026",
+    "Pb-212 DOTAMTATE: ORR 60% ในผู้ไม่เคยได้ PRRT และ 34.6% ในผู้เคยได้ (ประเมินโดยผู้วิจัย)",
+    "NETTER-3 ทดสอบ Lu-177 dotatate เป็นยาแรก และ NET RETREAT ทดสอบการให้ซ้ำ (รับผู้ป่วยแล้วราว 50%) ส่วนลำดับการให้ยาและพิษระยะยาวยังไม่รู้"
+   ],
+   "points_en": [
+    "Summary of Erik Mittra’s (OHSU) NANETS 2026 talk on how radioligand therapy is reshaping neuroendocrine tumor care",
+    "FDA approved two more Lu-177 dotatate products in Sept 2026: Curium’s Bexlutry (on the market) and Lantheus’ Bravnetsa (not yet launched), making three",
+    "COMPETE: Lu-177 edotreotide median PFS 23.9 vs 14.1 months with everolimus (HR 0.67, P=.022); OS difference not significant",
+    "FDA issued edotreotide a CRL in Aug 2026; Mittra said it was unrelated to study design and approval may come within a year",
+    "ACTION-1: Ac-225 dotatate (RYZ101) met PFS at interim after Lu-177 progression, the first positive Phase 3 alpha-therapy result here; full data not yet out",
+    "Pb-212 VMT-α-NET (Phase 1/2a): ORR 33% at 5.0 mCi and 50% at 6.0 mCi, 18-month PFS 72%; Phase 3 expected to start by end of 2026",
+    "Pb-212 DOTAMTATE: ORR 60% in PRRT-naive and 34.6% in PRRT-exposed patients (investigator-assessed)",
+    "NETTER-3 tests first-line Lu-177 dotatate and NET RETREAT tests retreatment (~50% enrolled); sequencing and long-term toxicity remain unknown"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "biocodex-lbp-platform-beauvais",
+   "kind": "mfg",
+   "date": "2026-11-06",
+   "added": "2026-12-10",
+   "added_time": "07:00",
+   "source": "Biocodex (BioSpace)",
+   "url": "https://www.biospace.com/press-releases/biocodex-invests-15-million-in-a-new-industrial-platform-for-live-biotherapeutic-products",
+   "title": "Biocodex ลงทุน 15 ล้านยูโร สร้างแพลตฟอร์มผลิต live biotherapeutic (LBP) ที่ฝรั่งเศส",
+   "title_en": "Biocodex invests EUR15M in a live biotherapeutic product (LBP) manufacturing platform in France",
+   "key": "แพลตฟอร์ม LBP ที่ Beauvais ผลิตล็อตคลินิกแรกครึ่งแรกปี 2028 และมีกำลังผลิตเชิงพาณิชย์ภายในปี 2030",
+   "key_en": "The Beauvais LBP platform targets first clinical batches in H1 2028 and commercial capacity by 2030",
+   "tags": [
+    "probio",
+    "mfg"
+   ],
+   "points": [
+    "Biocodex บริษัทยาอิสระของฝรั่งเศส ลงทุน 15 ล้านยูโร พัฒนาแพลตฟอร์มอุตสาหกรรมสำหรับ live biotherapeutic products (LBP)",
+    "ใช้อาคารเดิม 900 ตร.ม. ในไซต์ Beauvais ซึ่งผลิตยา 95 ล้านแพ็กต่อปี ส่งกว่า 100 ประเทศ",
+    "LBP คือยาชีวภาพจากจุลินทรีย์มีชีวิต (แบคทีเรียหรือยีสต์) เดี่ยวหรือเป็นกลุ่ม ซึ่งต้องใช้กระบวนการเฉพาะสายพันธุ์ บางชนิดต้องเลี้ยงแบบไร้ออกซิเจน",
+    "ให้บริการตั้งแต่ผลิตล็อตคลินิก ขยายขนาด จนถึงผลิตเชิงพาณิชย์ แก่ไบโอเทคทั่วโลก และโครงการ R&D ของ Biocodex เอง",
+    "มีพันธมิตร 2 รายร่วมแล้ว เป้าหมายโรค: มะเร็ง, IBD, โรคหายากบางชนิด และสุขภาพสตรี",
+    "เริ่มติดตั้งปี 2026 ล็อตคลินิกแรกครึ่งแรกปี 2028 และกำลังผลิตเชิงพาณิชย์ปี 2030"
+   ],
+   "points_en": [
+    "French independent pharma Biocodex is investing EUR15M in an industrial platform for live biotherapeutic products (LBPs)",
+    "It uses an existing 900 sq m building at the Beauvais site, which produces 95M packs a year for 100+ countries",
+    "LBPs are medicines made of live bacteria or yeasts, alone or in consortia, needing strain-specific and sometimes oxygen-free processes",
+    "Services span clinical batches, scale-up and commercial production for biotechs worldwide plus Biocodex's own R&D",
+    "Two partners are already on board; targets include oncology, IBD, certain rare diseases and women's health",
+    "Deployment began in 2026, first clinical batches in H1 2028, commercial capacity by 2030"
+   ]
+  },
+  {
+   "id": "ace723",
+   "kind": "trial",
+   "date": "2026-11-05",
+   "source": "Acepodia (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/acepodia-announces-first-patient-dosed-in-phase-1-trial-of-ace723-a-novel-dual-payload-antibody-drug-conjugate-302930382.html",
+   "title": "ADC สองหัวรบ (dual-payload) ACE723 ต้าน GPC3 เริ่ม Phase 1 ในมะเร็งตับ",
+   "title_en": "Acepodia doses first patient with dual-payload ADC ACE723",
+   "key": "ADC แบบใส่ยา 2 ชนิดในโมเลกุลเดียว เริ่มทดสอบในมะเร็งตับ",
+   "tags": [
+    "mab",
+    "onc",
+    "research",
+    "modality",
+    "asia"
+   ],
+   "points": [
+    "Acepodia (อลาเมดา แคลิฟอร์เนีย และไทเป) ให้ยาผู้ป่วยรายแรกใน Phase 1 ของ ACE723 ที่ประเทศจีน (ประกาศ 5 พ.ย. 2026)",
+    "ACE723 เป็น ADC แบบ dual-payload เป้า GPC3 มียาเคมี 2 ชนิดที่ออกฤทธิ์ต่างกลไก",
+    "ออกแบบเพื่อรับมือความหลากหลายของเซลล์มะเร็งและการดื้อยาที่พบใน ADC แบบ payload เดียว",
+    "ข้อบ่งใช้: มะเร็งตับ (HCC) ที่ผ่าตัดไม่ได้หรือแพร่กระจาย ซึ่ง HCC คิดเป็นกว่า 70% ของมะเร็งตับทั่วโลก",
+    "Phase 1 แบบเพิ่มขนาดยา วัดความปลอดภัย DLT PK และฤทธิ์ต้านมะเร็งเบื้องต้น เพื่อหาขนาดยาสำหรับการศึกษาต่อ",
+    "ได้ IND จาก FDA และ NMPA จีนเมื่อ ก.ย. 2026 และจาก TFDA ไต้หวันเมื่อ ต.ค.",
+    "เป็นยาตัวแรกจากแพลตฟอร์ม AD2C ของบริษัทที่เข้าสู่การทดลองในคน"
+   ],
+   "added": "2026-12-08",
+   "key_en": "Dual-payload ADC carrying two drugs in one molecule begins testing in liver cancer",
+   "points_en": [
+    "Acepodia (Alameda, CA, and Taipei) dosed the first patient in a Phase 1 of ACE723 in China (announced Nov 5, 2026)",
+    "ACE723 is a GPC3-targeted dual-payload ADC with two cytotoxics acting by different mechanisms",
+    "Designed to tackle tumor heterogeneity and resistance seen with single-payload ADCs",
+    "Indication: unresectable or metastatic HCC, which is over 70% of liver cancer worldwide",
+    "Phase 1 dose escalation measuring safety, DLTs, PK and early activity to set a recommended dose",
+    "INDs cleared by the FDA and China’s NMPA in Sept 2026 and Taiwan’s TFDA in October",
+    "The first candidate from Acepodia’s AD2C platform to reach humans"
+   ]
+  },
+  {
+   "id": "kite-ash-anitocel",
+   "date": "2026-11-04",
+   "source": "Gilead (ข่าวประชาสัมพันธ์)",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-portfolio-at-ash-2026",
+   "title": "Gilead/Kite นำเสนอ 23 งานวิจัยที่ ASH 2026 และ anito-cel รอ FDA ตัดสิน 23 ธ.ค.",
+   "title_en": "Gilead and Kite present new data across pipeline at ASH 2026",
+   "tags": [
+    "car-t",
+    "onc",
+    "research",
+    "modality",
+    "cgt",
+    "io"
+   ],
+   "points": [
+    "Gilead และ Kite นำเสนอ 23 abstracts ที่ ASH 2026 (12–15 ธ.ค.) รวม oral presentation 7 เรื่อง",
+    "Anito-cel (BCMA CAR-T): ข้อมูล Phase 2 iMMagine-1 ใน multiple myeloma ที่ผ่านการรักษามาแล้วอย่างน้อย 4 สูตร ติดตามอย่างน้อย 18 เดือน (Abstract #273, 12 ธ.ค.)",
+    "BLA ของ anito-cel อยู่ระหว่าง FDA พิจารณา กำหนด PDUFA 23 ธ.ค. 2026",
+    "GEM-AnitoFIRST (ร่วมกับ PETHEMA) รายงานความปลอดภัย การตอบสนอง และ MRD ระยะแรกของ anito-cel ใน myeloma รายใหม่",
+    "ZUMA-12: ติดตาม 5 ปีของ Yescarta เป็นการรักษาแรกใน large B-cell lymphoma ความเสี่ยงสูง",
+    "เทียบทางอ้อม (MAIC) ระหว่าง anito-cel กับ teclistamab, talquetamab และ cilta-cel (Abstract #4042/#4043)",
+    "Gamgertamig (BCMA×CD3 bispecific) มีข้อมูล Phase 1b ในโรคภูมิต้านตนเอง ITP และ AIHA และคาดว่าเข้าการศึกษา registrational ปี 2027",
+    "ยังมีข้อมูล KITE-753 (PALISADES-1) ใน B-cell lymphoma และ LATE-R ของ Yescarta ในผู้ที่กลับเป็นซ้ำช้า"
+   ],
+   "kind": "news",
+   "key": "CAR-T anito-cel สำหรับ myeloma รอ FDA ตัดสิน 23 ธ.ค. 2026",
+   "added": "2026-12-08",
+   "key_en": "BCMA CAR-T anito-cel for myeloma awaits FDA decision on Dec 23, 2026",
+   "points_en": [
+    "Gilead and Kite present 23 abstracts at ASH 2026 (Dec 12–15), including 7 orals",
+    "Anito-cel (BCMA CAR-T): Phase 2 iMMagine-1 in 4L+ multiple myeloma with at least 18 months of follow-up (Abstract #273, Dec 12)",
+    "Anito-cel BLA is under FDA review with a PDUFA date of Dec 23, 2026",
+    "GEM-AnitoFIRST (with PETHEMA) reports early safety, response and MRD for anito-cel in newly diagnosed myeloma",
+    "ZUMA-12: five-year follow-up of first-line Yescarta in high-risk large B-cell lymphoma",
+    "Matching-adjusted indirect comparisons of anito-cel vs teclistamab, talquetamab and cilta-cel (Abstracts #4042/#4043)",
+    "Gamgertamig (BCMA×CD3 bispecific) shows Phase 1b data in autoimmune ITP and AIHA; registrational studies expected in 2027",
+    "Also: KITE-753 (PALISADES-1) in B-cell lymphoma and the LATE-R analysis of Yescarta in late relapse"
+   ]
+  },
+  {
+   "id": "pfizer-flood-shortage",
+   "kind": "mfg",
+   "date": "2026-11-02",
+   "source": "CancerNetwork",
+   "url": "https://www.cancernetwork.com/view/flood-damaged-plant-may-prolong-us-chemotherapy-shortages-to-2028",
+   "title": "โรงงานยาเคมีบำบัดในอินเดียถูกน้ำท่วม อาจทำให้สหรัฐฯ ขาดยาถึงปี 2028",
+   "title_en": "Flood-damaged plant may prolong US chemotherapy shortages to 2028",
+   "key": "โรงงานร่วมทุน Pfizer ถูกน้ำท่วม ยาเคมีบำบัดฉีดอาจขาดแคลนถึงกลาง-ปลายปี 2028",
+   "key_en": "A flooded Pfizer JV plant could keep injectable chemo in short supply until mid-to-late 2028",
+   "tags": [
+    "mfg",
+    "onc",
+    "asia"
+   ],
+   "points": [
+    "โรงงาน Zydus Hospira Oncology ที่อาห์มดาบาด รัฐคุชราต อินเดีย (กิจการร่วม Pfizer–Zydus) ถูกน้ำท่วมจากมรสุมเมื่อ 23 ก.ค. 2026",
+    "โรงงานผลิตได้ 7 ล้านขวดต่อปี ส่งให้สหรัฐฯ ยุโรป ออสเตรเลีย ญี่ปุ่น แคนาดา และเอเชียแปซิฟิก",
+    "Pfizer คาดในกรณีดีที่สุดว่าจะมีสินค้าใหม่จากไซต์นี้ได้ช่วงกลางถึงปลายปี 2028",
+    "ASHP เชื่อมโยงความล่าช้านี้กับการขาดแคลน cytarabine, irinotecan และ bleomycin ชนิดฉีด",
+    "ข้อมูล ASHP ถึงไตรมาส 3 ปี 2026: ยาขาดแคลนรายการใหม่ 87 รายการ ใกล้เคียงทั้งปี 2025 (89) และยาขาดแคลนที่ยังมีอยู่ 225 รายการ",
+    "Pfizer กำลังจัดเส้นทางการส่งยาใหม่ระหว่างที่โรงงานหยุด",
+    "การขาดแคลนทำให้โรงพยาบาลต้องปรับระบบจ่ายยาอัตโนมัติและ EHR ซ้ำเติมปัญหาขาดเภสัชกร",
+    "สะท้อนความเปราะบางของห่วงโซ่อุปทานยาฉีดปลอดเชื้อที่พึ่งพาโรงงานไม่กี่แห่ง"
+   ],
+   "points_en": [
+    "The Zydus Hospira Oncology plant in Ahmedabad, Gujarat, India (a Pfizer–Zydus JV) flooded in monsoon rains on July 23, 2026",
+    "It makes 7 million vials a year for the US, Europe, Australia, Japan, Canada and Asia-Pacific",
+    "Pfizer’s best case: new supply from the site in mid-to-late 2028",
+    "ASHP links the delays to shortages of cytarabine, irinotecan and bleomycin injections",
+    "ASHP data through Q3 2026: 87 new shortages, close to all of 2025 (89); 225 active shortages",
+    "Pfizer is rerouting supply while the plant is offline",
+    "Shortages force hospitals to rework pharmacy automation and EHRs, adding to staffing strain",
+    "Shows how fragile sterile injectable supply is when a few plants dominate"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "continuous-control",
+   "kind": "mfg",
+   "date": "2026-11-02",
+   "source": "The Medicine Maker",
+   "url": "https://themedicinemaker.com/issues/2026/articles/november/what-will-it-take-to-control-continuous-biomanufacturing/",
+   "title": "การผลิตชีววัตถุแบบต่อเนื่อง (continuous) ต้องแก้โจทย์ระบบควบคุมก่อน",
+   "title_en": "What will it take to control continuous biomanufacturing?",
+   "key": "การผลิตแบบต่อเนื่องติดที่ระบบควบคุม แนะใช้ model predictive control และ digital twin ทีละขั้น",
+   "key_en": "Continuous biomanufacturing hinges on control; adopt model predictive control and digital twins step by step",
+   "tags": [
+    "mfg",
+    "research"
+   ],
+   "points": [
+    "บทความรีวิวใน The Medicine Maker ชี้ว่า continuous biomanufacturing เป็นโจทย์ด้านการควบคุมกระบวนการและการเชื่อมระบบเป็นหลัก",
+    "กระบวนการต่อเนื่องต้องอยู่ในขอบเขตคุณภาพเป็นเวลานาน แม้เครื่องมือจะ drift หรือขั้นตอน upstream และ downstream ส่งผลถึงกัน",
+    "PID เหมาะกับตัวแปรที่เสถียรและวัดได้ดี เช่น pH ความดัน และอัตราไหล ส่วน model predictive control ปรับหลายตัวแปรพร้อมกันได้",
+    "Reinforcement learning ยังอยู่ในระดับจำลองและห้องแล็บ ติดเรื่องต้นทุนการทดลอง ความเสี่ยงด้านกฎระเบียบ และการอธิบายผลได้ยาก",
+    "ตัวอย่าง: การควบคุมแบบ feedback ด้วยโมเดลใน single-pass TFF 6 วัน คุมความเข้มข้น mAb ได้ภายใน 0.5–2.5% ของค่าเป้าหมาย",
+    "เซนเซอร์ PAT แบบ in-line ให้ข้อมูลถี่แต่แพงและ drift ได้ ส่วน soft sensor เสี่ยงจาก noise และความผิดพลาดของโมเดล",
+    "แนะนำให้ใช้ digital twin แบบค่อยเป็นค่อยไป: เริ่มจากตรวจจับความผิดปกติ แล้วค่อยขยับสู่การปรับกระบวนการอัตโนมัติ",
+    "ระบบที่ซับซ้อนขึ้นควรใช้เมื่อเพิ่ม yield ความสม่ำเสมอ หรือลดความเสี่ยงได้วัดผลได้จริงเท่านั้น"
+   ],
+   "points_en": [
+    "A Medicine Maker review frames continuous biomanufacturing as mainly a process-control and system-integration problem",
+    "Processes must stay in spec for long periods despite equipment drift and upstream-downstream interactions",
+    "PID suits stable, well-measured variables (pH, pressure, flow); model predictive control adjusts several inputs at once",
+    "Reinforcement learning is still at simulation and lab stage, limited by costly experiments, regulatory risk and poor interpretability",
+    "Example: model-guided feedback in a 6-day single-pass TFF kept mAb concentration within 0.5–2.5% of setpoint",
+    "In-line PAT sensors give frequent data but are costly and drift; soft sensors are vulnerable to noise and model error",
+    "Recommended path: digital twins first detect deviations, then move gradually toward automated adjustments",
+    "More sophisticated control should be justified by measurable gains in yield, consistency or risk"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "petosemtamab",
+   "date": "2026-10-28",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/biotech/genmabs-head-and-neck-cancer-bispecific-cuts-risk-death-half-ph3",
+   "title": "Petosemtamab (EGFR×LGR5 bispecific) ของ Genmab ลดความเสี่ยงเสียชีวิตครึ่งหนึ่งในมะเร็งศีรษะและลำคอ",
+   "title_en": "Genmab's bispecific combo halves risk of death in Phase 3 head and neck cancer",
+   "tags": [
+    "mab",
+    "onc",
+    "modality",
+    "io"
+   ],
+   "points": [
+    "Petosemtamab เป็น bispecific IgG1 จับ EGFR และ LGR5 ของ Genmab (ได้มาจากการซื้อ Merus ราว 8 พันล้านดอลลาร์)",
+    "Phase 3 LiGeR-HN1 ใช้ร่วมกับ Keytruda ในมะเร็งศีรษะและลำคอ (HNSCC) ที่กลับเป็นซ้ำหรือแพร่กระจาย และมี PD-L1 เป็นบวก",
+    "การวิเคราะห์ระหว่างกาลครั้งแรกผ่านทั้ง 2 จุดยุติหลัก คือ OS และอัตราตอบสนอง (ORR) เทียบกับ Keytruda เดี่ยว",
+    "ลดความเสี่ยงเสียชีวิต 50% (HR 0.50) แต่ยังไม่เปิดเผยค่า OS มัธยฐาน",
+    "โอกาสตอบสนองสูงกว่า 3.17 เท่าเมื่อเทียบกับ Keytruda เดี่ยว",
+    "ข้อมูล Phase 2 ก่อนหน้า: ORR 63% ใน 43 ราย และ PFS มัธยฐาน 9 เดือน",
+    "ความปลอดภัยสอดคล้องกับข้อมูลเดิม ไม่พบสัญญาณใหม่ บริษัทจะหารือกับหน่วยงานกำกับและนำเสนอข้อมูลเต็มในงานประชุม",
+    "William Blair คาดยอดขายสูงสุดใน HNSCC ราว 4 พันล้านดอลลาร์ และยังมี Phase 3 ใน HNSCC ระยะหลังและมะเร็งลำไส้ใหญ่"
+   ],
+   "kind": "trial",
+   "key": "Bispecific EGFR×LGR5 + Keytruda ลดความเสี่ยงเสียชีวิต 50% ในมะเร็งศีรษะและลำคอ",
+   "added": "2026-12-08",
+   "key_en": "EGFR×LGR5 bispecific plus Keytruda halved the risk of death in head and neck cancer",
+   "points_en": [
+    "Petosemtamab is an EGFR×LGR5 bispecific IgG1 from Genmab, acquired with Merus for about $8 billion",
+    "Phase 3 LiGeR-HN1 tests it with Keytruda in PD-L1-positive recurrent/metastatic head and neck SCC",
+    "First interim analysis met both primary endpoints, OS and ORR, vs Keytruda alone",
+    "Risk of death cut 50% (HR 0.50); median OS not disclosed",
+    "Odds of response 3.17 times higher than with Keytruda alone",
+    "Earlier Phase 2: ORR 63% in 43 patients, median PFS 9 months",
+    "Safety consistent with prior data, no new signals; Genmab will discuss with regulators and present full data at a meeting",
+    "William Blair projects $4B peak HNSCC sales; other Phase 3s cover later-line HNSCC and colorectal cancer"
+   ]
+  },
+  {
+   "id": "optitrop-lung06",
+   "kind": "paper",
+   "date": "2026-10-27",
+   "source": "NEJM / OncLive (ESMO 2026)",
+   "url": "https://www.onclive.com/view/sacituzumab-tirumotecan-plus-pembrolizumab-improves-pfs-in-pd-l1-negative-nonsquamous-nsclc",
+   "title": "NEJM: ADC ต้าน TROP2 (sac-TMT) + pembrolizumab แทนเคมีบำบัดในมะเร็งปอด PD-L1 ลบ",
+   "title_en": "OptiTROP-Lung06: sacituzumab tirumotecan plus pembrolizumab in PD-L1–negative NSCLC",
+   "key": "ADC แทนเคมีบำบัดได้ ยืด PFS จาก 5.7 เป็น 15 เดือน ในมะเร็งปอด PD-L1 ลบ",
+   "tags": [
+    "mab",
+    "onc",
+    "research",
+    "asia",
+    "io"
+   ],
+   "points": [
+    "OptiTROP-Lung06 (NCT06711900) เป็น Phase 3 แบบ open-label ผู้ป่วย 455 ราย นำเสนอข้อมูลระหว่างกาล",
+    "กลุ่มเป้าหมาย: NSCLC ชนิด nonsquamous ระยะลุกลามที่ยังไม่เคยรักษา ไม่มีการกลายพันธุ์ EGFR/ALK และ PD-L1 <1%",
+    "เทียบ sac-TMT (MK-2870, TROP2 ADC) 4 มก./กก. ทุก 2 สัปดาห์ + pembrolizumab กับเคมีบำบัด pemetrexed/cisplatin + pembrolizumab",
+    "PFS มัธยฐาน 15.0 vs 5.7 เดือน (HR 0.49) และ PFS 12 เดือน 51.1% vs 22.8%",
+    "OS ยังไม่สมบูรณ์ (HR 0.58) โดย OS 12 เดือน 77.6% vs 66.4%",
+    "ORR ใกล้เคียงกัน 50.2% vs 47.3% แต่ระยะเวลาตอบสนองมัธยฐาน 13.6 vs 6.8 เดือน",
+    "ผลข้างเคียงเกรด ≥3 น้อยกว่า 47.6% vs 60.6% แต่เยื่อบุช่องปากอักเสบพบบ่อยกว่ามาก (51.1% vs 8.4%)",
+    "นำเสนอที่ ESMO 2026 (LBA66) โดย Caicun Zhou ถือเป็นทางเลือกใหม่ในกลุ่ม PD-L1 ลบที่ immunotherapy เดี่ยวได้ผลน้อย"
+   ],
+   "added": "2026-12-08",
+   "key_en": "ADC replaces chemo, extending PFS from 5.7 to 15 months in PD-L1-negative lung cancer",
+   "points_en": [
+    "OptiTROP-Lung06 (NCT06711900): open-label Phase 3, 455 patients, interim analysis",
+    "First-line advanced nonsquamous NSCLC without EGFR/ALK alterations and PD-L1 <1%",
+    "Sac-TMT (MK-2870, a TROP2 ADC) 4 mg/kg q2w + pembrolizumab vs pemetrexed/cisplatin + pembrolizumab",
+    "Median PFS 15.0 vs 5.7 months (HR 0.49); 12-month PFS 51.1% vs 22.8%",
+    "OS immature (HR 0.58); 12-month OS 77.6% vs 66.4%",
+    "ORR similar (50.2% vs 47.3%) but median DOR 13.6 vs 6.8 months",
+    "Grade ≥3 AEs 47.6% vs 60.6%; stomatitis far more common with sac-TMT (51.1% vs 8.4%)",
+    "Presented at ESMO 2026 (LBA66) by Caicun Zhou; a new option for PD-L1-negative disease where IO alone works poorly"
+   ]
+  },
+  {
+   "id": "dellphi-305",
+   "kind": "paper",
+   "date": "2026-10-24",
+   "source": "NEJM (Pérol et al.) / AJMC",
+   "url": "https://www.ajmc.com/view/tarlatamab-plus-durvalumab-cuts-risk-of-death-by-58-as-first-line-maintenance-in-es-sclc",
+   "title": "NEJM: tarlatamab + durvalumab เป็นยาคงสภาพในมะเร็งปอดชนิดเซลล์เล็ก ลดความเสี่ยงเสียชีวิต 58%",
+   "title_en": "DeLLphi-305: tarlatamab plus durvalumab as first-line maintenance in ES-SCLC",
+   "key": "Bispecific DLL3×CD3 ยืดชีวิตมะเร็งปอดเซลล์เล็กจาก 12.7 เป็น 21.1 เดือน",
+   "tags": [
+    "mab",
+    "onc",
+    "research",
+    "modality",
+    "io"
+   ],
+   "points": [
+    "Phase 3 DeLLphi-305 สุ่มผู้ป่วยมะเร็งปอดชนิดเซลล์เล็กระยะลุกลาม (ES-SCLC) 563 ราย ใน 175 ศูนย์ 29 ประเทศ",
+    "เปรียบเทียบ tarlatamab (Amgen) + durvalumab (AstraZeneca) กับ durvalumab เดี่ยว เป็นยาคงสภาพ (maintenance) หลังเคมีภูมิคุ้มกันรอบแรก",
+    "OS มัธยฐาน 21.1 vs 12.7 เดือน ลดความเสี่ยงเสียชีวิต 58% (HR 0.42)",
+    "PFS มัธยฐาน 7.4 vs 1.9 เดือน (HR 0.34) PFS 12 เดือน 38.4% vs 9.5%",
+    "ORR 26.4% vs 4.1% และระยะเวลาตอบสนองมัธยฐาน 12.7 vs 5.6 เดือน",
+    "CRS 49.6% ส่วนใหญ่เกรด 1–2 ICANS 1.1% ไม่มีเกรด 3 ขึ้นไป หยุด tarlatamab จากผลข้างเคียง 5.7%",
+    "นำเสนอใน Presidential Symposium ที่ ESMO 2026 และตีพิมพ์พร้อมกันใน NEJM",
+    "Amgen เตรียมยื่นต่อหน่วยงานกำกับอย่างเร่งด่วน แต่การออกแบบแบบ open-label อาจถูกตั้งคำถาม"
+   ],
+   "added": "2026-12-08",
+   "key_en": "DLL3×CD3 bispecific extends small cell lung cancer survival from 12.7 to 21.1 months",
+   "points_en": [
+    "Phase 3 DeLLphi-305 randomized 563 extensive-stage SCLC patients at 175 sites in 29 countries",
+    "Tarlatamab (Amgen) + durvalumab (AstraZeneca) vs durvalumab alone as first-line maintenance after chemoimmunotherapy",
+    "Median OS 21.1 vs 12.7 months, a 58% lower risk of death (HR 0.42)",
+    "Median PFS 7.4 vs 1.9 months (HR 0.34); 12-month PFS 38.4% vs 9.5%",
+    "ORR 26.4% vs 4.1%; median DOR 12.7 vs 5.6 months",
+    "CRS 49.6%, mostly grade 1–2; ICANS 1.1% with none grade ≥3; tarlatamab discontinuation for AEs 5.7%",
+    "Presented at the ESMO 2026 Presidential Symposium and published in NEJM",
+    "Amgen plans fast filings; the open-label design may draw regulator questions"
+   ]
+  },
+  {
+   "id": "invikafusp",
+   "kind": "paper",
+   "date": "2026-10-23",
+   "source": "Nature Medicine / EurekAlert",
+   "url": "https://www.eurekalert.org/news-releases/1151534",
+   "title": "Nature Medicine: invikafusp alfa กระตุ้น T cell เฉพาะกลุ่มในมะเร็งที่ดื้อยา checkpoint",
+   "title_en": "Invikafusp alfa, a first-in-class bispecific dual T-cell agonist (START-001)",
+   "key": "ยาโปรตีนกระตุ้น T cell ชนิดใหม่คุมโรคได้ 59% ในมะเร็งที่ดื้อภูมิคุ้มกันบำบัด",
+   "tags": [
+    "mab",
+    "onc",
+    "research",
+    "modality",
+    "io"
+   ],
+   "points": [
+    "Invikafusp alfa ของ Marengo Therapeutics เป็น bispecific ที่กระตุ้น T cell คู่ จับทั้ง T-cell receptor และตัวรับ IL-2",
+    "ออกฤทธิ์เฉพาะ T cell กลุ่ม Vβ6/Vβ10 ทำให้ขยายจำนวนโดยไม่กระตุ้นเซลล์ภูมิคุ้มกันอื่น",
+    "Phase 1/2 START-001: Phase 1 เพิ่มขนาดยา 34 ราย และ Phase 2 อีก 18 ราย",
+    "ผู้ป่วยเป็นมะเร็งก้อนระยะลุกลามที่ดื้อต่อ immune checkpoint inhibitor และเหลือทางเลือกน้อย",
+    "ที่ขนาดยาเหมาะสม ควบคุมโรคได้ 59.3% และ 15% มีก้อนมะเร็งยุบลงอย่างมีนัยสำคัญ",
+    "ทนยาได้ดีใน Phase 1 ส่วนผลข้างเคียงใน Phase 2 ส่วนใหญ่ระดับเล็กน้อยถึงปานกลาง",
+    "พบ T cell Vβ6/Vβ10 เพิ่มทั้งในเลือดและในเนื้องอก",
+    "ตีพิมพ์ใน Nature Medicine และนำเสนอที่ ESMO 2026 ยังต้องศึกษาว่าผู้ป่วยกลุ่มใดเหมาะกับยานี้"
+   ],
+   "added": "2026-12-08",
+   "key_en": "New T-cell-activating protein controls disease in 59% of immunotherapy-resistant cancers",
+   "points_en": [
+    "Invikafusp alfa (Marengo Therapeutics) is a bispecific dual T-cell agonist binding the T-cell receptor and the IL-2 receptor",
+    "It selectively expands Vβ6/Vβ10 T cells while sparing other immune cells",
+    "Phase 1/2 START-001: 34 patients in dose escalation, 18 in Phase 2",
+    "Advanced solid tumors resistant to immune checkpoint blockade with few options left",
+    "At optimal doses: disease control 59.3%, meaningful tumor shrinkage in 15%",
+    "Well tolerated in Phase 1; Phase 2 side effects mostly mild to moderate",
+    "Vβ6/Vβ10 T cells expanded both in blood and inside tumors",
+    "Published in Nature Medicine and presented at ESMO 2026; patient selection still needs work"
+   ]
+  },
+  {
+   "id": "lilly-adc-virginia",
+   "kind": "mfg",
+   "date": "2026-10-22",
+   "source": "Credence Research",
+   "url": "https://www.credenceresearch.com/news/lilly-breaks-ground-5-billion-virginia-antibody-drug-conjugate-plant",
+   "title": "Lilly เริ่มสร้างโรงงาน ADC มูลค่า 5 พันล้านดอลลาร์ในเวอร์จิเนีย",
+   "title_en": "Lilly breaks ground on $5 billion Virginia ADC plant",
+   "key": "โรงงานแรกของ Lilly ที่ผลิตทั้ง API และยาสำเร็จรูป ADC ในที่เดียว",
+   "key_en": "Lilly's first site to make both ADC APIs and finished medicines under one roof",
+   "tags": [
+    "mfg",
+    "mab"
+   ],
+   "points": [
+    "Eli Lilly วางศิลาฤกษ์โรงงาน 5 พันล้านดอลลาร์ที่ Goochland County รัฐเวอร์จิเนีย (ตะวันตกของริชมอนด์) วันที่ 22 ต.ค. 2026",
+    "เป็นไซต์แรกของ Lilly ที่ผลิตทั้งสารออกฤทธิ์ (API) และยาสำเร็จรูปในที่เดียว เน้น ADC และยา bioconjugate / large molecule",
+    "สร้างงานถาวรราว 650 ตำแหน่ง และคนงานก่อสร้างราว 1,800 คน",
+    "คาดก่อสร้างเสร็จภายใน 5 ปี จากนั้นต้องติดตั้ง ทดสอบ และ validate ก่อนได้รับอนุญาตผลิตเชิงพาณิชย์",
+    "Lilly ให้ 40 ล้านดอลลาร์แก่ Virginia Center for Advanced Pharmaceutical Manufacturing ซึ่งศูนย์ฝึกอบรมจะเปิดปี 2028",
+    "ออกแบบด้วย AI, machine learning และระบบอัตโนมัติ และตั้งเป้าได้ LEED Gold",
+    "Lilly ลงทุนผลิตยาในสหรัฐฯ กว่า 5 หมื่นล้านดอลลาร์ตั้งแต่ปี 2020 และประกาศโรงงานใหม่ 10 แห่ง"
+   ],
+   "points_en": [
+    "Eli Lilly broke ground on a $5 billion plant in Goochland County, Virginia (west of Richmond), on Oct 22, 2026",
+    "Lilly’s first site making both API and finished medicines, focused on ADCs and bioconjugate/large-molecule drugs",
+    "About 650 permanent jobs and about 1,800 construction workers",
+    "Construction expected within five years, followed by equipment install, commissioning and validation",
+    "$40 million for the Virginia Center for Advanced Pharmaceutical Manufacturing; its training center targets 2028",
+    "Built with AI, machine learning and automation; targeting LEED Gold",
+    "Lilly has committed $50B+ to US manufacturing since 2020 and announced 10 new US sites"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "stro-006",
+   "kind": "trial",
+   "date": "2026-10-21",
+   "source": "Sutro Biopharma",
+   "url": "https://ir.sutrobio.com/press-releases/detail/237/sutro-biopharma-announces-first-patient-dosed-in-phase-1-trial-of-stro-006-a-next-generation-itgb6-targeting-adc-in-advanced-solid-tumors",
+   "title": "Sutro เริ่ม Phase 1 ของ STRO-006 ADC ต้าน integrin β6",
+   "title_en": "Sutro doses first patient with ITGB6-targeting ADC STRO-006",
+   "key": "ADC ต้าน ITGB6 บรรทุก exatecan 8 โมเลกุล ครอบคลุมมะเร็งก้อนหลายชนิด",
+   "tags": [
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "Sutro Biopharma ให้ยาผู้ป่วยรายแรกใน Phase 1 ของ STRO-006 (NCT07807345) ประกาศ 21 ต.ค. 2026",
+    "เป้าหมาย integrin β6 (ITGB6) โดยแอนติบอดีจับ ITGB6 โดยไม่รบกวนสัญญาณ TGFβ",
+    "Payload คือ exatecan (ยายับยั้ง topoisomerase) ต่อแบบจำเพาะตำแหน่งด้วย linker ที่ถูกตัดโดย β-glucuronidase และมี DAR 8",
+    "ในลิงทนยาได้ถึง 30 มก./กก. และในพรีคลินิกมีฤทธิ์ต้านมะเร็งต่อเนื่องโดยมีพิษต่ำ",
+    "Phase 1 แบบ open-label หลายศูนย์ เริ่มขนาด 1.5 มก./กก.",
+    "รับมะเร็งที่มี ITGB6: ศีรษะและลำคอ NSCLC หลอดอาหาร/กระเพาะ ลำไส้ใหญ่ เยื่อบุโพรงมดลูก ทางเดินปัสสาวะ และเต้านม",
+    "เป็น ADC ตัวที่ 2 ที่บริษัทเป็นเจ้าของเองซึ่งเข้าคลินิกภายในไม่ถึงปี คาดข้อมูลคลินิกแรกครึ่งหลังปี 2027"
+   ],
+   "added": "2026-12-08",
+   "key_en": "ITGB6 ADC carrying 8 exatecan payloads targets many solid tumors",
+   "points_en": [
+    "Sutro Biopharma dosed the first patient in a Phase 1 of STRO-006 (NCT07807345), announced Oct 21, 2026",
+    "Targets integrin β6 (ITGB6) without disrupting TGFβ signaling",
+    "Exatecan payload on a site-specific β-glucuronidase-cleavable linker, DAR 8",
+    "Tolerated up to 30 mg/kg in non-human primates with sustained preclinical activity and low on-target toxicity",
+    "Open-label multicenter Phase 1 starting at 1.5 mg/kg",
+    "Enrolls ITGB6-expressing tumors: head and neck, NSCLC, esophageal/gastric, colorectal, endometrial, urothelial and breast",
+    "Sutro’s second wholly owned ADC in the clinic in under a year; first data expected H2 2027"
+   ]
+  },
+  {
+   "id": "kl-p301-cognition",
+   "kind": "trial",
+   "date": "2026-10-20",
+   "source": "J Alzheimer’s Dis / ScienceAlert",
+   "url": "https://www.sciencealert.com/probiotics-may-protect-from-signs-of-early-cognitive-decline-clinical-trial-finds",
+   "tags": [
+    "probio",
+    "research",
+    "asia"
+   ],
+   "title": "RCT เกาหลี: โพรไบโอติก KL-P301 ลด pTau181 ในผู้สูงอายุที่ความจำเริ่มถดถอย",
+   "title_en": "Korean RCT: probiotic KL-P301 lowers pTau181 in early cognitive impairment",
+   "key": "โพรไบโอติก 3 สายพันธุ์ 24 สัปดาห์ ลด pTau181 ในเลือดและคะแนน CDR ดีขึ้นกว่ายาหลอก",
+   "key_en": "24 weeks of a three-strain probiotic lowered plasma pTau181 and improved CDR scores vs placebo",
+   "points": [
+    "RCT double-blind 24 สัปดาห์ จากกลุ่ม GARD ประเทศเกาหลีใต้ สุ่ม 100 ราย วิเคราะห์ 87 ราย",
+    "KL-P301: B. animalis, L. fermentum, L. brevis",
+    "pTau181 ในเลือดลดลงและคะแนน Clinical Dementia Rating ดีกว่ายาหลอกอย่างมีนัยสำคัญ IL-1β ลดลงมากกว่า",
+    "บทความไม่ได้ให้ตัวเลข effect size ตีพิมพ์ใน Journal of Alzheimer’s Disease"
+   ],
+   "points_en": [
+    "24-week double-blind RCT from Korea’s GARD cohort; 100 randomized, 87 analysed",
+    "KL-P301: B. animalis, L. fermentum, L. brevis",
+    "Plasma pTau181 fell and CDR scores improved significantly vs placebo; IL-1β declined more",
+    "Published in Journal of Alzheimer’s Disease; effect sizes not reported in the article"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "sequencing-review",
+   "date": "2026-10-14",
+   "source": "MDLinx",
+   "url": "https://www.mdlinx.com/article/ash-2026-look-ahead-where-bispecific-and-car-t-sequencing-stands-in-myeloma-and-lymphoma/1xw2w13L6iRmzaNMSVXovn",
+   "title": "บทวิเคราะห์: ควรใช้ CAR-T หรือ bispecific ก่อน ในมะเร็ง myeloma และต่อมน้ำเหลือง",
+   "title_en": "Where bispecific and CAR-T sequencing stands in myeloma and lymphoma",
+   "tags": [
+    "car-t",
+    "mab",
+    "research",
+    "modality",
+    "cgt",
+    "io"
+   ],
+   "points": [
+    "บทความมองไปข้างหน้าก่อน ASH 2026 (12–15 ธ.ค. นิวออร์ลีนส์) เรื่องลำดับการใช้ bispecific และ CAR-T ใน myeloma และ lymphoma",
+    "ข้อมูลอนุมัติล่าสุด: epcoritamab + R2 ใน follicular lymphoma (พ.ย. 2025), liso-cel ใน marginal zone lymphoma (ธ.ค. 2025) และ teclistamab + daratumumab ใน myeloma (มี.ค. 2026)",
+    "IMWG 2025 แนะนำให้ใช้ BCMA CAR-T ก่อน BCMA bispecific เมื่อผู้ป่วยเหมาะกับทั้งสองและเข้าถึงได้เท่ากัน",
+    "ถ้าโรคลุกลามเร็ว อาจเริ่ม bispecific ที่หาได้ทันที แต่ถ้ายังหวังใช้ CAR-T ให้เก็บ T cell ก่อน หรือเว้นอย่างน้อย 4 สัปดาห์ก่อน apheresis",
+    "ถ้าโรคลุกลามระหว่างหรือหลัง BCMA bispecific ไม่นาน ควรเปลี่ยนไปใช้กลไกหรือเป้าหมายอื่น",
+    "Cevostamab (FcRH5×CD3) ตอบสนอง 44.3% ที่ขนาดแนะนำ และ 60.6% ในผู้ที่ไม่เคยได้ BCMA",
+    "งานใน Leukemia (ต.ค. 2026) พบ ROR1 สูงขึ้นใน mantle cell lymphoma ที่ดื้อทั้ง BTK inhibitor และ CD19 CAR-T แต่ยังเป็นงานพรีคลินิกขนาดเล็ก",
+    "ผู้เขียนเตือนว่ารูปแบบพิษของ bispecific กับ CAR-T ไม่ควรถือว่าเหมือนกัน ต้องมีระบบเฝ้าระวัง CRS ที่ชัดเจน"
+   ],
+   "kind": "paper",
+   "key": "ใน myeloma ควรใช้ CAR-T ก่อน bispecific ถ้าเข้าถึงได้เท่ากัน",
+   "added": "2026-12-08",
+   "key_en": "In myeloma, use CAR-T before a bispecific when access is equal",
+   "points_en": [
+    "A pre-ASH 2026 (Dec 12–15, New Orleans) look at sequencing bispecifics and CAR-T in myeloma and lymphoma",
+    "Recent approvals: epcoritamab + R2 in FL (Nov 2025), liso-cel in marginal zone lymphoma (Dec 2025), teclistamab + daratumumab in myeloma (Mar 2026)",
+    "IMWG 2025 favors BCMA CAR-T before a BCMA bispecific when both are suitable and equally accessible",
+    "With rapid progression, an available bispecific may come first; collect T cells beforehand or allow ≥4 weeks washout before apheresis",
+    "After progression on or soon after a BCMA bispecific, switch mechanism or target",
+    "Cevostamab (FcRH5×CD3): 44.3% response at the recommended dose, 60.6% in BCMA-naive patients",
+    "A Leukemia study (Oct 2026) found higher ROR1 in MCL resistant to BTK inhibitors and CD19 CAR-T; small and mostly preclinical",
+    "Authors warn bispecific and CAR-T toxicity patterns differ; clear CRS pathways are needed"
+   ]
+  },
+  {
+   "id": "cart-tcrt-solid",
+   "kind": "paper",
+   "date": "2026-10-07",
+   "source": "J Hematol Oncol 2026;19:82 (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13644173",
+   "title": "บทความทบทวน: CAR-T และ TCR-T ในมะเร็งก้อนจากงาน ASCO 2026",
+   "title_en": "Updates in CAR-T and TCR-T therapy for solid tumors from ASCO 2026",
+   "key": "เซลล์บำบัดเริ่มได้ผลในมะเร็งก้อน: CAR-T ต้าน GPC3 ในมะเร็งตับตอบสนองถึง 66.7%",
+   "tags": [
+    "car-t",
+    "onc",
+    "research",
+    "modality",
+    "cgt",
+    "io"
+   ],
+   "points": [
+    "รีวิวสรุปข้อมูล CAR-T และ TCR-T ในมะเร็งก้อนจาก ASCO 2026",
+    "Afami-cel (TCR-T เป้า MAGE-A4) เป็นการรักษาด้วย T cell ดัดแปลงตัวเดียวที่อนุมัติในมะเร็งก้อน: ORR 43.8% ใน synovial sarcoma 153 ราย OS มัธยฐาน 20.2 เดือน",
+    "Anzu-cel (TCR-T เป้า PRAME) ใน melanoma ระยะแพร่กระจาย ORR 56% และระยะตอบสนองมัธยฐาน 14.6 เดือน กำลังทำ Phase 3",
+    "Ori-C101 (CAR-T เป้า GPC3 แบบ armored) ในมะเร็งตับ ORR 50% และ 66.7% ที่ขนาด Phase 2 OS มัธยฐาน 21.4 เดือน",
+    "Satri-cel (CAR-T เป้า CLDN18.2) ในมะเร็งกระเพาะ ORR 100% ใน 4 รายที่ประเมินได้ และ LB2102 (เป้า DLL3) ใน SCLC มี ORR 28.6%",
+    "A2B694 (mesothelin CAR-T แบบ logic-gated) ทำให้เกิด complete response ครั้งแรกจาก CAR-T ใน NSCLC",
+    "TCR-T เป้าการกลายพันธุ์: NT-175 (TP53 R175H) ORR 40.9% ใน 22 ราย และ 71% ในมะเร็งตับอ่อน ส่วน KRAS G12V TCR-T ORR 33%",
+    "ความท้าทาย: กลุ่มตัวอย่างเล็ก ข้อจำกัด HLA เนื้องอกมีความหลากหลาย สภาพแวดล้อมกดภูมิ การผลิตซับซ้อน และความเสี่ยง CRS/ICANS"
+   ],
+   "added": "2026-12-08",
+   "key_en": "Cell therapies start working in solid tumors: GPC3 CAR-T reaches 66.7% response in liver cancer",
+   "points_en": [
+    "Review of CAR-T and TCR-T data in solid tumors from ASCO 2026",
+    "Afami-cel (MAGE-A4 TCR-T), the only engineered T-cell therapy approved for a solid tumor: ORR 43.8% across 153 synovial sarcoma patients, median OS 20.2 months",
+    "Anzu-cel (PRAME TCR-T) in metastatic melanoma: ORR 56%, median DOR 14.6 months; Phase 3 ongoing",
+    "Ori-C101 (armored GPC3 CAR-T) in HCC: ORR 50%, 66.7% at the Phase 2 dose; median OS 21.4 months",
+    "Satri-cel (CLDN18.2 CAR-T) in gastric cancer: ORR 100% in 4 evaluable patients; LB2102 (DLL3) in SCLC: ORR 28.6%",
+    "A2B694, a logic-gated mesothelin CAR-T, produced the first reported CAR-T complete response in NSCLC",
+    "Mutation-targeted TCR-T: NT-175 (TP53 R175H) ORR 40.9% in 22 patients, 71% in pancreatic cancer; KRAS G12V TCR-T ORR 33%",
+    "Challenges: small cohorts, HLA restriction, tumor heterogeneity, immunosuppressive microenvironment, complex manufacturing, CRS/ICANS"
+   ]
+  },
+  {
+   "id": "ostia-patent-wo2026178627",
+   "kind": "news",
+   "date": "2026-10-05",
+   "source": "Ostia Sciences / GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/10/05/3374713/0/en/ostia-sciences-publishes-second-international-patent-application-covering-the-sorbitol-switch-that-drives-production-of-phosphorylated-lantibiotics.html",
+   "tags": [
+    "probio",
+    "patent"
+   ],
+   "title": "สิทธิบัตร: Ostia เผยแพร่คำขอ PCT ฉบับที่ 2 คุ้มครองระบบ synbiotic SALI-10 + sorbitol",
+   "title_en": "Patent: Ostia publishes second PCT application covering the SALI-10 + sorbitol synbiotic",
+   "key": "คำขอสิทธิบัตร WO 2026/178627 คุ้มครองการใช้ sorbitol กระตุ้นการผลิต lantibiotic จากโพรไบโอติก SALI-10",
+   "key_en": "WO 2026/178627 covers using sorbitol to boost lantibiotic production by the SALI-10 probiotic",
+   "points": [
+    "คำขอ PCT WO 2026/178627 เผยแพร่ 3 ก.ย. 2026 วันยื่น 19 ก.พ. 2026 สิทธิ์ก่อนวันที่ 28 ก.พ. 2025",
+    "คุ้มครองวิธี การใช้ และองค์ประกอบ S. salivarius SALI-10 คู่กับ sorbitol เป็น synbiotic",
+    "รายงานตรวจค้นจากสำนักสิทธิบัตรแคนาดาชี้ว่ามีขั้นการประดิษฐ์ที่สูงขึ้นในบางข้อถือสิทธิ แต่ไม่ใช่ทุกข้อ และยังไม่ใช่สิทธิบัตรที่ได้รับจดทะเบียน",
+    "เป็นตระกูลสิทธิบัตรที่ 2 ต่อจาก WO 2023/150887 ที่คุ้มครองสายพันธุ์และเปปไทด์"
+   ],
+   "points_en": [
+    "PCT WO 2026/178627 published Sept 3, 2026; filed Feb 19, 2026; priority Feb 28, 2025",
+    "Covers methods, uses and compositions pairing S. salivarius SALI-10 with sorbitol as a synbiotic",
+    "Canadian search report found inventive step for some claims, not all; not yet a granted patent",
+    "Second family after WO 2023/150887, which covers the strain and peptides"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "merck-stlouis-adc",
+   "kind": "mfg",
+   "date": "2026-09-30",
+   "source": "PharmaSource",
+   "url": "https://pharmasource.global/content/news/cdmo-news/merck-opens-e70m-expansion-at-st-louis-adc-manufacturing-center/",
+   "title": "Merck KGaA เปิดส่วนขยาย 70 ล้านยูโร ศูนย์ผลิต ADC ที่ St. Louis",
+   "title_en": "Merck opens €70M expansion at St. Louis ADC manufacturing center",
+   "key": "เพิ่มกำลังผลิต ADC ในสหรัฐฯ จากไซต์ที่เคยรองรับ ADC มาแล้วกว่า 160 แบบ",
+   "key_en": "Adds US ADC capacity at a site that has supported over 160 ADC constructs",
+   "tags": [
+    "mfg",
+    "mab"
+   ],
+   "points": [
+    "Merck KGaA เปิดส่วนขยาย 70 ล้านยูโรที่ Bioconjugation Center of Excellence ในเซนต์หลุยส์ สหรัฐฯ (30 ก.ย. 2026)",
+    "พื้นที่ใหม่และปรับปรุงราว 3,200 ตร.ม. ครอบคลุมการพัฒนากระบวนการ วิเคราะห์ QC สนับสนุนการผลิต และโลจิสติกส์",
+    "มุ่งรองรับโปรแกรม ADC ที่ขยับสู่ระยะท้ายและเชิงพาณิชย์ และเพิ่มที่ว่างให้ลูกค้าระยะต้น",
+    "Merck ระบุว่าเป็น CDMO แรกที่ผลิต ADC ที่ได้รับอนุมัติเชิงพาณิชย์ในสหรัฐฯ",
+    "ไซต์นี้สนับสนุน IND ของ ADC มาแล้วกว่า 100 รายการ และผลิต ADC กว่า 160 แบบ",
+    "ADC เป็นงานที่บริษัทยานิยม outsource สูง และความต้องการกระจุกในอเมริกาเหนือ จึงเน้นกำลังผลิตในสหรัฐฯ เพื่อความมั่นคงของห่วงโซ่อุปทาน"
+   ],
+   "points_en": [
+    "Merck KGaA opened a €70 million expansion at its St. Louis Bioconjugation Center of Excellence (Sept 30, 2026)",
+    "About 3,200 m² of new and upgraded space for process and analytical development, QC, manufacturing support and logistics",
+    "Aimed at ADC programs moving to late-stage and commercial scale, while freeing room for early clients",
+    "Merck says it was the first CDMO to make a commercially approved ADC in the US",
+    "The site has supported 100+ ADC INDs and 160+ distinct ADC constructs",
+    "ADCs are heavily outsourced with demand concentrated in North America, so US capacity adds supply-chain resilience"
+   ],
+   "added": "2026-12-08T11"
+  },
+  {
+   "id": "iaso206",
+   "date": "2026-09-26",
+   "source": "PR Newswire (IMS 2026)",
+   "url": "https://www.prnewswire.com/news-releases/2026-ims--iaso-bio-presented-first-in-human-data-of-bcma-targeted-in-vivo-car-t-cell-therapy-iaso206-302890813.html",
+   "title": "IASO Bio เผยข้อมูลแรกของ in vivo CAR-T ต้าน BCMA (IASO206) ใน multiple myeloma",
+   "title_en": "IASO Bio presents first-in-human data of BCMA in vivo CAR-T IASO206",
+   "tags": [
+    "car-t",
+    "onc",
+    "research",
+    "modality",
+    "asia",
+    "cgt",
+    "io"
+   ],
+   "points": [
+    "IASO206 เป็น in vivo CAR-T เป้า BCMA บนแพลตฟอร์ม InTelliCAR ของ IASO Bio สร้าง CAR-T ในร่างกายหลังฉีดเข้าหลอดเลือดครั้งเดียว",
+    "ไม่ต้องทำ apheresis ไม่ต้องผลิตเซลล์นอกร่างกาย และไม่ต้องให้เคมีบำบัดเตรียมร่างกาย",
+    "Phase 1 แบบแพทย์ริเริ่ม ผู้ป่วย multiple myeloma กลับเป็นซ้ำหรือดื้อยา 10 ราย ผ่านการรักษามัธยฐาน 3 สูตร และ 70% เคยได้ยา 3 กลุ่มหลัก",
+    "ทดสอบ 3 ขนาด: 1×10⁸, 3×10⁸ และ 9×10⁸ TU",
+    "ORR 90% (9/10) รวม stringent CR 3 ราย และ MRD negative 90% ส่วนกลุ่มขนาดสูงได้ 100% ทั้งสองค่า",
+    "CAR-T ขยายตัวสูงสุดวันที่ 12–21 และยังตรวจพบได้นานกว่า 60 วันจนถึง 6 เดือน",
+    "ความปลอดภัย: ไม่มี DLT ไม่มี ICANS พบ CRS เกรด 1 จำนวน 7 ราย และเกรด 2 จำนวน 1 ราย มีติดเชื้อไวรัสเกรด ≥3 จำนวน 2 รายจากภูมิคุ้มกันต่ำ ซึ่งหายด้วย IVIG",
+    "นำเสนอเป็น late-breaking oral (LBA-11) ที่ IMS 2026 ขั้นต่อไปคือหาขนาดยา Phase 2 และศึกษาในผู้ป่วยระยะต้นกว่า"
+   ],
+   "kind": "trial",
+   "key": "In vivo CAR-T ต้าน BCMA ตอบสนอง 90% ใน myeloma ไม่มีผลข้างเคียงรุนแรง",
+   "added": "2026-12-08",
+   "key_en": "BCMA in vivo CAR-T shows 90% response in myeloma without serious side effects",
+   "points_en": [
+    "IASO206 is a BCMA in vivo CAR-T on IASO Bio’s InTelliCAR platform, generating CAR-T cells after one IV infusion",
+    "No apheresis, no ex vivo manufacturing and no lymphodepleting chemotherapy",
+    "Investigator-initiated Phase 1 in 10 relapsed/refractory myeloma patients, median 3 prior lines, 70% triple-class exposed",
+    "Three doses: 1×10⁸, 3×10⁸ and 9×10⁸ TU",
+    "ORR 90% (9/10) with 3 stringent CRs; MRD negativity 90%, both 100% at the high dose",
+    "Expansion peaked on days 12–21 and stayed detectable beyond 60 days, up to 6 months",
+    "Safety: no DLTs or ICANS; CRS grade 1 in 7 and grade 2 in 1; 2 grade ≥3 viral infections tied to low antibodies, resolved with IVIG",
+    "Presented as a late-breaking oral (LBA-11) at IMS 2026; next: define the Phase 2 dose and test earlier lines"
+   ]
+  },
+  {
+   "id": "upc-bcma-cart-patent-2seventy-jnj",
+   "kind": "news",
+   "date": "2026-09-08",
+   "source": "Evolve IP",
+   "url": "https://evolve-ip.com/thinking-beyond-the-sequence-car-t-cell-therapy-litigation-at-the-upc-2seventy-bio-v-johnson-johnson-upc_cfi_029-2026/",
+   "title": "คดีสิทธิบัตร CAR-T เป้า BCMA ที่ศาล UPC: 2seventy bio (BMS) ฟ้อง J&J/Legend กรณี Carvykti",
+   "title_en": "BCMA CAR-T patent fight at the UPC: 2seventy bio (BMS) v J&J/Legend over Carvykti",
+   "key": "สิทธิบัตร EP 3689383 ไม่จำกัดลำดับ จึงครอบคลุม CAR-T เป้า BCMA ทุกตัว รวม Carvykti ที่ขายได้ ~1.9 พันล้านดอลลาร์ในปี 2025",
+   "key_en": "EP 3689383 has no sequence limits, covering any anti-BCMA CAR-T including Carvykti (~$1.9B 2025 sales)",
+   "tags": [
+    "patent",
+    "car-t",
+    "cgt",
+    "onc"
+   ],
+   "points": [
+    "คดี 2seventy bio v Johnson & Johnson (UPC_CFI_029/2026) ที่ศาล UPC สาขาบรัสเซลส์ ฟ้องจำเลย 18 บริษัท ได้แก่ J&J, Janssen 13 บริษัท และ Legend Biotech 4 บริษัท",
+    "สิทธิบัตร EP 3689383 (divisional) ได้รับ 31 ธ.ค. 2025 รัฐบาลสหรัฐฯ (NIH) อนุญาตให้ 2seventy ใช้ วันลำดับความสำคัญราว 14 ปีก่อน",
+    "ข้อถือสิทธิ 1 คลุมองค์ประกอบ T cell ที่แสดง CAR ต่อ BCMA เพื่อรักษา multiple myeloma โดยไม่จำกัดลำดับ จึงครอบคลุมทั้ง Abecma และ Carvykti",
+    "Abecma (scFv จากหนู) ขายได้ 427 ล้านดอลลาร์ทั่วโลกในปี 2025 ส่วน Carvykti (VHH จากลามะ 2 โดเมน) ขายได้ราว 1.9 พันล้านดอลลาร์",
+    "มีการคัดค้านที่ EPO ตั้งแต่วันออกสิทธิบัตร และคำฟ้องเพิกถอนแย้งที่ UPC นัดพิจารณา 23 มี.ค. 2027",
+    "ในอังกฤษ Janssen ยื่นเพิกถอนต่อรัฐบาลสหรัฐฯ (ก.พ. 2026) ฝ่ายสหรัฐฯ/2seventy ฟ้องแย้งเรียกค่าเสียหายแทนคำสั่งห้าม นัดพิจารณา มี.ค. 2027",
+    "ผู้เขียนคาดว่าประเด็นหลักจะเป็นขั้นการประดิษฐ์ที่สูงขึ้น (inventive step) และยังไม่มีคำตัดสินในเนื้อหา"
+   ],
+   "points_en": [
+    "2seventy bio v Johnson & Johnson (UPC_CFI_029/2026) at the UPC Brussels Local Division targets 18 defendants: J&J, 13 Janssen companies and 4 Legend Biotech companies.",
+    "Divisional patent EP 3689383, granted Dec 31, 2025, is licensed to 2seventy by the US Government (NIH); priority is about 14 years old.",
+    "Claim 1 covers CAR-T compositions against BCMA for multiple myeloma with no sequence limits, so it reads on both Abecma and Carvykti.",
+    "Abecma (murine scFv) had $427M worldwide sales in 2025; Carvykti (two llama VHH domains) about $1.9B.",
+    "An EPO opposition was filed on grant day, and UPC revocation counterclaims are set for hearing on March 23, 2027.",
+    "In the UK Janssen sued the US to revoke (Feb 2026); the US and 2seventy counterclaimed for damages rather than an injunction, with trial listed for March 2027.",
+    "The author expects inventive step to be the main battleground; no merits decision yet."
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "dc-vaccine-review",
+   "kind": "paper",
+   "date": "2026-07-24",
+   "source": "Frontiers in Immunology",
+   "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1902454/full",
+   "tags": [
+    "dc",
+    "io",
+    "onc",
+    "research",
+    "asia"
+   ],
+   "title": "Frontiers in Immunology: ภาพรวมวัคซีน dendritic cell ในการรักษามะเร็ง",
+   "title_en": "Dendritic cell-based vaccines in cancer immunotherapy: a review",
+   "key": "วัคซีน dendritic cell ปลอดภัยและมีผลในบางมะเร็ง แต่ได้ผลดีที่สุดเมื่อใช้ร่วมกับยาอื่น",
+   "key_en": "Dendritic cell vaccines are safe with activity in some cancers, but work best in combinations",
+   "points": [
+    "รีวิวจาก West China Hospital ครอบคลุมวัคซีน DC 3 แบบ: tumor lysate, neoantigen และ DC-derived vesicles",
+    "DCVax-L ใน glioblastoma รายใหม่: OS มัธยฐาน 19.3 vs 16.5 เดือน, รอดชีวิต 5 ปี 13.0% vs 5.7%",
+    "FDC101 ใน AML (n=20): รอดชีวิต 5 ปี 75%; KSD-101 ในโรคจาก EBV: CR ทั้ง 9 ราย",
+    "ข้อจำกัดคือความหลากหลายของ DC สภาพกดภูมิในเนื้องอก และต้นทุนการผลิตสูง จึงเสนอใช้ร่วมกับเคมีบำบัด รังสี หรือ checkpoint inhibitor"
+   ],
+   "points_en": [
+    "West China Hospital review of three DC platforms: tumor lysate, neoantigen and DC-derived vesicles",
+    "DCVax-L in newly diagnosed GBM: median OS 19.3 vs 16.5 months; 5-year survival 13.0% vs 5.7%",
+    "FDC101 in AML (n=20): 75% 5-year OS; KSD-101 in EBV disease: all 9 patients achieved CR",
+    "Limits include DC heterogeneity, tumor immunosuppression and high manufacturing cost; combinations proposed"
+   ],
+   "added": "2026-12-08"
+  }
+ ]
+}
