@@ -14,7 +14,8 @@ What it does:
    (and the article's meta description when the feed text is short).
 5. Machine-translates the English text to Thai (free Google Translate endpoint,
    MyMemory as backup). If both fail, the Thai fields keep the English text.
-6. Prunes old items and past calendar entries, adds the Friday weekly summary,
+6. Keeps items for 90 days (dc/probio/patent 180): the last 30 days in data.json,
+   older ones in archive.json. Prunes past calendar entries, adds the Friday weekly summary,
    and sets updated / updated_time so the Vercel cron sends the push alert.
 """
 import datetime as dt
@@ -32,12 +33,15 @@ import xml.etree.ElementTree as ET
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data.json")
 LOG = os.path.join(ROOT, "update-log.json")
+ARCHIVE = os.path.join(ROOT, "archive.json")
 UA = "Mozilla/5.0 (compatible; TI-Dispatch-updater/1.0; +https://ti-dispatch.vercel.app/)"
 BKK = dt.timezone(dt.timedelta(hours=7))
 
 MAX_NEW = int(os.environ.get("MAX_NEW", "12"))
 PER_SOURCE = 4
-MAX_ITEMS = 120
+MAX_ITEMS = 3000  # safety cap only; retention is by age (see prune)
+RECENT_DAYS = 30  # items newer than this stay in data.json; older ones move to archive.json
+KEEP_DAYS = 90    # search window on the page (dc/probio/patent: 180)
 
 
 def gnews(q):
@@ -395,11 +399,17 @@ def prune(items, today):
             age = (t - dt.date.fromisoformat(i.get("date", today))).days
         except ValueError:
             age = 0
-        limit = 180 if LONG_LIFE & set(i.get("tags", [])) else 60
+        limit = 180 if LONG_LIFE & set(i.get("tags", [])) else KEEP_DAYS
         if age <= limit:
+            i["_age"] = age
             keep.append(i)
     keep.sort(key=lambda i: (i.get("date", ""), i.get("added", "")), reverse=True)
-    return keep[:MAX_ITEMS]
+    keep = keep[:MAX_ITEMS]
+    recent = [i for i in keep if i["_age"] <= RECENT_DAYS]
+    old = [i for i in keep if i["_age"] > RECENT_DAYS]
+    for i in keep:
+        i.pop("_age", None)
+    return recent, old
 
 
 def weekly(data, now):
@@ -447,6 +457,13 @@ def main():
     with open(DATA, encoding="utf-8") as fh:
         data = json.load(fh)
     items = data.get("items", [])
+    try:
+        with open(ARCHIVE, encoding="utf-8") as fh:
+            arch = json.load(fh).get("items", [])
+    except (OSError, ValueError):
+        arch = []
+    ids = {i["id"] for i in items}
+    items = items + [i for i in arch if i.get("id") not in ids]
 
     # Look back to the previous update, with a 12-hour overlap (duplicates are filtered anyway).
     try:
@@ -483,7 +500,7 @@ def main():
         except Exception as e:
             log.setdefault("errors", []).append(f"{c['url']}: {e}"[:200])
 
-    data["items"] = prune(new + items, today)
+    data["items"], old_items = prune(new + items, today)
     data["calendar"] = [c for c in data.get("calendar", []) if (c.get("end") or c.get("date", "")) >= today]
     weekly(data, now)
     data["updated"] = today
@@ -500,6 +517,10 @@ def main():
         json.dump(data, fh, ensure_ascii=False, indent=1)
     json.load(open(tmp, encoding="utf-8"))  # validate
     os.replace(tmp, DATA)
+    arc = {"note": "Items older than %d days (kept up to %d days; dc/probio/patent up to 180). Loaded by index.html after data.json." % (RECENT_DAYS, KEEP_DAYS), "updated": today, "items": old_items}
+    with open(ARCHIVE + ".tmp", "w", encoding="utf-8") as fh:
+        json.dump(arc, fh, ensure_ascii=False, indent=1)
+    os.replace(ARCHIVE + ".tmp", ARCHIVE)
     with open(LOG, "w", encoding="utf-8") as fh:
         json.dump(log, fh, ensure_ascii=False, indent=1)
     print(json.dumps(log, ensure_ascii=False, indent=1))

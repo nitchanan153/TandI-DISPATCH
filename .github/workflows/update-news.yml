@@ -41,11 +41,11 @@ jobs:
         run: |
           git config user.name "nitchanan153"
           git config user.email "352499193+nitchanan153@users.noreply.github.com"
-          git add data.json update-log.json
+          git add data.json archive.json update-log.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Update $(TZ=Asia/Bangkok date +%F) $(python3 -c "import json;print(json.load(open('data.json'))['updated_time'])") (auto)"
           for i in 1 2 3; do
             git push && exit 0
-            git pull --rebase -X theirs origin main || { git rebase --abort; git reset --hard origin/main; python3 scripts/update_news.py; git add data.json update-log.json; git commit -m "Update (auto, retry)"; }
+            git pull --rebase -X theirs origin main || { git rebase --abort; git reset --hard origin/main; python3 scripts/update_news.py; git add data.json archive.json update-log.json; git commit -m "Update (auto, retry)"; }
           done
           exit 1
