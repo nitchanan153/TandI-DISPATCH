@@ -1,7 +1,7 @@
 {
- "run": "2026-12-14T16:03:34+07:00",
+ "run": "2026-12-14T16:05:40+07:00",
  "slot": "16:00",
- "since": "2026-12-13T16:03+07:00",
+ "since": "2026-12-13T16:05+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -41,7 +41,7 @@
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 6
+   "kept": 7
   },
   "Google News: CGT": {
    "ok": true,
@@ -56,7 +56,7 @@
   "Nature": {
    "ok": true,
    "entries": 75,
-   "kept": 0
+   "kept": 3
   },
   "Nature Biotechnology": {
    "ok": true,
@@ -66,17 +66,17 @@
   "Nature Medicine": {
    "ok": true,
    "entries": 8,
-   "kept": 0
+   "kept": 5
   },
   "Nature Reviews Drug Discovery": {
    "ok": true,
    "entries": 8,
-   "kept": 0
+   "kept": 1
   },
   "Nature Cancer": {
    "ok": true,
    "entries": 8,
-   "kept": 0
+   "kept": 3
   },
   "Nature Immunology": {
    "ok": true,
@@ -110,7 +110,7 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 33,
+   "entries": 32,
    "kept": 11
   },
   "PubMed: car-t": {
@@ -134,21 +134,21 @@
    "kept": 4
   }
  },
- "candidates": 72,
+ "candidates": 85,
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "trial-protocol-tests-microbiota-transplant-in-advanced-colorectal",
-  "small-study-links-cholangiocarcinoma-with-distinct-biliary-microbiome",
-  "fecal-microbiota-transplantation-helps-prevent-severe-gvhd-after",
-  "maat-pharma-extends-cash-runway-into-march-2027",
-  "gastric-microbes-show-distinct-roles-in-cancer-models",
-  "a-microbiome-framework-could-guide-immunotherapy-trials-but",
-  "can-a-healthier-gut-help-fight-cancer-texas",
-  "japanese-pickle-waste-has-probiotic-effects-on-broiler",
-  "bringing-probiotics-into-everyday-foods-with-lp299v",
-  "from-bengaluru-to-10-international-markets-how-three",
-  "biome-australia-asx-bio-asx-listed-probiotics-group",
-  "wrinkled-peas-may-improve-post-meal-blood-sugar"
+  "delivering-on-the-promise-of-cancer-vaccines",
+  "il-1-neutralizing-antibody-canakinumab-for-lung-precancer",
+  "author-correction-liver-metastasis-restrains-immunotherapy-efficacy-via",
+  "multiomic-determinants-of-adjuvant-abemaciclib-benefit-in-hr",
+  "i-work-with-an-astronaut-on-earth-bound",
+  "brains-co-opted-by-cancer-can-unleash-damage",
+  "brenetafusp-a-prame-targeting-tcr-bispecific-in-advanced",
+  "upcoming-fda-approval-decisions-in-q1-2027",
+  "top-3-t-cell-redirecting-therapy-poster-takeaways",
+  "microbiome-model-estimates-near-zero-indirect-allergy-effect",
+  "palm-tests-microbiome-associations-across-large-studies",
+  "microbiome-pairing-predicted-early-fmt-response-in-a"
  ]
 }
