@@ -1,7 +1,7 @@
 {
- "run": "2026-12-14T06:45:28+07:00",
- "slot": "07:00",
- "since": "2026-12-13T04:00+07:00",
+ "run": "2026-12-14T15:54:07+07:00",
+ "slot": "16:00",
+ "since": "2026-12-13T15:54+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -10,7 +10,7 @@
   },
   "EMA": {
    "ok": true,
-   "entries": 11,
+   "entries": 10,
    "kept": 0
   },
   "BioPharma Dive": {
@@ -26,7 +26,7 @@
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 3
+   "kept": 2
   },
   "BioSpace": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 44,
-   "kept": 2
+   "entries": 41,
+   "kept": 1
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 12
+   "kept": 6
   },
   "Google News: CGT": {
    "ok": true,
@@ -56,32 +56,32 @@
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 0
+   "kept": 1
   },
   "Google News: Thailand": {
    "ok": true,
    "entries": 13,
-   "kept": 5
+   "kept": 4
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 9,
+   "entries": 4,
    "kept": 0
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 3,
-   "kept": 2
+   "entries": 4,
+   "kept": 3
   },
   "Google News: probiotics": {
    "ok": true,
    "entries": 47,
-   "kept": 30
+   "kept": 32
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 30,
-   "kept": 4
+   "entries": 31,
+   "kept": 11
   },
   "PubMed: car-t": {
    "ok": true,
@@ -90,8 +90,8 @@
   },
   "PubMed: dc": {
    "ok": true,
-   "entries": 4,
-   "kept": 4
+   "entries": 2,
+   "kept": 2
   },
   "PubMed: modality": {
    "ok": true,
@@ -108,17 +108,17 @@
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "stat-fecal-microbiota-capsules-may-cut-risk-of",
-  "in-vivo-car-t-cell-engineering-delivery-platforms",
-  "aurobindo-unit-s-bevacizumab-biosimilar-bevqolva-gets-positive",
-  "celltrion-s-herzuma-sc-recommended-for-approval-in",
-  "mangrove-supports-zanubrutinib-rituximab-as-potential-global-standard",
-  "in-vitro-resistance-modeling-reveals-distinct-modes-of",
-  "eirgenix-submits-u-s-bla-for-eg1206a-pertuzumab",
-  "u-s-biosimilar-rule-easing-takes-a-big",
-  "neoadjuvant-ipi-nivo-yields-long-term-survival-in",
-  "ash-novartis-long-term-bet-inhibitor-data-banish",
-  "two-chinese-among-three-arrested-in-fathers-for",
-  "planning-ahead-partners-prepare-to-finance-and-deliver"
+  "the-t-cells-responded-why-did-the-mrna",
+  "celltrion-rises-27-as-south-korea-s-kospi",
+  "mrd-guided-acalabrutinib-venetoclax-elicits-response-comparable-to",
+  "celltrion-s-5-minute-breast-cancer-injection-clears",
+  "review-finds-elastin-like-polypeptide-vaccines-remain-preclinical",
+  "thai-traditional-medicine-dept-urges-local-herbs-to",
+  "the-gummy-factories-what-asia-s-contract-makers",
+  "k-wellness-wave-latest-export-updates-from-kolmar",
+  "stocks-to-watch-today-dec-14-sun-pharma",
+  "onclive-clinical-oncology-news-cancer-expert-insights",
+  "lords-mark-industries-wins-first-in-india-manufacturing",
+  "review-maps-how-tumors-evade-immunotherapy-and-how"
  ]
 }

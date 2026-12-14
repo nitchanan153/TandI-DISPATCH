@@ -1,7 +1,265 @@
 {
  "updated": "2026-12-14",
- "next_update": "2026-12-14",
+ "next_update": "2026-12-15",
  "items": [
+  {
+   "id": "the-t-cells-responded-why-did-the-mrna",
+   "kind": "trial",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8zLTNncnZmSEI5R2NsREh6dmpiOC1EWll1a3h0VkFCY3ZDWHdTVHdvNEU0WF9mQXpPSzcw?oc=5",
+   "title": "T Cells ได้ตอบกลับ เหตุใดการทดลองวัคซีนมะเร็ง mRNA จึงล้มเหลว",
+   "title_en": "The T Cells Responded. Why Did the mRNA Cancer Vaccine Trial Fail?",
+   "key": "T Cells ได้ตอบกลับ เหตุใดการทดลองวัคซีนมะเร็ง mRNA จึงล้มเหลว",
+   "key_en": "The T Cells Responded. Why Did the mRNA Cancer Vaccine Trial Fail?",
+   "tags": [
+    "dc",
+    "io",
+    "onc"
+   ],
+   "points": [
+    "T Cells ได้ตอบกลับ เหตุใดการทดลองวัคซีนมะเร็ง mRNA จึงล้มเหลว",
+    "ที่มา: Howl.Link, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The T Cells Responded. Why Did the mRNA Cancer Vaccine Trial Fail?.",
+    "Source: Howl.Link, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "celltrion-rises-27-as-south-korea-s-kospi",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qR1ZvaWo4VGllS3hycU1MRjZuVmJRSXo0Y0JwQmhsb3NINGZqOFBLMWZmMkI4VTRsN1JpN1NYUWNVR1J5VzhWMy1lQ1E1M2M?oc=5",
+   "title": "Celltrion เพิ่มขึ้น 27% ขณะที่ KOSPI ของเกาหลีใต้ร่วงลง 37% สัดส่วนการถือหุ้นจากต่างประเทศพุ่งสูงหลังการควบรวมกิจการ",
+   "title_en": "Celltrion Rises 27% as South Korea's KOSPI Falls 37%, Foreign Stake Hits Post-Merger High",
+   "key": "Celltrion เพิ่มขึ้น 27% ขณะที่ KOSPI ของเกาหลีใต้ร่วงลง 37% สัดส่วนการถือหุ้นจากต่างประเทศพุ่งสูงหลังการควบรวมกิจการ",
+   "key_en": "Celltrion Rises 27% as South Korea's KOSPI Falls 37%, Foreign Stake Hits Post-Merger High",
+   "tags": [
+    "biosim",
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "Celltrion เพิ่มขึ้น 27% ในขณะที่ KOSPI ของเกาหลีใต้ร่วงลง 37% สัดส่วนการถือหุ้นจากต่างประเทศพุ่งสูงหลังการควบรวมกิจการ",
+    "ที่มา: 매일경제, 2026-12-14. สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Celltrion Rises 27% as South Korea's KOSPI Falls 37%, Foreign Stake Hits Post-Merger High.",
+    "Source: 매일경제, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "mrd-guided-acalabrutinib-venetoclax-elicits-response-comparable-to",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTi1oSXJEc3lkN2VyRkpYOEVmRUdZVzRHOUhuZEpidF9TbVVwZU54aHBiaDJ4RVpsVHFnTXMzOEhPNlBFWF9HdXllMW1UNGxQVWVlRTBxM3NlODVPSWVhZHpJRTRGZHJBRWFXWEtJX0lRSFNHZXlPUzlqNldfbWVXaXlmY01wdzRjTFhKYXZadDd5QnljTHVkc0tNdkxRZS0weUR0M1Z0SlhwWXZEM3lUdjZlZHBSOFZsLUpPQ0I2R1A3M0NKWk04Sm5HSGIxdw?oc=5",
+   "title": "MRD-Guided Acalabrutinib/Venetoclax กระตุ้นการตอบสนองเมื่อเปรียบเทียบกับ Venetoclax/Obinutuzumab ใน CLL ที่ไม่ได้รับการรักษา",
+   "title_en": "MRD-Guided Acalabrutinib/Venetoclax Elicits Response Comparable to Venetoclax/Obinutuzumab in Untreated CLL",
+   "key": "MRD-Guided Acalabrutinib/Venetoclax กระตุ้นการตอบสนองเมื่อเปรียบเทียบกับ Venetoclax/Obinutuzumab ใน CLL ที่ไม่ได้รับการรักษา",
+   "key_en": "MRD-Guided Acalabrutinib/Venetoclax Elicits Response Comparable to Venetoclax/Obinutuzumab in Untreated CLL",
+   "tags": [
+    "onc",
+    "mab"
+   ],
+   "points": [
+    "MRD-Guided Acalabrutinib/Venetoclax กระตุ้นการตอบสนองเมื่อเปรียบเทียบกับ Venetoclax/Obinutuzumab ใน CLL ที่ไม่ได้รับการรักษา",
+    "ที่มา: OncLive, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "MRD-Guided Acalabrutinib/Venetoclax Elicits Response Comparable to Venetoclax/Obinutuzumab in Untreated CLL.",
+    "Source: OncLive, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "celltrion-s-5-minute-breast-cancer-injection-clears",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "Korea Biomedical Review",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SX1FiUmF6TXlYQ0szWTBBdnlLWTA5QWJ6LVY2WXhGU19Lck0zOHZRdy1yeXpYb2p3TmdsbnlKN1o5OV9lamo2cWQzZXYweXFPVHdqN1RFN1pEZ01zOTdrb0JQTDhrcUFfUVg2QzdR0gFyQVVfeXFMTnJ3bmlXMFVLaXBkWm1RTVhpQUZwWkJ3cjN1M0MzVi1IckRrYjFFdzNwWVgzV2FsQ1VUamhKRHJRVWpRZmp0ZXZDcjk1dGUtdGw5ajJhV2NGaWJqVGY0bjZLOHNodGNLWE5leXFZcE9sV1Rn?oc=5",
+   "title": "การฉีดมะเร็งเต้านม 5 นาทีของ Celltrion ช่วยขจัดอุปสรรคด้านกฎระเบียบที่สำคัญของยุโรป",
+   "title_en": "Celltrion’s 5-minute breast cancer injection clears key European regulatory hurdle",
+   "key": "การฉีดมะเร็งเต้านม 5 นาทีของ Celltrion ช่วยขจัดอุปสรรคด้านกฎระเบียบที่สำคัญของยุโรป",
+   "key_en": "Celltrion’s 5-minute breast cancer injection clears key European regulatory hurdle",
+   "tags": [
+    "biosim",
+    "onc"
+   ],
+   "points": [
+    "การฉีดมะเร็งเต้านม 5 นาทีของ Celltrion ช่วยขจัดอุปสรรคด้านกฎระเบียบที่สำคัญของยุโรป",
+    "ที่มา: Korea Biomedical Review, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Celltrion’s 5-minute breast cancer injection clears key European regulatory hurdle.",
+    "Source: Korea Biomedical Review, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "review-finds-elastin-like-polypeptide-vaccines-remain-preclinical",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY3hVQkdHRGNwcS1tWFVXOVpBbDFMR2VGbW9FXzdIaFBDMlBpMWxncUpsbzUwaGZ4cHdKNlBycExmZmVRekZ0SDk3ZmRUOTFKblotSll3aTVEVDhQQVd1dVBsbFFGanhDdUhhTEZ2cFczUV9IVFU1R2tLc2xjQnIyZFZFZGxqUjVjQmstTlE1Nzc0dzdp?oc=5",
+   "title": "การทบทวนพบว่าวัคซีนโพลีเปปไทด์ที่มีลักษณะคล้ายอีลาสตินยังคงอยู่ในระดับพรีคลินิก",
+   "title_en": "Review Finds Elastin-Like Polypeptide Vaccines Remain Preclinical",
+   "key": "การทบทวนพบว่าวัคซีนโพลีเปปไทด์ที่มีลักษณะคล้ายอีลาสตินยังคงอยู่ในระดับพรีคลินิก",
+   "key_en": "Review Finds Elastin-Like Polypeptide Vaccines Remain Preclinical",
+   "tags": [
+    "dc",
+    "research"
+   ],
+   "points": [
+    "การทบทวนพบว่าวัคซีนโพลีเปปไทด์ที่มีลักษณะคล้ายอีลาสตินยังคงอยู่ในระดับพรีคลินิก",
+    "ที่มา: Bioengineer.org, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Review Finds Elastin-Like Polypeptide Vaccines Remain Preclinical.",
+    "Source: Bioengineer.org, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "thai-traditional-medicine-dept-urges-local-herbs-to",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "Nation Thailand",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XSkV5bjZHTllVMnpGQ01jSWFVUWNjaHNRYkwzbzN1U1JrbWdnbVZRdmFzeGNLUnBISlBmSHhlYXNiVms1UDd3WVo5ZnJYd3RCaHJWTk1FdXdKYlBJQnBlV2s5S3Zodw?oc=5",
+   "title": "กรมการแพทย์แผนไทย ชวนสมุนไพรพื้นบ้าน บรรเทาความเครียด PM2.5 หน้าหนาว",
+   "title_en": "Thai Traditional Medicine Dept Urges Local Herbs to Ease Winter PM2.5 Strain",
+   "key": "กรมการแพทย์แผนไทย ชวนสมุนไพรพื้นบ้าน บรรเทาความเครียด PM2.5 หน้าหนาว",
+   "key_en": "Thai Traditional Medicine Dept Urges Local Herbs to Ease Winter PM2.5 Strain",
+   "tags": [
+    "asia"
+   ],
+   "points": [
+    "กรมการแพทย์แผนไทย ชวนสมุนไพรพื้นบ้าน บรรเทาความเครียด PM2.5 หน้าหนาว",
+    "ที่มา: เนชั่น ประเทศไทย, 2026-12-14. สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Thai Traditional Medicine Dept Urges Local Herbs to Ease Winter PM2.5 Strain.",
+    "Source: Nation Thailand, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "the-gummy-factories-what-asia-s-contract-makers",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "NUFFOODS Spectrum ASIA",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObVdBaURUWU1VVVFFZk9LQzRBbnJPVWxyZ1dablJZT3hiR0FVdjVwdzFobWs1c2x6RFFGTzVJemN0SHd6TlhSM0trMVNpcWQ2MlV4S1Ntd1ZGRXdUbmIzTG9BYWswbUJnYnRqb3hUUWNaSG14alJfajlNN1BkZ0pQdmY0X01URS1KTktMSnNRT3pNXzVZZXRGR2J2YUI0OXRjb2lVQUpJd2hndzI1amN3aGVtRFMtLUdEanc?oc=5",
+   "title": "โรงงานเหนียว: สิ่งที่ผู้ทำสัญญาในเอเชียสร้างขึ้นจริง",
+   "title_en": "The Gummy Factories: What Asia's Contract Makers Have Actually Built",
+   "key": "โรงงานเหนียว: สิ่งที่ผู้ทำสัญญาในเอเชียสร้างขึ้นจริง",
+   "key_en": "The Gummy Factories: What Asia's Contract Makers Have Actually Built",
+   "tags": [
+    "asia"
+   ],
+   "points": [
+    "โรงงานเหนียว: สิ่งที่ผู้ทำสัญญาในเอเชียสร้างขึ้นจริง",
+    "ที่มา: NUFFOODS Spectrum ASIA, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The Gummy Factories: What Asia's Contract Makers Have Actually Built.",
+    "Source: NUFFOODS Spectrum ASIA, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "k-wellness-wave-latest-export-updates-from-kolmar",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "NutraIngredients",
+   "url": "https://www.nutraingredients.com/Article/2026/12/14/latest-export-updates-from-kolmar-bnh-ckd-bio/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "title": "K-wellness wave: อัปเดตการส่งออกล่าสุดจาก Kolmar BNH, CKD Bio",
+   "title_en": "K-wellness wave: Latest export updates from Kolmar BNH, CKD Bio",
+   "key": "บริษัทเกาหลีใต้ Kolmar BNH และ Chong Kun Dang Bio ประกาศการพัฒนาใหม่สำหรับการเติบโตด้านการส่งออกและการขยายตลาดในต่างประเทศ",
+   "key_en": "South Korean companies Kolmar BNH and Chong Kun Dang Bio announce new developments for their export growth and overseas market expansion",
+   "tags": [
+    "asia"
+   ],
+   "points": [
+    "บริษัทเกาหลีใต้ Kolmar BNH และ Chong Kun Dang Bio ประกาศการพัฒนาใหม่สำหรับการเติบโตด้านการส่งออกและการขยายตลาดในต่างประเทศ",
+    "ที่มา: NutraIngredients, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "South Korean companies Kolmar BNH and Chong Kun Dang Bio announce new developments for their export growth and overseas market expansion",
+    "Source: NutraIngredients, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "stocks-to-watch-today-dec-14-sun-pharma",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "Zee Business",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR3RlV0hvNW80STJhYUtPdWN2X24xUDdSZjYxLWNZRzJESjRNb0Z1SWZMQlVaOVRJQlk3djBpWjFyNXNhV0g1NDJXcnBtWDFYSDlfZ0NLbnRSX2NIT054SjVBOXcwZzhBNWhEUFdiNW5yTUNGSnRYdDZJSzRzUlcyT0V6OURyUHJ5TmVfQ0JLWmFYcEJ5RVpqQ3dReTZES2RmOU1aOFRSeFpJOFJfSmFKY0hzZ21nTHAwRkdCZEZtWnNxVHZBY3NhVlloMmZfa00?oc=5",
+   "title": "หุ้นน่าจับตามองวันนี้ (14 ธ.ค.): Sun Pharma, Vedanta, Maruti Suzuki, Aurobindo Pharma และอีกมากมาย",
+   "title_en": "Stocks to Watch Today (Dec 14): Sun Pharma, Vedanta, Maruti Suzuki, Aurobindo Pharma and more",
+   "key": "หุ้นน่าจับตามองวันนี้ (14 ธ.ค.): Sun Pharma, Vedanta, Maruti Suzuki, Aurobindo Pharma และอีกมากมาย",
+   "key_en": "Stocks to Watch Today (Dec 14): Sun Pharma, Vedanta, Maruti Suzuki, Aurobindo Pharma and more",
+   "tags": [
+    "biosim",
+    "lifesci"
+   ],
+   "points": [
+    "หุ้นน่าจับตามองวันนี้ (14 ธ.ค.): Sun Pharma, Vedanta, Maruti Suzuki, Aurobindo Pharma และอีกมากมาย",
+    "ที่มา: Zee Business, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Stocks to Watch Today (Dec 14): Sun Pharma, Vedanta, Maruti Suzuki, Aurobindo Pharma and more.",
+    "Source: Zee Business, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "onclive-clinical-oncology-news-cancer-expert-insights",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBwSU5MVERiVFF6elE5Tnc4YVdibkY4M1U1WDFXdDhhTkVOMDRQTjNPRVlWNEZBRWtkR3JJXw?oc=5",
+   "title": "OncLive - ข่าวเนื้องอกวิทยาทางคลินิก ข้อมูลเชิงลึกของผู้เชี่ยวชาญด้านมะเร็ง",
+   "title_en": "OncLive - Clinical Oncology News, Cancer Expert Insights",
+   "key": "OncLive - ข่าวเนื้องอกวิทยาทางคลินิก ข้อมูลเชิงลึกของผู้เชี่ยวชาญด้านมะเร็ง",
+   "key_en": "OncLive - Clinical Oncology News, Cancer Expert Insights",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "OncLive - ข่าวเนื้องอกวิทยาทางคลินิก ข้อมูลเชิงลึกของผู้เชี่ยวชาญด้านมะเร็ง",
+    "ที่มา: OncLive, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "OncLive - Clinical Oncology News, Cancer Expert Insights.",
+    "Source: OncLive, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
   {
    "id": "u-s-biosimilar-rule-easing-takes-a-big",
    "kind": "news",
@@ -193,6 +451,148 @@
    "auto": true
   },
   {
+   "id": "stat-fecal-microbiota-capsules-may-cut-risk-of",
+   "kind": "mfg",
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+   "title": "STAT+: แคปซูลไมโครไบโอต้าในอุจจาระอาจลดความเสี่ยงของภาวะแทรกซ้อนในการรักษามะเร็งเลือด",
+   "title_en": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+   "key": "นิวออร์ลีนส์ — เป็นเวลาเจ็ดวันที่ผู้ป่วยในการทดลองทางคลินิกที่ศูนย์มะเร็ง Fred Hutch ได้กลืนแคปซูลปลูกถ่ายจุลินทรีย์ในอุจจาระวันละสามแคปซูล",
+   "key_en": "NEW ORLEANS — For seven days, patients on a clinical trial at the Fred Hutch Cancer Center swallowed three fecal microbiota transplant capsules a day.",
+   "tags": [
+    "probio",
+    "onc",
+    "research",
+    "mfg"
+   ],
+   "points": [
+    "นิวออร์ลีนส์ — เป็นเวลาเจ็ดวันที่ผู้ป่วยในการทดลองทางคลินิกที่ศูนย์มะเร็ง Fred Hutch ได้กลืนแคปซูลปลูกถ่ายจุลินทรีย์ในอุจจาระวันละสามแคปซูล",
+    "เป้าหมายคือเพื่อดูว่าสามารถช่วยป้องกันโรคที่เกิดจากการปลูกถ่ายเซลล์ต้นกำเนิดที่เกิดจากการปลูกถ่ายเซลล์ต้นกำเนิดที่เกิดจากการปลูกถ่ายเซลล์ต้นกำเนิดชนิดรุนแรงเทียบกับโรคโฮสต์ได้หรือไม่ ซึ่งเป็นหนึ่งในภาวะแทรกซ้อนที่น่ากลัวที่สุดของการปลูกถ่ายสเต็มเซลล์ที่เป็นอัลโลจีนิก",
+    "ผลการทดลองที่นำเสนอในการประชุม American Society of Hematology ในเมืองนิวออร์ลีนส์เมื่อวันอาทิตย์ที่ผ่านมา ผู้ที่ได้รับยาปลูกถ่ายไมโครไบโอตาในอุจจาระ (FMT) มีโอกาสเกิดภาวะแทรกซ้อนในระดับที่สูงหรือรุนแรงประมาณครึ่งหนึ่งเมื่อเทียบกับผู้ที่ได้รับยาหลอก",
+    "มิคคาเอล เซเคเรส หัวหน้าแผนกโลหิตวิทยาแห่งศูนย์มะเร็งครบวงจรมหาวิทยาลัยไมอามี ซิลเวสเตอร์ กล่าวว่า นั่นจะเป็นการลดลงอย่างมากของโรคเจ้าบ้าน (GVHD)",
+    "เซเคเรส ซึ่งไม่ได้มีส่วนร่วมในการศึกษาวิจัยนี้ กล่าวเสริมว่า การค้นพบนี้ยังคงต้องได้รับการยืนยันในการทดลองขนาดใหญ่กว่า",
+    "ไปที่ STAT+ เพื่ออ่านเรื่องราวทั้งหมด...",
+    "ที่มา: สถิติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "NEW ORLEANS — For seven days, patients on a clinical trial at the Fred Hutch Cancer Center swallowed three fecal microbiota transplant capsules a day.",
+    "The goal was to see if it could help prevent severe graft versus host disease, one of the most feared complications of allogeneic stem cell transplantation.",
+    "Those who got the fecal microbiota transplant (FMT) pills were roughly half as likely to experience a high grade or severe form of the complication compared to those who got a placebo, according to the trial results presented at the American Society of Hematology meeting in New Orleans on Sunday.",
+    "That would be a major reduction in severe graft versus host disease (GVHD), said Mikkael Sekeres, chief of the division of hematology at the University of Miami Sylvester Comprehensive Cancer Center.",
+    "Sekeres, who did not work on the study, added the finding still needs to be confirmed in larger trials.",
+    "Continue to STAT+ to read the full story…",
+    "Source: STAT, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "planning-ahead-partners-prepare-to-finance-and-deliver",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "World Health Organization (WHO)",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbnZXdFBlMURlMHczY0pvSjMwVHI5Z0RkX2pFRkpEYjhMRlY1TUlYMlp4YnduS3U2bGZEaHlsYlZNOGJPT0llWXI0T3dKUGlzSER1WUVXVHlHcGZHRTMyZmpyN0FxZ3FzMk1hYU9lQWxDeHBkTkVwR2hhTzgtUWhseDlZVk4yWXctSmZsMTZkMmU5RnNJeW8zY1RXajZaczBRS0ZYS3hsdnpJTjVSTmlJWmJXRUhKQXJ5SzJFd1lINVJTZkxma1E?oc=5",
+   "title": "การวางแผนล่วงหน้า: พันธมิตรเตรียมจัดหาเงินทุนและส่งมอบวัคซีนวัณโรคใหม่",
+   "title_en": "Planning ahead: partners prepare to finance and deliver new TB vaccines",
+   "key": "การวางแผนล่วงหน้า: พันธมิตรเตรียมจัดหาเงินทุนและส่งมอบวัคซีนวัณโรคใหม่",
+   "key_en": "Planning ahead: partners prepare to finance and deliver new TB vaccines",
+   "tags": [
+    "asia",
+    "lifesci"
+   ],
+   "points": [
+    "การวางแผนล่วงหน้า: พันธมิตรเตรียมจัดหาเงินทุนและส่งมอบวัคซีนวัณโรคใหม่",
+    "ที่มา: องค์การอนามัยโลก (WHO), 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Planning ahead: partners prepare to finance and deliver new TB vaccines.",
+    "Source: World Health Organization (WHO), 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "eirgenix-submits-u-s-bla-for-eg1206a-pertuzumab",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "TipRanks",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjFjSm9RWXBobDdfVk16SUNBMUZYUW9xM3FnSGE0YWdvbExiUWI3MkRQSzhQQnpOemhxa0NoOHlVU0k2SDNfYktaZ1pQQjk2ZEhqN1QyNmI4b3VsVGdmVk1QQVczQjBTNnQxdW9ITFNkU3J5WFBwdjhjZlY0STJycTJLRVJwazlOWTNneWhaSVYtVkZZUjhzLVRCWDBocTZzNFQyNERNWEU1TTlQRzZR?oc=5",
+   "title": "EirGenix ยื่นคำขอ BLA ของสหรัฐฯ สำหรับผลิตภัณฑ์ชีววัตถุคล้ายคลึง EG1206A Pertuzumab",
+   "title_en": "EirGenix Submits U.S. BLA for EG1206A Pertuzumab Biosimilar",
+   "key": "EirGenix ยื่นคำขอ BLA ของสหรัฐฯ สำหรับผลิตภัณฑ์ชีววัตถุคล้ายคลึง EG1206A Pertuzumab",
+   "key_en": "EirGenix Submits U.S. BLA for EG1206A Pertuzumab Biosimilar",
+   "tags": [
+    "biosim",
+    "mab"
+   ],
+   "points": [
+    "EirGenix ยื่น BLA ของสหรัฐอเมริกาสำหรับผลิตภัณฑ์ชีววัตถุคล้ายคลึง EG1206A Pertuzumab",
+    "ที่มา: TipRanks, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "EirGenix Submits U.S. BLA for EG1206A Pertuzumab Biosimilar.",
+    "Source: TipRanks, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "aurobindo-unit-s-bevacizumab-biosimilar-bevqolva-gets-positive",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWG5UYnhObDZKRjlqNUN1TzdmWlo1SFZaTWF2WFdZZGlmV1FGS0hpbGE5MXFkWEF3ME5IYmo5Wk8yRHdVRXZyT1JPdUxDbnNfQS1YUDNoQURTWWNZdThLdkhfLXRuR2lDOGFEZDd3TUVfYmVSRkw4Y0ROb2N2dmJTY2tzdlBNQ0dwaDBZTQ?oc=5",
+   "title": "Bevacizumab Biosimilar Bevqolva ของหน่วย Aurobindo ได้รับความเห็นเชิงบวกจากคณะกรรมการ EMA",
+   "title_en": "Aurobindo Unit's Bevacizumab Biosimilar Bevqolva Gets Positive EMA Committee Opinion",
+   "key": "Bevacizumab Biosimilar Bevqolva ของหน่วย Aurobindo ได้รับความเห็นเชิงบวกจากคณะกรรมการ EMA",
+   "key_en": "Aurobindo Unit's Bevacizumab Biosimilar Bevqolva Gets Positive EMA Committee Opinion",
+   "tags": [
+    "biosim",
+    "mab",
+    "reg"
+   ],
+   "points": [
+    "Bevacizumab Biosimilar Bevqolva ของหน่วย Aurobindo ได้รับความเห็นเชิงบวกจากคณะกรรมการ EMA",
+    "ที่มา: ไวเซโวเตอร์, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Aurobindo Unit's Bevacizumab Biosimilar Bevqolva Gets Positive EMA Committee Opinion.",
+    "Source: Wisevoter, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "ash-novartis-long-term-bet-inhibitor-data-banish",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "added_time": "07:00",
+   "source": "Fierce Biotech",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdnZDckFzemVHeWt6c1FhS0MyeFh6WHZMTmNydWVKT29BdHYxT1RkazR1eVlUODR4MWF1TlZmUXF6TGxjTHAwQ2pEbFJxN3NXWmVpUFkyaGpzMjhIZ1RYcGJJZmFQdGsyelpVWm5aMWdfNHhWU3p4M1JmSllsTDl3SHdmSWQzcnpSNTJpenVsaFhabXdKUjlHeFNWRmpWTWh6Z2Q5SXhfUzlDcFJEMGpucWY4Wm1xbDNET0NTQQ?oc=5",
+   "title": "ASH: ข้อมูลตัวยับยั้ง BET ระยะยาวของโนวาร์ติสขจัดความกังวลเรื่องความเป็นพิษก่อนการอนุมัติ",
+   "title_en": "ASH: Novartis’ long-term BET inhibitor data banish toxicity concerns ahead of approval push",
+   "key": "ASH: ข้อมูลตัวยับยั้ง BET ระยะยาวของโนวาร์ติสขจัดความกังวลเรื่องความเป็นพิษก่อนการอนุมัติ",
+   "key_en": "ASH: Novartis’ long-term BET inhibitor data banish toxicity concerns ahead of approval push",
+   "tags": [
+    "reg"
+   ],
+   "points": [
+    "ASH: ข้อมูลตัวยับยั้ง BET ระยะยาวของโนวาร์ติสขจัดความกังวลเรื่องความเป็นพิษก่อนการอนุมัติ",
+    "ที่มา: Fierce Biotech, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "ASH: Novartis’ long-term BET inhibitor data banish toxicity concerns ahead of approval push.",
+    "Source: Fierce Biotech, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
    "id": "the-oncfive-top-oncology-articles-for-the-week",
    "kind": "news",
    "date": "2026-12-13",
@@ -269,44 +669,6 @@
    "auto": true
   },
   {
-   "id": "stat-fecal-microbiota-capsules-may-cut-risk-of",
-   "kind": "mfg",
-   "date": "2026-12-13",
-   "added": "2026-12-14",
-   "added_time": "07:00",
-   "source": "STAT",
-   "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
-   "title": "STAT+: แคปซูลไมโครไบโอต้าในอุจจาระอาจลดความเสี่ยงของภาวะแทรกซ้อนในการรักษามะเร็งเลือด",
-   "title_en": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
-   "key": "นิวออร์ลีนส์ — เป็นเวลาเจ็ดวันที่ผู้ป่วยในการทดลองทางคลินิกที่ศูนย์มะเร็ง Fred Hutch ได้กลืนแคปซูลปลูกถ่ายจุลินทรีย์ในอุจจาระวันละสามแคปซูล",
-   "key_en": "NEW ORLEANS — For seven days, patients on a clinical trial at the Fred Hutch Cancer Center swallowed three fecal microbiota transplant capsules a day.",
-   "tags": [
-    "probio",
-    "onc",
-    "research",
-    "mfg"
-   ],
-   "points": [
-    "นิวออร์ลีนส์ — เป็นเวลาเจ็ดวันที่ผู้ป่วยในการทดลองทางคลินิกที่ศูนย์มะเร็ง Fred Hutch ได้กลืนแคปซูลปลูกถ่ายจุลินทรีย์ในอุจจาระวันละสามแคปซูล",
-    "เป้าหมายคือเพื่อดูว่าสามารถช่วยป้องกันโรคที่เกิดจากการปลูกถ่ายเซลล์ต้นกำเนิดที่เกิดจากการปลูกถ่ายเซลล์ต้นกำเนิดที่เกิดจากการปลูกถ่ายเซลล์ต้นกำเนิดชนิดรุนแรงเทียบกับโรคโฮสต์ได้หรือไม่ ซึ่งเป็นหนึ่งในภาวะแทรกซ้อนที่น่ากลัวที่สุดของการปลูกถ่ายสเต็มเซลล์ที่เป็นอัลโลจีนิก",
-    "ผลการทดลองที่นำเสนอในการประชุม American Society of Hematology ในเมืองนิวออร์ลีนส์เมื่อวันอาทิตย์ที่ผ่านมา ผู้ที่ได้รับยาปลูกถ่ายไมโครไบโอตาในอุจจาระ (FMT) มีโอกาสเกิดภาวะแทรกซ้อนในระดับที่สูงหรือรุนแรงประมาณครึ่งหนึ่งเมื่อเทียบกับผู้ที่ได้รับยาหลอก",
-    "มิคคาเอล เซเคเรส หัวหน้าแผนกโลหิตวิทยาแห่งศูนย์มะเร็งครบวงจรมหาวิทยาลัยไมอามี ซิลเวสเตอร์ กล่าวว่า นั่นจะเป็นการลดลงอย่างมากของโรคเจ้าบ้าน (GVHD)",
-    "เซเคเรส ซึ่งไม่ได้มีส่วนร่วมในการศึกษาวิจัยนี้ กล่าวเสริมว่า การค้นพบนี้ยังคงต้องได้รับการยืนยันในการทดลองขนาดใหญ่กว่า",
-    "ไปที่ STAT+ เพื่ออ่านเรื่องราวทั้งหมด...",
-    "ที่มา: สถิติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "NEW ORLEANS — For seven days, patients on a clinical trial at the Fred Hutch Cancer Center swallowed three fecal microbiota transplant capsules a day.",
-    "The goal was to see if it could help prevent severe graft versus host disease, one of the most feared complications of allogeneic stem cell transplantation.",
-    "Those who got the fecal microbiota transplant (FMT) pills were roughly half as likely to experience a high grade or severe form of the complication compared to those who got a placebo, according to the trial results presented at the American Society of Hematology meeting in New Orleans on Sunday.",
-    "That would be a major reduction in severe graft versus host disease (GVHD), said Mikkael Sekeres, chief of the division of hematology at the University of Miami Sylvester Comprehensive Cancer Center.",
-    "Sekeres, who did not work on the study, added the finding still needs to be confirmed in larger trials.",
-    "Continue to STAT+ to read the full story…",
-    "Source: STAT, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
    "id": "small-molecule-labeled-nanobodies-redirect-adapter-based-anti",
    "kind": "paper",
    "date": "2026-12-13",
@@ -342,32 +704,6 @@
     "Camelid-derived variable domain of a heavy-chain-only antibody (VHH) and shark-derived variable antigen new receptor (VNAR) domains provide compact alternative scaffolds capable of recognizing epitopes inaccessible to conventional antibodies.",
     "DNP-labeled camelid- and shark-derived adapters, including 1E7-Fc, 2F12-Fc, and 2H4-Fc, mediated antigen-dependent cytotoxicity against MET-expressing head and neck squamous cell carcinoma and non-small cell lung cancer cells across a range of MET expression levels.",
     "Source: Front Immunol (PubMed), 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "planning-ahead-partners-prepare-to-finance-and-deliver",
-   "kind": "news",
-   "date": "2026-12-13",
-   "added": "2026-12-14",
-   "added_time": "07:00",
-   "source": "World Health Organization (WHO)",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbnZXdFBlMURlMHczY0pvSjMwVHI5Z0RkX2pFRkpEYjhMRlY1TUlYMlp4YnduS3U2bGZEaHlsYlZNOGJPT0llWXI0T3dKUGlzSER1WUVXVHlHcGZHRTMyZmpyN0FxZ3FzMk1hYU9lQWxDeHBkTkVwR2hhTzgtUWhseDlZVk4yWXctSmZsMTZkMmU5RnNJeW8zY1RXajZaczBRS0ZYS3hsdnpJTjVSTmlJWmJXRUhKQXJ5SzJFd1lINVJTZkxma1E?oc=5",
-   "title": "การวางแผนล่วงหน้า: พันธมิตรเตรียมจัดหาเงินทุนและส่งมอบวัคซีนวัณโรคใหม่",
-   "title_en": "Planning ahead: partners prepare to finance and deliver new TB vaccines",
-   "key": "การวางแผนล่วงหน้า: พันธมิตรเตรียมจัดหาเงินทุนและส่งมอบวัคซีนวัณโรคใหม่",
-   "key_en": "Planning ahead: partners prepare to finance and deliver new TB vaccines",
-   "tags": [
-    "asia",
-    "lifesci"
-   ],
-   "points": [
-    "การวางแผนล่วงหน้า: พันธมิตรเตรียมจัดหาเงินทุนและส่งมอบวัคซีนวัณโรคใหม่",
-    "ที่มา: องค์การอนามัยโลก (WHO), 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Planning ahead: partners prepare to finance and deliver new TB vaccines.",
-    "Source: World Health Organization (WHO), 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
@@ -595,32 +931,6 @@
    "auto": true
   },
   {
-   "id": "eirgenix-submits-u-s-bla-for-eg1206a-pertuzumab",
-   "kind": "news",
-   "date": "2026-12-13",
-   "added": "2026-12-14",
-   "added_time": "07:00",
-   "source": "TipRanks",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjFjSm9RWXBobDdfVk16SUNBMUZYUW9xM3FnSGE0YWdvbExiUWI3MkRQSzhQQnpOemhxa0NoOHlVU0k2SDNfYktaZ1pQQjk2ZEhqN1QyNmI4b3VsVGdmVk1QQVczQjBTNnQxdW9ITFNkU3J5WFBwdjhjZlY0STJycTJLRVJwazlOWTNneWhaSVYtVkZZUjhzLVRCWDBocTZzNFQyNERNWEU1TTlQRzZR?oc=5",
-   "title": "EirGenix ยื่นคำขอ BLA ของสหรัฐฯ สำหรับผลิตภัณฑ์ชีววัตถุคล้ายคลึง EG1206A Pertuzumab",
-   "title_en": "EirGenix Submits U.S. BLA for EG1206A Pertuzumab Biosimilar",
-   "key": "EirGenix ยื่นคำขอ BLA ของสหรัฐฯ สำหรับผลิตภัณฑ์ชีววัตถุคล้ายคลึง EG1206A Pertuzumab",
-   "key_en": "EirGenix Submits U.S. BLA for EG1206A Pertuzumab Biosimilar",
-   "tags": [
-    "biosim",
-    "mab"
-   ],
-   "points": [
-    "EirGenix ยื่น BLA ของสหรัฐอเมริกาสำหรับผลิตภัณฑ์ชีววัตถุคล้ายคลึง EG1206A Pertuzumab",
-    "ที่มา: TipRanks, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "EirGenix Submits U.S. BLA for EG1206A Pertuzumab Biosimilar.",
-    "Source: TipRanks, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
    "id": "dr-kaur-on-updated-immagine-1-data-for",
    "kind": "news",
    "date": "2026-12-13",
@@ -698,54 +1008,268 @@
    "auto": true
   },
   {
-   "id": "aurobindo-unit-s-bevacizumab-biosimilar-bevqolva-gets-positive",
-   "kind": "news",
-   "date": "2026-12-13",
+   "id": "lords-mark-industries-wins-first-in-india-manufacturing",
+   "kind": "mfg",
+   "date": "2026-12-12",
    "added": "2026-12-14",
-   "added_time": "07:00",
-   "source": "Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWG5UYnhObDZKRjlqNUN1TzdmWlo1SFZaTWF2WFdZZGlmV1FGS0hpbGE5MXFkWEF3ME5IYmo5Wk8yRHdVRXZyT1JPdUxDbnNfQS1YUDNoQURTWWNZdThLdkhfLXRuR2lDOGFEZDd3TUVfYmVSRkw4Y0ROb2N2dmJTY2tzdlBNQ0dwaDBZTQ?oc=5",
-   "title": "Bevacizumab Biosimilar Bevqolva ของหน่วย Aurobindo ได้รับความเห็นเชิงบวกจากคณะกรรมการ EMA",
-   "title_en": "Aurobindo Unit's Bevacizumab Biosimilar Bevqolva Gets Positive EMA Committee Opinion",
-   "key": "Bevacizumab Biosimilar Bevqolva ของหน่วย Aurobindo ได้รับความเห็นเชิงบวกจากคณะกรรมการ EMA",
-   "key_en": "Aurobindo Unit's Bevacizumab Biosimilar Bevqolva Gets Positive EMA Committee Opinion",
+   "added_time": "16:00",
+   "source": "scanx.trade",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOVp5UjA0ZlE2UFdVcm9DQ1lsWlJ2SVlocmxzUUJpNjM0dWdHTFY1VnFfNWUzaTkxb3FtTVFhdHJZOG93VkZWR3o2X0xLTVNkb2lYdGRqSkViVWVkbEljdkZxZWdKMkxDcUtNb013T2JyMzRiYVB1eS1IN2x2MDB0RmFVQlVuZVQ4V0FvLUlaUTBlUllBVThicFhDZ2lWLTVSOU0zSzhmR1ZLb1poYnB0bTFrY0FnbDc5eHZvLTZuM3dudlhqN2NSUURMc2RRVzRIWGpZVlllUWs4Zw?oc=5",
+   "title": "Lords Mark Industries ได้รับใบอนุญาตการผลิตครั้งแรกในอินเดียสำหรับแพลตฟอร์ม Biomesca",
+   "title_en": "Lords Mark Industries wins first-in-India manufacturing license for Biomesca platform",
+   "key": "Lords Mark Industries ได้รับใบอนุญาตการผลิตครั้งแรกในอินเดียสำหรับแพลตฟอร์ม Biomesca",
+   "key_en": "Lords Mark Industries wins first-in-India manufacturing license for Biomesca platform",
    "tags": [
-    "biosim",
-    "mab",
-    "reg"
+    "probio",
+    "asia",
+    "deal",
+    "mfg"
    ],
    "points": [
-    "Bevacizumab Biosimilar Bevqolva ของหน่วย Aurobindo ได้รับความเห็นเชิงบวกจากคณะกรรมการ EMA",
-    "ที่มา: ไวเซโวเตอร์, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "Lords Mark Industries ได้รับใบอนุญาตการผลิตครั้งแรกในอินเดียสำหรับแพลตฟอร์ม Biomesca",
+    "ที่มา: scanx.trade, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
-    "Aurobindo Unit's Bevacizumab Biosimilar Bevqolva Gets Positive EMA Committee Opinion.",
-    "Source: Wisevoter, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Lords Mark Industries wins first-in-India manufacturing license for Biomesca platform.",
+    "Source: scanx.trade, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
   {
-   "id": "ash-novartis-long-term-bet-inhibitor-data-banish",
+   "id": "review-maps-how-tumors-evade-immunotherapy-and-how",
    "kind": "news",
-   "date": "2026-12-13",
+   "date": "2026-12-12",
    "added": "2026-12-14",
-   "added_time": "07:00",
-   "source": "Fierce Biotech",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdnZDckFzemVHeWt6c1FhS0MyeFh6WHZMTmNydWVKT29BdHYxT1RkazR1eVlUODR4MWF1TlZmUXF6TGxjTHAwQ2pEbFJxN3NXWmVpUFkyaGpzMjhIZ1RYcGJJZmFQdGsyelpVWm5aMWdfNHhWU3p4M1JmSllsTDl3SHdmSWQzcnpSNTJpenVsaFhabXdKUjlHeFNWRmpWTWh6Z2Q5SXhfUzlDcFJEMGpucWY4Wm1xbDNET0NTQQ?oc=5",
-   "title": "ASH: ข้อมูลตัวยับยั้ง BET ระยะยาวของโนวาร์ติสขจัดความกังวลเรื่องความเป็นพิษก่อนการอนุมัติ",
-   "title_en": "ASH: Novartis’ long-term BET inhibitor data banish toxicity concerns ahead of approval push",
-   "key": "ASH: ข้อมูลตัวยับยั้ง BET ระยะยาวของโนวาร์ติสขจัดความกังวลเรื่องความเป็นพิษก่อนการอนุมัติ",
-   "key_en": "ASH: Novartis’ long-term BET inhibitor data banish toxicity concerns ahead of approval push",
+   "added_time": "16:00",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUndENFl6dFNTWEhvZzkwRFpWMWdGQnN6cjBnMFBCbEhIUFZlOWFWa2tqX1Izb2VxcVB5eEd2dXRFYTJkU3NXN2t6dFR5YTZ4SVpJeXVwYW1WNGlhN1NnSFV4WWhVbDhxbmlUcjNhNlpMRkJYUWtLNlp5bFNDdkFaOExmUW5VcGFyMU1OMTdqd0hUQ2Y2bXBR?oc=5",
+   "title": "ทบทวนแผนที่วิธีที่เนื้องอกหลบเลี่ยงการบำบัดด้วยภูมิคุ้มกันและกลยุทธ์ที่ตรงกัน",
+   "title_en": "Review Maps How Tumors Evade Immunotherapy and How Strategies Match",
+   "key": "ทบทวนแผนที่วิธีที่เนื้องอกหลบเลี่ยงการบำบัดด้วยภูมิคุ้มกันและกลยุทธ์ที่ตรงกัน",
+   "key_en": "Review Maps How Tumors Evade Immunotherapy and How Strategies Match",
    "tags": [
+    "probio",
+    "io",
+    "onc"
+   ],
+   "points": [
+    "ทบทวนแผนที่วิธีที่เนื้องอกหลบเลี่ยงการบำบัดด้วยภูมิคุ้มกันและกลยุทธ์ที่ตรงกัน",
+    "ที่มา: Bioengineer.org, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Review Maps How Tumors Evade Immunotherapy and How Strategies Match.",
+    "Source: Bioengineer.org, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "targeted-onc-immunotherapy-biomarkers-and-cancer-pathways",
+   "kind": "news",
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "added_time": "07:00",
+   "source": "Targeted Oncology",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1PZ281RHdMMkxsazJsS0ZvQ0lGeHhoclJyMXpfb1BDdGo4bjZGLTJuMGhDNWU0WHdxVklhbDJBZUQ5UQ?oc=5",
+   "title": "Targeted Onc - การบำบัดด้วยภูมิคุ้มกัน ตัวชี้วัดทางชีวภาพ และวิถีทางของมะเร็ง",
+   "title_en": "Targeted Onc - Immunotherapy, Biomarkers, and Cancer Pathways",
+   "key": "Targeted Onc - การบำบัดด้วยภูมิคุ้มกัน ตัวชี้วัดทางชีวภาพ และวิถีทางของมะเร็ง",
+   "key_en": "Targeted Onc - Immunotherapy, Biomarkers, and Cancer Pathways",
+   "tags": [
+    "onc",
+    "io"
+   ],
+   "points": [
+    "Targeted Onc - การบำบัดด้วยภูมิคุ้มกัน ตัวชี้วัดทางชีวภาพ และวิถีทางของมะเร็ง",
+    "ที่มา: มะเร็งวิทยาแบบกำหนดเป้าหมาย, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Targeted Onc - Immunotherapy, Biomarkers, and Cancer Pathways.",
+    "Source: Targeted Oncology, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "genmab",
+   "kind": "news",
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "added_time": "16:00",
+   "source": "Fierce Pharma",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSNDdyX3prUXEydlRHdVNBT01ZLXNmOGJvR2l3TGQ3OVRRMnpqdU5DM2pBVUg4VjhBdXpEQW1iTndnYzlaZC1QM3lvZkU3Uy1nMUxrYTVR?oc=5",
+   "title": "เกนมาบ",
+   "title_en": "Genmab",
+   "key": "เกนมาบ",
+   "key_en": "Genmab",
+   "tags": [
+    "mab"
+   ],
+   "points": [
+    "เกนมาบ.",
+    "ที่มา: Fierce Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Genmab.",
+    "Source: Fierce Pharma, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "experimental-vaccine-slowed-tumor-growth-in-mouse-models",
+   "kind": "news",
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "added_time": "07:00",
+   "source": "UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVXVCbk5ZaTd4TmU5Umh5Vm9NSE8zbEtQeUgzVGQ5eU41V0U3N2puQzdNbjBCUnNPeV9kOFFmdU04Sk9yWFNTZS1XVUNCTm4tY1BVT0RLMkNWRG9MdUhKRGZJazNLX19nV3ZmcVpsSGg1OVRMdnUwUWQ5bS1TZVBVRkhIQXhLTXVPdG8tSGlzcUpsZXVoUUx4SU8ySktIMFAzT1Z4dDdCdHQxMVNEbXdxLUlpZF9YOUxi?oc=5",
+   "title": "วัคซีนทดลองชะลอการเติบโตของเนื้องอกในแบบจำลองเมาส์ — ข่าว-การแพทย์",
+   "title_en": "Experimental vaccine slowed tumor growth in mouse models — News-Medical",
+   "key": "วัคซีนทดลองชะลอการเติบโตของเนื้องอกในแบบจำลองเมาส์ — ข่าว-การแพทย์",
+   "key_en": "Experimental vaccine slowed tumor growth in mouse models — News-Medical",
+   "tags": [
+    "dc",
+    "onc"
+   ],
+   "points": [
+    "วัคซีนทดลองชะลอการเติบโตของเนื้องอกในแบบจำลองเมาส์ — ข่าว-การแพทย์",
+    "ที่มา: UA.NEWS, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Experimental vaccine slowed tumor growth in mouse models — News-Medical.",
+    "Source: UA.NEWS, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "ash26-j-j-touts-talvey-tecvayli-combination-data",
+   "kind": "paper",
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/ash26-jj-touts-talvey-tecvayli-combination-data-in-earlier-line-multiple-myeloma/",
+   "title": "#ASH26: J&J กล่าวถึงข้อมูลการรวมกันของ Talvey, Tecvayli ใน multiple myeloma ในบรรทัดก่อนหน้า",
+   "title_en": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
+   "key": "#ASH26: J&J กล่าวถึงข้อมูลการรวมกันของ Talvey, Tecvayli ใน multiple myeloma ในบรรทัดก่อนหน้า",
+   "key_en": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
+   "tags": [
+    "io",
+    "mab",
+    "modality",
+    "onc"
+   ],
+   "points": [
+    "#ASH26: J&J กล่าวถึงข้อมูลการรวมกันของ Talvey, Tecvayli ใน multiple myeloma ในบรรทัดก่อนหน้า",
+    "ที่มา: Endpoints News, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma.",
+    "Source: Endpoints News, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "ash26-beone-outlines-phase-3-win-for-brukinsa",
+   "kind": "mfg",
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
+   "title": "#ASH26: BeOne สรุปชัยชนะระยะที่ 3 สำหรับ Brukinsa ในมะเร็งต่อมน้ำเหลืองของเซลล์ปกคลุม",
+   "title_en": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
+   "key": "#ASH26: BeOne สรุปชัยชนะระยะที่ 3 สำหรับ Brukinsa ในมะเร็งต่อมน้ำเหลืองของเซลล์ปกคลุม",
+   "key_en": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
+   "tags": [
+    "reg",
+    "onc",
+    "mfg"
+   ],
+   "points": [
+    "#ASH26: BeOne สรุปชัยชนะระยะที่ 3 สำหรับ Brukinsa ในมะเร็งต่อมน้ำเหลืองของเซลล์ปกคลุม",
+    "ที่มา: Endpoints News, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma.",
+    "Source: Endpoints News, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "ash-as-bispecifics-surge-bms-bets-oral-zenbexus",
+   "kind": "news",
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "added_time": "07:00",
+   "source": "Fierce Pharma",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ1h3TGFIblNYVkFoVi15dXRDX1YtT1kzamVCU1otamhMeXRGS0RRZWdkTjVBUWZJdHZhdnhiaTBjY3ZBaENKS1ZPZjZjaU1LT19EV0pUeGxhZlZvN1FYSlVKZGRRdHc4RG14akpBc1lpMTNFOGgwd0Q2WmFmX0ZfSXMxNXBKaElSMkNzWTNuX29Td3QxdXhSd0NsZ1pSVTQyWXpwYTNodEpEMWp5aHhiQ1lmN1A?oc=5",
+   "title": "ASH: เนื่องจากการเพิ่มขึ้นของความจำเพาะแบบคู่ BMS เดิมพันว่า Zenbexus ในช่องปากสามารถจับตัวมันเองได้ใน multiple myeloma",
+   "title_en": "ASH: As bispecifics surge, BMS bets oral Zenbexus can hold its own in multiple myeloma",
+   "key": "ASH: เนื่องจากการเพิ่มขึ้นของความจำเพาะแบบคู่ BMS เดิมพันว่า Zenbexus ในช่องปากสามารถจับตัวมันเองได้ใน multiple myeloma",
+   "key_en": "ASH: As bispecifics surge, BMS bets oral Zenbexus can hold its own in multiple myeloma",
+   "tags": [
+    "mab",
+    "modality",
+    "onc"
+   ],
+   "points": [
+    "ASH: เนื่องจากการเพิ่มขึ้นของความจำเพาะแบบคู่ BMS เดิมพันว่า Zenbexus ในช่องปากสามารถจับตัวมันเองได้ใน multiple myeloma",
+    "ที่มา: Fierce Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "ASH: As bispecifics surge, BMS bets oral Zenbexus can hold its own in multiple myeloma.",
+    "Source: Fierce Pharma, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "alvotech-alvo-wins-fda-approvals-is-the-stock",
+   "kind": "news",
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "added_time": "07:00",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNak1NWGtERk9MMFF5b3AwRDc2UXJtY2t3WHFhT0tIMHMzbzFyVFRWUTNBdUJEdFRLQWhlNFViVVUwUjJQUFZGVndRbEszZDZYY0l1TE9PNVRMNUZxOUU3RWZxTzdKVXZfZk5jeW0wa0tzenN6QXZ0U0VFTG8yb3BNLTA4MFlJSldiQWwyM2Z5MHdNWUdlbjdyeHo1UENNUQ?oc=5",
+   "title": "Alvotech (ALVO) ชนะการอนุมัติจาก FDA สินค้าในคลังยังถูกอยู่หรือไม่?",
+   "title_en": "Alvotech (ALVO) Wins FDA Approvals, Is The Stock Still Cheap?",
+   "key": "Alvotech (ALVO) ชนะการอนุมัติจาก FDA สินค้าในคลังยังถูกอยู่หรือไม่?",
+   "key_en": "Alvotech (ALVO) Wins FDA Approvals, Is The Stock Still Cheap?",
+   "tags": [
+    "biosim",
+    "fda",
     "reg"
    ],
    "points": [
-    "ASH: ข้อมูลตัวยับยั้ง BET ระยะยาวของโนวาร์ติสขจัดความกังวลเรื่องความเป็นพิษก่อนการอนุมัติ",
-    "ที่มา: Fierce Biotech, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "Alvotech (ALVO) ชนะการอนุมัติจาก FDA สินค้าในคลังยังถูกอยู่หรือไม่",
+    "ที่มา: Yahoo Finance, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
-    "ASH: Novartis’ long-term BET inhibitor data banish toxicity concerns ahead of approval push.",
-    "Source: Fierce Biotech, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Alvotech (ALVO) Wins FDA Approvals, Is The Stock Still Cheap?.",
+    "Source: Yahoo Finance, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "abemaciclib-benefit-holds-across-molecular-subtypes-in-high",
+   "kind": "news",
+   "date": "2026-12-12",
+   "added": "2026-12-13",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOanNLT0pCMXVWWm5ranFUOHFRN0tYV0xZcUlWNU1jci0yWGc4V0U4V1VxeWx0VE9aVVBzLW9hcGNxQjRwWlluWmlmLUlSV18yWWI5SXp0c3BKWlN6U25Mc203YVNFZjFNRXV6bF9pcGRiYlppZ0N2dmMwS0tsVzItc1FlOGFKeGhId3dLYmcxVVFyZlB5UWdiRUlIQk5HZlhPazV1N0laUDRiZno1LXdERGRSa0Nfanc?oc=5",
+   "title": "Abemaciclib Benefit ครอบคลุมกลุ่มย่อยระดับโมเลกุลในมะเร็งเต้านมระยะเริ่มแรกที่มี HR+ ที่มีความเสี่ยงสูง",
+   "title_en": "Abemaciclib Benefit Holds Across Molecular Subtypes in High-Risk HR+ Early Breast Cancer",
+   "key": "Abemaciclib Benefit ครอบคลุมกลุ่มย่อยระดับโมเลกุลในมะเร็งเต้านมระยะเริ่มแรกที่มี HR+ ที่มีความเสี่ยงสูง",
+   "key_en": "Abemaciclib Benefit Holds Across Molecular Subtypes in High-Risk HR+ Early Breast Cancer",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "Abemaciclib Benefit ครอบคลุมกลุ่มย่อยระดับโมเลกุลในมะเร็งเต้านมระยะเริ่มแรกที่มี HR+ ที่มีความเสี่ยงสูง",
+    "ที่มา: OncLive, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Abemaciclib Benefit Holds Across Molecular Subtypes in High-Risk HR+ Early Breast Cancer.",
+    "Source: OncLive, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
@@ -784,32 +1308,6 @@
     "This context dependence creates a potential therapeutic dilemma for CAR-T cell therapy in autoimmune disease: augmentation of IL-7 signaling may support CAR-T cell fitness, whereas systemic IL-7/IL-7R inhibition might attenuate pathogenic inflammatory circuits while potentially interfering with IL-7-dependent mechanisms that support therapeutic T cell fitness and persistence.",
     "Chronic synovitis provides a spatially organized tissue model in which stromal, immune, and cytokine networks can be examined in relation to engineered-cell function.",
     "Source: Front Immunol (PubMed), 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "targeted-onc-immunotherapy-biomarkers-and-cancer-pathways",
-   "kind": "news",
-   "date": "2026-12-12",
-   "added": "2026-12-13",
-   "added_time": "07:00",
-   "source": "Targeted Oncology",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1PZ281RHdMMkxsazJsS0ZvQ0lGeHhoclJyMXpfb1BDdGo4bjZGLTJuMGhDNWU0WHdxVklhbDJBZUQ5UQ?oc=5",
-   "title": "Targeted Onc - การบำบัดด้วยภูมิคุ้มกัน ตัวชี้วัดทางชีวภาพ และวิถีทางของมะเร็ง",
-   "title_en": "Targeted Onc - Immunotherapy, Biomarkers, and Cancer Pathways",
-   "key": "Targeted Onc - การบำบัดด้วยภูมิคุ้มกัน ตัวชี้วัดทางชีวภาพ และวิถีทางของมะเร็ง",
-   "key_en": "Targeted Onc - Immunotherapy, Biomarkers, and Cancer Pathways",
-   "tags": [
-    "onc",
-    "io"
-   ],
-   "points": [
-    "Targeted Onc - การบำบัดด้วยภูมิคุ้มกัน ตัวชี้วัดทางชีวภาพ และวิถีทางของมะเร็ง",
-    "ที่มา: มะเร็งวิทยาแบบกำหนดเป้าหมาย, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Targeted Onc - Immunotherapy, Biomarkers, and Cancer Pathways.",
-    "Source: Targeted Oncology, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
@@ -1088,31 +1586,6 @@
    "auto": true
   },
   {
-   "id": "genmab",
-   "kind": "news",
-   "date": "2026-12-12",
-   "added": "2026-12-13",
-   "added_time": "16:00",
-   "source": "Fierce Pharma",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSNDdyX3prUXEydlRHdVNBT01ZLXNmOGJvR2l3TGQ3OVRRMnpqdU5DM2pBVUg4VjhBdXpEQW1iTndnYzlaZC1QM3lvZkU3Uy1nMUxrYTVR?oc=5",
-   "title": "เกนมาบ",
-   "title_en": "Genmab",
-   "key": "เกนมาบ",
-   "key_en": "Genmab",
-   "tags": [
-    "mab"
-   ],
-   "points": [
-    "เกนมาบ.",
-    "ที่มา: Fierce Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Genmab.",
-    "Source: Fierce Pharma, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
    "id": "from-dysbiosis-to-functional-ecosystem-failure-in-inflammatory",
    "kind": "paper",
    "date": "2026-12-12",
@@ -1172,32 +1645,6 @@
    "points_en": [
     "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency.",
     "Source: FDA, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "experimental-vaccine-slowed-tumor-growth-in-mouse-models",
-   "kind": "news",
-   "date": "2026-12-12",
-   "added": "2026-12-13",
-   "added_time": "07:00",
-   "source": "UA.NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVXVCbk5ZaTd4TmU5Umh5Vm9NSE8zbEtQeUgzVGQ5eU41V0U3N2puQzdNbjBCUnNPeV9kOFFmdU04Sk9yWFNTZS1XVUNCTm4tY1BVT0RLMkNWRG9MdUhKRGZJazNLX19nV3ZmcVpsSGg1OVRMdnUwUWQ5bS1TZVBVRkhIQXhLTXVPdG8tSGlzcUpsZXVoUUx4SU8ySktIMFAzT1Z4dDdCdHQxMVNEbXdxLUlpZF9YOUxi?oc=5",
-   "title": "วัคซีนทดลองชะลอการเติบโตของเนื้องอกในแบบจำลองเมาส์ — ข่าว-การแพทย์",
-   "title_en": "Experimental vaccine slowed tumor growth in mouse models — News-Medical",
-   "key": "วัคซีนทดลองชะลอการเติบโตของเนื้องอกในแบบจำลองเมาส์ — ข่าว-การแพทย์",
-   "key_en": "Experimental vaccine slowed tumor growth in mouse models — News-Medical",
-   "tags": [
-    "dc",
-    "onc"
-   ],
-   "points": [
-    "วัคซีนทดลองชะลอการเติบโตของเนื้องอกในแบบจำลองเมาส์ — ข่าว-การแพทย์",
-    "ที่มา: UA.NEWS, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Experimental vaccine slowed tumor growth in mouse models — News-Medical.",
-    "Source: UA.NEWS, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
@@ -1403,88 +1850,6 @@
    "auto": true
   },
   {
-   "id": "ash26-j-j-touts-talvey-tecvayli-combination-data",
-   "kind": "paper",
-   "date": "2026-12-12",
-   "added": "2026-12-13",
-   "added_time": "07:00",
-   "source": "Endpoints News",
-   "url": "https://endpoints.news/ash26-jj-touts-talvey-tecvayli-combination-data-in-earlier-line-multiple-myeloma/",
-   "title": "#ASH26: J&J กล่าวถึงข้อมูลการรวมกันของ Talvey, Tecvayli ใน multiple myeloma ในบรรทัดก่อนหน้า",
-   "title_en": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
-   "key": "#ASH26: J&J กล่าวถึงข้อมูลการรวมกันของ Talvey, Tecvayli ใน multiple myeloma ในบรรทัดก่อนหน้า",
-   "key_en": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
-   "tags": [
-    "io",
-    "mab",
-    "modality",
-    "onc"
-   ],
-   "points": [
-    "#ASH26: J&J กล่าวถึงข้อมูลการรวมกันของ Talvey, Tecvayli ใน multiple myeloma ในบรรทัดก่อนหน้า",
-    "ที่มา: Endpoints News, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma.",
-    "Source: Endpoints News, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "ash26-beone-outlines-phase-3-win-for-brukinsa",
-   "kind": "mfg",
-   "date": "2026-12-12",
-   "added": "2026-12-13",
-   "added_time": "07:00",
-   "source": "Endpoints News",
-   "url": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
-   "title": "#ASH26: BeOne สรุปชัยชนะระยะที่ 3 สำหรับ Brukinsa ในมะเร็งต่อมน้ำเหลืองของเซลล์ปกคลุม",
-   "title_en": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
-   "key": "#ASH26: BeOne สรุปชัยชนะระยะที่ 3 สำหรับ Brukinsa ในมะเร็งต่อมน้ำเหลืองของเซลล์ปกคลุม",
-   "key_en": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
-   "tags": [
-    "reg",
-    "onc",
-    "mfg"
-   ],
-   "points": [
-    "#ASH26: BeOne สรุปชัยชนะระยะที่ 3 สำหรับ Brukinsa ในมะเร็งต่อมน้ำเหลืองของเซลล์ปกคลุม",
-    "ที่มา: Endpoints News, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma.",
-    "Source: Endpoints News, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "ash-as-bispecifics-surge-bms-bets-oral-zenbexus",
-   "kind": "news",
-   "date": "2026-12-12",
-   "added": "2026-12-13",
-   "added_time": "07:00",
-   "source": "Fierce Pharma",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ1h3TGFIblNYVkFoVi15dXRDX1YtT1kzamVCU1otamhMeXRGS0RRZWdkTjVBUWZJdHZhdnhiaTBjY3ZBaENKS1ZPZjZjaU1LT19EV0pUeGxhZlZvN1FYSlVKZGRRdHc4RG14akpBc1lpMTNFOGgwd0Q2WmFmX0ZfSXMxNXBKaElSMkNzWTNuX29Td3QxdXhSd0NsZ1pSVTQyWXpwYTNodEpEMWp5aHhiQ1lmN1A?oc=5",
-   "title": "ASH: เนื่องจากการเพิ่มขึ้นของความจำเพาะแบบคู่ BMS เดิมพันว่า Zenbexus ในช่องปากสามารถจับตัวมันเองได้ใน multiple myeloma",
-   "title_en": "ASH: As bispecifics surge, BMS bets oral Zenbexus can hold its own in multiple myeloma",
-   "key": "ASH: เนื่องจากการเพิ่มขึ้นของความจำเพาะแบบคู่ BMS เดิมพันว่า Zenbexus ในช่องปากสามารถจับตัวมันเองได้ใน multiple myeloma",
-   "key_en": "ASH: As bispecifics surge, BMS bets oral Zenbexus can hold its own in multiple myeloma",
-   "tags": [
-    "mab",
-    "modality",
-    "onc"
-   ],
-   "points": [
-    "ASH: เนื่องจากการเพิ่มขึ้นของความจำเพาะแบบคู่ BMS เดิมพันว่า Zenbexus ในช่องปากสามารถจับตัวมันเองได้ใน multiple myeloma",
-    "ที่มา: Fierce Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "ASH: As bispecifics surge, BMS bets oral Zenbexus can hold its own in multiple myeloma.",
-    "Source: Fierce Pharma, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
    "id": "approved-cd19-car-t-cell-products-and-how",
    "kind": "paper",
    "date": "2026-12-12",
@@ -1513,54 +1878,28 @@
    "auto": true
   },
   {
-   "id": "alvotech-alvo-wins-fda-approvals-is-the-stock",
+   "id": "can-an-oral-btk-inhibitor-control-lymphoma-in",
    "kind": "news",
-   "date": "2026-12-12",
+   "date": "2026-12-11",
    "added": "2026-12-13",
    "added_time": "07:00",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNak1NWGtERk9MMFF5b3AwRDc2UXJtY2t3WHFhT0tIMHMzbzFyVFRWUTNBdUJEdFRLQWhlNFViVVUwUjJQUFZGVndRbEszZDZYY0l1TE9PNVRMNUZxOUU3RWZxTzdKVXZfZk5jeW0wa0tzenN6QXZ0U0VFTG8yb3BNLTA4MFlJSldiQWwyM2Z5MHdNWUdlbjdyeHo1UENNUQ?oc=5",
-   "title": "Alvotech (ALVO) ชนะการอนุมัติจาก FDA สินค้าในคลังยังถูกอยู่หรือไม่?",
-   "title_en": "Alvotech (ALVO) Wins FDA Approvals, Is The Stock Still Cheap?",
-   "key": "Alvotech (ALVO) ชนะการอนุมัติจาก FDA สินค้าในคลังยังถูกอยู่หรือไม่?",
-   "key_en": "Alvotech (ALVO) Wins FDA Approvals, Is The Stock Still Cheap?",
+   "source": "Drug Discovery News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZkdndUw3M3Y1bHNDdTR5bmEyTWVfaGpnZ051cjNUa2dDNTZmQ0V6ZGxqNTVzWndyMkFSMFJVbVRlQmtaeEh6dl9QRk85Ri1Id0ZpMXJ2SFVSVUE2WjZsWm5uYkx5NjhiZmZNUWpvSVRKVVd3ajZlUldLdmJET2piZTFKVEI1TkstdnJ5cXVEU2prWU1EdXN3VUF2bw?oc=5",
+   "title": "สารยับยั้ง BTK ในช่องปากสามารถควบคุมมะเร็งต่อมน้ำเหลืองในสมองได้หรือไม่?",
+   "title_en": "Can an oral BTK inhibitor control lymphoma in the brain?",
+   "key": "สารยับยั้ง BTK ในช่องปากสามารถควบคุมมะเร็งต่อมน้ำเหลืองในสมองได้หรือไม่?",
+   "key_en": "Can an oral BTK inhibitor control lymphoma in the brain?",
    "tags": [
-    "biosim",
-    "fda",
-    "reg"
-   ],
-   "points": [
-    "Alvotech (ALVO) ชนะการอนุมัติจาก FDA สินค้าในคลังยังถูกอยู่หรือไม่",
-    "ที่มา: Yahoo Finance, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Alvotech (ALVO) Wins FDA Approvals, Is The Stock Still Cheap?.",
-    "Source: Yahoo Finance, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "abemaciclib-benefit-holds-across-molecular-subtypes-in-high",
-   "kind": "news",
-   "date": "2026-12-12",
-   "added": "2026-12-13",
-   "added_time": "16:00",
-   "source": "OncLive",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOanNLT0pCMXVWWm5ranFUOHFRN0tYV0xZcUlWNU1jci0yWGc4V0U4V1VxeWx0VE9aVVBzLW9hcGNxQjRwWlluWmlmLUlSV18yWWI5SXp0c3BKWlN6U25Mc203YVNFZjFNRXV6bF9pcGRiYlppZ0N2dmMwS0tsVzItc1FlOGFKeGhId3dLYmcxVVFyZlB5UWdiRUlIQk5HZlhPazV1N0laUDRiZno1LXdERGRSa0Nfanc?oc=5",
-   "title": "Abemaciclib Benefit ครอบคลุมกลุ่มย่อยระดับโมเลกุลในมะเร็งเต้านมระยะเริ่มแรกที่มี HR+ ที่มีความเสี่ยงสูง",
-   "title_en": "Abemaciclib Benefit Holds Across Molecular Subtypes in High-Risk HR+ Early Breast Cancer",
-   "key": "Abemaciclib Benefit ครอบคลุมกลุ่มย่อยระดับโมเลกุลในมะเร็งเต้านมระยะเริ่มแรกที่มี HR+ ที่มีความเสี่ยงสูง",
-   "key_en": "Abemaciclib Benefit Holds Across Molecular Subtypes in High-Risk HR+ Early Breast Cancer",
-   "tags": [
+    "dc",
     "onc"
    ],
    "points": [
-    "Abemaciclib Benefit ครอบคลุมกลุ่มย่อยระดับโมเลกุลในมะเร็งเต้านมระยะเริ่มแรกที่มี HR+ ที่มีความเสี่ยงสูง",
-    "ที่มา: OncLive, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "สารยับยั้ง BTK ในช่องปากสามารถควบคุมมะเร็งต่อมน้ำเหลืองในสมองได้หรือไม่?",
+    "ที่มา: ข่าวการค้นพบยา, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
-    "Abemaciclib Benefit Holds Across Molecular Subtypes in High-Risk HR+ Early Breast Cancer.",
-    "Source: OncLive, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Can an oral BTK inhibitor control lymphoma in the brain?.",
+    "Source: Drug Discovery News, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
@@ -1623,6 +1962,119 @@
     "The company declined to share any additional information beyond the statement.",
     "Continue to STAT+ to read the full story…",
     "Source: STAT, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "lexicon-aims-for-heart-muscle-disorder-win-for",
+   "kind": "news",
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/lexicon-aims-for-heart-muscle-disorder-win-for-fda-rejected-diabetes-drug/",
+   "title": "เล็กซิคอนมุ่งหวังให้โรคกล้ามเนื้อหัวใจได้รับชัยชนะจากยาเบาหวานที่ FDA ปฏิเสธ",
+   "title_en": "Lexicon aims for heart muscle disorder win for FDA-rejected diabetes drug",
+   "key": "Lexicon Pharmaceuticals ประสบปัญหากับผลิตภัณฑ์หลักของบริษัท นั่นคือ sotagliflozin",
+   "key_en": "Lexicon Pharmaceuticals has had a tricky time with its lead product, sotagliflozin.",
+   "tags": [
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "Lexicon Pharmaceuticals ประสบปัญหากับผลิตภัณฑ์หลักของบริษัท นั่นคือ sotagliflozin",
+    "เนื้อหาดังกล่าวถูกปฏิเสธโดย FDA สองครั้งในฐานะการรักษาโรคเบาหวานประเภท 1 และแม้ว่าจะได้รับการอนุมัติสำหรับภาวะหัวใจล้มเหลวก็ตาม ...",
+    "ที่มา: Endpoints News, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Lexicon Pharmaceuticals has had a tricky time with its lead product, sotagliflozin.",
+    "The asset was rejected twice by the FDA as a type 1 diabetes therapy, and though it was approved in heart failure, it ...",
+    "Source: Endpoints News, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "fda-grants-fast-track-designation-to-invikafusp-alfa",
+   "kind": "news",
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnp6WXgtT3FxZ25GdUw3LTRra24wckpROFpNaGFBcXdnOGUzZHNXLWpPNjZyZVQ4SkZMa0VWeW1QQmVwMmF6UDh2SUplMXNtUmo3VUxKV3dZMkpjVW15R0ZpTDN6M0NyMjZRUjdVRHlaZnl6b0w0bndsMk81X29nR09hWTdnMGNiaEJmWmptXzltUWRFOWZUai10dTRKRXFuMXBBa3c5N0Jza29mVUJEdFAwUTIyTE5NcDdfNmlqZTA?oc=5",
+   "title": "FDA อนุมัติ Fast Track ให้กับ Invikafusp Alfa Plus Sacituzumab Govitecan ใน First-line PD-L1–Low Metastatic TNBC",
+   "title_en": "FDA Grants Fast Track Designation to Invikafusp Alfa Plus Sacituzumab Govitecan in First-Line PD-L1–Low Metastatic TNBC",
+   "key": "FDA อนุมัติ Fast Track ให้กับ Invikafusp Alfa Plus Sacituzumab Govitecan ใน First-line PD-L1–Low Metastatic TNBC",
+   "key_en": "FDA Grants Fast Track Designation to Invikafusp Alfa Plus Sacituzumab Govitecan in First-Line PD-L1–Low Metastatic TNBC",
+   "tags": [
+    "onc",
+    "io",
+    "mab",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "FDA อนุมัติ Fast Track ให้กับ Invikafusp Alfa Plus Sacituzumab Govitecan ใน First-Line PD-L1–Low Metastatic TNBC",
+    "ที่มา: OncLive, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "FDA Grants Fast Track Designation to Invikafusp Alfa Plus Sacituzumab Govitecan in First-Line PD-L1–Low Metastatic TNBC.",
+    "Source: OncLive, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "fda-delays-corcept-s-review-astrazeneca-details-phase",
+   "kind": "trial",
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer/",
+   "title": "FDA เลื่อนการพิจารณาของ Corcept; แอสตร้าเซนเนก้าให้รายละเอียดระยะที่ 3 พลาดมะเร็งเต้านม",
+   "title_en": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
+   "key": "รวมถึงข่าวเกี่ยวกับ Novo และ Santa Ana Bio",
+   "key_en": "Plus, news about Novo and Santa Ana Bio.",
+   "tags": [
+    "fda",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "รวมถึงข่าวเกี่ยวกับ Novo และ Santa Ana Bio",
+    "FDA ขยายการทบทวน Corcept: หน่วยงานกำกับดูแลจะใช้เวลาพิเศษ 90 วันในการตัดสินใจว่าจะอนุมัติ relacorilant ในภาวะฮอร์โมนคอร์ติซอลสูงหรือไม่ โดยผลักดัน PDUFA ...",
+    "ที่มา: Endpoints News, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Plus, news about Novo and Santa Ana Bio.",
+    "FDA extends review for Corcept: Regulators will take an extra 90 days to decide whether to approve relacorilant in hypercortisolism, pushing the PDUFA ...",
+    "Source: Endpoints News, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "car-t-cell-therapy-in-relapsed-or-refractory",
+   "kind": "paper",
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOG8xZmUtSXQxaEZHYUdnOTY5ckIzVWxOOEM1ZVR3ZFJQU2hnQWpudUpfQVpMdVpCTVRUVUlsN3NzS0t4S25KUlp6dDlFZUxpTXZPOWxobUF3c2hEeDRWQjJka2JEUTFfY0tPc0JXV0xEWDBFa0VNMDRnT0RsZmdOLVVfQjRBQzB2NXlqLWdYT3hiSXBJUGtiT29hcE5qTDZsSTBOTWVpbnhrbEdvT2hUcnRQQThMbnVRVWNGX1N4R0RSSTI3UXc?oc=5",
+   "title": "การบำบัดด้วยทีเซลล์ CAR ในมะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์ที่เกิดซ้ำหรือทนไฟ: การระบุผู้ป่วยที่เหมาะสมในเวลาที่เหมาะสม",
+   "title_en": "CAR T-Cell Therapy in Relapsed or Refractory Follicular Lymphoma: Identifying the Right Patient at the Right Time",
+   "key": "การบำบัดด้วยทีเซลล์ CAR ในมะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์ที่เกิดซ้ำหรือทนไฟ: การระบุผู้ป่วยที่เหมาะสมในเวลาที่เหมาะสม",
+   "key_en": "CAR T-Cell Therapy in Relapsed or Refractory Follicular Lymphoma: Identifying the Right Patient at the Right Time",
+   "tags": [
+    "onc",
+    "car-t",
+    "cgt"
+   ],
+   "points": [
+    "การบำบัดด้วยทีเซลล์ CAR ในมะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์ที่เกิดซ้ำหรือดื้อต่อการรักษา: การระบุผู้ป่วยที่เหมาะสมในเวลาที่เหมาะสม",
+    "ที่มา: OncLive, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "CAR T-Cell Therapy in Relapsed or Refractory Follicular Lymphoma: Identifying the Right Patient at the Right Time.",
+    "Source: OncLive, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
@@ -1786,194 +2238,30 @@
    "auto": true
   },
   {
-   "id": "lexicon-aims-for-heart-muscle-disorder-win-for",
+   "id": "efti-plus-pembrolizumab-holds-17-6-month-median",
    "kind": "news",
-   "date": "2026-12-11",
-   "added": "2026-12-12",
-   "added_time": "07:00",
-   "source": "Endpoints News",
-   "url": "https://endpoints.news/lexicon-aims-for-heart-muscle-disorder-win-for-fda-rejected-diabetes-drug/",
-   "title": "เล็กซิคอนมุ่งหวังให้โรคกล้ามเนื้อหัวใจได้รับชัยชนะจากยาเบาหวานที่ FDA ปฏิเสธ",
-   "title_en": "Lexicon aims for heart muscle disorder win for FDA-rejected diabetes drug",
-   "key": "Lexicon Pharmaceuticals ประสบปัญหากับผลิตภัณฑ์หลักของบริษัท นั่นคือ sotagliflozin",
-   "key_en": "Lexicon Pharmaceuticals has had a tricky time with its lead product, sotagliflozin.",
-   "tags": [
-    "fda",
-    "reg"
-   ],
-   "points": [
-    "Lexicon Pharmaceuticals ประสบปัญหากับผลิตภัณฑ์หลักของบริษัท นั่นคือ sotagliflozin",
-    "เนื้อหาดังกล่าวถูกปฏิเสธโดย FDA สองครั้งในฐานะการรักษาโรคเบาหวานประเภท 1 และแม้ว่าจะได้รับการอนุมัติสำหรับภาวะหัวใจล้มเหลวก็ตาม ...",
-    "ที่มา: Endpoints News, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Lexicon Pharmaceuticals has had a tricky time with its lead product, sotagliflozin.",
-    "The asset was rejected twice by the FDA as a type 1 diabetes therapy, and though it was approved in heart failure, it ...",
-    "Source: Endpoints News, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "fda-grants-fast-track-designation-to-invikafusp-alfa",
-   "kind": "news",
-   "date": "2026-12-11",
-   "added": "2026-12-12",
-   "added_time": "16:00",
-   "source": "OncLive",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnp6WXgtT3FxZ25GdUw3LTRra24wckpROFpNaGFBcXdnOGUzZHNXLWpPNjZyZVQ4SkZMa0VWeW1QQmVwMmF6UDh2SUplMXNtUmo3VUxKV3dZMkpjVW15R0ZpTDN6M0NyMjZRUjdVRHlaZnl6b0w0bndsMk81X29nR09hWTdnMGNiaEJmWmptXzltUWRFOWZUai10dTRKRXFuMXBBa3c5N0Jza29mVUJEdFAwUTIyTE5NcDdfNmlqZTA?oc=5",
-   "title": "FDA อนุมัติ Fast Track ให้กับ Invikafusp Alfa Plus Sacituzumab Govitecan ใน First-line PD-L1–Low Metastatic TNBC",
-   "title_en": "FDA Grants Fast Track Designation to Invikafusp Alfa Plus Sacituzumab Govitecan in First-Line PD-L1–Low Metastatic TNBC",
-   "key": "FDA อนุมัติ Fast Track ให้กับ Invikafusp Alfa Plus Sacituzumab Govitecan ใน First-line PD-L1–Low Metastatic TNBC",
-   "key_en": "FDA Grants Fast Track Designation to Invikafusp Alfa Plus Sacituzumab Govitecan in First-Line PD-L1–Low Metastatic TNBC",
-   "tags": [
-    "onc",
-    "io",
-    "mab",
-    "fda",
-    "reg"
-   ],
-   "points": [
-    "FDA อนุมัติ Fast Track ให้กับ Invikafusp Alfa Plus Sacituzumab Govitecan ใน First-Line PD-L1–Low Metastatic TNBC",
-    "ที่มา: OncLive, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "FDA Grants Fast Track Designation to Invikafusp Alfa Plus Sacituzumab Govitecan in First-Line PD-L1–Low Metastatic TNBC.",
-    "Source: OncLive, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "fda-delays-corcept-s-review-astrazeneca-details-phase",
-   "kind": "trial",
-   "date": "2026-12-11",
-   "added": "2026-12-12",
-   "added_time": "07:00",
-   "source": "Endpoints News",
-   "url": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer/",
-   "title": "FDA เลื่อนการพิจารณาของ Corcept; แอสตร้าเซนเนก้าให้รายละเอียดระยะที่ 3 พลาดมะเร็งเต้านม",
-   "title_en": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
-   "key": "รวมถึงข่าวเกี่ยวกับ Novo และ Santa Ana Bio",
-   "key_en": "Plus, news about Novo and Santa Ana Bio.",
-   "tags": [
-    "fda",
-    "reg",
-    "onc"
-   ],
-   "points": [
-    "รวมถึงข่าวเกี่ยวกับ Novo และ Santa Ana Bio",
-    "FDA ขยายการทบทวน Corcept: หน่วยงานกำกับดูแลจะใช้เวลาพิเศษ 90 วันในการตัดสินใจว่าจะอนุมัติ relacorilant ในภาวะฮอร์โมนคอร์ติซอลสูงหรือไม่ โดยผลักดัน PDUFA ...",
-    "ที่มา: Endpoints News, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Plus, news about Novo and Santa Ana Bio.",
-    "FDA extends review for Corcept: Regulators will take an extra 90 days to decide whether to approve relacorilant in hypercortisolism, pushing the PDUFA ...",
-    "Source: Endpoints News, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "car-t-cell-therapy-in-relapsed-or-refractory",
-   "kind": "paper",
-   "date": "2026-12-11",
-   "added": "2026-12-12",
-   "added_time": "16:00",
-   "source": "OncLive",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOG8xZmUtSXQxaEZHYUdnOTY5ckIzVWxOOEM1ZVR3ZFJQU2hnQWpudUpfQVpMdVpCTVRUVUlsN3NzS0t4S25KUlp6dDlFZUxpTXZPOWxobUF3c2hEeDRWQjJka2JEUTFfY0tPc0JXV0xEWDBFa0VNMDRnT0RsZmdOLVVfQjRBQzB2NXlqLWdYT3hiSXBJUGtiT29hcE5qTDZsSTBOTWVpbnhrbEdvT2hUcnRQQThMbnVRVWNGX1N4R0RSSTI3UXc?oc=5",
-   "title": "การบำบัดด้วยทีเซลล์ CAR ในมะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์ที่เกิดซ้ำหรือทนไฟ: การระบุผู้ป่วยที่เหมาะสมในเวลาที่เหมาะสม",
-   "title_en": "CAR T-Cell Therapy in Relapsed or Refractory Follicular Lymphoma: Identifying the Right Patient at the Right Time",
-   "key": "การบำบัดด้วยทีเซลล์ CAR ในมะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์ที่เกิดซ้ำหรือทนไฟ: การระบุผู้ป่วยที่เหมาะสมในเวลาที่เหมาะสม",
-   "key_en": "CAR T-Cell Therapy in Relapsed or Refractory Follicular Lymphoma: Identifying the Right Patient at the Right Time",
-   "tags": [
-    "onc",
-    "car-t",
-    "cgt"
-   ],
-   "points": [
-    "การบำบัดด้วยทีเซลล์ CAR ในมะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์ที่เกิดซ้ำหรือดื้อต่อการรักษา: การระบุผู้ป่วยที่เหมาะสมในเวลาที่เหมาะสม",
-    "ที่มา: OncLive, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "CAR T-Cell Therapy in Relapsed or Refractory Follicular Lymphoma: Identifying the Right Patient at the Right Time.",
-    "Source: OncLive, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "can-an-oral-btk-inhibitor-control-lymphoma-in",
-   "kind": "news",
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "added": "2026-12-13",
    "added_time": "07:00",
-   "source": "Drug Discovery News",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZkdndUw3M3Y1bHNDdTR5bmEyTWVfaGpnZ051cjNUa2dDNTZmQ0V6ZGxqNTVzWndyMkFSMFJVbVRlQmtaeEh6dl9QRk85Ri1Id0ZpMXJ2SFVSVUE2WjZsWm5uYkx5NjhiZmZNUWpvSVRKVVd3ajZlUldLdmJET2piZTFKVEI1TkstdnJ5cXVEU2prWU1EdXN3VUF2bw?oc=5",
-   "title": "สารยับยั้ง BTK ในช่องปากสามารถควบคุมมะเร็งต่อมน้ำเหลืองในสมองได้หรือไม่?",
-   "title_en": "Can an oral BTK inhibitor control lymphoma in the brain?",
-   "key": "สารยับยั้ง BTK ในช่องปากสามารถควบคุมมะเร็งต่อมน้ำเหลืองในสมองได้หรือไม่?",
-   "key_en": "Can an oral BTK inhibitor control lymphoma in the brain?",
+   "source": "BioPharm International",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUU01RElEMXlyNUhZdk5aY19Kell4dmFHQ3FtV3ZQMXVnMWxlTnQ4MjdpVndTNVB3elFNYlJqb19TcndhX1B3WkxvZXEya3hMUkNOUm1RTjY3ZGRHb3FsdGU5TnRrMlZkMEY5X2xveE5USGtuUWE2ckhvbEtwNjE3Q3lNSkRuSEFVSDhablRTWmtxOTQ2SGFFY1NXaG41cElrUTJIc194dGsyVjN2Zi1OcHZ1QlFXLXVDM3RFSWtOWm5mYnhScVJ1WXhXT213bllCSmVXWg?oc=5",
+   "title": "Efti Plus Pembrolizumab มีค่ามัธยฐานการรอดชีวิต 17.6 เดือนด้วยโรคมะเร็งศีรษะและคอที่เป็นลบ PD-L1",
+   "title_en": "Efti Plus Pembrolizumab Holds 17.6-Month Median Survival in PD-L1-Negative Head and Neck Cancer",
+   "key": "Efti Plus Pembrolizumab มีค่ามัธยฐานการรอดชีวิต 17.6 เดือนด้วยโรคมะเร็งศีรษะและคอที่เป็นลบ PD-L1",
+   "key_en": "Efti Plus Pembrolizumab Holds 17.6-Month Median Survival in PD-L1-Negative Head and Neck Cancer",
    "tags": [
     "dc",
+    "io",
+    "mab",
     "onc"
    ],
    "points": [
-    "สารยับยั้ง BTK ในช่องปากสามารถควบคุมมะเร็งต่อมน้ำเหลืองในสมองได้หรือไม่?",
-    "ที่มา: ข่าวการค้นพบยา, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "Efti Plus Pembrolizumab มีค่ามัธยฐานการรอดชีวิต 17.6 เดือนในมะเร็งศีรษะและคอที่เป็นลบ PD-L1",
+    "ที่มา: BioPharm International, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
-    "Can an oral BTK inhibitor control lymphoma in the brain?.",
-    "Source: Drug Discovery News, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "zydus-lifesciences-signs-exclusive-guselkumab-biosimilar-deal",
-   "kind": "news",
-   "date": "2026-12-10",
-   "added": "2026-12-10",
-   "added_time": "16:00",
-   "source": "scanx.trade",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcllnZnNKTmNaMXpHaTYtNnFYbkhnX3pjcFI2MzRjdk8wakwtMmpKR2R6d09IdWRnZ2VMcEpuU2VObmkwanI0QkdjdG05TmJOYjA2MEd3b2VrNnRQdjFONVlHTGpybEcxNHZJYmVybVVrX0xiNllQUjBxQzNVVkV3Qzlsb2o3YV9ZaG9rQ2lhTWEtY2FURXVhcV9yNXBWSUs1TnM0OHlxRWhYN2xhVUhvd1FJT3l0Tm1WWFE?oc=5",
-   "title": "Zydus Lifesciences ลงนามข้อตกลงพิเศษด้านชีววัตถุคล้ายคลึง guselkumab",
-   "title_en": "Zydus Lifesciences signs exclusive guselkumab biosimilar deal",
-   "key": "Zydus Lifesciences ลงนามข้อตกลงพิเศษด้านชีววัตถุคล้ายคลึง guselkumab",
-   "key_en": "Zydus Lifesciences signs exclusive guselkumab biosimilar deal",
-   "tags": [
-    "biosim",
-    "mab",
-    "deal"
-   ],
-   "points": [
-    "Zydus Lifesciences ลงนามข้อตกลงพิเศษด้านชีววัตถุคล้ายคลึง guselkumab",
-    "ที่มา: scanx.trade, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Zydus Lifesciences signs exclusive guselkumab biosimilar deal.",
-    "Source: scanx.trade, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "working-up-fatigue-during-checkpoint-inhibitor-therapy",
-   "kind": "news",
-   "date": "2026-12-10",
-   "added": "2026-12-10",
-   "added_time": "16:00",
-   "source": "CancerNetwork",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb0E2S0xqeXRna0ZOMHZLMTJVeWc1WXRNNm1hUVVKSENBdG15YkttbWVZMXpqbXBwX040WEJmYjhrQk9SUWdYOHBSN1BGTWIwVVlwbnNpVVhkTUJEbnVUakdvWnhlWHVwRTlYNkpNUVZJcGNjTjFEdjVNU1R5YzZLeFppLU9xNmgzeTFlSVY3cjZEX00?oc=5",
-   "title": "ออกกำลังกายเพื่อคลายความเมื่อยล้าระหว่างการบำบัดด้วยสารยับยั้งเช็คพอยต์",
-   "title_en": "Working Up Fatigue During Checkpoint Inhibitor Therapy",
-   "key": "ออกกำลังกายเพื่อคลายความเมื่อยล้าระหว่างการบำบัดด้วยสารยับยั้งเช็คพอยต์",
-   "key_en": "Working Up Fatigue During Checkpoint Inhibitor Therapy",
-   "tags": [
-    "onc",
-    "io"
-   ],
-   "points": [
-    "ออกกำลังกายเพื่อคลายความเมื่อยล้าระหว่างการบำบัดด้วยสารยับยั้งเช็คพอยต์",
-    "ที่มา: CancerNetwork, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Working Up Fatigue During Checkpoint Inhibitor Therapy.",
-    "Source: CancerNetwork, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Efti Plus Pembrolizumab Holds 17.6-Month Median Survival in PD-L1-Negative Head and Neck Cancer.",
+    "Source: BioPharm International, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
@@ -2000,83 +2288,6 @@
    "points_en": [
     "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results.",
     "Source: BioPharma Dive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "trastuzumab-deruxtecan-for-active-brain-metastases-in-her2",
-   "kind": "paper",
-   "date": "2026-12-10",
-   "added": "2026-12-10",
-   "added_time": "16:00",
-   "source": "J Clin Oncol (PubMed)",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43158273/",
-   "title": "Trastuzumab Deruxtecan สำหรับการแพร่กระจายของสมองในมะเร็งเต้านมระยะลุกลาม HER2-ต่ำ: การทดลองแบบหลายศูนย์ระยะที่ 2",
-   "title_en": "Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metastatic Breast Cancer: A Multicenter Phase II Trial",
-   "key": "มะเร็งเต้านม (BC) เป็นสาเหตุที่พบบ่อยเป็นอันดับสองของการแพร่กระจายของสมอง (BMs) ในเนื้องอกที่เป็นก้อน",
-   "key_en": "Breast cancer (BC) is the second most common cause of brain metastases (BMs) among solid tumors.",
-   "tags": [
-    "modality",
-    "mab",
-    "onc",
-    "research"
-   ],
-   "points": [
-    "มะเร็งเต้านม (BC) เป็นสาเหตุที่พบบ่อยเป็นอันดับสองของการแพร่กระจายของสมอง (BMs) ในเนื้องอกที่เป็นก้อน",
-    "BM มีความสัมพันธ์กับภาระโรคที่สูงและทางเลือกในการรักษามีจำกัด",
-    "ทราสตูซูแมบ เดอรุกเทแคน (T-DXd) คอนจูเกตแอนติบอดี-ยา (T-DXd) แสดงให้เห็นประสิทธิภาพในคนไข้ที่แพร่กระจาย HER2 เชิงบวกด้วย BM ที่ออกฤทธิ์ และโรค HER2 ต่ำ",
-    "T-DXd สามารถแสดงฤทธิ์ทางคลินิกที่เกี่ยวข้องใน BM BC ต่ำของ HER2",
-    "TUXEDO-4 (NCT06048718) เป็นการทดลองระยะที่ 2 ที่ออกแบบโดย Simon แบบหลายศูนย์ แขนเดียว และสองขั้นตอนอย่างเหมาะสมที่สุดอย่างต่อเนื่อง เพื่อประเมิน T-DXd ในผู้ป่วยที่เพิ่งได้รับการวินิจฉัยว่าเป็นโรค BM หรือ BM ซึ่งกำลังดำเนินไปหลังการรักษาก่อนหน้านี้จาก HER2-low BC",
-    "เกณฑ์คุณสมบัติที่สำคัญประกอบด้วยอายุ ≥18 ปี, เอกสารทางจุลพยาธิวิทยา BC, สถานะ HER2 ต่ำ, ECOG PS 0-2, BM ที่แอคทีฟ และโรคที่วัดได้โดยเกณฑ์ RANO-BM",
-    "ที่มา: J Clin Oncol (PubMed), 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Breast cancer (BC) is the second most common cause of brain metastases (BMs) among solid tumors.",
-    "BMs are associated with high disease burden and treatment options are limited.",
-    "The antibody-drug conjugate (ADC) trastuzumab deruxtecan (T-DXd) showed efficacy in patients with metastatic HER2-positive BC with active BMs, and HER2-low disease.",
-    "T-DXd could exhibit relevant clinical activity in HER2-low BC BMs.",
-    "TUXEDO-4 (NCT06048718) is an ongoing, multicenter, single-arm, two-stage optimal Simon's design, phase II trial evaluating T-DXd in patients with newly diagnosed BMs or BMs progressing after prior therapy from HER2-low BC.",
-    "Key eligibility criteria included age ≥18 years, histologically documented BC, HER2-low status, ECOG PS 0-2, active BMs, and measurable disease by RANO-BM criteria.",
-    "Source: J Clin Oncol (PubMed), 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "therapeutic-targets-in-systemic-lupus-erythematosus-integrating-signaling",
-   "kind": "paper",
-   "date": "2026-12-10",
-   "added": "2026-12-10",
-   "added_time": "16:00",
-   "source": "Front Immunol (PubMed)",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43157048/",
-   "title": "เป้าหมายการรักษาในโรคลูปัส erythematosus แบบเป็นระบบ: บูรณาการเส้นทางการส่งสัญญาณ การกลายพันธุ์ของยีน และแบบจำลองสัตว์เพื่อการรักษาที่แม่นยำ",
-   "title_en": "Therapeutic targets in systemic lupus erythematosus: integrating signaling pathways, gene mutations, and animal models for precision therapy",
-   "key": "Systemic lupus erythematosus (SLE) เป็นโรคภูมิต้านตนเองเรื้อรังที่มีลักษณะเฉพาะคือการผลิตแอนติบอดีอัตโนมัติ การสะสมของระบบภูมิคุ้มกันที่ซับซ้อน และความเสียหายจากการอักเสบของอวัยวะหลายส่วน",
-   "key_en": "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease characterized by autoantibody production, immune complex deposition, and multi-organ inflammatory damage.",
-   "tags": [
-    "car-t",
-    "cgt",
-    "research",
-    "mab",
-    "reg"
-   ],
-   "points": [
-    "Systemic lupus erythematosus (SLE) เป็นโรคภูมิต้านตนเองเรื้อรังที่มีลักษณะเฉพาะคือการผลิตแอนติบอดีอัตโนมัติ การสะสมของระบบภูมิคุ้มกันที่ซับซ้อน และความเสียหายจากการอักเสบของอวัยวะหลายส่วน",
-    "แม้จะมีการเกิดขึ้นของยาชีวภาพแบบกำหนดเป้าหมาย ซึ่งรวมถึงเบลิมูแมบและแอนนิโฟรลูแมบ แต่ผู้ป่วยจำนวนมากยังคงมีการควบคุมโรคและความเป็นพิษที่เกี่ยวข้องกับการรักษาไม่เพียงพอ",
-    "การทบทวนนี้สังเคราะห์ความรู้ปัจจุบันในโดเมนที่เชื่อมต่อถึงกันสี่โดเมน: เส้นทางการส่งสัญญาณที่สำคัญที่ขับเคลื่อนการเกิดโรค SLE รวมถึง Toll-like receptor (TLR), type I interferon (IFN-I), JAK-STAT, NF-κB และ PI3K-AKT-mTOR; สถาปัตยกรรมทางพันธุกรรมของ SLE โดยเน้นที่ตัวแปรโมโนเจนิกและตำแหน่งความไวที่ระบุโดย GWAS ภูมิทัศน์ที่ขยายตัวของการรักษาแบบกำหนดเป้าหมาย ตั้งแต่ชีววิทยาที่ได้รับอนุมัติและสารยับยั้งโมเลกุลขนาดเล็ก ไปจนถึงกระบวนทัศน์ใหม่ของการบำบัดด้วยเซลล์ CAR-T และแบบจำลองสัตว์ที่เป็นเครื่องมือในการตรวจสอบพรีคลินิก",
-    "ประเด็นหลักของการทบทวนนี้คือความต่อเนื่องเชิงตรรกะที่เชื่อมโยงโดเมนเหล่านี้: การกลายพันธุ์ของยีนที่ทำให้เกิดโรคทำให้เกิดการกระตุ้นที่ผิดปกติของเส้นทางการส่งสัญญาณที่ระบุได้ เส้นทางเหล่านี้สามารถสรุปได้ในแบบจำลองสัตว์ดัดแปลงพันธุกรรม และแบบจำลองดังกล่าวจะแจ้งการพัฒนาอย่างมีเหตุผลของการบำบัดแบบกำหนดเป้าหมาย",
-    "ตลอดทั้งการศึกษา เราจะตรวจสอบว่าหลักฐานมาบรรจบกันที่ใด ขัดแย้งกันที่ใด และยังมีช่องว่างทางความรู้ที่สำคัญอยู่ตรงไหน",
-    "เราสรุปได้ว่าการบูรณาการจีโนม ชีววิทยาวิถีทาง และการสร้างแบบจำลองที่แม่นยำ นำเสนอกรอบการทำงานสำหรับการแบ่งชั้นผู้ป่วยตามจีโนไทป์ กลยุทธ์การรักษาแบบหลายเป้าหมาย และการตรวจสอบพรีคลินิกโดยอาศัยข้อมูลการกลายพันธุ์",
-    "ที่มา: Front Immunol (PubMed), 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease characterized by autoantibody production, immune complex deposition, and multi-organ inflammatory damage.",
-    "Despite the advent of targeted biologics including belimumab and anifrolumab, a substantial proportion of patients continue to experience inadequate disease control and treatment-related toxicity.",
-    "This review synthesizes current knowledge across four interconnected domains: the key signaling pathways driving SLE pathogenesis-including Toll-like receptor (TLR), type I interferon (IFN-I), JAK-STAT, NF-κB, and PI3K-AKT-mTOR; the genetic architecture of SLE, with an emphasis on monogenic variants and GWAS-identified susceptibility loci; the expanding landscape of targeted therapies, from approved biologics and small-molecule inhibitors to the emerging paradigm of CAR-T cell therapy; and the animal models that have been instrumental in preclinical validation.",
-    "A central theme of this review is the logical continuity linking these domains: pathogenic gene mutations drive aberrant activation of identifiable signaling pathways, these pathways can be recapitulated in genetically engineered animal models, and such models in turn inform the rational development of targeted therapeutics.",
-    "Throughout, we examine where the evidence converges, where it conflicts, and where critical knowledge gaps remain.",
-    "We conclude that the integration of genomics, pathway biology, and precision modeling offers a framework for genotype-guided patient stratification, multi-target therapeutic strategies, and mutation-informed preclinical validation.",
-    "Source: Front Immunol (PubMed), 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
@@ -2181,6 +2392,222 @@
     "Halia’s most advanced drug, still in mid-stage testing, is a treatment for myelodysplastic syndrome, a type of bone marrow cancer.",
     "Growing embryos entirely outside the womb Scientists are working to extend the lifespan of stem cell-derived embryo models outside the womb.",
     "Source: STAT, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "for-epicrispr-s-ceo-fshd-is-personal-now",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/for-epicrisprs-ceo-fshd-is-personal-now-shes-taking-it-public-via-spac/",
+   "title": "สำหรับ CEO ของ Epicrispr แล้ว FSHD ถือเป็นเรื่องส่วนตัว ตอนนี้เธอกำลังเปิดเผยต่อสาธารณะ ในข้อตกลง SPAC",
+   "title_en": "For Epicrispr's CEO, FSHD is personal. Now she's taking it public in a SPAC deal",
+   "key": "Amber Salzman เคยถูกโจมตีด้วยคำขอพัฒนายาในงานปาร์ตี้ครอบครัวของสามีของเธอ",
+   "key_en": "Amber Salzman used to get bombarded with drug development requests at her husband’s family parties.",
+   "tags": [
+    "cgt",
+    "fda",
+    "reg",
+    "deal"
+   ],
+   "points": [
+    "Amber Salzman เคยถูกโจมตีด้วยคำขอพัฒนายาในงานปาร์ตี้ครอบครัวของสามีของเธอ",
+    "ญาติของเขาหลายคนเป็นโรคกล้ามเนื้อเสื่อมบริเวณใบหน้า (FSHD) ซึ่งเป็นโรคสูญเสียกล้ามเนื้อที่ไม่ได้รับการรักษาที่ได้รับการอนุมัติจาก FDA",
+    "พวกเขารู้ว่าซัลซ์มานทำงาน...",
+    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Amber Salzman used to get bombarded with drug development requests at her husband’s family parties.",
+    "Many of his relatives have facioscapulohumeral muscular dystrophy (FSHD), a muscle-wasting disease with no FDA-approved treatments.",
+    "They knew Salzman worked ...",
+    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
+   "title": "Dianthus ท้าทาย Argenx; Cytokinetics จมอยู่กับข้อตกลงความร่วมมือ",
+   "title_en": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+   "key": "ผลการศึกษาใหม่ชี้ให้เห็นแก่นักวิเคราะห์บางคนว่าการบำบัดด้วยภูมิต้านตนเองของ Dianthus อาจเหนือกว่ายา Argenx ที่ได้รับการจับตามองอย่างใกล้ชิด",
+   "key_en": "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine.",
+   "tags": [
+    "research",
+    "deal"
+   ],
+   "points": [
+    "ผลการศึกษาใหม่ชี้ให้เห็นแก่นักวิเคราะห์บางคนว่าการบำบัดด้วยภูมิต้านตนเองของ Dianthus อาจเหนือกว่ายา Argenx ที่ได้รับการจับตามองอย่างใกล้ชิด",
+    "ที่อื่น หุ้นเทคโนโลยีชีวภาพทรุดตัวลง และ GSK ก็ได้ก่อตั้งพันธมิตรทางวิชาการที่สำคัญขึ้น",
+    "ที่มา: BioPharma Dive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine.",
+    "Elsewhere, a biotech’s shares collapsed and GSK formed a major academic alliance.",
+    "Source: BioPharma Dive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "bristol-myers-to-buy-blood-disorder-biotech-halia",
+   "kind": "paper",
+   "date": "2026-12-10",
+   "added": "2026-12-11",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/bristol-myers-to-buy-blood-disorder-biotech-halia-for-1-8b/",
+   "title": "Bristol Myers ซื้อเทคโนโลยีชีวภาพเกี่ยวกับโรคเลือด Halia ในราคา 1.8 พันล้านดอลลาร์",
+   "title_en": "Bristol Myers to buy blood disorder biotech Halia for $1.8B",
+   "key": "การช็อปปิ้งช่วงวันหยุดเต็มไปด้วยความผันผวน และ Big Pharma ก็เติมสินค้าลงในรถเข็นด้วยเช่นกัน",
+   "key_en": "Holiday shopping is in full swing, and Big Pharma is filling its cart too.",
+   "tags": [
+    "car-t",
+    "cgt"
+   ],
+   "points": [
+    "การช็อปปิ้งช่วงวันหยุดเต็มไปด้วยความผันผวน และ Big Pharma ก็เติมสินค้าลงในรถเข็นด้วยเช่นกัน",
+    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Holiday shopping is in full swing, and Big Pharma is filling its cart too.",
+    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "zydus-lifesciences-signs-exclusive-guselkumab-biosimilar-deal",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "scanx.trade",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcllnZnNKTmNaMXpHaTYtNnFYbkhnX3pjcFI2MzRjdk8wakwtMmpKR2R6d09IdWRnZ2VMcEpuU2VObmkwanI0QkdjdG05TmJOYjA2MEd3b2VrNnRQdjFONVlHTGpybEcxNHZJYmVybVVrX0xiNllQUjBxQzNVVkV3Qzlsb2o3YV9ZaG9rQ2lhTWEtY2FURXVhcV9yNXBWSUs1TnM0OHlxRWhYN2xhVUhvd1FJT3l0Tm1WWFE?oc=5",
+   "title": "Zydus Lifesciences ลงนามข้อตกลงพิเศษด้านชีววัตถุคล้ายคลึง guselkumab",
+   "title_en": "Zydus Lifesciences signs exclusive guselkumab biosimilar deal",
+   "key": "Zydus Lifesciences ลงนามข้อตกลงพิเศษด้านชีววัตถุคล้ายคลึง guselkumab",
+   "key_en": "Zydus Lifesciences signs exclusive guselkumab biosimilar deal",
+   "tags": [
+    "biosim",
+    "mab",
+    "deal"
+   ],
+   "points": [
+    "Zydus Lifesciences ลงนามข้อตกลงพิเศษด้านชีววัตถุคล้ายคลึง guselkumab",
+    "ที่มา: scanx.trade, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Zydus Lifesciences signs exclusive guselkumab biosimilar deal.",
+    "Source: scanx.trade, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "working-up-fatigue-during-checkpoint-inhibitor-therapy",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "CancerNetwork",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb0E2S0xqeXRna0ZOMHZLMTJVeWc1WXRNNm1hUVVKSENBdG15YkttbWVZMXpqbXBwX040WEJmYjhrQk9SUWdYOHBSN1BGTWIwVVlwbnNpVVhkTUJEbnVUakdvWnhlWHVwRTlYNkpNUVZJcGNjTjFEdjVNU1R5YzZLeFppLU9xNmgzeTFlSVY3cjZEX00?oc=5",
+   "title": "ออกกำลังกายเพื่อคลายความเมื่อยล้าระหว่างการบำบัดด้วยสารยับยั้งเช็คพอยต์",
+   "title_en": "Working Up Fatigue During Checkpoint Inhibitor Therapy",
+   "key": "ออกกำลังกายเพื่อคลายความเมื่อยล้าระหว่างการบำบัดด้วยสารยับยั้งเช็คพอยต์",
+   "key_en": "Working Up Fatigue During Checkpoint Inhibitor Therapy",
+   "tags": [
+    "onc",
+    "io"
+   ],
+   "points": [
+    "ออกกำลังกายเพื่อคลายความเมื่อยล้าระหว่างการบำบัดด้วยสารยับยั้งเช็คพอยต์",
+    "ที่มา: CancerNetwork, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Working Up Fatigue During Checkpoint Inhibitor Therapy.",
+    "Source: CancerNetwork, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "trastuzumab-deruxtecan-for-active-brain-metastases-in-her2",
+   "kind": "paper",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "J Clin Oncol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43158273/",
+   "title": "Trastuzumab Deruxtecan สำหรับการแพร่กระจายของสมองในมะเร็งเต้านมระยะลุกลาม HER2-ต่ำ: การทดลองแบบหลายศูนย์ระยะที่ 2",
+   "title_en": "Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metastatic Breast Cancer: A Multicenter Phase II Trial",
+   "key": "มะเร็งเต้านม (BC) เป็นสาเหตุที่พบบ่อยเป็นอันดับสองของการแพร่กระจายของสมอง (BMs) ในเนื้องอกที่เป็นก้อน",
+   "key_en": "Breast cancer (BC) is the second most common cause of brain metastases (BMs) among solid tumors.",
+   "tags": [
+    "modality",
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "มะเร็งเต้านม (BC) เป็นสาเหตุที่พบบ่อยเป็นอันดับสองของการแพร่กระจายของสมอง (BMs) ในเนื้องอกที่เป็นก้อน",
+    "BM มีความสัมพันธ์กับภาระโรคที่สูงและทางเลือกในการรักษามีจำกัด",
+    "ทราสตูซูแมบ เดอรุกเทแคน (T-DXd) คอนจูเกตแอนติบอดี-ยา (T-DXd) แสดงให้เห็นประสิทธิภาพในคนไข้ที่แพร่กระจาย HER2 เชิงบวกด้วย BM ที่ออกฤทธิ์ และโรค HER2 ต่ำ",
+    "T-DXd สามารถแสดงฤทธิ์ทางคลินิกที่เกี่ยวข้องใน BM BC ต่ำของ HER2",
+    "TUXEDO-4 (NCT06048718) เป็นการทดลองระยะที่ 2 ที่ออกแบบโดย Simon แบบหลายศูนย์ แขนเดียว และสองขั้นตอนอย่างเหมาะสมที่สุดอย่างต่อเนื่อง เพื่อประเมิน T-DXd ในผู้ป่วยที่เพิ่งได้รับการวินิจฉัยว่าเป็นโรค BM หรือ BM ซึ่งกำลังดำเนินไปหลังการรักษาก่อนหน้านี้จาก HER2-low BC",
+    "เกณฑ์คุณสมบัติที่สำคัญประกอบด้วยอายุ ≥18 ปี, เอกสารทางจุลพยาธิวิทยา BC, สถานะ HER2 ต่ำ, ECOG PS 0-2, BM ที่แอคทีฟ และโรคที่วัดได้โดยเกณฑ์ RANO-BM",
+    "ที่มา: J Clin Oncol (PubMed), 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Breast cancer (BC) is the second most common cause of brain metastases (BMs) among solid tumors.",
+    "BMs are associated with high disease burden and treatment options are limited.",
+    "The antibody-drug conjugate (ADC) trastuzumab deruxtecan (T-DXd) showed efficacy in patients with metastatic HER2-positive BC with active BMs, and HER2-low disease.",
+    "T-DXd could exhibit relevant clinical activity in HER2-low BC BMs.",
+    "TUXEDO-4 (NCT06048718) is an ongoing, multicenter, single-arm, two-stage optimal Simon's design, phase II trial evaluating T-DXd in patients with newly diagnosed BMs or BMs progressing after prior therapy from HER2-low BC.",
+    "Key eligibility criteria included age ≥18 years, histologically documented BC, HER2-low status, ECOG PS 0-2, active BMs, and measurable disease by RANO-BM criteria.",
+    "Source: J Clin Oncol (PubMed), 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "therapeutic-targets-in-systemic-lupus-erythematosus-integrating-signaling",
+   "kind": "paper",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "added_time": "16:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43157048/",
+   "title": "เป้าหมายการรักษาในโรคลูปัส erythematosus แบบเป็นระบบ: บูรณาการเส้นทางการส่งสัญญาณ การกลายพันธุ์ของยีน และแบบจำลองสัตว์เพื่อการรักษาที่แม่นยำ",
+   "title_en": "Therapeutic targets in systemic lupus erythematosus: integrating signaling pathways, gene mutations, and animal models for precision therapy",
+   "key": "Systemic lupus erythematosus (SLE) เป็นโรคภูมิต้านตนเองเรื้อรังที่มีลักษณะเฉพาะคือการผลิตแอนติบอดีอัตโนมัติ การสะสมของระบบภูมิคุ้มกันที่ซับซ้อน และความเสียหายจากการอักเสบของอวัยวะหลายส่วน",
+   "key_en": "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease characterized by autoantibody production, immune complex deposition, and multi-organ inflammatory damage.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "mab",
+    "reg"
+   ],
+   "points": [
+    "Systemic lupus erythematosus (SLE) เป็นโรคภูมิต้านตนเองเรื้อรังที่มีลักษณะเฉพาะคือการผลิตแอนติบอดีอัตโนมัติ การสะสมของระบบภูมิคุ้มกันที่ซับซ้อน และความเสียหายจากการอักเสบของอวัยวะหลายส่วน",
+    "แม้จะมีการเกิดขึ้นของยาชีวภาพแบบกำหนดเป้าหมาย ซึ่งรวมถึงเบลิมูแมบและแอนนิโฟรลูแมบ แต่ผู้ป่วยจำนวนมากยังคงมีการควบคุมโรคและความเป็นพิษที่เกี่ยวข้องกับการรักษาไม่เพียงพอ",
+    "การทบทวนนี้สังเคราะห์ความรู้ปัจจุบันในโดเมนที่เชื่อมต่อถึงกันสี่โดเมน: เส้นทางการส่งสัญญาณที่สำคัญที่ขับเคลื่อนการเกิดโรค SLE รวมถึง Toll-like receptor (TLR), type I interferon (IFN-I), JAK-STAT, NF-κB และ PI3K-AKT-mTOR; สถาปัตยกรรมทางพันธุกรรมของ SLE โดยเน้นที่ตัวแปรโมโนเจนิกและตำแหน่งความไวที่ระบุโดย GWAS ภูมิทัศน์ที่ขยายตัวของการรักษาแบบกำหนดเป้าหมาย ตั้งแต่ชีววิทยาที่ได้รับอนุมัติและสารยับยั้งโมเลกุลขนาดเล็ก ไปจนถึงกระบวนทัศน์ใหม่ของการบำบัดด้วยเซลล์ CAR-T และแบบจำลองสัตว์ที่เป็นเครื่องมือในการตรวจสอบพรีคลินิก",
+    "ประเด็นหลักของการทบทวนนี้คือความต่อเนื่องเชิงตรรกะที่เชื่อมโยงโดเมนเหล่านี้: การกลายพันธุ์ของยีนที่ทำให้เกิดโรคทำให้เกิดการกระตุ้นที่ผิดปกติของเส้นทางการส่งสัญญาณที่ระบุได้ เส้นทางเหล่านี้สามารถสรุปได้ในแบบจำลองสัตว์ดัดแปลงพันธุกรรม และแบบจำลองดังกล่าวจะแจ้งการพัฒนาอย่างมีเหตุผลของการบำบัดแบบกำหนดเป้าหมาย",
+    "ตลอดทั้งการศึกษา เราจะตรวจสอบว่าหลักฐานมาบรรจบกันที่ใด ขัดแย้งกันที่ใด และยังมีช่องว่างทางความรู้ที่สำคัญอยู่ตรงไหน",
+    "เราสรุปได้ว่าการบูรณาการจีโนม ชีววิทยาวิถีทาง และการสร้างแบบจำลองที่แม่นยำ นำเสนอกรอบการทำงานสำหรับการแบ่งชั้นผู้ป่วยตามจีโนไทป์ กลยุทธ์การรักษาแบบหลายเป้าหมาย และการตรวจสอบพรีคลินิกโดยอาศัยข้อมูลการกลายพันธุ์",
+    "ที่มา: Front Immunol (PubMed), 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease characterized by autoantibody production, immune complex deposition, and multi-organ inflammatory damage.",
+    "Despite the advent of targeted biologics including belimumab and anifrolumab, a substantial proportion of patients continue to experience inadequate disease control and treatment-related toxicity.",
+    "This review synthesizes current knowledge across four interconnected domains: the key signaling pathways driving SLE pathogenesis-including Toll-like receptor (TLR), type I interferon (IFN-I), JAK-STAT, NF-κB, and PI3K-AKT-mTOR; the genetic architecture of SLE, with an emphasis on monogenic variants and GWAS-identified susceptibility loci; the expanding landscape of targeted therapies, from approved biologics and small-molecule inhibitors to the emerging paradigm of CAR-T cell therapy; and the animal models that have been instrumental in preclinical validation.",
+    "A central theme of this review is the logical continuity linking these domains: pathogenic gene mutations drive aberrant activation of identifiable signaling pathways, these pathways can be recapitulated in genetically engineered animal models, and such models in turn inform the rational development of targeted therapeutics.",
+    "Throughout, we examine where the evidence converges, where it conflicts, and where critical knowledge gaps remain.",
+    "We conclude that the integration of genomics, pathway biology, and precision modeling offers a framework for genotype-guided patient stratification, multi-target therapeutic strategies, and mutation-informed preclinical validation.",
+    "Source: Front Immunol (PubMed), 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
@@ -2450,66 +2877,6 @@
    "auto": true
   },
   {
-   "id": "for-epicrispr-s-ceo-fshd-is-personal-now",
-   "kind": "news",
-   "date": "2026-12-10",
-   "added": "2026-12-11",
-   "added_time": "16:00",
-   "source": "Endpoints News",
-   "url": "https://endpoints.news/for-epicrisprs-ceo-fshd-is-personal-now-shes-taking-it-public-via-spac/",
-   "title": "สำหรับ CEO ของ Epicrispr แล้ว FSHD ถือเป็นเรื่องส่วนตัว ตอนนี้เธอกำลังเปิดเผยต่อสาธารณะ ในข้อตกลง SPAC",
-   "title_en": "For Epicrispr's CEO, FSHD is personal. Now she's taking it public in a SPAC deal",
-   "key": "Amber Salzman เคยถูกโจมตีด้วยคำขอพัฒนายาในงานปาร์ตี้ครอบครัวของสามีของเธอ",
-   "key_en": "Amber Salzman used to get bombarded with drug development requests at her husband’s family parties.",
-   "tags": [
-    "cgt",
-    "fda",
-    "reg",
-    "deal"
-   ],
-   "points": [
-    "Amber Salzman เคยถูกโจมตีด้วยคำขอพัฒนายาในงานปาร์ตี้ครอบครัวของสามีของเธอ",
-    "ญาติของเขาหลายคนเป็นโรคกล้ามเนื้อเสื่อมบริเวณใบหน้า (FSHD) ซึ่งเป็นโรคสูญเสียกล้ามเนื้อที่ไม่ได้รับการรักษาที่ได้รับการอนุมัติจาก FDA",
-    "พวกเขารู้ว่าซัลซ์มานทำงาน...",
-    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Amber Salzman used to get bombarded with drug development requests at her husband’s family parties.",
-    "Many of his relatives have facioscapulohumeral muscular dystrophy (FSHD), a muscle-wasting disease with no FDA-approved treatments.",
-    "They knew Salzman worked ...",
-    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "efti-plus-pembrolizumab-holds-17-6-month-median",
-   "kind": "news",
-   "date": "2026-12-10",
-   "added": "2026-12-13",
-   "added_time": "07:00",
-   "source": "BioPharm International",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUU01RElEMXlyNUhZdk5aY19Kell4dmFHQ3FtV3ZQMXVnMWxlTnQ4MjdpVndTNVB3elFNYlJqb19TcndhX1B3WkxvZXEya3hMUkNOUm1RTjY3ZGRHb3FsdGU5TnRrMlZkMEY5X2xveE5USGtuUWE2ckhvbEtwNjE3Q3lNSkRuSEFVSDhablRTWmtxOTQ2SGFFY1NXaG41cElrUTJIc194dGsyVjN2Zi1OcHZ1QlFXLXVDM3RFSWtOWm5mYnhScVJ1WXhXT213bllCSmVXWg?oc=5",
-   "title": "Efti Plus Pembrolizumab มีค่ามัธยฐานการรอดชีวิต 17.6 เดือนด้วยโรคมะเร็งศีรษะและคอที่เป็นลบ PD-L1",
-   "title_en": "Efti Plus Pembrolizumab Holds 17.6-Month Median Survival in PD-L1-Negative Head and Neck Cancer",
-   "key": "Efti Plus Pembrolizumab มีค่ามัธยฐานการรอดชีวิต 17.6 เดือนด้วยโรคมะเร็งศีรษะและคอที่เป็นลบ PD-L1",
-   "key_en": "Efti Plus Pembrolizumab Holds 17.6-Month Median Survival in PD-L1-Negative Head and Neck Cancer",
-   "tags": [
-    "dc",
-    "io",
-    "mab",
-    "onc"
-   ],
-   "points": [
-    "Efti Plus Pembrolizumab มีค่ามัธยฐานการรอดชีวิต 17.6 เดือนในมะเร็งศีรษะและคอที่เป็นลบ PD-L1",
-    "ที่มา: BioPharm International, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Efti Plus Pembrolizumab Holds 17.6-Month Median Survival in PD-L1-Negative Head and Neck Cancer.",
-    "Source: BioPharm International, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
    "id": "drug-industry-heavyweights-push-back-against-treasury-rule",
    "kind": "news",
    "date": "2026-12-10",
@@ -2589,34 +2956,6 @@
    "auto": true
   },
   {
-   "id": "dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal",
-   "kind": "news",
-   "date": "2026-12-10",
-   "added": "2026-12-11",
-   "added_time": "16:00",
-   "source": "BioPharma Dive",
-   "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
-   "title": "Dianthus ท้าทาย Argenx; Cytokinetics จมอยู่กับข้อตกลงความร่วมมือ",
-   "title_en": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
-   "key": "ผลการศึกษาใหม่ชี้ให้เห็นแก่นักวิเคราะห์บางคนว่าการบำบัดด้วยภูมิต้านตนเองของ Dianthus อาจเหนือกว่ายา Argenx ที่ได้รับการจับตามองอย่างใกล้ชิด",
-   "key_en": "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine.",
-   "tags": [
-    "research",
-    "deal"
-   ],
-   "points": [
-    "ผลการศึกษาใหม่ชี้ให้เห็นแก่นักวิเคราะห์บางคนว่าการบำบัดด้วยภูมิต้านตนเองของ Dianthus อาจเหนือกว่ายา Argenx ที่ได้รับการจับตามองอย่างใกล้ชิด",
-    "ที่อื่น หุ้นเทคโนโลยีชีวภาพทรุดตัวลง และ GSK ก็ได้ก่อตั้งพันธมิตรทางวิชาการที่สำคัญขึ้น",
-    "ที่มา: BioPharma Dive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine.",
-    "Elsewhere, a biotech’s shares collapsed and GSK formed a major academic alliance.",
-    "Source: BioPharma Dive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
    "id": "depth-of-lymphodepletion-measured-by-il-15-as",
    "kind": "paper",
    "date": "2026-12-10",
@@ -2677,32 +3016,6 @@
    "points_en": [
     "COINS backlash grows as biotech warns of trillion-dollar losses.",
     "Source: BioWorld News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "bristol-myers-to-buy-blood-disorder-biotech-halia",
-   "kind": "paper",
-   "date": "2026-12-10",
-   "added": "2026-12-11",
-   "added_time": "16:00",
-   "source": "Endpoints News",
-   "url": "https://endpoints.news/bristol-myers-to-buy-blood-disorder-biotech-halia-for-1-8b/",
-   "title": "Bristol Myers ซื้อเทคโนโลยีชีวภาพเกี่ยวกับโรคเลือด Halia ในราคา 1.8 พันล้านดอลลาร์",
-   "title_en": "Bristol Myers to buy blood disorder biotech Halia for $1.8B",
-   "key": "การช็อปปิ้งช่วงวันหยุดเต็มไปด้วยความผันผวน และ Big Pharma ก็เติมสินค้าลงในรถเข็นด้วยเช่นกัน",
-   "key_en": "Holiday shopping is in full swing, and Big Pharma is filling its cart too.",
-   "tags": [
-    "car-t",
-    "cgt"
-   ],
-   "points": [
-    "การช็อปปิ้งช่วงวันหยุดเต็มไปด้วยความผันผวน และ Big Pharma ก็เติมสินค้าลงในรถเข็นด้วยเช่นกัน",
-    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Holiday shopping is in full swing, and Big Pharma is filling its cart too.",
-    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
@@ -3078,70 +3391,6 @@
    "auto": true
   },
   {
-   "id": "utsw-egfr-gbm-io",
-   "kind": "paper",
-   "date": "2026-12-08",
-   "source": "Neuro-Oncology / News-Medical",
-   "url": "https://news-medical.net/news/20261208/Ligand-driven-EGFR-activation-boosts-glioblastoma-checkpoint-inhibitor-response.aspx",
-   "tags": [
-    "io",
-    "onc",
-    "research"
-   ],
-   "title": "Neuro-Oncology: กระตุ้น EGFR ด้วย ligand ทำให้ glioblastoma ตอบสนองต่อ checkpoint inhibitor ดีขึ้น",
-   "title_en": "Ligand-driven EGFR activation boosts glioblastoma checkpoint-inhibitor response",
-   "key": "กระตุ้น EGFR ที่มีจำนวนยีนเกินใน glioblastoma ช่วยเปิดทางให้ immunotherapy ได้ผลในหนูทดลอง",
-   "key_en": "Activating amplified EGFR helped immunotherapy work against glioblastoma in mice",
-   "points": [
-    "ทีม UT Southwestern (Amyn Habib) ตีพิมพ์ใน Neuro-Oncology",
-    "glioblastoma ราวครึ่งหนึ่งมียีน EGFR เกินจำนวน เมื่อกระตุ้น EGFR จะเปิดการทำงานของ STAT1 และดึง T cell เข้าเนื้องอก",
-    "ให้ checkpoint inhibitor ร่วมกับ ligand ที่จับ EGFR ทำให้หนูรอดชีวิตนานขึ้นชัดเจน ในโมเดลที่ดื้อต่อการรักษาแต่ละแบบเดี่ยว ๆ",
-    "กลไกเดียวกันพบในเซลล์มะเร็งปอด เต้านม และกระเพาะปัสสาวะ แต่ยังไม่ได้ทดสอบในผู้ป่วย"
-   ],
-   "points_en": [
-    "UT Southwestern team (Amyn Habib), published in Neuro-Oncology",
-    "About half of glioblastomas carry extra EGFR copies; activating EGFR switches on STAT1 and draws T cells into tumors",
-    "Checkpoint inhibitor plus an EGFR-binding ligand clearly improved survival in a model resistant to either alone",
-    "The same pathway appeared in lung, breast and bladder cancer cells; not yet tested in patients"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "thai-siam-medica-oxford",
-   "kind": "news",
-   "date": "2026-12-08",
-   "source": "The Thaiger",
-   "url": "https://thethaiger.com/guides/best-of/health/thailand-and-oxford-plan-siam-medica-drug-and-vaccine-centre",
-   "title": "ไทยหารือ Oxford ผลักดัน 'Siam Medica' ศูนย์ค้นพบยาและวัคซีนใหม่",
-   "title_en": "Thailand courts Oxford for 'Siam Medica' drug and vaccine discovery push",
-   "key": "อว. ต้องการยกระดับไทยจากศูนย์ทดลองทางคลินิกเป็นศูนย์ค้นพบยา ผ่าน organoid-on-chip ที่ผลิตโดย TSMC",
-   "key_en": "Thailand's science ministry aims to move from trial hub to drug discovery via organoid chips made by TSMC",
-   "tags": [
-    "asia",
-    "lifesci",
-    "research"
-   ],
-   "points": [
-    "รองนายกฯ และ รมว.อว. ยศชนัน วงศ์สวัสดิ์ นำคณะเยือน Centre for Tropical Medicine and Global Health มหาวิทยาลัย Oxford ระหว่าง 2–7 ธ.ค. 2026",
-    "โครงการ Siam Medica ต้องการให้ไทยเป็นศูนย์ค้นพบยาและวัคซีนใหม่ ไม่ใช่เพียงสถานที่ทดลองทางคลินิก",
-    "ข้อเสนอหลักคือวิจัยด้วย organoid โดยนักวิจัยไทยสร้างระบบอ่านสัญญาณไฟฟ้าจาก organoid ได้แล้ว และจะออกแบบชิปทดสอบให้ TSMC ไต้หวันผลิต",
-    "ชิปดังกล่าวอาจทดแทนการทดลองในสัตว์บางขั้น และใช้ทดสอบชุดวินิจฉัยและวัคซีนโรคเขตร้อน",
-    "หารือ Genomics Thailand ระยะ 2 แนว One Health เน้นเมลิออยโดสิสและแบคทีเรียดื้อยาในดินและน้ำ และเสนอผลิตเครื่องเตรียมตัวอย่างอัตโนมัติในไทยกับ Oxford Nanopore",
-    "ต่อยอดความร่วมมือ 47 ปีของ MORU (ตั้งปี 1979 โดยมหิดล, Oxford, Wellcome) ซึ่งมีบุคลากร 739 คนและผลงานวิจัยกว่า 5,000 ชิ้น",
-    "รัฐบาลยังไม่ประกาศงบประมาณหรือกรอบเวลาของ Siam Medica"
-   ],
-   "points_en": [
-    "Deputy PM and Higher Education/Science Minister Yodchanan Wongsawat led a delegation to Oxford's Centre for Tropical Medicine and Global Health on Dec 2–7, 2026.",
-    "The Siam Medica programme aims to make Thailand a centre for discovering new drugs and vaccines, not only a clinical-trial site.",
-    "The core proposal is organoid research: Thai researchers already read electrical signals from organoids, and testing chips would be designed with specialists and made by TSMC in Taiwan.",
-    "The chips could replace some animal-testing stages and serve to test diagnostics and vaccines for tropical diseases.",
-    "Talks covered phase 2 of Genomics Thailand under One Health (melioidosis, drug-resistant soil/water bacteria) and local production of automated sample-prep machines with Oxford Nanopore.",
-    "It builds on 47 years of MORU (founded 1979 by Mahidol, Oxford and Wellcome), which has 739 staff and over 5,000 papers.",
-    "No budget or timeline for Siam Medica has been announced."
-   ],
-   "added": "2026-12-09"
-  },
-  {
    "id": "russia-has-approved-the-distribution-of-five-types",
    "kind": "news",
    "date": "2026-12-08",
@@ -3356,6 +3605,41 @@
    ]
   },
   {
+   "id": "thai-siam-medica-oxford",
+   "kind": "news",
+   "date": "2026-12-08",
+   "source": "The Thaiger",
+   "url": "https://thethaiger.com/guides/best-of/health/thailand-and-oxford-plan-siam-medica-drug-and-vaccine-centre",
+   "title": "ไทยหารือ Oxford ผลักดัน 'Siam Medica' ศูนย์ค้นพบยาและวัคซีนใหม่",
+   "title_en": "Thailand courts Oxford for 'Siam Medica' drug and vaccine discovery push",
+   "key": "อว. ต้องการยกระดับไทยจากศูนย์ทดลองทางคลินิกเป็นศูนย์ค้นพบยา ผ่าน organoid-on-chip ที่ผลิตโดย TSMC",
+   "key_en": "Thailand's science ministry aims to move from trial hub to drug discovery via organoid chips made by TSMC",
+   "tags": [
+    "asia",
+    "lifesci",
+    "research"
+   ],
+   "points": [
+    "รองนายกฯ และ รมว.อว. ยศชนัน วงศ์สวัสดิ์ นำคณะเยือน Centre for Tropical Medicine and Global Health มหาวิทยาลัย Oxford ระหว่าง 2–7 ธ.ค. 2026",
+    "โครงการ Siam Medica ต้องการให้ไทยเป็นศูนย์ค้นพบยาและวัคซีนใหม่ ไม่ใช่เพียงสถานที่ทดลองทางคลินิก",
+    "ข้อเสนอหลักคือวิจัยด้วย organoid โดยนักวิจัยไทยสร้างระบบอ่านสัญญาณไฟฟ้าจาก organoid ได้แล้ว และจะออกแบบชิปทดสอบให้ TSMC ไต้หวันผลิต",
+    "ชิปดังกล่าวอาจทดแทนการทดลองในสัตว์บางขั้น และใช้ทดสอบชุดวินิจฉัยและวัคซีนโรคเขตร้อน",
+    "หารือ Genomics Thailand ระยะ 2 แนว One Health เน้นเมลิออยโดสิสและแบคทีเรียดื้อยาในดินและน้ำ และเสนอผลิตเครื่องเตรียมตัวอย่างอัตโนมัติในไทยกับ Oxford Nanopore",
+    "ต่อยอดความร่วมมือ 47 ปีของ MORU (ตั้งปี 1979 โดยมหิดล, Oxford, Wellcome) ซึ่งมีบุคลากร 739 คนและผลงานวิจัยกว่า 5,000 ชิ้น",
+    "รัฐบาลยังไม่ประกาศงบประมาณหรือกรอบเวลาของ Siam Medica"
+   ],
+   "points_en": [
+    "Deputy PM and Higher Education/Science Minister Yodchanan Wongsawat led a delegation to Oxford's Centre for Tropical Medicine and Global Health on Dec 2–7, 2026.",
+    "The Siam Medica programme aims to make Thailand a centre for discovering new drugs and vaccines, not only a clinical-trial site.",
+    "The core proposal is organoid research: Thai researchers already read electrical signals from organoids, and testing chips would be designed with specialists and made by TSMC in Taiwan.",
+    "The chips could replace some animal-testing stages and serve to test diagnostics and vaccines for tropical diseases.",
+    "Talks covered phase 2 of Genomics Thailand under One Health (melioidosis, drug-resistant soil/water bacteria) and local production of automated sample-prep machines with Oxford Nanopore.",
+    "It builds on 47 years of MORU (founded 1979 by Mahidol, Oxford and Wellcome), which has 739 staff and over 5,000 papers.",
+    "No budget or timeline for Siam Medica has been announced."
+   ],
+   "added": "2026-12-09"
+  },
+  {
    "id": "anixa-alpha-lactalbumin-vaccine-sabcs",
    "kind": "trial",
    "date": "2026-12-08",
@@ -3388,6 +3672,35 @@
     "The first Phase 2 will be neoadjuvant, comparing standard of care with standard of care plus vaccine."
    ],
    "added": "2026-12-09"
+  },
+  {
+   "id": "utsw-egfr-gbm-io",
+   "kind": "paper",
+   "date": "2026-12-08",
+   "source": "Neuro-Oncology / News-Medical",
+   "url": "https://news-medical.net/news/20261208/Ligand-driven-EGFR-activation-boosts-glioblastoma-checkpoint-inhibitor-response.aspx",
+   "tags": [
+    "io",
+    "onc",
+    "research"
+   ],
+   "title": "Neuro-Oncology: กระตุ้น EGFR ด้วย ligand ทำให้ glioblastoma ตอบสนองต่อ checkpoint inhibitor ดีขึ้น",
+   "title_en": "Ligand-driven EGFR activation boosts glioblastoma checkpoint-inhibitor response",
+   "key": "กระตุ้น EGFR ที่มีจำนวนยีนเกินใน glioblastoma ช่วยเปิดทางให้ immunotherapy ได้ผลในหนูทดลอง",
+   "key_en": "Activating amplified EGFR helped immunotherapy work against glioblastoma in mice",
+   "points": [
+    "ทีม UT Southwestern (Amyn Habib) ตีพิมพ์ใน Neuro-Oncology",
+    "glioblastoma ราวครึ่งหนึ่งมียีน EGFR เกินจำนวน เมื่อกระตุ้น EGFR จะเปิดการทำงานของ STAT1 และดึง T cell เข้าเนื้องอก",
+    "ให้ checkpoint inhibitor ร่วมกับ ligand ที่จับ EGFR ทำให้หนูรอดชีวิตนานขึ้นชัดเจน ในโมเดลที่ดื้อต่อการรักษาแต่ละแบบเดี่ยว ๆ",
+    "กลไกเดียวกันพบในเซลล์มะเร็งปอด เต้านม และกระเพาะปัสสาวะ แต่ยังไม่ได้ทดสอบในผู้ป่วย"
+   ],
+   "points_en": [
+    "UT Southwestern team (Amyn Habib), published in Neuro-Oncology",
+    "About half of glioblastomas carry extra EGFR copies; activating EGFR switches on STAT1 and draws T cells into tumors",
+    "Checkpoint inhibitor plus an EGFR-binding ligand clearly improved survival in a model resistant to either alone",
+    "The same pathway appeared in lung, breast and bladder cancer cells; not yet tested in patients"
+   ],
+   "added": "2026-12-08"
   },
   {
    "id": "zoci-dll3-adc-btd-epnec",
@@ -3463,6 +3776,80 @@
    "added": "2026-12-09"
   },
   {
+   "id": "msk-nature-cancer-vaccine-access",
+   "kind": "news",
+   "date": "2026-12-07",
+   "source": "Nature / OncoDaily",
+   "url": "https://oncodaily.com/immune-oncology/cancer-vaccines-msk-649576",
+   "title": "ผู้นำ MSK เสนอใน Nature: โมเดล hub-and-spoke และการกำกับแบบรับรองแพลตฟอร์ม เพื่อให้วัคซีนมะเร็งเฉพาะบุคคลเข้าถึงได้",
+   "title_en": "MSK leaders in Nature: hub-and-spoke and platform-based regulation to widen cancer vaccine access",
+   "key": "เสนอให้หน่วยงานกำกับรับรองแพลตฟอร์มการผลิต แทนการถือว่าวัคซีนแต่ละสูตรเป็นผลิตภัณฑ์ใหม่",
+   "key_en": "Proposes regulators validate the manufacturing platform rather than treat each individualized vaccine as a new product",
+   "tags": [
+    "io",
+    "mfg",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "บทความ 'Cancer vaccines: how to achieve access for all' ใน Nature 7 ธ.ค. 2026 โดย Vinod Balachandran, Erin Patterson และ CEO Selwyn Vickers ของ MSK",
+    "อ้างอิง INTerpath-001 (NEJM): intismeran + pembrolizumab ในเมลาโนมา 1,137 ราย HR การกลับเป็นซ้ำ 0.58 และ RFS 2 ปี 82.2% เทียบ 70.0%",
+    "การผลิตวัคซีนสำเร็จกว่า 99% มัธยฐานเวลาถึงเข็มแรก 64 วัน หนึ่งวัคซีนเข้ารหัส neoantigen ได้ถึง 34 ตัว",
+    "เสนอโมเดล hub-and-spoke: ศูนย์วิชาการใหญ่ดูแลการผลิตและคุณภาพ ส่วนโรงพยาบาลภูมิภาคร่วมทดลองและให้การรักษาใกล้บ้าน",
+    "เสนอให้ผู้กำกับดูแลรับรองแพลตฟอร์มและกระบวนการผลิต แทนการถือว่าแต่ละสูตรเฉพาะบุคคลเป็นผลิตภัณฑ์แยก",
+    "Olayan Center for Cancer Vaccines ของ MSK (ตั้งปี 2024) คาดเริ่มทดลองทางคลินิกปี 2027 และควรขยายไปมะเร็งตับอ่อน ลำไส้ใหญ่ และมะเร็งเด็ก",
+    "บริบทนโยบาย: สหรัฐฯ มีแผนความร่วมมือรัฐ-เอกชน 200 ล้านดอลลาร์ (NCI/FNIH) และอังกฤษมี Cancer Vaccine Launch Pad"
+   ],
+   "points_en": [
+    "'Cancer vaccines: how to achieve access for all' in Nature (Dec 7, 2026) by MSK's Vinod Balachandran, Erin Patterson and CEO Selwyn Vickers.",
+    "Cites INTerpath-001 (NEJM): intismeran + pembrolizumab in 1,137 melanoma patients, recurrence HR 0.58, 2-year RFS 82.2% vs 70.0%.",
+    "Manufacturing succeeded in >99% of patients, median 64 days to first dose, up to 34 neoantigens per vaccine.",
+    "Proposes hub-and-spoke: major academic centres handle manufacturing and quality while regional hospitals join trials and treat closer to home.",
+    "Urges regulators to validate the manufacturing platform and processes rather than treat each individualized formulation as a separate product.",
+    "MSK's Olayan Center (founded 2024) expects vaccines in trials in 2027 and urges work in pancreatic, colorectal and pediatric cancers.",
+    "Policy context: a planned $200M US public-private partnership (NCI/FNIH) and the UK's Cancer Vaccine Launch Pad."
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "epkinly-1l-dlbcl-filing-delay",
+   "kind": "news",
+   "date": "2026-12-07",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
+   "title": "AbbVie/Genmab เลื่อนยื่น FDA ยา bispecific Epkinly สำหรับ DLBCL รายใหม่ หลังพบข้อมูลคลาดเคลื่อน",
+   "title_en": "AbbVie, Genmab delay US filing of Epkinly in frontline DLBCL after data discrepancy",
+   "key": "FDA ขอการประเมินอิสระเพิ่ม หลังพบความคลาดเคลื่อนในข้อมูล interim ที่ลดความเสี่ยงโรคลุกลาม/เสียชีวิตเกือบครึ่ง",
+   "key_en": "FDA asked for an independent re-assessment after a discrepancy in interim data showing a near-halving of progression/death risk",
+   "tags": [
+    "mab",
+    "modality",
+    "fda",
+    "reg",
+    "onc",
+    "io"
+   ],
+   "points": [
+    "Epkinly (epcoritamab) เป็น bispecific antibody ที่ดึงเซลล์ภูมิคุ้มกันไปจับเซลล์ B มะเร็ง พัฒนาโดย Genmab และเป็นเจ้าของร่วมกับ AbbVie ตามดีลปี 2020",
+    "ต.ค. 2026 การศึกษา Phase 3 ใน DLBCL ที่เพิ่งวินิจฉัย พบ Epkinly + R-CHOP ลดความเสี่ยงโรคลุกลามหรือเสียชีวิตเกือบครึ่งเทียบกับ R-CHOP อย่างเดียว",
+    "พบความคลาดเคลื่อนในผล interim ด้านการลุกลามของเนื้องอก ผู้กำกับดูแลการทดลองแนะนำให้ unblind หลังรวบรวมผลที่อัปเดต",
+    "หลังหารือกับ FDA บริษัทเลื่อนการยื่นในสหรัฐฯ โดย FDA ขอ 'การประเมินอิสระเพิ่มเติม' เพื่อยืนยันผล และยังไม่ระบุกำหนดยื่น",
+    "การแก้ไขข้อมูลรวมถึงการวิเคราะห์ประชากรทั้งหมดใหม่โดยผู้ให้บริการรายใหม่ ขณะที่บริษัทยังคง blinded อยู่",
+    "หุ้น Genmab ลดลงราว 5% นักวิเคราะห์ William Blair, Leerink และ TD Cowen มองว่าเป็นการล่าช้ามากกว่าปัญหาใหญ่ และผลยังน่าจะเปลี่ยนแนวทางการรักษา",
+    "Epkinly ได้รับอนุมัติแล้วใน DLBCL ระยะหลัง (2023) และ follicular lymphoma ที่กลับเป็นซ้ำ (พ.ย. 2025) ทำยอดขาย 491 ล้านดอลลาร์ใน 9 เดือนแรกของปี 2026"
+   ],
+   "points_en": [
+    "Epkinly (epcoritamab) is a bispecific antibody that draws immune cells to malignant B cells; developed by Genmab and co-owned with AbbVie under a 2020 deal.",
+    "In October 2026 a Phase 3 study in newly diagnosed DLBCL found Epkinly + R-CHOP cut the risk of progression or death nearly in half vs R-CHOP alone.",
+    "A discrepancy was found in interim tumor-progression results; trial monitors advised unblinding after updated results were compiled.",
+    "After talks with the FDA the companies are delaying the US filing; the agency asked for an 'additional independent assessment' to confirm the findings, with no new filing date given.",
+    "The correction includes a full-population analysis by a new vendor, while the companies remain blinded.",
+    "Genmab shares fell about 5%; analysts at William Blair, Leerink and TD Cowen called it more of a delay than a major issue and still expect a practice-changing result.",
+    "Epkinly is already approved in later-line DLBCL (2023) and relapsed/refractory follicular lymphoma (Nov 2025), with $491M sales in the first nine months of 2026."
+   ],
+   "added": "2026-12-09"
+  },
+  {
    "id": "neuroblastoma-mrna-vax",
    "kind": "paper",
    "date": "2026-12-07",
@@ -3532,42 +3919,6 @@
    ]
   },
   {
-   "id": "msk-nature-cancer-vaccine-access",
-   "kind": "news",
-   "date": "2026-12-07",
-   "source": "Nature / OncoDaily",
-   "url": "https://oncodaily.com/immune-oncology/cancer-vaccines-msk-649576",
-   "title": "ผู้นำ MSK เสนอใน Nature: โมเดล hub-and-spoke และการกำกับแบบรับรองแพลตฟอร์ม เพื่อให้วัคซีนมะเร็งเฉพาะบุคคลเข้าถึงได้",
-   "title_en": "MSK leaders in Nature: hub-and-spoke and platform-based regulation to widen cancer vaccine access",
-   "key": "เสนอให้หน่วยงานกำกับรับรองแพลตฟอร์มการผลิต แทนการถือว่าวัคซีนแต่ละสูตรเป็นผลิตภัณฑ์ใหม่",
-   "key_en": "Proposes regulators validate the manufacturing platform rather than treat each individualized vaccine as a new product",
-   "tags": [
-    "io",
-    "mfg",
-    "reg",
-    "onc"
-   ],
-   "points": [
-    "บทความ 'Cancer vaccines: how to achieve access for all' ใน Nature 7 ธ.ค. 2026 โดย Vinod Balachandran, Erin Patterson และ CEO Selwyn Vickers ของ MSK",
-    "อ้างอิง INTerpath-001 (NEJM): intismeran + pembrolizumab ในเมลาโนมา 1,137 ราย HR การกลับเป็นซ้ำ 0.58 และ RFS 2 ปี 82.2% เทียบ 70.0%",
-    "การผลิตวัคซีนสำเร็จกว่า 99% มัธยฐานเวลาถึงเข็มแรก 64 วัน หนึ่งวัคซีนเข้ารหัส neoantigen ได้ถึง 34 ตัว",
-    "เสนอโมเดล hub-and-spoke: ศูนย์วิชาการใหญ่ดูแลการผลิตและคุณภาพ ส่วนโรงพยาบาลภูมิภาคร่วมทดลองและให้การรักษาใกล้บ้าน",
-    "เสนอให้ผู้กำกับดูแลรับรองแพลตฟอร์มและกระบวนการผลิต แทนการถือว่าแต่ละสูตรเฉพาะบุคคลเป็นผลิตภัณฑ์แยก",
-    "Olayan Center for Cancer Vaccines ของ MSK (ตั้งปี 2024) คาดเริ่มทดลองทางคลินิกปี 2027 และควรขยายไปมะเร็งตับอ่อน ลำไส้ใหญ่ และมะเร็งเด็ก",
-    "บริบทนโยบาย: สหรัฐฯ มีแผนความร่วมมือรัฐ-เอกชน 200 ล้านดอลลาร์ (NCI/FNIH) และอังกฤษมี Cancer Vaccine Launch Pad"
-   ],
-   "points_en": [
-    "'Cancer vaccines: how to achieve access for all' in Nature (Dec 7, 2026) by MSK's Vinod Balachandran, Erin Patterson and CEO Selwyn Vickers.",
-    "Cites INTerpath-001 (NEJM): intismeran + pembrolizumab in 1,137 melanoma patients, recurrence HR 0.58, 2-year RFS 82.2% vs 70.0%.",
-    "Manufacturing succeeded in >99% of patients, median 64 days to first dose, up to 34 neoantigens per vaccine.",
-    "Proposes hub-and-spoke: major academic centres handle manufacturing and quality while regional hospitals join trials and treat closer to home.",
-    "Urges regulators to validate the manufacturing platform and processes rather than treat each individualized formulation as a separate product.",
-    "MSK's Olayan Center (founded 2024) expects vaccines in trials in 2027 and urges work in pancreatic, colorectal and pediatric cancers.",
-    "Policy context: a planned $200M US public-private partnership (NCI/FNIH) and the UK's Cancer Vaccine Launch Pad."
-   ],
-   "added": "2026-12-09"
-  },
-  {
    "id": "intismeran-filing",
    "kind": "news",
    "date": "2026-12-07",
@@ -3597,44 +3948,6 @@
     "mRNA CMC expectations will shape review of the first cancer vaccine in this class"
    ],
    "added": "2026-12-08"
-  },
-  {
-   "id": "epkinly-1l-dlbcl-filing-delay",
-   "kind": "news",
-   "date": "2026-12-07",
-   "source": "BioPharma Dive",
-   "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
-   "title": "AbbVie/Genmab เลื่อนยื่น FDA ยา bispecific Epkinly สำหรับ DLBCL รายใหม่ หลังพบข้อมูลคลาดเคลื่อน",
-   "title_en": "AbbVie, Genmab delay US filing of Epkinly in frontline DLBCL after data discrepancy",
-   "key": "FDA ขอการประเมินอิสระเพิ่ม หลังพบความคลาดเคลื่อนในข้อมูล interim ที่ลดความเสี่ยงโรคลุกลาม/เสียชีวิตเกือบครึ่ง",
-   "key_en": "FDA asked for an independent re-assessment after a discrepancy in interim data showing a near-halving of progression/death risk",
-   "tags": [
-    "mab",
-    "modality",
-    "fda",
-    "reg",
-    "onc",
-    "io"
-   ],
-   "points": [
-    "Epkinly (epcoritamab) เป็น bispecific antibody ที่ดึงเซลล์ภูมิคุ้มกันไปจับเซลล์ B มะเร็ง พัฒนาโดย Genmab และเป็นเจ้าของร่วมกับ AbbVie ตามดีลปี 2020",
-    "ต.ค. 2026 การศึกษา Phase 3 ใน DLBCL ที่เพิ่งวินิจฉัย พบ Epkinly + R-CHOP ลดความเสี่ยงโรคลุกลามหรือเสียชีวิตเกือบครึ่งเทียบกับ R-CHOP อย่างเดียว",
-    "พบความคลาดเคลื่อนในผล interim ด้านการลุกลามของเนื้องอก ผู้กำกับดูแลการทดลองแนะนำให้ unblind หลังรวบรวมผลที่อัปเดต",
-    "หลังหารือกับ FDA บริษัทเลื่อนการยื่นในสหรัฐฯ โดย FDA ขอ 'การประเมินอิสระเพิ่มเติม' เพื่อยืนยันผล และยังไม่ระบุกำหนดยื่น",
-    "การแก้ไขข้อมูลรวมถึงการวิเคราะห์ประชากรทั้งหมดใหม่โดยผู้ให้บริการรายใหม่ ขณะที่บริษัทยังคง blinded อยู่",
-    "หุ้น Genmab ลดลงราว 5% นักวิเคราะห์ William Blair, Leerink และ TD Cowen มองว่าเป็นการล่าช้ามากกว่าปัญหาใหญ่ และผลยังน่าจะเปลี่ยนแนวทางการรักษา",
-    "Epkinly ได้รับอนุมัติแล้วใน DLBCL ระยะหลัง (2023) และ follicular lymphoma ที่กลับเป็นซ้ำ (พ.ย. 2025) ทำยอดขาย 491 ล้านดอลลาร์ใน 9 เดือนแรกของปี 2026"
-   ],
-   "points_en": [
-    "Epkinly (epcoritamab) is a bispecific antibody that draws immune cells to malignant B cells; developed by Genmab and co-owned with AbbVie under a 2020 deal.",
-    "In October 2026 a Phase 3 study in newly diagnosed DLBCL found Epkinly + R-CHOP cut the risk of progression or death nearly in half vs R-CHOP alone.",
-    "A discrepancy was found in interim tumor-progression results; trial monitors advised unblinding after updated results were compiled.",
-    "After talks with the FDA the companies are delaying the US filing; the agency asked for an 'additional independent assessment' to confirm the findings, with no new filing date given.",
-    "The correction includes a full-population analysis by a new vendor, while the companies remain blinded.",
-    "Genmab shares fell about 5%; analysts at William Blair, Leerink and TD Cowen called it more of a delay than a major issue and still expect a practice-changing result.",
-    "Epkinly is already approved in later-line DLBCL (2023) and relapsed/refractory follicular lymphoma (Nov 2025), with $491M sales in the first nine months of 2026."
-   ],
-   "added": "2026-12-09"
   },
   {
    "id": "ash-lba-2026",
@@ -3741,6 +4054,114 @@
    ]
   },
   {
+   "id": "eu-pharma-law-180-days",
+   "kind": "news",
+   "date": "2026-12-04",
+   "added": "2026-12-10",
+   "added_time": "07:00",
+   "source": "PharmTech",
+   "url": "https://www.pharmtech.com/view/eu-pharma-law-cuts-drug-reviews-to-180-days",
+   "title": "กฎหมายยาใหม่ของ EU ลงราชกิจจาฯ แล้ว ลดเวลาประเมินยาเหลือ 180 วัน",
+   "title_en": "EU pharma law published: centralized drug reviews cut to 180 days",
+   "key": "การปฏิรูปใหญ่สุดในรอบ 20 ปี ลดการประเมินจาก 210 เป็น 180 วัน มีผล 23 ธ.ค. 2026 และบังคับใช้เต็มธ.ค. 2028",
+   "key_en": "The biggest reform in 20+ years cuts reviews from 210 to 180 days; in force Dec 23, 2026, fully applied Dec 2028",
+   "tags": [
+    "reg",
+    "mfg"
+   ],
+   "points": [
+    "EMA ระบุว่าข้อบังคับ (EU) 2026/2648 และ Directive (EU) 2026/2649 ลงใน Official Journal แล้ว ลงนาม 25 พ.ย. 2026",
+    "การประเมินทางวิทยาศาสตร์แบบ centralized ลดจาก 210 วันเหลือ 180 วัน",
+    "รวมคณะกรรมการวิทยาศาสตร์ด้านยาคน 5 ชุดเหลือ 2 ชุด คือ CHMP และ PRAC",
+    "มีผลบังคับ 23 ธ.ค. 2026 และใช้เต็มรูปแบบเดือน ธ.ค. 2028 พร้อมช่วงเปลี่ยนผ่าน 2 ปี",
+    "มาตรการป้องกันยาขาดแคลนมีผลทันที: เฝ้าระวังเข้มขึ้น บริษัทต้องแจ้งเร็วขึ้น และต้องมีแผนป้องกันการขาดแคลนสำหรับยาตามใบสั่งแพทย์",
+    "ต้องประเมินความเปราะบางของห่วงโซ่อุปทานยาจำเป็น ควบคู่กับ Critical Medicines Act",
+    "มี regulatory sandbox เริ่ม 24 ธ.ค. 2026 และ voucher ขยาย data exclusivity สำหรับยาต้านจุลชีพที่สำคัญ (EMA รับฟังความเห็นถึง 31 ม.ค. 2027)"
+   ],
+   "points_en": [
+    "EMA says Regulation (EU) 2026/2648 and Directive (EU) 2026/2649, signed Nov 25, 2026, are now in the Official Journal",
+    "Centralized scientific assessment falls from 210 to 180 days",
+    "Five human-medicine scientific committees are merged into two: CHMP and PRAC",
+    "Entry into force Dec 23, 2026, full application December 2028 after a 2-year implementation phase",
+    "Shortage measures apply immediately: tighter monitoring, earlier company reporting and mandatory shortage-prevention plans for prescription drugs",
+    "Supply-chain vulnerability evaluations are required for critical medicines, alongside the Critical Medicines Act",
+    "Regulatory sandboxes apply from Dec 24, 2026, plus a transferable data-exclusivity voucher for priority antimicrobials (EMA consultation to Jan 31, 2027)"
+   ]
+  },
+  {
+   "id": "flaura2-5yr-os",
+   "kind": "trial",
+   "date": "2026-12-04",
+   "source": "CancerNetwork",
+   "url": "https://www.cancernetwork.com/view/osimertinib-regimen-yields-meaningful-5-year-survival-in-egfr-mutated-nsclc",
+   "title": "FLAURA2 ติดตาม 5 ปี: osimertinib + เคมีบำบัด ผู้ป่วย 41% ยังมีชีวิต เทียบ 27% เมื่อใช้ยาเดี่ยว",
+   "title_en": "FLAURA2 5-year: 41% alive with osimertinib plus chemo vs 27% with osimertinib alone",
+   "key": "มัธยฐานการรอดชีวิต 47.5 เทียบ 37.6 เดือน (HR 0.72) ในมะเร็งปอด EGFR กลายพันธุ์",
+   "key_en": "Median OS 47.5 vs 37.6 months (HR 0.72) in EGFR-mutated NSCLC",
+   "tags": [
+    "onc",
+    "research",
+    "asia"
+   ],
+   "points": [
+    "ข้อมูล exploratory 5 ปีของ Phase 3 FLAURA2 (NCT04035486) นำเสนอที่ ESMO Asia 2026",
+    "ผู้ป่วย 557 ราย NSCLC ระยะลุกลามที่มี EGFR exon 19 deletion หรือ L858R ยังไม่เคยรักษา: osimertinib + platinum/pemetrexed (279) เทียบ osimertinib เดี่ยว (278)",
+    "มัธยฐาน OS 47.5 เดือน เทียบ 37.6 เดือน HR 0.72 (ลดความเสี่ยงเสียชีวิต 28%) จากเดิม HR 0.77 ในการวิเคราะห์ OS สุดท้าย",
+    "อัตรารอดชีวิต 5 ปี 41.0% เทียบ 26.9% และ 3 ปี 63.1% เทียบ 50.9% (ติดตามมัธยฐาน ~66 เดือน)",
+    "ผลข้างเคียงเกรด ≥3 73% เทียบ 36% ส่วนใหญ่จากเคมีบำบัด หยุด osimertinib เพราะผลข้างเคียง 13% เทียบ 8%",
+    "ILD/ปอดอักเสบ 3.3% ในกลุ่มยาผสม (เสียชีวิต 0.4%) ไม่พบสัญญาณความปลอดภัยใหม่",
+    "Pasi Jänne ผู้วิจัยมองว่าเป็นมาตรฐานการรักษาแนวแรกที่ควรเลือก"
+   ],
+   "points_en": [
+    "Exploratory 5-year data from the Phase 3 FLAURA2 trial (NCT04035486) were presented at ESMO Asia 2026.",
+    "557 untreated advanced NSCLC patients with EGFR exon 19 del or L858R: osimertinib + platinum/pemetrexed (279) vs osimertinib alone (278).",
+    "Median OS 47.5 vs 37.6 months, HR 0.72 (28% lower risk of death), up from HR 0.77 in the final OS analysis.",
+    "5-year OS 41.0% vs 26.9%; 3-year 63.1% vs 50.9% (median follow-up ~66 months).",
+    "Grade ≥3 AEs 73% vs 36%, mostly chemo-related; osimertinib discontinuation for AEs 13% vs 8%.",
+    "ILD/pneumonitis 3.3% in the combination arm (0.4% fatal); no new safety signals.",
+    "Investigator Pasi Jänne calls the regimen the preferred first-line standard of care."
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "alvotech-drreddys-denosumab-us",
+   "kind": "news",
+   "date": "2026-12-04",
+   "source": "Pearce IP",
+   "url": "https://www.pearceip.law/2026/12/04/alvotech-dr-reddys-denosumab-biosimilars-approved-in-us/",
+   "title": "FDA อนุมัติไบโอซิมิลาร์ denosumab ของ Alvotech/Dr Reddy's แต่วันวางตลาดยังติดคดีสิทธิบัตร 31 ฉบับของ Amgen",
+   "title_en": "FDA approves Alvotech/Dr Reddy's denosumab biosimilars; launch clouded by Amgen patent suit",
+   "key": "อนุมัติ Sybdensi/Fidoncy วันที่ 4 ธ.ค. 2026 แต่ Amgen ฟ้องละเมิดสิทธิบัตร 31 ฉบับ ทำให้ยังไม่มีวันวางตลาด",
+   "key_en": "Sybdensi/Fidoncy approved Dec 4, 2026, but Amgen's 31-patent BPCIA suit leaves launch timing uncertain",
+   "tags": [
+    "biosim",
+    "patent",
+    "mab",
+    "fda",
+    "reg",
+    "asia"
+   ],
+   "points": [
+    "วันที่ 4 ธ.ค. 2026 FDA อนุมัติ AVT03 ในชื่อ Sybdensi และ Fidoncy (denosumab) ไบโอซิมิลาร์ของ Prolia และ Xgeva ของ Amgen",
+    "FDA เคยออก Complete Response Letter ม.ค. 2026 จากการตรวจโรงงาน Reykjavik ของ Alvotech (ก.ค. 2025) ซึ่งกระทบ golimumab (AVT05) และ aflibercept (AVT06) ด้วย",
+    "Alvotech ยื่นใหม่ มิ.ย. 2026 FDA ปิดการตรวจโรงงาน ก.ค. 2026 และ AVT03, AVT05, AVT06 ได้รับอนุมัติพร้อมกันวันที่ 4 ธ.ค.",
+    "Alvotech พัฒนาและผลิต ส่วน Dr Reddy's (อินเดีย) ขายแต่เพียงผู้เดียวในสหรัฐฯ ผ่านทีมขายของตัวเองเป็นครั้งแรก ตามข้อตกลง พ.ค. 2024",
+    "Amgen ฟ้องตาม BPCIA ที่ศาลรัฐ New Jersey เมื่อ พ.ย. 2025 อ้างละเมิดสิทธิบัตรสหรัฐฯ 31 ฉบับ ครอบคลุมตัวยา สูตร และวิธีผลิต คดียังดำเนินอยู่",
+    "สหรัฐฯ มีไบโอซิมิลาร์ denosumab แล้วหลายราย เช่น Sandoz, Celltrion, Fresenius Kabi, Henlius/Organon, Biocon, Hikma และ Accord ซึ่งบางรายวางตลาดได้หลังตกลงกับ Amgen",
+    "ในยุโรป AVT03 ได้รับอนุมัติตั้งแต่ พ.ย. 2025 จำหน่ายผ่าน STADA และ Dr Reddy's"
+   ],
+   "points_en": [
+    "On Dec 4, 2026 the FDA approved AVT03 as Sybdensi and Fidoncy (denosumab), biosimilars to Amgen's Prolia and Xgeva.",
+    "A January 2026 CRL cited a July 2025 inspection of Alvotech's Reykjavik site, which also hit golimumab (AVT05) and aflibercept (AVT06).",
+    "Alvotech resubmitted in June 2026, FDA closed the inspection in July, and AVT03, AVT05 and AVT06 were all approved on Dec 4.",
+    "Alvotech develops and manufactures; India's Dr Reddy's commercialises exclusively in the US, its first biosimilar sold through its own US infrastructure (May 2024 deal).",
+    "Amgen sued under the BPCIA in New Jersey in November 2025, alleging infringement of 31 US patents on the molecule, compositions and manufacturing; the case is ongoing.",
+    "The US already has denosumab biosimilars from Sandoz, Celltrion, Fresenius Kabi, Henlius/Organon, Biocon, Hikma and Accord, some launched after Amgen settlements.",
+    "In Europe AVT03 was approved in November 2025 and is sold via STADA and Dr Reddy's."
+   ],
+   "added": "2026-12-09"
+  },
+  {
    "id": "vnx101-ash",
    "kind": "trial",
    "date": "2026-12-04",
@@ -3801,112 +4222,76 @@
    "added": "2026-12-08"
   },
   {
-   "id": "flaura2-5yr-os",
-   "kind": "trial",
-   "date": "2026-12-04",
-   "source": "CancerNetwork",
-   "url": "https://www.cancernetwork.com/view/osimertinib-regimen-yields-meaningful-5-year-survival-in-egfr-mutated-nsclc",
-   "title": "FLAURA2 ติดตาม 5 ปี: osimertinib + เคมีบำบัด ผู้ป่วย 41% ยังมีชีวิต เทียบ 27% เมื่อใช้ยาเดี่ยว",
-   "title_en": "FLAURA2 5-year: 41% alive with osimertinib plus chemo vs 27% with osimertinib alone",
-   "key": "มัธยฐานการรอดชีวิต 47.5 เทียบ 37.6 เดือน (HR 0.72) ในมะเร็งปอด EGFR กลายพันธุ์",
-   "key_en": "Median OS 47.5 vs 37.6 months (HR 0.72) in EGFR-mutated NSCLC",
-   "tags": [
-    "onc",
-    "research",
-    "asia"
-   ],
-   "points": [
-    "ข้อมูล exploratory 5 ปีของ Phase 3 FLAURA2 (NCT04035486) นำเสนอที่ ESMO Asia 2026",
-    "ผู้ป่วย 557 ราย NSCLC ระยะลุกลามที่มี EGFR exon 19 deletion หรือ L858R ยังไม่เคยรักษา: osimertinib + platinum/pemetrexed (279) เทียบ osimertinib เดี่ยว (278)",
-    "มัธยฐาน OS 47.5 เดือน เทียบ 37.6 เดือน HR 0.72 (ลดความเสี่ยงเสียชีวิต 28%) จากเดิม HR 0.77 ในการวิเคราะห์ OS สุดท้าย",
-    "อัตรารอดชีวิต 5 ปี 41.0% เทียบ 26.9% และ 3 ปี 63.1% เทียบ 50.9% (ติดตามมัธยฐาน ~66 เดือน)",
-    "ผลข้างเคียงเกรด ≥3 73% เทียบ 36% ส่วนใหญ่จากเคมีบำบัด หยุด osimertinib เพราะผลข้างเคียง 13% เทียบ 8%",
-    "ILD/ปอดอักเสบ 3.3% ในกลุ่มยาผสม (เสียชีวิต 0.4%) ไม่พบสัญญาณความปลอดภัยใหม่",
-    "Pasi Jänne ผู้วิจัยมองว่าเป็นมาตรฐานการรักษาแนวแรกที่ควรเลือก"
-   ],
-   "points_en": [
-    "Exploratory 5-year data from the Phase 3 FLAURA2 trial (NCT04035486) were presented at ESMO Asia 2026.",
-    "557 untreated advanced NSCLC patients with EGFR exon 19 del or L858R: osimertinib + platinum/pemetrexed (279) vs osimertinib alone (278).",
-    "Median OS 47.5 vs 37.6 months, HR 0.72 (28% lower risk of death), up from HR 0.77 in the final OS analysis.",
-    "5-year OS 41.0% vs 26.9%; 3-year 63.1% vs 50.9% (median follow-up ~66 months).",
-    "Grade ≥3 AEs 73% vs 36%, mostly chemo-related; osimertinib discontinuation for AEs 13% vs 8%.",
-    "ILD/pneumonitis 3.3% in the combination arm (0.4% fatal); no new safety signals.",
-    "Investigator Pasi Jänne calls the regimen the preferred first-line standard of care."
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "id": "eu-pharma-law-180-days",
-   "kind": "news",
-   "date": "2026-12-04",
+   "id": "heat-killed-lactobacillus-sle-rct",
+   "kind": "paper",
+   "date": "2026-12-03",
    "added": "2026-12-10",
    "added_time": "07:00",
-   "source": "PharmTech",
-   "url": "https://www.pharmtech.com/view/eu-pharma-law-cuts-drug-reviews-to-180-days",
-   "title": "กฎหมายยาใหม่ของ EU ลงราชกิจจาฯ แล้ว ลดเวลาประเมินยาเหลือ 180 วัน",
-   "title_en": "EU pharma law published: centralized drug reviews cut to 180 days",
-   "key": "การปฏิรูปใหญ่สุดในรอบ 20 ปี ลดการประเมินจาก 210 เป็น 180 วัน มีผล 23 ธ.ค. 2026 และบังคับใช้เต็มธ.ค. 2028",
-   "key_en": "The biggest reform in 20+ years cuts reviews from 210 to 180 days; in force Dec 23, 2026, fully applied Dec 2028",
+   "source": "Inflammopharmacology (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43130681/",
+   "title": "RCT: โพรไบโอติกชนิดเชื้อตาย (heat-killed Lactobacillus) ลดความรุนแรงโรค SLE",
+   "title_en": "RCT: heat-killed Lactobacillus lowers lupus (SLE) disease activity",
+   "key": "เสริม heat-killed Lactobacillus LB 12 สัปดาห์ ลด SLEDAI-2K (P=0.038) และโปรตีนในปัสสาวะจาก 37.6 เหลือ 17.6",
+   "key_en": "12 weeks of heat-killed Lactobacillus LB lowered SLEDAI-2K (P=0.038) and urine protein ratio from 37.6 to 17.6",
    "tags": [
-    "reg",
-    "mfg"
+    "probio",
+    "research"
    ],
    "points": [
-    "EMA ระบุว่าข้อบังคับ (EU) 2026/2648 และ Directive (EU) 2026/2649 ลงใน Official Journal แล้ว ลงนาม 25 พ.ย. 2026",
-    "การประเมินทางวิทยาศาสตร์แบบ centralized ลดจาก 210 วันเหลือ 180 วัน",
-    "รวมคณะกรรมการวิทยาศาสตร์ด้านยาคน 5 ชุดเหลือ 2 ชุด คือ CHMP และ PRAC",
-    "มีผลบังคับ 23 ธ.ค. 2026 และใช้เต็มรูปแบบเดือน ธ.ค. 2028 พร้อมช่วงเปลี่ยนผ่าน 2 ปี",
-    "มาตรการป้องกันยาขาดแคลนมีผลทันที: เฝ้าระวังเข้มขึ้น บริษัทต้องแจ้งเร็วขึ้น และต้องมีแผนป้องกันการขาดแคลนสำหรับยาตามใบสั่งแพทย์",
-    "ต้องประเมินความเปราะบางของห่วงโซ่อุปทานยาจำเป็น ควบคู่กับ Critical Medicines Act",
-    "มี regulatory sandbox เริ่ม 24 ธ.ค. 2026 และ voucher ขยาย data exclusivity สำหรับยาต้านจุลชีพที่สำคัญ (EMA รับฟังความเห็นถึง 31 ม.ค. 2027)"
+    "การทดลองแบบสุ่ม open-label 12 สัปดาห์ จาก Ain Shams University ประเทศอียิปต์ (NCT05433857)",
+    "ผู้ป่วย SLE อายุ 18-65 ปี ที่ SLEDAI-2K มากกว่า 4 แบ่งเป็นกลุ่มได้ heat-killed Lactobacillus LB ร่วมยามาตรฐาน (n=20) กับยามาตรฐานอย่างเดียว (n=20)",
+    "กลุ่มโพรไบโอติกมี SLEDAI-2K ต่ำกว่าอย่างมีนัยสำคัญ (P=0.038) และคุณภาพชีวิต SLEQOL ดีขึ้น (P=0.017)",
+    "คะแนนปวด SF-MPQ ลดลง (P=0.011)",
+    "เฉพาะกลุ่มโพรไบโอติก: urine protein/creatinine ลดจาก 37.63 เป็น 17.6 (P=0.010) และ ESR ลดจาก 39.5 เป็น 27.5 (P=0.005)",
+    "ค่าทางซีรัมวิทยาไม่ต่างกันระหว่างกลุ่ม",
+    "ข้อจำกัด: ขนาดเล็ก 40 คน ไม่ปกปิด และติดตามเพียง 12 สัปดาห์ ผู้วิจัยเสนอเป็นการรักษาเสริม (postbiotic) ที่ปลอดภัย"
    ],
    "points_en": [
-    "EMA says Regulation (EU) 2026/2648 and Directive (EU) 2026/2649, signed Nov 25, 2026, are now in the Official Journal",
-    "Centralized scientific assessment falls from 210 to 180 days",
-    "Five human-medicine scientific committees are merged into two: CHMP and PRAC",
-    "Entry into force Dec 23, 2026, full application December 2028 after a 2-year implementation phase",
-    "Shortage measures apply immediately: tighter monitoring, earlier company reporting and mandatory shortage-prevention plans for prescription drugs",
-    "Supply-chain vulnerability evaluations are required for critical medicines, alongside the Critical Medicines Act",
-    "Regulatory sandboxes apply from Dec 24, 2026, plus a transferable data-exclusivity voucher for priority antimicrobials (EMA consultation to Jan 31, 2027)"
+    "A 12-week open-label randomized trial from Ain Shams University, Egypt (NCT05433857)",
+    "Adults 18-65 with SLE and SLEDAI-2K above 4 got heat-killed Lactobacillus LB plus standard care (n=20) or standard care alone (n=20)",
+    "The probiotic group had significantly lower SLEDAI-2K (P=0.038) and better SLEQOL quality of life (P=0.017)",
+    "SF-MPQ pain scores fell (P=0.011)",
+    "In the probiotic group only, urine protein/creatinine fell from 37.63 to 17.6 (P=0.010) and ESR from 39.5 to 27.5 (P=0.005)",
+    "Serological activity was comparable between groups",
+    "Caveats: small (40 patients), open-label and only 12 weeks; authors propose it as a safe adjunct (postbiotic)"
    ]
   },
   {
-   "id": "alvotech-drreddys-denosumab-us",
-   "kind": "news",
-   "date": "2026-12-04",
-   "source": "Pearce IP",
-   "url": "https://www.pearceip.law/2026/12/04/alvotech-dr-reddys-denosumab-biosimilars-approved-in-us/",
-   "title": "FDA อนุมัติไบโอซิมิลาร์ denosumab ของ Alvotech/Dr Reddy's แต่วันวางตลาดยังติดคดีสิทธิบัตร 31 ฉบับของ Amgen",
-   "title_en": "FDA approves Alvotech/Dr Reddy's denosumab biosimilars; launch clouded by Amgen patent suit",
-   "key": "อนุมัติ Sybdensi/Fidoncy วันที่ 4 ธ.ค. 2026 แต่ Amgen ฟ้องละเมิดสิทธิบัตร 31 ฉบับ ทำให้ยังไม่มีวันวางตลาด",
-   "key_en": "Sybdensi/Fidoncy approved Dec 4, 2026, but Amgen's 31-patent BPCIA suit leaves launch timing uncertain",
+   "id": "dcvax-l-ltfu-closed",
+   "kind": "trial",
+   "date": "2026-12-03",
+   "added": "2026-12-10",
+   "added_time": "07:00",
+   "source": "CancerNetwork",
+   "url": "https://www.cancernetwork.com/view/dcvax-l-phase-3-trial-closes-long-term-survival-follow-up-in-glioblastoma",
+   "title": "ปิดการติดตามระยะยาวเฟส 3 วัคซีนเดนไดรติกเซลล์ DCVax-L ในมะเร็งสมอง GBM",
+   "title_en": "DCVax-L Phase 3 closes long-term survival follow-up in glioblastoma",
+   "key": "47 จาก 331 คนรอดเกิน 5 ปี และ 19 คนยังมีชีวิตที่ 11-15 ปีหลังผ่าตัด ขณะ MHRA อังกฤษยังพิจารณาทะเบียน",
+   "key_en": "47 of 331 patients survived over 5 years and 19 were alive at 11-15 years; UK MHRA review is ongoing",
    "tags": [
-    "biosim",
-    "patent",
-    "mab",
-    "fda",
-    "reg",
-    "asia"
+    "dc",
+    "io",
+    "onc",
+    "cgt"
    ],
    "points": [
-    "วันที่ 4 ธ.ค. 2026 FDA อนุมัติ AVT03 ในชื่อ Sybdensi และ Fidoncy (denosumab) ไบโอซิมิลาร์ของ Prolia และ Xgeva ของ Amgen",
-    "FDA เคยออก Complete Response Letter ม.ค. 2026 จากการตรวจโรงงาน Reykjavik ของ Alvotech (ก.ค. 2025) ซึ่งกระทบ golimumab (AVT05) และ aflibercept (AVT06) ด้วย",
-    "Alvotech ยื่นใหม่ มิ.ย. 2026 FDA ปิดการตรวจโรงงาน ก.ค. 2026 และ AVT03, AVT05, AVT06 ได้รับอนุมัติพร้อมกันวันที่ 4 ธ.ค.",
-    "Alvotech พัฒนาและผลิต ส่วน Dr Reddy's (อินเดีย) ขายแต่เพียงผู้เดียวในสหรัฐฯ ผ่านทีมขายของตัวเองเป็นครั้งแรก ตามข้อตกลง พ.ค. 2024",
-    "Amgen ฟ้องตาม BPCIA ที่ศาลรัฐ New Jersey เมื่อ พ.ย. 2025 อ้างละเมิดสิทธิบัตรสหรัฐฯ 31 ฉบับ ครอบคลุมตัวยา สูตร และวิธีผลิต คดียังดำเนินอยู่",
-    "สหรัฐฯ มีไบโอซิมิลาร์ denosumab แล้วหลายราย เช่น Sandoz, Celltrion, Fresenius Kabi, Henlius/Organon, Biocon, Hikma และ Accord ซึ่งบางรายวางตลาดได้หลังตกลงกับ Amgen",
-    "ในยุโรป AVT03 ได้รับอนุมัติตั้งแต่ พ.ย. 2025 จำหน่ายผ่าน STADA และ Dr Reddy's"
+    "Northwest Biotherapeutics ปิดการติดตามระยะยาวของเฟส 3 DCVax-L (NCT00045968) เมื่อ 2 ธ.ค. 2026 ราว 11 ปีหลังรับผู้ป่วยรายสุดท้าย",
+    "DCVax-L คือวัคซีนเดนไดรติกเซลล์ของผู้ป่วยเองที่โหลดด้วย tumor lysate",
+    "สุ่ม 331 คน GBM วินิจฉัยใหม่ 2:1 (232 vs 99) ใน 94 ศูนย์ 4 ประเทศ แต่กลุ่มยาหลอกส่วนใหญ่ข้ามมารับวัคซีน",
+    "47 คนรอดชีวิตเกิน 5 ปี และ 19 คนรายงานว่ายังมีชีวิตที่ 11-15 ปีหลังผ่าตัด (ข้อมูลเบื้องต้น)",
+    "ผล JAMA Oncology 2023: median OS 19.3 vs 16.5 เดือนเทียบกลุ่มควบคุมภายนอก (HR 0.80) และรอด 5 ปี 13.0% vs 5.7%",
+    "ข้อจำกัด: ใช้กลุ่มควบคุมภายนอกแทนกลุ่มยาหลอก ซึ่งถูกวิจารณ์ด้านความน่าเชื่อถือ",
+    "MHRA ของอังกฤษกำลังพิจารณาคำขอทะเบียน DCVax-L แยกจากการปิดติดตามนี้"
    ],
    "points_en": [
-    "On Dec 4, 2026 the FDA approved AVT03 as Sybdensi and Fidoncy (denosumab), biosimilars to Amgen's Prolia and Xgeva.",
-    "A January 2026 CRL cited a July 2025 inspection of Alvotech's Reykjavik site, which also hit golimumab (AVT05) and aflibercept (AVT06).",
-    "Alvotech resubmitted in June 2026, FDA closed the inspection in July, and AVT03, AVT05 and AVT06 were all approved on Dec 4.",
-    "Alvotech develops and manufactures; India's Dr Reddy's commercialises exclusively in the US, its first biosimilar sold through its own US infrastructure (May 2024 deal).",
-    "Amgen sued under the BPCIA in New Jersey in November 2025, alleging infringement of 31 US patents on the molecule, compositions and manufacturing; the case is ongoing.",
-    "The US already has denosumab biosimilars from Sandoz, Celltrion, Fresenius Kabi, Henlius/Organon, Biocon, Hikma and Accord, some launched after Amgen settlements.",
-    "In Europe AVT03 was approved in November 2025 and is sold via STADA and Dr Reddy's."
-   ],
-   "added": "2026-12-09"
+    "Northwest Biotherapeutics closed long-term follow-up of the DCVax-L Phase 3 (NCT00045968) on Dec 2, 2026, about 11 years after last enrollment",
+    "DCVax-L is an autologous tumor lysate-loaded dendritic cell vaccine",
+    "331 newly diagnosed GBM patients were randomized 2:1 (232 vs 99) at 94 sites in 4 countries; most placebo patients crossed over",
+    "47 patients survived more than 5 years, and 19 were reported alive 11-15 years after surgery (preliminary)",
+    "JAMA Oncology 2023: median OS 19.3 vs 16.5 months vs external controls (HR 0.80); 5-year survival 13.0% vs 5.7%",
+    "Caveat: efficacy relied on external rather than concurrent placebo controls, a source of criticism",
+    "The UK MHRA is reviewing the DCVax-L marketing application, separately from this closure"
+   ]
   },
   {
    "id": "tirabrutinib-pcnsl",
@@ -4010,78 +4395,6 @@
    ]
   },
   {
-   "id": "heat-killed-lactobacillus-sle-rct",
-   "kind": "paper",
-   "date": "2026-12-03",
-   "added": "2026-12-10",
-   "added_time": "07:00",
-   "source": "Inflammopharmacology (PubMed)",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43130681/",
-   "title": "RCT: โพรไบโอติกชนิดเชื้อตาย (heat-killed Lactobacillus) ลดความรุนแรงโรค SLE",
-   "title_en": "RCT: heat-killed Lactobacillus lowers lupus (SLE) disease activity",
-   "key": "เสริม heat-killed Lactobacillus LB 12 สัปดาห์ ลด SLEDAI-2K (P=0.038) และโปรตีนในปัสสาวะจาก 37.6 เหลือ 17.6",
-   "key_en": "12 weeks of heat-killed Lactobacillus LB lowered SLEDAI-2K (P=0.038) and urine protein ratio from 37.6 to 17.6",
-   "tags": [
-    "probio",
-    "research"
-   ],
-   "points": [
-    "การทดลองแบบสุ่ม open-label 12 สัปดาห์ จาก Ain Shams University ประเทศอียิปต์ (NCT05433857)",
-    "ผู้ป่วย SLE อายุ 18-65 ปี ที่ SLEDAI-2K มากกว่า 4 แบ่งเป็นกลุ่มได้ heat-killed Lactobacillus LB ร่วมยามาตรฐาน (n=20) กับยามาตรฐานอย่างเดียว (n=20)",
-    "กลุ่มโพรไบโอติกมี SLEDAI-2K ต่ำกว่าอย่างมีนัยสำคัญ (P=0.038) และคุณภาพชีวิต SLEQOL ดีขึ้น (P=0.017)",
-    "คะแนนปวด SF-MPQ ลดลง (P=0.011)",
-    "เฉพาะกลุ่มโพรไบโอติก: urine protein/creatinine ลดจาก 37.63 เป็น 17.6 (P=0.010) และ ESR ลดจาก 39.5 เป็น 27.5 (P=0.005)",
-    "ค่าทางซีรัมวิทยาไม่ต่างกันระหว่างกลุ่ม",
-    "ข้อจำกัด: ขนาดเล็ก 40 คน ไม่ปกปิด และติดตามเพียง 12 สัปดาห์ ผู้วิจัยเสนอเป็นการรักษาเสริม (postbiotic) ที่ปลอดภัย"
-   ],
-   "points_en": [
-    "A 12-week open-label randomized trial from Ain Shams University, Egypt (NCT05433857)",
-    "Adults 18-65 with SLE and SLEDAI-2K above 4 got heat-killed Lactobacillus LB plus standard care (n=20) or standard care alone (n=20)",
-    "The probiotic group had significantly lower SLEDAI-2K (P=0.038) and better SLEQOL quality of life (P=0.017)",
-    "SF-MPQ pain scores fell (P=0.011)",
-    "In the probiotic group only, urine protein/creatinine fell from 37.63 to 17.6 (P=0.010) and ESR from 39.5 to 27.5 (P=0.005)",
-    "Serological activity was comparable between groups",
-    "Caveats: small (40 patients), open-label and only 12 weeks; authors propose it as a safe adjunct (postbiotic)"
-   ]
-  },
-  {
-   "id": "dcvax-l-ltfu-closed",
-   "kind": "trial",
-   "date": "2026-12-03",
-   "added": "2026-12-10",
-   "added_time": "07:00",
-   "source": "CancerNetwork",
-   "url": "https://www.cancernetwork.com/view/dcvax-l-phase-3-trial-closes-long-term-survival-follow-up-in-glioblastoma",
-   "title": "ปิดการติดตามระยะยาวเฟส 3 วัคซีนเดนไดรติกเซลล์ DCVax-L ในมะเร็งสมอง GBM",
-   "title_en": "DCVax-L Phase 3 closes long-term survival follow-up in glioblastoma",
-   "key": "47 จาก 331 คนรอดเกิน 5 ปี และ 19 คนยังมีชีวิตที่ 11-15 ปีหลังผ่าตัด ขณะ MHRA อังกฤษยังพิจารณาทะเบียน",
-   "key_en": "47 of 331 patients survived over 5 years and 19 were alive at 11-15 years; UK MHRA review is ongoing",
-   "tags": [
-    "dc",
-    "io",
-    "onc",
-    "cgt"
-   ],
-   "points": [
-    "Northwest Biotherapeutics ปิดการติดตามระยะยาวของเฟส 3 DCVax-L (NCT00045968) เมื่อ 2 ธ.ค. 2026 ราว 11 ปีหลังรับผู้ป่วยรายสุดท้าย",
-    "DCVax-L คือวัคซีนเดนไดรติกเซลล์ของผู้ป่วยเองที่โหลดด้วย tumor lysate",
-    "สุ่ม 331 คน GBM วินิจฉัยใหม่ 2:1 (232 vs 99) ใน 94 ศูนย์ 4 ประเทศ แต่กลุ่มยาหลอกส่วนใหญ่ข้ามมารับวัคซีน",
-    "47 คนรอดชีวิตเกิน 5 ปี และ 19 คนรายงานว่ายังมีชีวิตที่ 11-15 ปีหลังผ่าตัด (ข้อมูลเบื้องต้น)",
-    "ผล JAMA Oncology 2023: median OS 19.3 vs 16.5 เดือนเทียบกลุ่มควบคุมภายนอก (HR 0.80) และรอด 5 ปี 13.0% vs 5.7%",
-    "ข้อจำกัด: ใช้กลุ่มควบคุมภายนอกแทนกลุ่มยาหลอก ซึ่งถูกวิจารณ์ด้านความน่าเชื่อถือ",
-    "MHRA ของอังกฤษกำลังพิจารณาคำขอทะเบียน DCVax-L แยกจากการปิดติดตามนี้"
-   ],
-   "points_en": [
-    "Northwest Biotherapeutics closed long-term follow-up of the DCVax-L Phase 3 (NCT00045968) on Dec 2, 2026, about 11 years after last enrollment",
-    "DCVax-L is an autologous tumor lysate-loaded dendritic cell vaccine",
-    "331 newly diagnosed GBM patients were randomized 2:1 (232 vs 99) at 94 sites in 4 countries; most placebo patients crossed over",
-    "47 patients survived more than 5 years, and 19 were reported alive 11-15 years after surgery (preliminary)",
-    "JAMA Oncology 2023: median OS 19.3 vs 16.5 months vs external controls (HR 0.80); 5-year survival 13.0% vs 5.7%",
-    "Caveat: efficacy relied on external rather than concurrent placebo controls, a source of criticism",
-    "The UK MHRA is reviewing the DCVax-L marketing application, separately from this closure"
-   ]
-  },
-  {
    "id": "china-outlicensing-nov",
    "kind": "news",
    "date": "2026-12-03",
@@ -4118,6 +4431,40 @@
     "Standout modalities: ADCs, T-cell engagers, bispecifics, in vivo CAR-T and AI-driven discovery (the report itself offers no trend analysis)"
    ],
    "added": "2026-12-08"
+  },
+  {
+   "id": "alterome-series-c-kras",
+   "kind": "news",
+   "date": "2026-12-02",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
+   "title": "Alterome ระดมทุน Series C สูงสุด 140 ล้านดอลลาร์ พัฒนายา KRAS รุ่นใหม่",
+   "title_en": "Alterome raises up to $140M for a next-generation KRAS drug",
+   "key": "ALTA3263 + cetuximab ให้อัตราตอบสนอง 31% ในมะเร็งลำไส้ใหญ่ระยะลุกลาม",
+   "key_en": "ALTA3263 plus cetuximab produced 31% responses in advanced colorectal cancer",
+   "tags": [
+    "deal",
+    "onc"
+   ],
+   "points": [
+    "Alterome Therapeutics (ซานดิเอโก) ระดมทุน Series C สูงสุด 140 ล้านดอลลาร์ นำโดย Boxer Capital, Goldman Sachs Alternatives และ Nextech ร่วมกับ Deerfield, OrbiMed และอีกหลายราย",
+    "ยาหลัก ALTA3263 จับ KRAS โดยตรง และไม่จับ HRAS/NRAS ซึ่งอาจลดผลข้างเคียงอย่างผื่นและการอักเสบในปาก/ทางเดินอาหาร",
+    "บริษัทระบุว่ายาทำงานได้ทั้ง KRAS สถานะ 'on' และ 'off'",
+    "ข้อมูลระยะแรกเดือน พ.ย.: ALTA3263 + cetuximab ให้การตอบสนอง 31% ในผู้ป่วยมะเร็งลำไส้ใหญ่ระยะลุกลาม/แพร่กระจาย",
+    "กำลังทดสอบเป็นยาเดี่ยวในมะเร็งตับอ่อนชนิดที่พบบ่อยที่สุดด้วย",
+    "คู่แข่ง: Rasonque ของ Revolution Medicines ได้รับอนุมัติ ส.ค. 2026 ในมะเร็งตับอ่อน (รอดชีวิตเกือบสองเท่าเทียบเคมีบำบัด) แต่ได้ผลน้อยกว่าใน KRAS G12D ส่วน Verastem และ Erasca กำลังเข้าสู่ Phase 3",
+    "มะเร็งลำไส้ใหญ่ราวครึ่งหนึ่งมีการกลายพันธุ์ KRAS แต่มียาเป้า KRAS อนุมัติเพียงตัวเดียว และใช้ได้หลังการรักษา 2 สูตร"
+   ],
+   "points_en": [
+    "San Diego-based Alterome raised up to $140M in a Series C led by Boxer Capital, Goldman Sachs Alternatives and Nextech, joined by Deerfield, OrbiMed and others.",
+    "Lead drug ALTA3263 binds KRAS directly while sparing HRAS/NRAS, which could reduce rash and mouth/GI inflammation.",
+    "The company says it works against KRAS in both 'on' and 'off' states.",
+    "Early data in November: ALTA3263 + cetuximab produced responses in 31% of patients with advanced metastatic colorectal cancer.",
+    "It is also being tested as monotherapy in the most common form of pancreatic cancer.",
+    "Competition: RevMed's Rasonque was approved in August 2026 in pancreatic cancer (nearly doubled survival vs chemo) but works less well in G12D; Verastem and Erasca are moving to Phase 3.",
+    "About half of colorectal cancers carry a KRAS mutation, yet only one KRAS drug is approved there, and only after two prior lines."
+   ],
+   "added": "2026-12-09"
   },
   {
    "id": "uconn-synbiotic-grant",
@@ -4260,77 +4607,6 @@
    ]
   },
   {
-   "id": "alterome-series-c-kras",
-   "kind": "news",
-   "date": "2026-12-02",
-   "source": "BioPharma Dive",
-   "url": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
-   "title": "Alterome ระดมทุน Series C สูงสุด 140 ล้านดอลลาร์ พัฒนายา KRAS รุ่นใหม่",
-   "title_en": "Alterome raises up to $140M for a next-generation KRAS drug",
-   "key": "ALTA3263 + cetuximab ให้อัตราตอบสนอง 31% ในมะเร็งลำไส้ใหญ่ระยะลุกลาม",
-   "key_en": "ALTA3263 plus cetuximab produced 31% responses in advanced colorectal cancer",
-   "tags": [
-    "deal",
-    "onc"
-   ],
-   "points": [
-    "Alterome Therapeutics (ซานดิเอโก) ระดมทุน Series C สูงสุด 140 ล้านดอลลาร์ นำโดย Boxer Capital, Goldman Sachs Alternatives และ Nextech ร่วมกับ Deerfield, OrbiMed และอีกหลายราย",
-    "ยาหลัก ALTA3263 จับ KRAS โดยตรง และไม่จับ HRAS/NRAS ซึ่งอาจลดผลข้างเคียงอย่างผื่นและการอักเสบในปาก/ทางเดินอาหาร",
-    "บริษัทระบุว่ายาทำงานได้ทั้ง KRAS สถานะ 'on' และ 'off'",
-    "ข้อมูลระยะแรกเดือน พ.ย.: ALTA3263 + cetuximab ให้การตอบสนอง 31% ในผู้ป่วยมะเร็งลำไส้ใหญ่ระยะลุกลาม/แพร่กระจาย",
-    "กำลังทดสอบเป็นยาเดี่ยวในมะเร็งตับอ่อนชนิดที่พบบ่อยที่สุดด้วย",
-    "คู่แข่ง: Rasonque ของ Revolution Medicines ได้รับอนุมัติ ส.ค. 2026 ในมะเร็งตับอ่อน (รอดชีวิตเกือบสองเท่าเทียบเคมีบำบัด) แต่ได้ผลน้อยกว่าใน KRAS G12D ส่วน Verastem และ Erasca กำลังเข้าสู่ Phase 3",
-    "มะเร็งลำไส้ใหญ่ราวครึ่งหนึ่งมีการกลายพันธุ์ KRAS แต่มียาเป้า KRAS อนุมัติเพียงตัวเดียว และใช้ได้หลังการรักษา 2 สูตร"
-   ],
-   "points_en": [
-    "San Diego-based Alterome raised up to $140M in a Series C led by Boxer Capital, Goldman Sachs Alternatives and Nextech, joined by Deerfield, OrbiMed and others.",
-    "Lead drug ALTA3263 binds KRAS directly while sparing HRAS/NRAS, which could reduce rash and mouth/GI inflammation.",
-    "The company says it works against KRAS in both 'on' and 'off' states.",
-    "Early data in November: ALTA3263 + cetuximab produced responses in 31% of patients with advanced metastatic colorectal cancer.",
-    "It is also being tested as monotherapy in the most common form of pancreatic cancer.",
-    "Competition: RevMed's Rasonque was approved in August 2026 in pancreatic cancer (nearly doubled survival vs chemo) but works less well in G12D; Verastem and Erasca are moving to Phase 3.",
-    "About half of colorectal cancers carry a KRAS mutation, yet only one KRAS drug is approved there, and only after two prior lines."
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "id": "wuxi-hangzhou-hp",
-   "kind": "mfg",
-   "date": "2026-12-01",
-   "source": "Fierce Pharma",
-   "url": "https://www.fiercepharma.com/manufacturing/wuxi-biologics-add-first-commercial-high-potency-plant-hangzhou-site-buyout",
-   "title": "WuXi Biologics ซื้อไซต์ผลิตในหางโจว เพิ่มโรงงานผลิต ADC แบบ high-potency เชิงพาณิชย์แห่งแรก",
-   "title_en": "WuXi Biologics adds first commercial high-potency plant in Hangzhou site buyout",
-   "key": "WuXi เพิ่มกำลังผลิต drug substance 20% เป็นกว่า 600,000 ลิตร พร้อมโรงงาน ADC แห่งแรก",
-   "key_en": "WuXi lifts drug substance capacity 20% to over 600,000 L, adding its first commercial ADC plant",
-   "tags": [
-    "mfg",
-    "mab",
-    "asia"
-   ],
-   "points": [
-    "WuXi Biologics ซื้อไซต์ผลิตทั้ง drug substance และ drug product ใน Hangzhou Biotech Valley ติดสนามบินหางโจว (ประกาศ 1 ธ.ค. 2026) ไม่เปิดเผยผู้ขายและราคา",
-    "พื้นที่ราว 70,000 ตร.ม. มีโรงงาน biologics 3 แห่ง กำลังผลิตรวมราว 90,000 ลิตร",
-    "มีสายบรรจุปลอดเชื้อ 3 สาย (cartridge, prefilled syringe และ vial ทั้งน้ำและผงแห้ง) โดยสาย cartridge เป็นสายแรกของบริษัท",
-    "โรงงานเชิงพาณิชย์แห่งหนึ่งจะเป็นโรงงานแรกของ WuXi Bio ที่ทุ่มให้ biologics ฤทธิ์สูง รวม ADC และ bioconjugate",
-    "โรงงานคลินิก 2 แห่งเพิ่มราว 300 batch ต่อปี ทำให้รับโปรเจกต์คลินิกใหม่ได้ 400 โปรเจกต์ต่อปี โดยแห่งแรกเริ่มปี 2027",
-    "กำลังผลิต drug substance ทั่วโลกของบริษัทเพิ่มราว 20% เป็นกว่า 600,000 ลิตร",
-    "บริษัทมี backlog รวม 25.1 พันล้านดอลลาร์ จากกว่า 1,000 โปรเจกต์ และเพิ่งเซ็นดีลพัฒนา biosimilar สูงสุด 37 ตัวกับ Fresenius",
-    "ก่อนหน้านี้ WuXi XDC ถือหุ้น 60% ใน BioDlink และ WuXi Bio ซื้อสินทรัพย์การผลิตของ Transcenta ในหางโจว"
-   ],
-   "points_en": [
-    "WuXi Biologics bought a drug substance and drug product site in Hangzhou Biotech Valley by the airport (announced Dec 1, 2026); seller and price undisclosed",
-    "About 70,000 m² with three biologics facilities totaling about 90,000 L",
-    "Three sterile lines (cartridges, prefilled syringes, liquid and lyophilized vials); the cartridge line is WuXi Bio’s first",
-    "One commercial facility will be WuXi Bio’s first dedicated to high-potency biologics, including ADCs and bioconjugates",
-    "Two clinical facilities add about 300 batches a year, doubling capacity to 400 new clinical projects; the first starts in 2027",
-    "Global drug substance capacity rises about 20% to over 600,000 L",
-    "Backlog of $25.1 billion across 1,000+ projects; a new deal with Fresenius covers up to 37 biosimilars",
-    "Earlier, WuXi XDC took 60% of BioDlink and WuXi Bio bought Transcenta’s Hangzhou manufacturing assets"
-   ],
-   "added": "2026-12-08"
-  },
-  {
    "id": "umoja-ubvv500-first-patient",
    "kind": "trial",
    "date": "2026-12-01",
@@ -4433,6 +4709,43 @@
    "added": "2026-12-09"
   },
   {
+   "id": "wuxi-hangzhou-hp",
+   "kind": "mfg",
+   "date": "2026-12-01",
+   "source": "Fierce Pharma",
+   "url": "https://www.fiercepharma.com/manufacturing/wuxi-biologics-add-first-commercial-high-potency-plant-hangzhou-site-buyout",
+   "title": "WuXi Biologics ซื้อไซต์ผลิตในหางโจว เพิ่มโรงงานผลิต ADC แบบ high-potency เชิงพาณิชย์แห่งแรก",
+   "title_en": "WuXi Biologics adds first commercial high-potency plant in Hangzhou site buyout",
+   "key": "WuXi เพิ่มกำลังผลิต drug substance 20% เป็นกว่า 600,000 ลิตร พร้อมโรงงาน ADC แห่งแรก",
+   "key_en": "WuXi lifts drug substance capacity 20% to over 600,000 L, adding its first commercial ADC plant",
+   "tags": [
+    "mfg",
+    "mab",
+    "asia"
+   ],
+   "points": [
+    "WuXi Biologics ซื้อไซต์ผลิตทั้ง drug substance และ drug product ใน Hangzhou Biotech Valley ติดสนามบินหางโจว (ประกาศ 1 ธ.ค. 2026) ไม่เปิดเผยผู้ขายและราคา",
+    "พื้นที่ราว 70,000 ตร.ม. มีโรงงาน biologics 3 แห่ง กำลังผลิตรวมราว 90,000 ลิตร",
+    "มีสายบรรจุปลอดเชื้อ 3 สาย (cartridge, prefilled syringe และ vial ทั้งน้ำและผงแห้ง) โดยสาย cartridge เป็นสายแรกของบริษัท",
+    "โรงงานเชิงพาณิชย์แห่งหนึ่งจะเป็นโรงงานแรกของ WuXi Bio ที่ทุ่มให้ biologics ฤทธิ์สูง รวม ADC และ bioconjugate",
+    "โรงงานคลินิก 2 แห่งเพิ่มราว 300 batch ต่อปี ทำให้รับโปรเจกต์คลินิกใหม่ได้ 400 โปรเจกต์ต่อปี โดยแห่งแรกเริ่มปี 2027",
+    "กำลังผลิต drug substance ทั่วโลกของบริษัทเพิ่มราว 20% เป็นกว่า 600,000 ลิตร",
+    "บริษัทมี backlog รวม 25.1 พันล้านดอลลาร์ จากกว่า 1,000 โปรเจกต์ และเพิ่งเซ็นดีลพัฒนา biosimilar สูงสุด 37 ตัวกับ Fresenius",
+    "ก่อนหน้านี้ WuXi XDC ถือหุ้น 60% ใน BioDlink และ WuXi Bio ซื้อสินทรัพย์การผลิตของ Transcenta ในหางโจว"
+   ],
+   "points_en": [
+    "WuXi Biologics bought a drug substance and drug product site in Hangzhou Biotech Valley by the airport (announced Dec 1, 2026); seller and price undisclosed",
+    "About 70,000 m² with three biologics facilities totaling about 90,000 L",
+    "Three sterile lines (cartridges, prefilled syringes, liquid and lyophilized vials); the cartridge line is WuXi Bio’s first",
+    "One commercial facility will be WuXi Bio’s first dedicated to high-potency biologics, including ADCs and bioconjugates",
+    "Two clinical facilities add about 300 batches a year, doubling capacity to 400 new clinical projects; the first starts in 2027",
+    "Global drug substance capacity rises about 20% to over 600,000 L",
+    "Backlog of $25.1 billion across 1,000+ projects; a new deal with Fresenius covers up to 37 biosimilars",
+    "Earlier, WuXi XDC took 60% of BioDlink and WuXi Bio bought Transcenta’s Hangzhou manufacturing assets"
+   ],
+   "added": "2026-12-08"
+  },
+  {
    "id": "dc-pedglio-apheresis",
    "kind": "paper",
    "date": "2026-12-01",
@@ -4502,6 +4815,76 @@
    ]
   },
   {
+   "id": "legend-lb2505-invivo-cart",
+   "kind": "trial",
+   "date": "2026-11-30",
+   "source": "NuAxia / Legend Biotech",
+   "url": "https://www.nuaxia.com/post/legend-biotech-doses-first-patient-in-clinical-trial-of-in-vivo-bcma-targeted-car-t-therapy-for-mult",
+   "title": "Legend Biotech ให้ยาผู้ป่วยรายแรกด้วย in vivo CAR-T เป้า BCMA (LB2505) ในจีน",
+   "title_en": "Legend Biotech doses first patient with in vivo BCMA CAR-T LB2505 in China",
+   "key": "LB2505 สร้าง CAR-T ในร่างกายผู้ป่วยมัยอีโลมา เริ่ม Phase 1 (NCT07399444) วันที่ 30 พ.ย. 2026",
+   "key_en": "LB2505 generates CAR-T cells inside myeloma patients; Phase 1 (NCT07399444) dosed Nov 30, 2026",
+   "tags": [
+    "car-t",
+    "cgt",
+    "modality",
+    "asia",
+    "onc"
+   ],
+   "points": [
+    "Legend Biotech ประกาศ 30 พ.ย. 2026 ว่าให้ยาผู้ป่วยรายแรกด้วย LB2505",
+    "LB2505 เป็น in vivo CAR-T เป้า BCMA ออกแบบให้สร้าง CAR-T ภายในร่างกายผู้ป่วยโดยตรง",
+    "เป้าหมายคือลดขั้นตอนการผลิตเซลล์นอกร่างกายแบบ CAR-T autologous ทั่วไป",
+    "เป็นการศึกษา Phase 1 แบบ investigator-initiated, open-label, dose-escalation ในมัยอีโลมาที่กลับเป็นซ้ำ/ดื้อยา ที่ประเทศจีน (NCT07399444)",
+    "วัตถุประสงค์: ความปลอดภัย การทนยา และฤทธิ์ต้านมะเร็งเบื้องต้น",
+    "ยังไม่เปิดเผยชนิด vector/ระบบนำส่ง ขนาดยา หรือข้อมูลก่อนหน้า Legend เป็นผู้พัฒนาร่วม Carvykti กับ J&J"
+   ],
+   "points_en": [
+    "Legend Biotech announced on Nov 30, 2026 that the first patient was dosed with LB2505.",
+    "LB2505 is a BCMA-targeted in vivo CAR-T designed to generate CAR-T cells directly inside the patient.",
+    "It aims to avoid ex vivo manufacturing steps of conventional autologous CAR-T.",
+    "An investigator-initiated, open-label Phase 1 dose-escalation study in relapsed/refractory myeloma in China (NCT07399444).",
+    "Objectives: safety, tolerability and preliminary antitumour activity.",
+    "Vector/delivery platform, doses and prior data were not disclosed; Legend co-developed Carvykti with J&J."
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "bayer-hansoh-hs20122-adc",
+   "kind": "news",
+   "date": "2026-11-30",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
+   "title": "Bayer จ่าย 150 ล้านดอลลาร์ล่วงหน้า ซื้อสิทธิ์ ADC สองเป้า EGFR/c-MET จาก Hansoh ของจีน",
+   "title_en": "Bayer pays $150M upfront for Hansoh's EGFR/c-MET bispecific ADC",
+   "key": "Bayer จ่าย 150 ล้านดอลลาร์ล่วงหน้า + สูงสุด 3.1 พันล้านดอลลาร์ สำหรับ HS-20122 ADC เป้า EGFR และ c-MET",
+   "key_en": "Bayer pays $150M upfront plus up to $3.1B for HS-20122, an EGFR x c-MET ADC",
+   "tags": [
+    "deal",
+    "asia",
+    "modality",
+    "mab",
+    "onc"
+   ],
+   "points": [
+    "Bayer จ่ายเงินล่วงหน้า 150 ล้านดอลลาร์ให้ Hansoh Pharma (เซี่ยงไฮ้) และอาจจ่ายเพิ่มได้อีกสูงสุด 3.1 พันล้านดอลลาร์",
+    "Bayer ได้สิทธิ์ความเป็นเจ้าของส่วนใหญ่ของยา HS-20122",
+    "HS-20122 เป็น antibody-drug conjugate แบบ 'สองลำกล้อง' ที่จับโปรตีนมะเร็ง EGFR และ c-MET",
+    "Hansoh นำเสนอข้อมูล Phase 1 ในเดือน ต.ค. และมองศักยภาพในเนื้องอกแข็งหลายชนิด รวมถึง NSCLC",
+    "เป็นดีล cross-border licensing ครั้งที่ 6 ของ Hansoh นับตั้งแต่ต้นปี 2025 ตามข้อมูล BioPharma Dive",
+    "ในข่าวเดียวกัน FDA ขยายเวลาพิจารณา povetacicept ของ Vertex (IgA nephropathy) ไปเป็น 28 ก.พ. 2027 และรับคำขอ darovasertib + crizotinib ของ Ideaya (PDUFA 30 พ.ค. 2027)"
+   ],
+   "points_en": [
+    "Bayer pays Shanghai-based Hansoh Pharma $150M upfront, with up to $3.1B more possible.",
+    "Bayer gets most ownership rights to HS-20122.",
+    "HS-20122 is a 'double-barreled' antibody-drug conjugate aimed at EGFR and c-MET.",
+    "Hansoh presented Phase 1 data in October and sees potential in multiple solid tumors including NSCLC.",
+    "It is Hansoh's sixth cross-border licensing deal since the start of 2025, per BioPharma Dive data.",
+    "In the same roundup, FDA extended Vertex's povetacicept (IgA nephropathy) review to Feb 28, 2027, and accepted Ideaya's darovasertib + crizotinib NDA (PDUFA May 30, 2027)."
+   ],
+   "added": "2026-12-09"
+  },
+  {
    "id": "zidesamtinib",
    "date": "2026-11-30",
    "source": "OncLive",
@@ -4536,41 +4919,6 @@
     "Common side effects: peripheral edema, weight gain, raised CPK, taste change and raised AST",
     "Dose reductions 11%, discontinuations 1%"
    ]
-  },
-  {
-   "id": "legend-lb2505-invivo-cart",
-   "kind": "trial",
-   "date": "2026-11-30",
-   "source": "NuAxia / Legend Biotech",
-   "url": "https://www.nuaxia.com/post/legend-biotech-doses-first-patient-in-clinical-trial-of-in-vivo-bcma-targeted-car-t-therapy-for-mult",
-   "title": "Legend Biotech ให้ยาผู้ป่วยรายแรกด้วย in vivo CAR-T เป้า BCMA (LB2505) ในจีน",
-   "title_en": "Legend Biotech doses first patient with in vivo BCMA CAR-T LB2505 in China",
-   "key": "LB2505 สร้าง CAR-T ในร่างกายผู้ป่วยมัยอีโลมา เริ่ม Phase 1 (NCT07399444) วันที่ 30 พ.ย. 2026",
-   "key_en": "LB2505 generates CAR-T cells inside myeloma patients; Phase 1 (NCT07399444) dosed Nov 30, 2026",
-   "tags": [
-    "car-t",
-    "cgt",
-    "modality",
-    "asia",
-    "onc"
-   ],
-   "points": [
-    "Legend Biotech ประกาศ 30 พ.ย. 2026 ว่าให้ยาผู้ป่วยรายแรกด้วย LB2505",
-    "LB2505 เป็น in vivo CAR-T เป้า BCMA ออกแบบให้สร้าง CAR-T ภายในร่างกายผู้ป่วยโดยตรง",
-    "เป้าหมายคือลดขั้นตอนการผลิตเซลล์นอกร่างกายแบบ CAR-T autologous ทั่วไป",
-    "เป็นการศึกษา Phase 1 แบบ investigator-initiated, open-label, dose-escalation ในมัยอีโลมาที่กลับเป็นซ้ำ/ดื้อยา ที่ประเทศจีน (NCT07399444)",
-    "วัตถุประสงค์: ความปลอดภัย การทนยา และฤทธิ์ต้านมะเร็งเบื้องต้น",
-    "ยังไม่เปิดเผยชนิด vector/ระบบนำส่ง ขนาดยา หรือข้อมูลก่อนหน้า Legend เป็นผู้พัฒนาร่วม Carvykti กับ J&J"
-   ],
-   "points_en": [
-    "Legend Biotech announced on Nov 30, 2026 that the first patient was dosed with LB2505.",
-    "LB2505 is a BCMA-targeted in vivo CAR-T designed to generate CAR-T cells directly inside the patient.",
-    "It aims to avoid ex vivo manufacturing steps of conventional autologous CAR-T.",
-    "An investigator-initiated, open-label Phase 1 dose-escalation study in relapsed/refractory myeloma in China (NCT07399444).",
-    "Objectives: safety, tolerability and preliminary antitumour activity.",
-    "Vector/delivery platform, doses and prior data were not disclosed; Legend co-developed Carvykti with J&J."
-   ],
-   "added": "2026-12-09"
   },
   {
    "id": "fda-leadership",
@@ -4608,37 +4956,37 @@
    ]
   },
   {
-   "id": "bayer-hansoh-hs20122-adc",
-   "kind": "news",
-   "date": "2026-11-30",
-   "source": "BioPharma Dive",
-   "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
-   "title": "Bayer จ่าย 150 ล้านดอลลาร์ล่วงหน้า ซื้อสิทธิ์ ADC สองเป้า EGFR/c-MET จาก Hansoh ของจีน",
-   "title_en": "Bayer pays $150M upfront for Hansoh's EGFR/c-MET bispecific ADC",
-   "key": "Bayer จ่าย 150 ล้านดอลลาร์ล่วงหน้า + สูงสุด 3.1 พันล้านดอลลาร์ สำหรับ HS-20122 ADC เป้า EGFR และ c-MET",
-   "key_en": "Bayer pays $150M upfront plus up to $3.1B for HS-20122, an EGFR x c-MET ADC",
+   "id": "bayer-beijing-500m-plant",
+   "kind": "mfg",
+   "date": "2026-11-27",
+   "source": "pharmaphorum",
+   "url": "https://pharmaphorum.com/news/bayer-deepens-china-commitment-eu500m-beijing-manufacturing-expansion",
+   "title": "Bayer ลงทุนสูงสุด 500 ล้านยูโร ขยายโรงงานยาปักกิ่ง รองรับยามะเร็ง high-potency",
+   "title_en": "Bayer invests up to €500M in Beijing plant, adding high-potency oncology production",
+   "key": "โรงงาน 18,000 ตร.ม. 3 โมดูล ลงทุนยาครั้งใหญ่สุดของ Bayer ในจีน เริ่มผลิตได้เร็วสุดปี 2032",
+   "key_en": "18,000 m², three-module plant is Bayer's largest pharma investment in China, operational as early as 2032",
    "tags": [
-    "deal",
+    "mfg",
     "asia",
-    "modality",
-    "mab",
     "onc"
    ],
    "points": [
-    "Bayer จ่ายเงินล่วงหน้า 150 ล้านดอลลาร์ให้ Hansoh Pharma (เซี่ยงไฮ้) และอาจจ่ายเพิ่มได้อีกสูงสุด 3.1 พันล้านดอลลาร์",
-    "Bayer ได้สิทธิ์ความเป็นเจ้าของส่วนใหญ่ของยา HS-20122",
-    "HS-20122 เป็น antibody-drug conjugate แบบ 'สองลำกล้อง' ที่จับโปรตีนมะเร็ง EGFR และ c-MET",
-    "Hansoh นำเสนอข้อมูล Phase 1 ในเดือน ต.ค. และมองศักยภาพในเนื้องอกแข็งหลายชนิด รวมถึง NSCLC",
-    "เป็นดีล cross-border licensing ครั้งที่ 6 ของ Hansoh นับตั้งแต่ต้นปี 2025 ตามข้อมูล BioPharma Dive",
-    "ในข่าวเดียวกัน FDA ขยายเวลาพิจารณา povetacicept ของ Vertex (IgA nephropathy) ไปเป็น 28 ก.พ. 2027 และรับคำขอ darovasertib + crizotinib ของ Ideaya (PDUFA 30 พ.ค. 2027)"
+    "Bayer ลงทุนสูงสุด 500 ล้านยูโร (ราว 550 ล้านดอลลาร์) ขยาย Pharmaceuticals Product Supply Center ที่ปักกิ่ง เป็นการลงทุนด้านยาครั้งใหญ่สุดในจีน",
+    "โรงงานใหม่ขนาด 18,000 ตร.ม. สร้างในพื้นที่เดิม มี 3 โมดูลการผลิตที่ทำงานแยกอิสระเพื่อความยืดหยุ่น",
+    "เริ่มด้วยยาหัวใจและหลอดเลือด แล้วค่อยเพิ่มยามะเร็งกลุ่ม high-potency เป็นระยะ",
+    "สร้างงานได้สูงสุด 300 ตำแหน่ง และอาจเริ่มเดินเครื่องได้เร็วสุดปี 2032",
+    "ถึงปี 2030 Bayer วางแผนลงทุนในจีนราว 1 พันล้านยูโร ครอบคลุมการแพทย์ ดิจิทัล การผลิต และซัพพลายเชน",
+    "Bayer เพิ่งได้อนุมัติแรกของโลกสำหรับ asundexian (Sunharbo) จาก NMPA ซึ่งลดความเสี่ยงสโตรกซ้ำ 26% ใน OCEANIC-STROKE แต่ไม่ได้เชื่อมโยงกับการลงทุนนี้โดยตรง",
+    "ก่อนหน้านี้ใน ต.ค. Bayer ประกาศสร้างแคมปัสผลิตยามูลค่า 2.2 พันล้านดอลลาร์ที่ New Albany รัฐโอไฮโอ"
    ],
    "points_en": [
-    "Bayer pays Shanghai-based Hansoh Pharma $150M upfront, with up to $3.1B more possible.",
-    "Bayer gets most ownership rights to HS-20122.",
-    "HS-20122 is a 'double-barreled' antibody-drug conjugate aimed at EGFR and c-MET.",
-    "Hansoh presented Phase 1 data in October and sees potential in multiple solid tumors including NSCLC.",
-    "It is Hansoh's sixth cross-border licensing deal since the start of 2025, per BioPharma Dive data.",
-    "In the same roundup, FDA extended Vertex's povetacicept (IgA nephropathy) review to Feb 28, 2027, and accepted Ideaya's darovasertib + crizotinib NDA (PDUFA May 30, 2027)."
+    "Bayer will invest up to €500M (about $550M) to expand its Pharmaceuticals Product Supply Center in Beijing, its largest single pharma investment in China.",
+    "The 18,000 m² plant at the existing site will have three independently operated production modules for flexibility.",
+    "It starts with cardiovascular medicines and later adds high-potency oncology products in phases.",
+    "Up to 300 jobs, with operations as early as 2032.",
+    "Through 2030 Bayer plans about €1B of China investment across medical, digital, manufacturing and supply chain.",
+    "Bayer recently won the first global approval of asundexian (Sunharbo) from NMPA (26% fewer recurrent strokes in OCEANIC-STROKE), though it did not link the plant to it.",
+    "In October Bayer announced a $2.2B manufacturing campus in New Albany, Ohio."
    ],
    "added": "2026-12-09"
   },
@@ -4681,41 +5029,6 @@
     "Thailand sees about 30,000 new blood cancer cases a year, ~40% of them chemo-resistant; no launch date yet and coverage by the universal scheme or insurers is undecided"
    ],
    "added": "2026-12-08"
-  },
-  {
-   "id": "bayer-beijing-500m-plant",
-   "kind": "mfg",
-   "date": "2026-11-27",
-   "source": "pharmaphorum",
-   "url": "https://pharmaphorum.com/news/bayer-deepens-china-commitment-eu500m-beijing-manufacturing-expansion",
-   "title": "Bayer ลงทุนสูงสุด 500 ล้านยูโร ขยายโรงงานยาปักกิ่ง รองรับยามะเร็ง high-potency",
-   "title_en": "Bayer invests up to €500M in Beijing plant, adding high-potency oncology production",
-   "key": "โรงงาน 18,000 ตร.ม. 3 โมดูล ลงทุนยาครั้งใหญ่สุดของ Bayer ในจีน เริ่มผลิตได้เร็วสุดปี 2032",
-   "key_en": "18,000 m², three-module plant is Bayer's largest pharma investment in China, operational as early as 2032",
-   "tags": [
-    "mfg",
-    "asia",
-    "onc"
-   ],
-   "points": [
-    "Bayer ลงทุนสูงสุด 500 ล้านยูโร (ราว 550 ล้านดอลลาร์) ขยาย Pharmaceuticals Product Supply Center ที่ปักกิ่ง เป็นการลงทุนด้านยาครั้งใหญ่สุดในจีน",
-    "โรงงานใหม่ขนาด 18,000 ตร.ม. สร้างในพื้นที่เดิม มี 3 โมดูลการผลิตที่ทำงานแยกอิสระเพื่อความยืดหยุ่น",
-    "เริ่มด้วยยาหัวใจและหลอดเลือด แล้วค่อยเพิ่มยามะเร็งกลุ่ม high-potency เป็นระยะ",
-    "สร้างงานได้สูงสุด 300 ตำแหน่ง และอาจเริ่มเดินเครื่องได้เร็วสุดปี 2032",
-    "ถึงปี 2030 Bayer วางแผนลงทุนในจีนราว 1 พันล้านยูโร ครอบคลุมการแพทย์ ดิจิทัล การผลิต และซัพพลายเชน",
-    "Bayer เพิ่งได้อนุมัติแรกของโลกสำหรับ asundexian (Sunharbo) จาก NMPA ซึ่งลดความเสี่ยงสโตรกซ้ำ 26% ใน OCEANIC-STROKE แต่ไม่ได้เชื่อมโยงกับการลงทุนนี้โดยตรง",
-    "ก่อนหน้านี้ใน ต.ค. Bayer ประกาศสร้างแคมปัสผลิตยามูลค่า 2.2 พันล้านดอลลาร์ที่ New Albany รัฐโอไฮโอ"
-   ],
-   "points_en": [
-    "Bayer will invest up to €500M (about $550M) to expand its Pharmaceuticals Product Supply Center in Beijing, its largest single pharma investment in China.",
-    "The 18,000 m² plant at the existing site will have three independently operated production modules for flexibility.",
-    "It starts with cardiovascular medicines and later adds high-potency oncology products in phases.",
-    "Up to 300 jobs, with operations as early as 2032.",
-    "Through 2030 Bayer plans about €1B of China investment across medical, digital, manufacturing and supply chain.",
-    "Bayer recently won the first global approval of asundexian (Sunharbo) from NMPA (26% fewer recurrent strokes in OCEANIC-STROKE), though it did not link the plant to it.",
-    "In October Bayer announced a $2.2B manufacturing campus in New Albany, Ohio."
-   ],
-   "added": "2026-12-09"
   },
   {
    "id": "cart-mfg-consensus",
@@ -4792,42 +5105,6 @@
    ]
   },
   {
-   "id": "sanofi-insmed",
-   "date": "2026-11-24",
-   "source": "BioPharma Dive",
-   "url": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
-   "title": "Sanofi ซื้อ Insmed 41 พันล้านดอลลาร์ ดีลใหญ่ที่สุดของปี",
-   "title_en": "Sanofi inks year's biggest biopharma acquisition with $41B Insmed buy",
-   "tags": [
-    "deal",
-    "lifesci"
-   ],
-   "points": [
-    "Sanofi ตกลงซื้อ Insmed มูลค่าราว 4.1 หมื่นล้านดอลลาร์ เป็นดีลใหญ่ที่สุดของปี และใหญ่ที่สุดนับตั้งแต่ Pfizer ซื้อ Seagen (4.3 หมื่นล้าน) ในปี 2023",
-    "ราคา 175 ดอลลาร์ต่อหุ้น พรีเมียม 26% จากราคาปิดวันจันทร์ และ 46% จากราคาก่อนมีข่าวการเจรจา",
-    "Arikayce เป็นยาปฏิชีวนะชนิดสูดสำหรับโรคปอดจากเชื้อ MAC ได้รับอนุมัติจาก FDA ปี 2018",
-    "Brinsupri (brensocatib) อนุมัติปี 2025 สำหรับผู้ป่วย bronchiectasis โดยออกฤทธิ์ลดการอักเสบ",
-    "ยอดขายรวมไตรมาส 3 ที่ 524 ล้านดอลลาร์ และ Insmed คาดยอดขายทั้งปี 2026 สูงสุด 1.87 พันล้านดอลลาร์",
-    "ใน pipeline มี TPIP (prodrug ของ treprostinil) สำหรับความดันหลอดเลือดปอดสูงและพังผืดในปอด",
-    "Sanofi มองว่าเสริมธุรกิจภูมิคุ้มกันและโรคหายาก Jefferies คาดยอดขาย Brinsupri 6.8 พันล้านดอลลาร์ภายในปี 2035 และเป็นการรองรับการหมดสิทธิบัตร Dupixent",
-    "คาดปิดดีลครึ่งแรกปี 2027 หุ้น Sanofi ขึ้นเกือบ 10% ในวันประกาศ"
-   ],
-   "kind": "news",
-   "key": "Sanofi ซื้อ Insmed 41 พันล้านดอลลาร์ ดีลยาใหญ่สุดของปี 2026",
-   "added": "2026-12-08",
-   "key_en": "Sanofi buys Insmed for $41B, the biggest pharma deal of 2026",
-   "points_en": [
-    "Sanofi agreed to buy Insmed for about $41 billion, the year’s largest biopharma deal and the biggest since Pfizer–Seagen ($43B) in 2023",
-    "$175 per share: a 26% premium to Monday’s close and 46% above the pre-leak price",
-    "Arikayce is an inhaled antibacterial for MAC lung disease, FDA-approved in 2018",
-    "Brinsupri (brensocatib) was approved in 2025 for select bronchiectasis patients; it works by reducing inflammation",
-    "The two drugs sold $524 million in Q3; Insmed guides up to $1.87 billion for 2026",
-    "Pipeline includes TPIP, a treprostinil prodrug for pulmonary hypertension and lung fibrosis",
-    "Sanofi says it complements immunology and rare disease; Jefferies sees $6.8B Brinsupri sales by 2035 and a hedge against Dupixent patent loss",
-    "Expected to close in H1 2027; Sanofi shares rose nearly 10% on the news"
-   ]
-  },
-  {
    "id": "amgen-abp206-opdivo-settlement",
    "kind": "news",
    "date": "2026-11-24",
@@ -4861,6 +5138,42 @@
     "Amgen plans a US launch on Oct 1, 2028, subject to FDA approval",
     "The FDA has accepted the BLA and is expected to act by the end of 2026",
     "It is among the first checkpoint-inhibitor biosimilars with a set US launch date"
+   ]
+  },
+  {
+   "id": "sanofi-insmed",
+   "date": "2026-11-24",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
+   "title": "Sanofi ซื้อ Insmed 41 พันล้านดอลลาร์ ดีลใหญ่ที่สุดของปี",
+   "title_en": "Sanofi inks year's biggest biopharma acquisition with $41B Insmed buy",
+   "tags": [
+    "deal",
+    "lifesci"
+   ],
+   "points": [
+    "Sanofi ตกลงซื้อ Insmed มูลค่าราว 4.1 หมื่นล้านดอลลาร์ เป็นดีลใหญ่ที่สุดของปี และใหญ่ที่สุดนับตั้งแต่ Pfizer ซื้อ Seagen (4.3 หมื่นล้าน) ในปี 2023",
+    "ราคา 175 ดอลลาร์ต่อหุ้น พรีเมียม 26% จากราคาปิดวันจันทร์ และ 46% จากราคาก่อนมีข่าวการเจรจา",
+    "Arikayce เป็นยาปฏิชีวนะชนิดสูดสำหรับโรคปอดจากเชื้อ MAC ได้รับอนุมัติจาก FDA ปี 2018",
+    "Brinsupri (brensocatib) อนุมัติปี 2025 สำหรับผู้ป่วย bronchiectasis โดยออกฤทธิ์ลดการอักเสบ",
+    "ยอดขายรวมไตรมาส 3 ที่ 524 ล้านดอลลาร์ และ Insmed คาดยอดขายทั้งปี 2026 สูงสุด 1.87 พันล้านดอลลาร์",
+    "ใน pipeline มี TPIP (prodrug ของ treprostinil) สำหรับความดันหลอดเลือดปอดสูงและพังผืดในปอด",
+    "Sanofi มองว่าเสริมธุรกิจภูมิคุ้มกันและโรคหายาก Jefferies คาดยอดขาย Brinsupri 6.8 พันล้านดอลลาร์ภายในปี 2035 และเป็นการรองรับการหมดสิทธิบัตร Dupixent",
+    "คาดปิดดีลครึ่งแรกปี 2027 หุ้น Sanofi ขึ้นเกือบ 10% ในวันประกาศ"
+   ],
+   "kind": "news",
+   "key": "Sanofi ซื้อ Insmed 41 พันล้านดอลลาร์ ดีลยาใหญ่สุดของปี 2026",
+   "added": "2026-12-08",
+   "key_en": "Sanofi buys Insmed for $41B, the biggest pharma deal of 2026",
+   "points_en": [
+    "Sanofi agreed to buy Insmed for about $41 billion, the year’s largest biopharma deal and the biggest since Pfizer–Seagen ($43B) in 2023",
+    "$175 per share: a 26% premium to Monday’s close and 46% above the pre-leak price",
+    "Arikayce is an inhaled antibacterial for MAC lung disease, FDA-approved in 2018",
+    "Brinsupri (brensocatib) was approved in 2025 for select bronchiectasis patients; it works by reducing inflammation",
+    "The two drugs sold $524 million in Q3; Insmed guides up to $1.87 billion for 2026",
+    "Pipeline includes TPIP, a treprostinil prodrug for pulmonary hypertension and lung fibrosis",
+    "Sanofi says it complements immunology and rare disease; Jefferies sees $6.8B Brinsupri sales by 2035 and a hedge against Dupixent patent loss",
+    "Expected to close in H1 2027; Sanofi shares rose nearly 10% on the news"
    ]
   },
   {
@@ -4941,38 +5254,6 @@
    ]
   },
   {
-   "id": "neladalkib",
-   "date": "2026-11-17",
-   "source": "Targeted Oncology",
-   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
-   "title": "Neladalkib ได้รับ accelerated approval ในมะเร็งปอด ALK บวกที่ดื้อยาเดิม",
-   "title_en": "Neladalkib accelerated approval in pretreated ALK+ NSCLC",
-   "tags": [
-    "fda",
-    "onc"
-   ],
-   "points": [
-    "FDA ให้ accelerated approval แก่ neladalkib (Nelkarmi, Nuvalent) ยา TKI ที่จำเพาะต่อ ALK วันที่ 17 พ.ย. 2026",
-    "ข้อบ่งใช้: NSCLC ALK+ ระยะลุกลามที่เคยได้ alectinib หรือเคยได้ ALK TKI ≥2 ตัวร่วมกับเคมีบำบัด platinum",
-    "อิงข้อมูล Phase 1/2 ALKOVE-1 (NCT05384626)",
-    "กลุ่มที่เคยได้ alectinib อย่างเดียว (n=67): ORR 49% และ 52% ของผู้ตอบสนองคงอยู่ ≥1 ปี",
-    "กลุ่มที่เคยได้ TKI ≥2 ตัวและเคมีบำบัด (n=155): ORR 32% และ 51% ของผู้ตอบสนองคงอยู่ ≥1 ปี",
-    "ออกแบบมาให้จำเพาะต่อ ALK เพื่อรับมือการกลายพันธุ์ดื้อยา และต้องมีการศึกษายืนยันประโยชน์ต่อไป"
-   ],
-   "kind": "news",
-   "key": "ALK inhibitor รุ่นใหม่ได้อนุมัติสำหรับมะเร็งปอดที่ดื้อยาเดิม",
-   "added": "2026-12-08",
-   "key_en": "New ALK inhibitor approved for lung cancer resistant to earlier drugs",
-   "points_en": [
-    "FDA granted accelerated approval to neladalkib (Nelkarmi, Nuvalent), an ALK-selective TKI, on Nov 17, 2026",
-    "Indication: ALK+ advanced NSCLC after alectinib, or after ≥2 ALK TKIs plus platinum chemo",
-    "Based on Phase 1/2 ALKOVE-1 (NCT05384626)",
-    "After alectinib only (n=67): ORR 49%; 52% of responders lasted ≥1 year",
-    "After ≥2 TKIs and chemo (n=155): ORR 32%; 51% of responders lasted ≥1 year",
-    "Designed to be ALK-selective against resistance mutations; confirmatory evidence is required"
-   ]
-  },
-  {
    "id": "cd70-dc-vaccine-osteosarcoma",
    "kind": "paper",
    "date": "2026-11-17",
@@ -5007,6 +5288,38 @@
     "The authors suggest testing it as adjuvant therapy after lung metastasectomy."
    ],
    "added": "2026-12-09"
+  },
+  {
+   "id": "neladalkib",
+   "date": "2026-11-17",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
+   "title": "Neladalkib ได้รับ accelerated approval ในมะเร็งปอด ALK บวกที่ดื้อยาเดิม",
+   "title_en": "Neladalkib accelerated approval in pretreated ALK+ NSCLC",
+   "tags": [
+    "fda",
+    "onc"
+   ],
+   "points": [
+    "FDA ให้ accelerated approval แก่ neladalkib (Nelkarmi, Nuvalent) ยา TKI ที่จำเพาะต่อ ALK วันที่ 17 พ.ย. 2026",
+    "ข้อบ่งใช้: NSCLC ALK+ ระยะลุกลามที่เคยได้ alectinib หรือเคยได้ ALK TKI ≥2 ตัวร่วมกับเคมีบำบัด platinum",
+    "อิงข้อมูล Phase 1/2 ALKOVE-1 (NCT05384626)",
+    "กลุ่มที่เคยได้ alectinib อย่างเดียว (n=67): ORR 49% และ 52% ของผู้ตอบสนองคงอยู่ ≥1 ปี",
+    "กลุ่มที่เคยได้ TKI ≥2 ตัวและเคมีบำบัด (n=155): ORR 32% และ 51% ของผู้ตอบสนองคงอยู่ ≥1 ปี",
+    "ออกแบบมาให้จำเพาะต่อ ALK เพื่อรับมือการกลายพันธุ์ดื้อยา และต้องมีการศึกษายืนยันประโยชน์ต่อไป"
+   ],
+   "kind": "news",
+   "key": "ALK inhibitor รุ่นใหม่ได้อนุมัติสำหรับมะเร็งปอดที่ดื้อยาเดิม",
+   "added": "2026-12-08",
+   "key_en": "New ALK inhibitor approved for lung cancer resistant to earlier drugs",
+   "points_en": [
+    "FDA granted accelerated approval to neladalkib (Nelkarmi, Nuvalent), an ALK-selective TKI, on Nov 17, 2026",
+    "Indication: ALK+ advanced NSCLC after alectinib, or after ≥2 ALK TKIs plus platinum chemo",
+    "Based on Phase 1/2 ALKOVE-1 (NCT05384626)",
+    "After alectinib only (n=67): ORR 49%; 52% of responders lasted ≥1 year",
+    "After ≥2 TKIs and chemo (n=155): ORR 32%; 51% of responders lasted ≥1 year",
+    "Designed to be ALK-selective against resistance mutations; confirmatory evidence is required"
+   ]
   },
   {
    "id": "ivonescimab-crl",
@@ -5289,5 +5602,5 @@
    "auto": true
   }
  ],
- "updated_time": "07:00"
+ "updated_time": "16:00"
 }

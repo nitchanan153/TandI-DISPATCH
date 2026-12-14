@@ -1,5 +1,5 @@
 {
- "note": "Items older than 30 days (kept up to 90 days; dc/probio/patent up to 180 days). Loaded by index.html after data.json.",
+ "note": "Items older than 30 days (kept up to 90 days; dc/probio/patent up to 180). Loaded by index.html after data.json.",
  "updated": "2026-12-14",
  "items": [
   {
@@ -107,6 +107,39 @@
    "added": "2026-12-08"
   },
   {
+   "id": "biocodex-lbp-platform-beauvais",
+   "kind": "mfg",
+   "date": "2026-11-06",
+   "added": "2026-12-10",
+   "added_time": "07:00",
+   "source": "Biocodex (BioSpace)",
+   "url": "https://www.biospace.com/press-releases/biocodex-invests-15-million-in-a-new-industrial-platform-for-live-biotherapeutic-products",
+   "title": "Biocodex ลงทุน 15 ล้านยูโร สร้างแพลตฟอร์มผลิต live biotherapeutic (LBP) ที่ฝรั่งเศส",
+   "title_en": "Biocodex invests EUR15M in a live biotherapeutic product (LBP) manufacturing platform in France",
+   "key": "แพลตฟอร์ม LBP ที่ Beauvais ผลิตล็อตคลินิกแรกครึ่งแรกปี 2028 และมีกำลังผลิตเชิงพาณิชย์ภายในปี 2030",
+   "key_en": "The Beauvais LBP platform targets first clinical batches in H1 2028 and commercial capacity by 2030",
+   "tags": [
+    "probio",
+    "mfg"
+   ],
+   "points": [
+    "Biocodex บริษัทยาอิสระของฝรั่งเศส ลงทุน 15 ล้านยูโร พัฒนาแพลตฟอร์มอุตสาหกรรมสำหรับ live biotherapeutic products (LBP)",
+    "ใช้อาคารเดิม 900 ตร.ม. ในไซต์ Beauvais ซึ่งผลิตยา 95 ล้านแพ็กต่อปี ส่งกว่า 100 ประเทศ",
+    "LBP คือยาชีวภาพจากจุลินทรีย์มีชีวิต (แบคทีเรียหรือยีสต์) เดี่ยวหรือเป็นกลุ่ม ซึ่งต้องใช้กระบวนการเฉพาะสายพันธุ์ บางชนิดต้องเลี้ยงแบบไร้ออกซิเจน",
+    "ให้บริการตั้งแต่ผลิตล็อตคลินิก ขยายขนาด จนถึงผลิตเชิงพาณิชย์ แก่ไบโอเทคทั่วโลก และโครงการ R&D ของ Biocodex เอง",
+    "มีพันธมิตร 2 รายร่วมแล้ว เป้าหมายโรค: มะเร็ง, IBD, โรคหายากบางชนิด และสุขภาพสตรี",
+    "เริ่มติดตั้งปี 2026 ล็อตคลินิกแรกครึ่งแรกปี 2028 และกำลังผลิตเชิงพาณิชย์ปี 2030"
+   ],
+   "points_en": [
+    "French independent pharma Biocodex is investing EUR15M in an industrial platform for live biotherapeutic products (LBPs)",
+    "It uses an existing 900 sq m building at the Beauvais site, which produces 95M packs a year for 100+ countries",
+    "LBPs are medicines made of live bacteria or yeasts, alone or in consortia, needing strain-specific and sometimes oxygen-free processes",
+    "Services span clinical batches, scale-up and commercial production for biotechs worldwide plus Biocodex's own R&D",
+    "Two partners are already on board; targets include oncology, IBD, certain rare diseases and women's health",
+    "Deployment began in 2026, first clinical batches in H1 2028, commercial capacity by 2030"
+   ]
+  },
+  {
    "id": "samsung-sb27",
    "kind": "news",
    "date": "2026-11-06",
@@ -181,39 +214,6 @@
     "NETTER-3 tests first-line Lu-177 dotatate and NET RETREAT tests retreatment (~50% enrolled); sequencing and long-term toxicity remain unknown"
    ],
    "added": "2026-12-08"
-  },
-  {
-   "id": "biocodex-lbp-platform-beauvais",
-   "kind": "mfg",
-   "date": "2026-11-06",
-   "added": "2026-12-10",
-   "added_time": "07:00",
-   "source": "Biocodex (BioSpace)",
-   "url": "https://www.biospace.com/press-releases/biocodex-invests-15-million-in-a-new-industrial-platform-for-live-biotherapeutic-products",
-   "title": "Biocodex ลงทุน 15 ล้านยูโร สร้างแพลตฟอร์มผลิต live biotherapeutic (LBP) ที่ฝรั่งเศส",
-   "title_en": "Biocodex invests EUR15M in a live biotherapeutic product (LBP) manufacturing platform in France",
-   "key": "แพลตฟอร์ม LBP ที่ Beauvais ผลิตล็อตคลินิกแรกครึ่งแรกปี 2028 และมีกำลังผลิตเชิงพาณิชย์ภายในปี 2030",
-   "key_en": "The Beauvais LBP platform targets first clinical batches in H1 2028 and commercial capacity by 2030",
-   "tags": [
-    "probio",
-    "mfg"
-   ],
-   "points": [
-    "Biocodex บริษัทยาอิสระของฝรั่งเศส ลงทุน 15 ล้านยูโร พัฒนาแพลตฟอร์มอุตสาหกรรมสำหรับ live biotherapeutic products (LBP)",
-    "ใช้อาคารเดิม 900 ตร.ม. ในไซต์ Beauvais ซึ่งผลิตยา 95 ล้านแพ็กต่อปี ส่งกว่า 100 ประเทศ",
-    "LBP คือยาชีวภาพจากจุลินทรีย์มีชีวิต (แบคทีเรียหรือยีสต์) เดี่ยวหรือเป็นกลุ่ม ซึ่งต้องใช้กระบวนการเฉพาะสายพันธุ์ บางชนิดต้องเลี้ยงแบบไร้ออกซิเจน",
-    "ให้บริการตั้งแต่ผลิตล็อตคลินิก ขยายขนาด จนถึงผลิตเชิงพาณิชย์ แก่ไบโอเทคทั่วโลก และโครงการ R&D ของ Biocodex เอง",
-    "มีพันธมิตร 2 รายร่วมแล้ว เป้าหมายโรค: มะเร็ง, IBD, โรคหายากบางชนิด และสุขภาพสตรี",
-    "เริ่มติดตั้งปี 2026 ล็อตคลินิกแรกครึ่งแรกปี 2028 และกำลังผลิตเชิงพาณิชย์ปี 2030"
-   ],
-   "points_en": [
-    "French independent pharma Biocodex is investing EUR15M in an industrial platform for live biotherapeutic products (LBPs)",
-    "It uses an existing 900 sq m building at the Beauvais site, which produces 95M packs a year for 100+ countries",
-    "LBPs are medicines made of live bacteria or yeasts, alone or in consortia, needing strain-specific and sometimes oxygen-free processes",
-    "Services span clinical batches, scale-up and commercial production for biotechs worldwide plus Biocodex's own R&D",
-    "Two partners are already on board; targets include oncology, IBD, certain rare diseases and women's health",
-    "Deployment began in 2026, first clinical batches in H1 2028, commercial capacity by 2030"
-   ]
   },
   {
    "id": "ace723",
