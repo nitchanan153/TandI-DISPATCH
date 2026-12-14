@@ -1,7 +1,7 @@
 {
- "run": "2026-12-14T16:23:38+07:00",
+ "run": "2026-12-14T17:42:43+07:00",
  "slot": "16:00",
- "since": "2026-12-13T16:23+07:00",
+ "since": "2026-12-13T17:42+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -16,7 +16,7 @@
   "BioPharma Dive": {
    "ok": true,
    "entries": 10,
-   "kept": 0
+   "kept": 1
   },
   "Endpoints News": {
    "ok": true,
@@ -26,7 +26,7 @@
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 2
+   "kept": 3
   },
   "BioSpace": {
    "ok": true,
@@ -36,7 +36,7 @@
   "Google News: Fierce": {
    "ok": true,
    "entries": 40,
-   "kept": 1
+   "kept": 3
   },
   "Google News: oncology": {
    "ok": true,
@@ -90,8 +90,8 @@
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 13,
-   "kept": 4
+   "entries": 14,
+   "kept": 5
   },
   "Google News: China licensing": {
    "ok": true,
@@ -106,17 +106,17 @@
   "Google News: probiotics": {
    "ok": true,
    "entries": 48,
-   "kept": 32
+   "kept": 31
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 25
+   "kept": 29
   },
   "Google News: AI drug discovery": {
    "ok": true,
-   "entries": 7,
-   "kept": 0
+   "entries": 8,
+   "kept": 1
   },
   "Google News: autoimmune": {
    "ok": true,
@@ -125,13 +125,13 @@
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 56,
+   "entries": 58,
    "kept": 10
   },
   "Google News: vaccines": {
    "ok": true,
    "entries": 36,
-   "kept": 8
+   "kept": 9
   },
   "Google News: Thai pharma": {
    "ok": true,
@@ -140,8 +140,8 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 32,
-   "kept": 11
+   "entries": 31,
+   "kept": 12
   },
   "PubMed: car-t": {
    "ok": true,
@@ -164,21 +164,21 @@
    "kept": 4
   }
  },
- "candidates": 136,
+ "candidates": 147,
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "targeting-inflammation-to-intercept-lung-precancers",
-  "monumental-6-supports-teclistamab-plus-talquetamab-as-potential",
-  "obe-cel-deepens-mrd-negative-remissions-and-restores",
-  "bridging-post-sepsis-complications-with-accelerated-biological-aging",
-  "allogene-ceo-zach-roberts-off-the-shelf-car",
-  "domestic-mrna-mpox-vaccine-candidate-approved-for-clinical",
-  "crispr-therapeutics-presents-clinical-data-for-zugocabtagene-geleucel",
-  "bavarian-nordic-hits-milestone-in-push-to-make",
-  "fda-approves-lilly-s-foundayo-pill-for-type",
-  "transplant-vaccine-guideline-finds-weaker-responses-sparse-protection",
-  "israeli-study-links-ozempic-and-other-glp-1",
-  "weekly-recap-wegovy-patent-and-price-risks-and"
+  "from-risk-to-readiness-building-safety-evidence-before",
+  "opinion-invivyd-ceo-the-measles-discussion-to-innovation",
+  "evaxion-pulls-ash-readout-delays-trial-plan-for",
+  "ash-gilead-s-car-t-data-divide-analysts",
+  "thailand-monitors-pj-2-1-covid-variant-as",
+  "fda-clears-gazyva-for-lupus",
+  "hong-kong-stock-market-update-genscript-biotech-01548",
+  "sam-chun-dang-pharm-pushes-global-patents-for",
+  "glp-1-medicines-and-breast-cancer-risk-research",
+  "pioneering-cancer-therapy-being-trialled-in-a-bid",
+  "girl-s-treatment-proves-benefits-of-gene-therapy",
+  "merit-medical-s-750m-acquisition-leads-as-j"
  ]
 }

@@ -3,6 +3,303 @@
  "next_update": "2026-12-15",
  "items": [
   {
+   "id": "from-risk-to-readiness-building-safety-evidence-before",
+   "kind": "paper",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/spons/from-risk-to-readiness-building-safety-evidence-before-submission/876637/",
+   "title": "จากความเสี่ยงสู่ความพร้อม: สร้างหลักฐานความปลอดภัยก่อนยื่น",
+   "title_en": "From risk to readiness: Building safety evidence before submission",
+   "key": "การประเมินความเสี่ยงตั้งแต่เนิ่นๆ สามารถช่วยให้นักพัฒนาเซลล์และยีนบำบัดหลีกเลี่ยงความล่าช้าด้านกฎระเบียบได้อย่างไร",
+   "key_en": "How early risk assessments can help cell and gene therapy developers avoid regulatory delays.",
+   "tags": [
+    "cgt",
+    "lifesci"
+   ],
+   "points": [
+    "การประเมินความเสี่ยงตั้งแต่เนิ่นๆ สามารถช่วยให้นักพัฒนาเซลล์และยีนบำบัดหลีกเลี่ยงความล่าช้าด้านกฎระเบียบได้อย่างไร",
+    "ที่มา: BioPharma Dive, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "How early risk assessments can help cell and gene therapy developers avoid regulatory delays.",
+    "Source: BioPharma Dive, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "opinion-invivyd-ceo-the-measles-discussion-to-innovation",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss",
+   "title": "ความคิดเห็น: Invivyd CEO: อัตราส่วนการอภิปรายต่อนวัตกรรมเกี่ยวกับโรคหัดนั้นผิดทั้งหมด",
+   "title_en": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
+   "key": "คนส่วนใหญ่คิดว่าวัคซีนโรคหัดเป็นต้นแบบของโครงการวัคซีนและวัคซีนที่ประสบความสำเร็จ และด้วยเหตุผลที่ดี",
+   "key_en": "Most people think of the measles vaccine as the model of a successful vaccine and vaccination program, and with good reason.",
+   "tags": [
+    "vaccine",
+    "lifesci"
+   ],
+   "points": [
+    "คนส่วนใหญ่คิดว่าวัคซีนโรคหัดเป็นต้นแบบของโครงการวัคซีนและวัคซีนที่ประสบความสำเร็จ และด้วยเหตุผลที่ดี",
+    "วัคซีนโรคหัดเป็นวัคซีนที่มีประสิทธิภาพมากและเป็นที่เลื่องลือ เปิดตัวครั้งแรกในสหรัฐอเมริกาเมื่อปี พ.ศ. 2506 และยับยั้งการแพร่กระจายและภาระโรคของโรคหัดได้อย่างรวดเร็ว",
+    "สิ่งที่ครั้งหนึ่งเคยเป็นพิธีกรรมที่แพร่หลายสำหรับเด็กอเมริกัน หลายคนต้องทนทุกข์ทรมานกับผลลัพธ์ที่ไม่พึงประสงค์จากการติดเชื้อ กลายมาเป็นของหายากและถูกกำจัดทิ้งในสหรัฐอเมริกา หมายความว่าไม่มีการแพร่เชื้อประจำถิ่น ณ ปี 2000",
+    "แต่ถึงกระนั้นเราก็มาถึงในเดือนธันวาคม 2569 โดยโรคหัดกลับมาอีกครั้ง และเรากำลังมองหาคำตอบ",
+    "นอกเหนือจากพาดหัวข่าวที่กระตุ้นโทสะและการบีบบังคับแล้ว ยังเป็นการเปลี่ยนแปลงขั้นพื้นฐานในด้านจำนวนประชากรและพฤติกรรมอีกด้วย",
+    "เรามีความก้าวหน้าอย่างมากด้วยเครื่องมือที่เรามีมาตลอด 63 ปี",
+    "ที่มา: สถิติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Most people think of the measles vaccine as the model of a successful vaccine and vaccination program, and with good reason.",
+    "The measles vaccine is a terrifically effective and celebrated vaccine, first launched in the U.S. in 1963, and it quickly suppressed the transmission and disease burden of measles.",
+    "What was once a ubiquitous rite of passage for American children — many of whom suffered meaningful adverse outcomes from infections — became rare and then eliminated in the United States, meaning no endemic transmission, as of 2000.",
+    "And yet here we are in December 2026, with measles coming back , and we are looking for answers.",
+    "Beyond inflammatory headlines and hand-wringing are fundamental changes in population and behaviors.",
+    "We made extraordinary progress with the tools we have had for 63 years.",
+    "Source: STAT, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "evaxion-pulls-ash-readout-delays-trial-plan-for",
+   "kind": "trial",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "Fierce Biotech",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUFpdFZ4WG92cks4UndBQWlocUlEdl9ob0stM0VkeE05RjJwcW9Xd1JEYzZtZjVkZEFEdThndkhKaWM5dUFzZFFZT1hUTVd5TV9IcVZ6SVBLVFVCWENzTVdxUkFMWE1fWmpGRFBfc00yTE1adzZQbzRuX0tqV19ZbDY1NXNDM1JLMVBKSXUtS2ZlS3VURGNlVEFFNng3Mnd1bGlYX2EybzFNcExvYzROUUNMQk9ETi1FTGYtNldTZzdRV1RE?oc=5",
+   "title": "Evaxion ดึงข้อมูล ASH ชะลอแผนทดลองใช้วัคซีนมะเร็งเพื่อประเมิน 'ข้อมูลการตรวจสอบเป้าหมาย'",
+   "title_en": "Evaxion pulls ASH readout, delays trial plan for cancer vaccine to assess ‘target validation data’",
+   "key": "Evaxion ดึงข้อมูล ASH ชะลอแผนทดลองใช้วัคซีนมะเร็งเพื่อประเมิน 'ข้อมูลการตรวจสอบเป้าหมาย'",
+   "key_en": "Evaxion pulls ASH readout, delays trial plan for cancer vaccine to assess ‘target validation data’",
+   "tags": [
+    "io",
+    "vaccine",
+    "onc"
+   ],
+   "points": [
+    "Evaxion ดึงข้อมูล ASH ชะลอแผนทดลองใช้วัคซีนมะเร็งเพื่อประเมิน 'ข้อมูลการตรวจสอบเป้าหมาย'",
+    "ที่มา: Fierce Biotech, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Evaxion pulls ASH readout, delays trial plan for cancer vaccine to assess ‘target validation data’.",
+    "Source: Fierce Biotech, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "ash-gilead-s-car-t-data-divide-analysts",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "Fierce Biotech",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcWdXUkx5bzlEZExXR093QkFrMHZCTWZoNlJvQ0x3VEQwWVo5V1FPRUkyMC1wWDRDQ2kyQjhzNHRfN1JsWW53NU5CcDE4SkJ1YjVpVVNwV05wTTNfdmlnUXlCUVdtUklGWDhVUXlyazlfZlI1YjFKX1FBU0xycTVFbWZic3dseEVZUENlOUNvTHhjRTROSVVEcGtvSHU?oc=5",
+   "title": "ASH: ข้อมูล CAR-T ของ Gilead แบ่งแยกนักวิเคราะห์เนื่องจากการประลองของ Carvykti ใกล้เข้ามาแล้ว",
+   "title_en": "ASH: Gilead’s CAR-T data divide analysts as Carvykti showdown looms",
+   "key": "ASH: ข้อมูล CAR-T ของ Gilead แบ่งแยกนักวิเคราะห์เนื่องจากการประลองของ Carvykti ใกล้เข้ามาแล้ว",
+   "key_en": "ASH: Gilead’s CAR-T data divide analysts as Carvykti showdown looms",
+   "tags": [
+    "car-t",
+    "cgt"
+   ],
+   "points": [
+    "ASH: ข้อมูล CAR-T ของ Gilead แบ่งแยกนักวิเคราะห์เนื่องจากการประลองของ Carvykti ใกล้เข้ามาแล้ว",
+    "ที่มา: Fierce Biotech, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "ASH: Gilead’s CAR-T data divide analysts as Carvykti showdown looms.",
+    "Source: Fierce Biotech, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "thailand-monitors-pj-2-1-covid-variant-as",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "Nation Thailand",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByXzFGN2V0eGFWblhCcWdubWlsNUFzTEZPSXphRnVrUTc3Si02WU45dlFBLUJ5RGh5ZVBubXUyaG41V09uYV9aWDN3UmhkdVBfZ3JrVkZaT1d3Wm5QdlVYc3hraDNiUQ?oc=5",
+   "title": "ประเทศไทยติดตามตัวแปร PJ.2.1 โควิด เนื่องจาก WHO ประเมินความเสี่ยงทั่วโลกอยู่ในระดับต่ำ",
+   "title_en": "Thailand monitors PJ.2.1 Covid variant as WHO assesses global risk as low",
+   "key": "ประเทศไทยติดตามตัวแปร PJ.2.1 โควิด เนื่องจาก WHO ประเมินความเสี่ยงทั่วโลกอยู่ในระดับต่ำ",
+   "key_en": "Thailand monitors PJ.2.1 Covid variant as WHO assesses global risk as low",
+   "tags": [
+    "asia"
+   ],
+   "points": [
+    "ประเทศไทยติดตามตัวแปร PJ.2.1 โควิด เนื่องจาก WHO ประเมินความเสี่ยงทั่วโลกอยู่ในระดับต่ำ",
+    "ที่มา: เนชั่น ประเทศไทย, 2026-12-14. สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Thailand monitors PJ.2.1 Covid variant as WHO assesses global risk as low.",
+    "Source: Nation Thailand, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "fda-clears-gazyva-for-lupus",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "SelectScience",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ1dSVFNJYkMxSXotUnlWY3ZLQk9tZXA3UUFNOTMzQXNqellTcllfRzlDRzI5b1NyWnVLSERWTGQ5TGsybktFRzJhckNITHV1STdieUpGLWVxQjljZHgxOTd1QjJ1QS1tUC15US1oVTVWSGhWbUNFcjdDNFRQenVCeGNKdTNhUkdHMWJVdVcwTW9DQ21EaW8wZmx4VmFoOTV5bUEybmt0b1RHU2M?oc=5",
+   "title": "FDA เคลียร์ Gazyva สำหรับโรคลูปัส",
+   "title_en": "FDA clears Gazyva for lupus",
+   "key": "FDA เคลียร์ Gazyva สำหรับโรคลูปัส",
+   "key_en": "FDA clears Gazyva for lupus",
+   "tags": [
+    "autoimmune",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "FDA เคลียร์ Gazyva สำหรับโรคลูปัส",
+    "ที่มา: SelectScience, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "FDA clears Gazyva for lupus.",
+    "Source: SelectScience, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "hong-kong-stock-market-update-genscript-biotech-01548",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZnVObzBUc2RsQ0NDVmh5d2M0Qlg1UnpaRlVaaVNmQnFldGFsQ3YwR2Y3a2VwMm4xTnpSUk8yWE1neEhaNk14M1RqNXhmUEU3d0JmNmd0ZS1Ld1dTRTkwOUVnYXQ1UXZnWnBCVy13SzhpbnRQVFhkYVJ3WUtwcDdrQ0w4NlRzZlVuVUlhUVgtRkkzTW1KM3NnaEZVWFdkTzFjNTVhMHBXVzB5ajJ5?oc=5",
+   "title": "อัพเดทตลาดหุ้นฮ่องกง | GenScript Biotech (01548) เพิ่มขึ้นมากกว่า 7% ขณะที่การค้นพบยาด้วย AI เร่งตัวขึ้น; บริษัทยังคงเสริมสร้างการทำงานร่วมกันในการทดลองที่ขับเคลื่อนด้วย AI อย่างต่อเนื่อง",
+   "title_en": "Hong Kong Stock Market Update | GenScript Biotech (01548) rises over 7% as AI drug discovery accelerates; company continues to strengthen AI-driven experimental synergy",
+   "key": "อัพเดทตลาดหุ้นฮ่องกง | GenScript Biotech (01548) เพิ่มขึ้นมากกว่า 7% ขณะที่การค้นพบยาด้วย AI เร่งตัวขึ้น; บริษัทยังคงเสริมสร้างการทำงานร่วมกันในการทดลองที่ขับเคลื่อนด้วย AI อย่างต่อเนื่อง",
+   "key_en": "Hong Kong Stock Market Update | GenScript Biotech (01548) rises over 7% as AI drug discovery accelerates; company continues to strengthen AI-driven experimental synergy",
+   "tags": [
+    "ai",
+    "asia"
+   ],
+   "points": [
+    "อัพเดทตลาดหุ้นฮ่องกง | GenScript Biotech (01548) เพิ่มขึ้นมากกว่า 7% ขณะที่การค้นพบยาด้วย AI เร่งตัวขึ้น; บริษัทยังคงเสริมสร้างการทำงานร่วมกันในการทดลองที่ขับเคลื่อนด้วย AI ต่อไป",
+    "ที่มา: มูมู, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Hong Kong Stock Market Update | GenScript Biotech (01548) rises over 7% as AI drug discovery accelerates; company continues to strengthen AI-driven experimental synergy.",
+    "Source: Moomoo, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "sam-chun-dang-pharm-pushes-global-patents-for",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51bEJJZkRnVlZHNXFGdUxUckhwVHczcUVmTmRBM1NnaHBzYXZrTW9aTFdJclRpMTRXZXZvamM5ZTNTVFB6MzgtRDdqVDJmeHFZdUY3dGpzVHU?oc=5",
+   "title": "Sam Chun Dang Pharm ผลักดันสิทธิบัตรระดับโลกสำหรับอินซูลินในช่องปากและเทคโนโลยียารักษาโรคอ้วน",
+   "title_en": "Sam Chun Dang Pharm Pushes Global Patents for Oral Insulin, Obesity Drug Technology",
+   "key": "Sam Chun Dang Pharm ผลักดันสิทธิบัตรระดับโลกสำหรับอินซูลินในช่องปากและเทคโนโลยียารักษาโรคอ้วน",
+   "key_en": "Sam Chun Dang Pharm Pushes Global Patents for Oral Insulin, Obesity Drug Technology",
+   "tags": [
+    "glp1",
+    "patent"
+   ],
+   "points": [
+    "Sam Chun Dang Pharm ผลักดันสิทธิบัตรระดับโลกสำหรับอินซูลินในช่องปากและเทคโนโลยียารักษาโรคอ้วน",
+    "ที่มา: 파이낸셜뉴스, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Sam Chun Dang Pharm Pushes Global Patents for Oral Insulin, Obesity Drug Technology.",
+    "Source: 파이낸셜뉴스, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "glp-1-medicines-and-breast-cancer-risk-research",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "Breast Cancer Trials",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpcTg0UlF6NVZzWVlaQlZMLUduRnlWTHhaeEtzR3FUcVhjY0ZYbC1yVl9zNnNIb0lRa1l4d1JENTZaQkpIWnNTQS12WS1jczNma2FXZjBVc05lSUNWaVVFdHhIbE1fMWw1dWhqb0F2WQ?oc=5",
+   "title": "ยา GLP-1 และมะเร็งเต้านม: ความเสี่ยงและการวิจัย",
+   "title_en": "GLP-1 Medicines and Breast Cancer: Risk & Research",
+   "key": "ยา GLP-1 และมะเร็งเต้านม: ความเสี่ยงและการวิจัย",
+   "key_en": "GLP-1 Medicines and Breast Cancer: Risk & Research",
+   "tags": [
+    "glp1",
+    "onc"
+   ],
+   "points": [
+    "ยา GLP-1 และมะเร็งเต้านม: ความเสี่ยงและการวิจัย",
+    "ที่มา: การทดลองมะเร็งเต้านม 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "GLP-1 Medicines and Breast Cancer: Risk & Research.",
+    "Source: Breast Cancer Trials, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "pioneering-cancer-therapy-being-trialled-in-a-bid",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOOUZHcExCaURfR2pFSEdkQ29nVVZDVjhZNkNJRnlUZk5BMVFjaktrUjEwZXBCWXVQMEEtYlhhNFFUUUNELTBPTE9QajktSGNYYnFJ?oc=5",
+   "title": "การทดลองรักษามะเร็งแบบบุกเบิกเพื่อหยุดยั้งโรคปลอกประสาทเสื่อมแข็ง (Multiple Sclerosis)",
+   "title_en": "Pioneering cancer therapy being trialled in a bid to halt multiple sclerosis",
+   "key": "การทดลองรักษามะเร็งแบบบุกเบิกเพื่อหยุดยั้งโรคปลอกประสาทเสื่อมแข็ง (Multiple Sclerosis)",
+   "key_en": "Pioneering cancer therapy being trialled in a bid to halt multiple sclerosis",
+   "tags": [
+    "autoimmune",
+    "onc"
+   ],
+   "points": [
+    "การทดลองรักษามะเร็งแบบบุกเบิกเพื่อหยุดยั้งโรคปลอกประสาทเสื่อมแข็ง (Multiple Sclerosis)",
+    "ที่มา: شبكة تواصل الإكبارية, 2026-12-14. สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Pioneering cancer therapy being trialled in a bid to halt multiple sclerosis.",
+    "Source: شبكة تواصل الإخبارية, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "girl-s-treatment-proves-benefits-of-gene-therapy",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "inkl",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHb0pJMEsyU0llQTgxd3k4RXdPTmZhWGFtOHRVUmRWOUhkaFdSNl9VQ2VERUxZWVZUMjFRcTJYSWF6ZjZYamUwZWdOWnB0QkVfLVl0Xzl1MkFRTGpFX2pLcl94QVFKSXJxUi1EZlY1RjVrZTRnbktLYndOTFlTQQ?oc=5",
+   "title": "การรักษาของเด็กผู้หญิงพิสูจน์ให้เห็นถึงประโยชน์ของการบำบัดด้วยยีน",
+   "title_en": "Girl's treatment proves benefits of gene therapy",
+   "key": "การรักษาของเด็กผู้หญิงพิสูจน์ให้เห็นถึงประโยชน์ของการบำบัดด้วยยีน",
+   "key_en": "Girl's treatment proves benefits of gene therapy",
+   "tags": [
+    "autoimmune",
+    "cgt"
+   ],
+   "points": [
+    "การรักษาของเด็กผู้หญิงพิสูจน์ให้เห็นถึงประโยชน์ของการบำบัดด้วยยีน",
+    "ที่มา: inkl, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Girl's treatment proves benefits of gene therapy.",
+    "Source: inkl, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
    "id": "monumental-6-supports-teclistamab-plus-talquetamab-as-potential",
    "kind": "news",
    "date": "2026-12-14",
@@ -918,6 +1215,32 @@
    "points_en": [
     "Celltrion's 'Herzuma SC' Recommended for Approval in Europe... Administration Time Cut from 90 Minutes to 5 Minutes.",
     "Source: 아시아경제, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+   ],
+   "auto": true
+  },
+  {
+   "id": "merit-medical-s-750m-acquisition-leads-as-j",
+   "kind": "news",
+   "date": "2026-12-13",
+   "added": "2026-12-14",
+   "added_time": "16:00",
+   "source": "MedReps",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSkR6ZE9uLURDRUNfc3R1Z21vbnl5N0VaYXduRExCcUsxMXBZUUstWmtWMm5kUndwNGxDdHNmbk1PVHMxSHFUblZOMzlJTU9hQzdVUXc1OGFHcC15ZXJLYk9aUm9wU1hNeW9zazZCYUszQjctZzlrUThkb1VXM192VA?oc=5",
+   "title": "การเข้าซื้อกิจการ 750 ล้านดอลลาร์ของ Merit Medical นำไปสู่การเปิดตัว J&J MONARCH Robotics และ Medicare เสนอความครอบคลุม CGM ที่กว้างขึ้น",
+   "title_en": "Merit Medical’s $750M Acquisition Leads as J&J Launches MONARCH Robotics and Medicare Proposes Broader CGM Coverage",
+   "key": "การเข้าซื้อกิจการ 750 ล้านดอลลาร์ของ Merit Medical นำไปสู่การเปิดตัว J&J MONARCH Robotics และ Medicare เสนอความครอบคลุม CGM ที่กว้างขึ้น",
+   "key_en": "Merit Medical’s $750M Acquisition Leads as J&J Launches MONARCH Robotics and Medicare Proposes Broader CGM Coverage",
+   "tags": [
+    "autoimmune",
+    "deal"
+   ],
+   "points": [
+    "การเข้าซื้อกิจการ 750 ล้านดอลลาร์ของ Merit Medical นำไปสู่การเปิดตัว J&J MONARCH Robotics และ Medicare เสนอความครอบคลุม CGM ที่กว้างขึ้น",
+    "ที่มา: MedReps, 13-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Merit Medical’s $750M Acquisition Leads as J&J Launches MONARCH Robotics and Medicare Proposes Broader CGM Coverage.",
+    "Source: MedReps, 2026-12-13. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
