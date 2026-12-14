@@ -62,6 +62,13 @@ FEEDS = [
     ("Google News: oncology", gnews("site:onclive.com OR site:targetedonc.com OR site:cancernetwork.com"), None, ["onc"], True, 5),
     ("Google News: CGT", gnews("site:cgtlive.com OR \"cell therapy\" OR \"gene therapy\""), None, ["cgt"], True, 5),
     ("Google News: manufacturing", gnews("site:biopharminternational.com OR site:pharmtech.com OR bioprocessing OR CDMO"), "mfg", ["mfg"], True, 4),
+    # Nature Portfolio (RSS 1.0). Each feed mixes news and research; kind is guessed unless set.
+    ("Nature", "https://www.nature.com/nature.rss", None, [], True, 7),
+    ("Nature Biotechnology", "https://www.nature.com/nbt.rss", None, [], True, 7),
+    ("Nature Medicine", "https://www.nature.com/nm.rss", None, [], True, 7),
+    ("Nature Reviews Drug Discovery", "https://www.nature.com/nrd.rss", None, [], True, 6),
+    ("Nature Cancer", "https://www.nature.com/natcancer.rss", None, ["onc"], True, 6),
+    ("Nature Immunology", "https://www.nature.com/ni.rss", None, [], True, 5),
     ("NutraIngredients", "https://www.nutraingredients.com/arc/outboundfeeds/rss/", None, [], True, 5),
     ("Google News: Thailand", gnews('(Thailand OR Thai) (biotech OR pharmaceutical OR "Thai FDA" OR vaccine OR "cell therapy")'), "news", ["asia"], False, 5),
     ("Google News: China licensing", gnews('Chinese biotech licensing deal upfront'), "news", ["asia", "deal"], False, 5),
@@ -310,6 +317,11 @@ def collect_feeds(log, since):
                     title, source = m.group(1).strip(), m.group(2).strip()
                 source = f["src"] or source
                 f["desc"] = ""  # Google News descriptions only repeat the title
+            elif name.startswith("Nature"):
+                # Nature feed text is "<Journal>, Published online: <date>; doi:<doi><title>"; keep only real summary text.
+                f["desc"] = re.sub(r"^.*?doi:\S+\s*", "", f["desc"]).strip()
+                if similar(f["desc"], title) or len(f["desc"]) < 40:
+                    f["desc"] = ""
             text = title + " " + f["desc"]
             matched = set(tag_item(text, []))
             if need_topic and not matched & TOPIC_TAGS:

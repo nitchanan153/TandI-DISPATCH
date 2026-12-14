@@ -480,6 +480,7 @@ $("sort").addEventListener("change",()=>{lim=30;renderFeed()});$("period").addEv
 const SRC=[
 ["Google News",s=>"https://news.google.com/search?q="+encodeURIComponent(s+" when:7d")+"&hl=en-US&gl=US&ceid=US:en"],
 ["PubMed",s=>"https://pubmed.ncbi.nlm.nih.gov/?term="+encodeURIComponent(s)+"&sort=date"],
+["Nature",s=>"https://www.nature.com/search?q="+encodeURIComponent(s)+"&order=date_desc"],
 ["Europe PMC",s=>"https://europepmc.org/search?query="+encodeURIComponent(s)+"&sortBy=FIRST_PDATE_D%2Bdesc"],
 ["ClinicalTrials.gov",s=>"https://clinicaltrials.gov/search?term="+encodeURIComponent(s)],
 ["Fierce Biotech",s=>"https://www.google.com/search?q="+encodeURIComponent("site:fiercebiotech.com OR site:fiercepharma.com "+s)+"&tbs=qdr:m"],

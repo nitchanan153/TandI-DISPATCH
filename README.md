@@ -27,7 +27,7 @@ A bilingual (Thai/English) dashboard of biopharma news, published research and c
 - Pop-up alert for items added since your last visit
 - Watch calendar (PDUFA dates and conferences such as ASCO, AACR, ESMO, ASH, BIO) with source links
 - Keyword search, category filters, Thai/English switch
-- Links to search Google News, PubMed, Europe PMC, ClinicalTrials.gov, Fierce, STAT and FDA
+- Links to search Nature, Google News, PubMed, Europe PMC, ClinicalTrials.gov, Fierce, STAT and FDA
 
 ## Run locally
 
@@ -63,7 +63,7 @@ On Vercel, the page counts one view per browser session in the same Upstash Redi
 
 ## Automatic updates (no Claude needed)
 
-`.github/workflows/update-news.yml` runs `scripts/update_news.py` on GitHub Actions at about 06:17 and 15:17 Bangkok (GitHub may start a few minutes late). It reads public RSS feeds (FDA, EMA, Fierce, BioPharma Dive, Endpoints, STAT, BioSpace, OncLive, Targeted Oncology, CancerNetwork, CGTLive, BioPharm International, NutraIngredients, Google News searches) and PubMed, tags items by keyword, skips duplicates, prunes old items and past calendar dates, and commits `data.json`. Vercel redeploys and the existing cron sends the 07:30 / 16:30 push alert.
+`.github/workflows/update-news.yml` runs `scripts/update_news.py` on GitHub Actions at about 06:17 and 15:17 Bangkok (GitHub may start a few minutes late). It reads public RSS feeds (FDA, EMA, Nature, Nature Biotechnology, Nature Medicine, Nature Reviews Drug Discovery, Nature Cancer, Nature Immunology, Fierce, BioPharma Dive, Endpoints, STAT, BioSpace, OncLive, Targeted Oncology, CancerNetwork, CGTLive, BioPharm International, NutraIngredients, Google News searches) and PubMed, tags items by keyword, skips duplicates, prunes old items and past calendar dates, and commits `data.json`. Vercel redeploys and the existing cron sends the 07:30 / 16:30 push alert.
 
 - Key takeaway and details come from the source's own summary text (no AI writing). Thai text is machine translated (free Google Translate endpoint, MyMemory as backup); if both fail the Thai fields keep the English text.
 - On Fridays the afternoon run adds a simple weekly summary built from the week's key takeaways.
