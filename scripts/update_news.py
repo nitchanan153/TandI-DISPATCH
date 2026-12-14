@@ -108,6 +108,7 @@ TAG_RULES = {
     "mfg": r"manufactur|bioprocess|\bCDMO\b|\bCMC\b|production facility|plant\b|capacity|continuous process|fill[- ]finish|supply chain|shortage",
     "lifesci": r"biotech|pharma|drug|therap|biologic|vaccine",
 }
+NATURE_TAGS = {"car-t", "dc", "cgt", "io", "probio", "mab", "modality", "reg", "biosim", "onc", "mfg"}
 TOPIC_TAGS = {"car-t", "dc", "cgt", "io", "probio", "patent", "mab", "modality", "reg", "biosim", "onc", "mfg", "deal", "asia"}
 TRIAL_RX = re.compile(r"phase (1|2|3|i{1,3})\b|phase [123]/[123]|topline|\btrial\b|first patient|dosed|readout|primary endpoint|enrol|clinical hold|\bdata (at|from)\b", re.I)
 PAPER_RX = re.compile(r"published in|\bNEJM\b|New England Journal|\bLancet\b|Nature Medicine|\bin Nature\b|\bCell\b|J(ournal of)? Clin(ical)? Oncol|\bBlood\b", re.I)
@@ -328,6 +329,11 @@ def collect_feeds(log, since):
             matched = set(tag_item(text, []))
             if need_topic and not matched & TOPIC_TAGS:
                 continue
+            if name.startswith("Nature"):
+                if re.match(r"(Author|Publisher)? ?Correction|Retraction|Addendum|Erratum|Expression of Concern", title, re.I):
+                    continue
+                if not matched & NATURE_TAGS:
+                    continue  # Nature also runs careers, columns and non-biomedical news
             if not matched & (TOPIC_TAGS | {"lifesci", "research"}):
                 continue
             tags = tag_item(text, extra)

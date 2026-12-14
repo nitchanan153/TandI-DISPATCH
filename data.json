@@ -1288,32 +1288,6 @@
    "auto": true
   },
   {
-   "id": "author-correction-liver-metastasis-restrains-immunotherapy-efficacy-via",
-   "kind": "paper",
-   "date": "2026-12-12",
-   "added": "2026-12-14",
-   "added_time": "16:00",
-   "source": "Nature Medicine",
-   "url": "https://www.nature.com/articles/s41591-026-04847-z",
-   "title": "การแก้ไขผู้แต่ง: การแพร่กระจายของตับยับยั้งประสิทธิภาพการรักษาด้วยภูมิคุ้มกันผ่านการกำจัดเซลล์ T ที่เป็นสื่อกลางขนาดมหึมา",
-   "title_en": "Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
-   "key": "การแก้ไขผู้แต่ง: การแพร่กระจายของตับยับยั้งประสิทธิภาพการรักษาด้วยภูมิคุ้มกันผ่านการกำจัดเซลล์ T ที่เป็นสื่อกลางขนาดมหึมา",
-   "key_en": "Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
-   "tags": [
-    "io",
-    "lifesci"
-   ],
-   "points": [
-    "การแก้ไขผู้แต่ง: การแพร่กระจายของตับยับยั้งประสิทธิภาพของภูมิคุ้มกันบำบัดผ่านการกำจัดทีเซลล์ที่ใช้แมคโครฟาจ",
-    "ที่มา: ยาธรรมชาติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination.",
-    "Source: Nature Medicine, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
    "id": "trial-protocol-tests-microbiota-transplant-in-advanced-colorectal",
    "kind": "mfg",
    "date": "2026-12-12",
@@ -2794,31 +2768,6 @@
     "The primary endpoint of the trial was originally regression of nodules.",
     "Here we report a prespecified interim futility analysis and correlative studies of the first 15 patients.",
     "Source: Nature Medicine, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "i-work-with-an-astronaut-on-earth-bound",
-   "kind": "news",
-   "date": "2026-12-10",
-   "added": "2026-12-14",
-   "added_time": "16:00",
-   "source": "Nature",
-   "url": "https://www.nature.com/articles/d41586-026-04034-7",
-   "title": "ฉันทำงานร่วมกับนักบินอวกาศในการวิจัยเกี่ยวกับโลก บางทีคุณก็ทำได้เช่นกัน",
-   "title_en": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-   "key": "ธรรมชาติ - ความร่วมมือแบบสหวิทยาการช่วยยกระดับโครงการในลักษณะที่คาดไม่ถึง นักวิทยาศาสตร์ รัฐบาล และผู้ให้ทุนจะต้องดูแลพวกเขา",
-   "key_en": "Nature - Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them.",
-   "tags": [
-    "deal"
-   ],
-   "points": [
-    "ธรรมชาติ - ความร่วมมือแบบสหวิทยาการช่วยยกระดับโครงการในลักษณะที่คาดไม่ถึง นักวิทยาศาสตร์ รัฐบาล และผู้ให้ทุนจะต้องดูแลพวกเขา",
-    "ที่มา: ธรรมชาติ, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Nature - Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them.",
-    "Source: Nature, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
