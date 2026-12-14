@@ -305,6 +305,8 @@ def collect_feeds(log, since):
             d = f["date"]
             long_life = any(t in LONG_LIFE for t in extra)
             limit = since - dt.timedelta(days=30) if long_life else since
+            if name.startswith("Nature"):
+                limit = since - dt.timedelta(days=4)  # journals post date-only stamps; duplicates are skipped later
             if d and d < limit:
                 continue
             if not d:
