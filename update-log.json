@@ -1,7 +1,7 @@
 {
- "run": "2026-12-14T16:05:40+07:00",
+ "run": "2026-12-14T16:23:38+07:00",
  "slot": "16:00",
- "since": "2026-12-13T16:05+07:00",
+ "since": "2026-12-13T16:23+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 41,
+   "entries": 40,
    "kept": 1
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 7
+   "kept": 9
   },
   "Google News: CGT": {
    "ok": true,
@@ -56,7 +56,7 @@
   "Nature": {
    "ok": true,
    "entries": 75,
-   "kept": 3
+   "kept": 1
   },
   "Nature Biotechnology": {
    "ok": true,
@@ -66,7 +66,7 @@
   "Nature Medicine": {
    "ok": true,
    "entries": 8,
-   "kept": 5
+   "kept": 4
   },
   "Nature Reviews Drug Discovery": {
    "ok": true,
@@ -76,12 +76,12 @@
   "Nature Cancer": {
    "ok": true,
    "entries": 8,
-   "kept": 3
+   "kept": 1
   },
   "Nature Immunology": {
    "ok": true,
    "entries": 8,
-   "kept": 0
+   "kept": 1
   },
   "NutraIngredients": {
    "ok": true,
@@ -105,8 +105,38 @@
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 47,
+   "entries": 48,
    "kept": 32
+  },
+  "Google News: GLP-1 / obesity": {
+   "ok": true,
+   "entries": 100,
+   "kept": 25
+  },
+  "Google News: AI drug discovery": {
+   "ok": true,
+   "entries": 7,
+   "kept": 0
+  },
+  "Google News: autoimmune": {
+   "ok": true,
+   "entries": 39,
+   "kept": 10
+  },
+  "Google News: neuro": {
+   "ok": true,
+   "entries": 56,
+   "kept": 10
+  },
+  "Google News: vaccines": {
+   "ok": true,
+   "entries": 36,
+   "kept": 8
+  },
+  "Google News: Thai pharma": {
+   "ok": true,
+   "entries": 0,
+   "kept": 0
   },
   "Google News: biosimilar": {
    "ok": true,
@@ -134,21 +164,21 @@
    "kept": 4
   }
  },
- "candidates": 85,
+ "candidates": 136,
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "delivering-on-the-promise-of-cancer-vaccines",
-  "il-1-neutralizing-antibody-canakinumab-for-lung-precancer",
-  "author-correction-liver-metastasis-restrains-immunotherapy-efficacy-via",
-  "multiomic-determinants-of-adjuvant-abemaciclib-benefit-in-hr",
-  "i-work-with-an-astronaut-on-earth-bound",
-  "brains-co-opted-by-cancer-can-unleash-damage",
-  "brenetafusp-a-prame-targeting-tcr-bispecific-in-advanced",
-  "upcoming-fda-approval-decisions-in-q1-2027",
-  "top-3-t-cell-redirecting-therapy-poster-takeaways",
-  "microbiome-model-estimates-near-zero-indirect-allergy-effect",
-  "palm-tests-microbiome-associations-across-large-studies",
-  "microbiome-pairing-predicted-early-fmt-response-in-a"
+  "targeting-inflammation-to-intercept-lung-precancers",
+  "monumental-6-supports-teclistamab-plus-talquetamab-as-potential",
+  "obe-cel-deepens-mrd-negative-remissions-and-restores",
+  "bridging-post-sepsis-complications-with-accelerated-biological-aging",
+  "allogene-ceo-zach-roberts-off-the-shelf-car",
+  "domestic-mrna-mpox-vaccine-candidate-approved-for-clinical",
+  "crispr-therapeutics-presents-clinical-data-for-zugocabtagene-geleucel",
+  "bavarian-nordic-hits-milestone-in-push-to-make",
+  "fda-approves-lilly-s-foundayo-pill-for-type",
+  "transplant-vaccine-guideline-finds-weaker-responses-sparse-protection",
+  "israeli-study-links-ozempic-and-other-glp-1",
+  "weekly-recap-wegovy-patent-and-price-risks-and"
  ]
 }
