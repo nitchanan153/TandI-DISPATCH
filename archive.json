@@ -16,7 +16,8 @@
     "reg",
     "onc",
     "asia",
-    "biosim"
+    "biosim",
+    "mab"
    ],
    "points": [
     "การประชุม CHMP วันที่ 9–12 พ.ย. 2026 แนะนำยาใหม่ 7 ตัว และขยายข้อบ่งใช้ 11 รายการ ไม่มีความเห็นเชิงลบต่อยาใหม่ในเดือนนี้",
@@ -49,7 +50,8 @@
    "tags": [
     "cgt",
     "fda",
-    "reg"
+    "reg",
+    "onc"
    ],
    "title": "FDA สอบสวนยีนบำบัด Zolgensma หลังพบเนื้องอก 9 รายในผู้ที่เคยได้รับยา",
    "title_en": "FDA investigates Novartis’ Zolgensma after 9 tumor cases",
@@ -154,7 +156,9 @@
     "mab",
     "asia",
     "reg",
-    "io"
+    "io",
+    "patent",
+    "fda"
    ],
    "points": [
     "ข้อมูลระยะที่ 3 ฉบับเต็มของ SB27 นำเสนอที่ SITC 2026 (6 พ.ย.) เป็นการเปิดเผยข้อมูลระยะที่ 3 เต็มชุดครั้งแรกของไบโอซิมิลาร์ pembrolizumab",
@@ -265,7 +269,9 @@
     "research",
     "modality",
     "cgt",
-    "io"
+    "io",
+    "fda",
+    "reg"
    ],
    "points": [
     "Gilead และ Kite นำเสนอ 23 abstracts ที่ ASH 2026 (12–15 ธ.ค.) รวม oral presentation 7 เรื่อง",
@@ -417,7 +423,8 @@
     "onc",
     "research",
     "asia",
-    "io"
+    "io",
+    "modality"
    ],
    "points": [
     "OptiTROP-Lung06 (NCT06711900) เป็น Phase 3 แบบ open-label ผู้ป่วย 455 ราย นำเสนอข้อมูลระหว่างกาล",
@@ -532,7 +539,8 @@
    "key_en": "Lilly's first site to make both ADC APIs and finished medicines under one roof",
    "tags": [
     "mfg",
-    "mab"
+    "mab",
+    "modality"
    ],
    "points": [
     "Eli Lilly วางศิลาฤกษ์โรงงาน 5 พันล้านดอลลาร์ที่ Goochland County รัฐเวอร์จิเนีย (ตะวันตกของริชมอนด์) วันที่ 22 ต.ค. 2026",
@@ -566,7 +574,8 @@
    "tags": [
     "mab",
     "onc",
-    "research"
+    "research",
+    "modality"
    ],
    "points": [
     "Sutro Biopharma ให้ยาผู้ป่วยรายแรกใน Phase 1 ของ STRO-006 (NCT07807345) ประกาศ 21 ต.ค. 2026",
@@ -598,7 +607,8 @@
    "tags": [
     "probio",
     "research",
-    "asia"
+    "asia",
+    "neuro"
    ],
    "title": "RCT เกาหลี: โพรไบโอติก KL-P301 ลด pTau181 ในผู้สูงอายุที่ความจำเริ่มถดถอย",
    "title_en": "Korean RCT: probiotic KL-P301 lowers pTau181 in early cognitive impairment",
@@ -631,7 +641,8 @@
     "research",
     "modality",
     "cgt",
-    "io"
+    "io",
+    "onc"
    ],
    "points": [
     "บทความมองไปข้างหน้าก่อน ASH 2026 (12–15 ธ.ค. นิวออร์ลีนส์) เรื่องลำดับการใช้ bispecific และ CAR-T ใน myeloma และ lymphoma",
@@ -738,7 +749,8 @@
    "key_en": "Adds US ADC capacity at a site that has supported over 160 ADC constructs",
    "tags": [
     "mfg",
-    "mab"
+    "mab",
+    "modality"
    ],
    "points": [
     "Merck KGaA เปิดส่วนขยาย 70 ล้านยูโรที่ Bioconjugation Center of Excellence ในเซนต์หลุยส์ สหรัฐฯ (30 ก.ย. 2026)",
@@ -846,7 +858,8 @@
     "io",
     "onc",
     "research",
-    "asia"
+    "asia",
+    "vaccine"
    ],
    "title": "Frontiers in Immunology: ภาพรวมวัคซีน dendritic cell ในการรักษามะเร็ง",
    "title_en": "Dendritic cell-based vaccines in cancer immunotherapy: a review",

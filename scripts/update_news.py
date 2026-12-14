@@ -74,6 +74,12 @@ FEEDS = [
     ("Google News: China licensing", gnews('Chinese biotech licensing deal upfront'), "news", ["asia", "deal"], False, 5),
     ("Google News: dendritic cell", gnews('"dendritic cell" vaccine'), None, ["dc"], False, 5),
     ("Google News: probiotics", gnews('probiotic OR microbiome (trial OR study OR approval)'), None, ["probio"], True, 4),
+    ("Google News: GLP-1 / obesity", gnews('GLP-1 OR semaglutide OR tirzepatide OR "obesity drug"'), None, ["glp1"], False, 4),
+    ("Google News: AI drug discovery", gnews('"AI drug discovery" OR "AI-designed" drug OR "protein design" biotech'), None, ["ai"], False, 4),
+    ("Google News: autoimmune", gnews('(lupus OR autoimmune OR FcRn OR myasthenia) (trial OR approval OR "CAR-T")'), None, ["autoimmune"], False, 4),
+    ("Google News: neuro", gnews("(Alzheimer's OR Parkinson's OR ALS OR anti-amyloid) (trial OR approval OR drug)"), None, ["neuro"], False, 4),
+    ("Google News: vaccines", gnews('(mRNA vaccine OR RSV vaccine OR influenza vaccine OR pandemic vaccine) (approval OR trial OR FDA)'), None, ["vaccine"], False, 4),
+    ("Google News: Thai pharma", gnews('"Government Pharmaceutical Organization" OR "องค์การเภสัชกรรม" OR TILSNA OR Mahidol OR Siriraj OR Chulalongkorn drug'), "news", ["asia"], False, 4),
     ("Google News: biosimilar", gnews('biosimilar approval OR launch'), "news", ["biosim"], False, 5),
 ]
 
@@ -90,26 +96,31 @@ PUBMED_JOURNALS = ('"N Engl J Med"[ta] OR "Lancet"[ta] OR "Lancet Oncol"[ta] OR 
 
 # tag -> regex (matched on title + summary, case-insensitive)
 TAG_RULES = {
-    "car-t": r"\bCAR[- ]?T\b|chimeric antigen receptor",
-    "dc": r"dendritic[- ]cell",
-    "cgt": r"cell therap|gene therap|gene edit|CRISPR|base edit|prime edit|\bAAV\b|lentivir|\bTIL\b|TCR-T|CAR[- ]?NK|\bCAR[- ]?T\b|in vivo CAR",
-    "io": r"immunotherap|checkpoint|PD-1|PD-L1|CTLA-4|LAG-3|TIGIT|cancer vaccine|T[- ]cell engager|oncolytic|neoantigen",
-    "probio": r"probiotic|prebiotic|synbiotic|postbiotic|microbiome|microbiota|live biotherapeutic",
-    "patent": r"\bpatent",
-    "mab": r"antibod|\bmAb\b|-mab\b|mab\b|bispecific|\bADC\b|antibody[- ]drug conjugate",
-    "modality": r"bispecific|T[- ]cell engager|CAR[- ]?NK|TCR-T|in vivo CAR|radioligand|radiopharm|\bADC\b|antibody[- ]drug conjugate|molecular glue|degrader|trispecific",
+    "car-t": r"\bCAR[- ]?T\b|chimeric antigen receptor|\bBCMA\b|\bGPRC5D\b|cilta-cel|anito-cel|axi-cel|liso-cel|allogeneic CAR|off-the-shelf CAR",
+    "dc": r"dendritic[- ]cell|\bDC vaccine|\bcDC1\b|antigen[- ]presenting cell|sipuleucel|Provenge|DCVax|DC-derived (exosome|vesicle)",
+    "cgt": r"cell therap|gene therap|gene edit|CRISPR|base edit|prime edit|\bAAV\b|lentivir|\bTIL\b|TCR-T|CAR[- ]?NK|\bCAR[- ]?T\b|in vivo CAR|\biPSC|induced pluripotent|mesenchymal (stem|stromal)|\bMSCs?\b|lipid nanoparticle|\bLNP\b|RNA editing|epigenetic editing|epigenome editing|viral vector",
+    "io": r"immunotherap|checkpoint|PD-1|PD-L1|CTLA-4|LAG-3|TIGIT|cancer vaccine|T[- ]cell engager|oncolytic|neoantigen|ivonescimab|PD-1.{0,4}VEGF|NK[- ]cell engager|\bIL-2\b|\bIL-15\b|\bSTING\b|\bCD47\b|mRNA (cancer )?vaccine.{0,40}(cancer|tumou?r|melanoma)|intismeran",
+    "probio": r"probiotic|prebiotic|synbiotic|postbiotic|microbiome|microbiota|live biotherapeutic|fecal (microbiota )?transplant|\bFMT\b|Akkermansia|Lactobacill|Lacticaseibacillus|Limosilactobacillus|Bifidobacter|human milk oligosaccharide|\bHMOs?\b|gut[- ]brain axis|bacteriophage|phage therapy|vaginal microbio",
+    "glp1": r"\bGLP-1|semaglutide|tirzepatide|retatrutide|orforglipron|survodutide|amylin|cagrilintide|Wegovy|Ozempic|Mounjaro|Zepbound|obesity|weight[- ]loss drug|anti-obesity",
+    "ai": r"\bAI\b|artificial intelligence|machine learning|deep learning|foundation model|protein design|AI[- ]driven|generative (AI|model)|AlphaFold|large language model",
+    "autoimmune": r"autoimmun|\blupus\b|\bSLE\b|lupus nephritis|myasthenia|\bFcRn\b|rheumatoid arthritis|multiple sclerosis|Sj[oö]gren|scleroderma|systemic sclerosis|vasculitis|\bIgA nephropathy|inflammatory bowel|ulcerative colitis|Crohn",
+    "neuro": r"Alzheimer|anti-amyloid|amyloid[- ]beta|\btau\b|pTau|Parkinson|\bALS\b|amyotrophic|Huntington|neurodegenerat|dementia|lecanemab|donanemab",
+    "vaccine": r"vaccin",
+    "patent": r"\bpatent|\bIPR\b|\bPTAB\b|inter partes|Orange Book|Purple Book|supplementary protection certificate|\bSPC\b|patent term extension|freedom to operate|exclusivity",
+    "mab": r"antibod|\bmAb\b|-mab\b|mab\b|bispecific|trispecific|nanobod|\bADC\b|antibody[- ]drug conjugate|ADC payload|subcutaneous formulation|biobetter",
+    "modality": r"bispecific|trispecific|T[- ]cell engager|CAR[- ]?NK|TCR-T|in vivo CAR|radioligand|radiopharm|\bADC\b|antibody[- ]drug conjugate|molecular glue|degrader|PROTAC|\bsiRNA\b|antisense|\bASOs?\b|mRNA therapeut|macrocycl|Lu-177|lutetium|Ac-225|actinium|in vivo (gene )?edit",
     "fda": r"\bFDA\b|PDUFA",
-    "reg": r"\bFDA\b|\bEMA\b|CHMP|approv|accelerated approval|complete response letter|\bCRL\b|guidance|PDUFA|marketing authori[sz]ation|Thai FDA",
-    "biosim": r"biosimilar|interchangeab",
-    "asia": r"\bChina\b|Chinese|\bJapan|\bKorea|Thailand|\bThai\b|Singapore|\bTaiwan|\bIndia\b|Hong Kong|\bAsia",
-    "onc": r"cancer|tumou?r|oncolog|lymphoma|leukemia|leukaemia|myeloma|carcinoma|melanoma|sarcoma|glioblastoma",
+    "reg": r"\bFDA\b|\bEMA\b|CHMP|approv|accelerated approval|complete response letter|\bCRL\b|guidance|PDUFA|marketing authori[sz]ation|Thai FDA|\bBLA\b|\bNDA\b|\bMAA\b|Breakthrough Therapy|Fast Track|Orphan Drug|\bRMAT\b|\bPRIME\b|advisory committee|AdCom|clinical hold|boxed warning|\bNMPA\b|\bPMDA\b|\bMFDS\b|label expansion",
+    "biosim": r"biosimilar|interchangeab|denosumab|ustekinumab|aflibercept|loss of exclusivity|patent cliff",
+    "asia": r"\bChina\b|Chinese|\bJapan|\bKorea|Thailand|\bThai\b|Singapore|\bTaiwan|\bIndia\b|Hong Kong|\bAsia|\bHKEX\b|Vietnam|Malaysia|Indonesia|Philippines|Government Pharmaceutical Organization|\bGPO\b|TILSNA|\bBOI\b|Mahidol|Chulalongkorn|Siriraj|\bNMPA\b|\bPMDA\b|\bMFDS\b",
+    "onc": r"cancer|tumou?r|oncolog|lymphoma|leukemia|leukaemia|myeloma|carcinoma|melanoma|sarcoma|glioblastoma|\bKRAS\b|\bEGFR\b|\bHER2\b|TROP2|Claudin ?18\.2|\bB7-H3\b|\bDLL3\b|\bctDNA\b|\bMRD\b|liquid biopsy",
     "research": r"\bstudy\b|published in|\bjournal\b|researchers|preclinical",
-    "deal": r"acquir|acquisition|merger|licens|partnership|collaboration|\bdeal\b|upfront|milestone|raises|financing|Series [A-F]\b|\bIPO\b",
-    "mfg": r"manufactur|bioprocess|\bCDMO\b|\bCMC\b|production facility|plant\b|capacity|continuous process|fill[- ]finish|supply chain|shortage",
+    "deal": r"acquir|acquisition|merger|licens|partnership|collaboration|\bdeal\b|upfront|milestone|raises|financing|Series [A-F]\b|\bIPO\b|option (deal|agreement|to acquire)|royalt|\bNewCo\b|venture",
+    "mfg": r"manufactur|bioprocess|\bCDMO\b|\bCMC\b|production facility|plant\b|capacity|continuous process|fill[- ]finish|supply chain|shortage|\bGMP\b|Form 483|\b483\b|warning letter|single[- ]use|perfusion|tech(nology)? transfer|Annex 1|BIOSECURE|tariff|onshor|reshor",
     "lifesci": r"biotech|pharma|drug|therap|biologic|vaccine",
 }
-NATURE_TAGS = {"car-t", "dc", "cgt", "io", "probio", "mab", "modality", "reg", "biosim", "onc", "mfg"}
-TOPIC_TAGS = {"car-t", "dc", "cgt", "io", "probio", "patent", "mab", "modality", "reg", "biosim", "onc", "mfg", "deal", "asia"}
+NATURE_TAGS = {"car-t", "dc", "cgt", "io", "probio", "glp1", "autoimmune", "neuro", "vaccine", "mab", "modality", "reg", "biosim", "onc", "mfg"}
+TOPIC_TAGS = {"car-t", "dc", "cgt", "io", "probio", "glp1", "ai", "autoimmune", "neuro", "vaccine", "patent", "mab", "modality", "reg", "biosim", "onc", "mfg", "deal", "asia"}
 TRIAL_RX = re.compile(r"phase (1|2|3|i{1,3})\b|phase [123]/[123]|topline|\btrial\b|first patient|dosed|readout|primary endpoint|enrol|clinical hold|\bdata (at|from)\b", re.I)
 PAPER_RX = re.compile(r"published in|\bNEJM\b|New England Journal|\bLancet\b|Nature Medicine|\bin Nature\b|\bCell\b|J(ournal of)? Clin(ical)? Oncol|\bBlood\b", re.I)
 MFG_RX = re.compile(TAG_RULES["mfg"], re.I)
@@ -236,7 +247,7 @@ def tag_item(text, extra):
         tags.append("cgt")
     if any(t in tags for t in TOPIC_TAGS):
         tags = [t for t in tags if t != "lifesci"] if len(tags) > 2 else tags
-    return tags[:6]
+    return tags[:7]
 
 
 def guess_kind(default, text):

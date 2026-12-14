@@ -246,7 +246,8 @@
    "tags": [
     "dc",
     "io",
-    "onc"
+    "onc",
+    "vaccine"
    ],
    "points": [
     "T Cells ได้ตอบกลับ เหตุใดการทดลองวัคซีนมะเร็ง mRNA จึงล้มเหลว",
@@ -351,7 +352,8 @@
    "key_en": "Review Finds Elastin-Like Polypeptide Vaccines Remain Preclinical",
    "tags": [
     "dc",
-    "research"
+    "research",
+    "vaccine"
    ],
    "points": [
     "การทบทวนพบว่าวัคซีนโพลีเปปไทด์ที่มีลักษณะคล้ายอีลาสตินยังคงอยู่ในระดับพรีคลินิก",
@@ -782,7 +784,8 @@
    "key_en": "Planning ahead: partners prepare to finance and deliver new TB vaccines",
    "tags": [
     "asia",
-    "lifesci"
+    "lifesci",
+    "vaccine"
    ],
    "points": [
     "การวางแผนล่วงหน้า: พันธมิตรเตรียมจัดหาเงินทุนและส่งมอบวัคซีนวัณโรคใหม่",
@@ -808,7 +811,8 @@
    "key_en": "EirGenix Submits U.S. BLA for EG1206A Pertuzumab Biosimilar",
    "tags": [
     "biosim",
-    "mab"
+    "mab",
+    "reg"
    ],
    "points": [
     "EirGenix ยื่น BLA ของสหรัฐอเมริกาสำหรับผลิตภัณฑ์ชีววัตถุคล้ายคลึง EG1206A Pertuzumab",
@@ -911,7 +915,8 @@
    "key_en": "Thai Red Cross offers free dengue vaccines",
    "tags": [
     "asia",
-    "lifesci"
+    "lifesci",
+    "vaccine"
    ],
    "points": [
     "สภากาชาดไทยแจกวัคซีนไข้เลือดออกฟรี",
@@ -1030,7 +1035,8 @@
     "research",
     "io",
     "mab",
-    "modality"
+    "modality",
+    "onc"
    ],
    "points": [
     "BiSpecific T-cell Engagement (TCEs) ซึ่งเปลี่ยนเส้นทาง T Cell ภายนอกเพื่อกำจัดเซลล์เนื้องอกผ่านการกำหนดเป้าหมายแบบคู่ของ CD3 และแอนติเจนที่เกี่ยวข้องกับเนื้องอก (TAAs) ประสบความสำเร็จอย่างน่าทึ่งในด้านมะเร็งทางโลหิตวิทยา",
@@ -1223,7 +1229,9 @@
    "key": "ดร. Kaur เกี่ยวกับข้อมูล iMMagine-1 ที่อัปเดตสำหรับ Anito-Cel ใน R/R Multiple Myeloma",
    "key_en": "Dr Kaur on Updated iMMagine-1 Data for Anito-Cel in R/R Multiple Myeloma",
    "tags": [
-    "onc"
+    "onc",
+    "car-t",
+    "cgt"
    ],
    "points": [
     "ดร. Kaur เกี่ยวกับข้อมูล iMMagine-1 ที่อัปเดตสำหรับ Anito-Cel ใน R/R Multiple Myeloma",
@@ -1486,7 +1494,8 @@
    "key_en": "Experimental vaccine slowed tumor growth in mouse models — News-Medical",
    "tags": [
     "dc",
-    "onc"
+    "onc",
+    "vaccine"
    ],
    "points": [
     "วัคซีนทดลองชะลอการเติบโตของเนื้องอกในแบบจำลองเมาส์ — ข่าว-การแพทย์",
@@ -1648,7 +1657,8 @@
     "car-t",
     "cgt",
     "research",
-    "io"
+    "io",
+    "autoimmune"
    ],
    "points": [
     "อินเตอร์ลิวคิน-7 (IL-7) เป็นตัวควบคุมส่วนกลางของการพัฒนาทีเซลล์ การอยู่รอด และการเพิ่มจำนวนแบบสภาวะสมดุล",
@@ -1798,7 +1808,8 @@
    "key": "ยินดีต้อนรับกลับสู่ Endpoints Weekly ฉบับใหม่!",
    "key_en": "Welcome back to another edition of Endpoints Weekly!",
    "tags": [
-    "patent"
+    "patent",
+    "biosim"
    ],
    "points": [
     "ยินดีต้อนรับกลับสู่ Endpoints Weekly ฉบับใหม่!",
@@ -1959,7 +1970,8 @@
    "tags": [
     "probio",
     "research",
-    "reg"
+    "reg",
+    "autoimmune"
    ],
    "points": [
     "ไมโครไบโอมในลำไส้มีส่วนช่วยในการทำงานของเยื่อบุผิวและภูมิคุ้มกัน แต่การตรวจวัดดังกล่าวมีข้อจำกัดในการใช้งานทางคลินิกในโรคลำไส้อักเสบ (IBD)",
@@ -2159,7 +2171,8 @@
    "key_en": "Biotics, including probiotics, prebiotics, synbiotics, and postbiotics, are increasingly positioned as microbiome-based tools for improving health across human, animal, and environmental systems.",
    "tags": [
     "probio",
-    "research"
+    "research",
+    "ai"
    ],
    "points": [
     "ไบโอติกส์ รวมถึงโปรไบโอติก พรีไบโอติก ซินไบโอติก และโพสต์ไบโอติก ต่างถูกวางตำแหน่งให้เป็นเครื่องมือที่ใช้ไมโครไบโอมมากขึ้นเรื่อยๆ ในการปรับปรุงสุขภาพทั้งระบบของมนุษย์ สัตว์ และสิ่งแวดล้อม",
@@ -2250,7 +2263,8 @@
    "key_en": "Recent results of a personalized neoantigen mRNA vaccine trial are invigorating cancer immunotherapy, but successful deployment and expansion of therapeutic vaccines to other tumor types will require more data and clear communication with patients.",
    "tags": [
     "io",
-    "onc"
+    "onc",
+    "vaccine"
    ],
    "points": [
     "ผลลัพธ์ล่าสุดของการทดลองวัคซีน mRNA ชนิดนีโอแอนติเจนเฉพาะบุคคลกำลังช่วยกระตุ้นการบำบัดด้วยภูมิคุ้มกันโรคมะเร็ง แต่ความสำเร็จในการปรับใช้และการขยายวัคซีนรักษาโรคไปยังเนื้องอกประเภทอื่นๆ จะต้องอาศัยข้อมูลมากขึ้นและการสื่อสารที่ชัดเจนกับผู้ป่วย",
@@ -2618,7 +2632,8 @@
    "key_en": "A pain biotech from the team that put together the obesity specialist Metsera broke cover on Friday with $195 million in funding across Series A and B rounds.",
    "tags": [
     "asia",
-    "deal"
+    "deal",
+    "glp1"
    ],
    "points": [
     "เทคโนโลยีชีวภาพเกี่ยวกับความเจ็บปวดจากทีมงานที่รวบรวมผู้เชี่ยวชาญด้านโรคอ้วน Metsera ระดมทุนได้ 195 ล้านดอลลาร์ในรอบ Series A และ B เมื่อวันศุกร์",
@@ -2673,7 +2688,8 @@
     "reg",
     "mab",
     "biosim",
-    "onc"
+    "onc",
+    "vaccine"
    ],
    "points": [
     "ข้อบ่งใช้ในการรักษา ระบุในผู้ใหญ่ที่มี…, mFlusiva ชื่อสามัญ วัคซีน mRNA ไข้หวัดใหญ่ ผู้ขออนุมัติการตลาด Moderna Biotech Spain S.L.",
@@ -2865,7 +2881,8 @@
    "key_en": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
    "tags": [
     "cgt",
-    "mab"
+    "mab",
+    "neuro"
    ],
    "points": [
     "ยานโวเอเจอร์เก็บยารักษาโรคอัลไซเมอร์ที่มุ่งเป้าไปที่เทาหลังจากผลลัพธ์ที่น่าผิดหวัง",
@@ -2891,7 +2908,8 @@
    "key_en": "The setback comes amid excitement around tau as a potential target to treat Alzheimer’s disease after an experimental therapy from Biogen slowed cognitive decline — with caveats — in a Phase 2 trial .",
    "tags": [
     "mab",
-    "reg"
+    "reg",
+    "neuro"
    ],
    "points": [
     "ความพ่ายแพ้เกิดขึ้นท่ามกลางความตื่นเต้นรอบตัวเทาในฐานะเป้าหมายที่เป็นไปได้ในการรักษาโรคอัลไซเมอร์ หลังจากการทดลองบำบัดจากไบโอเจนชะลอการเสื่อมถอยของการรับรู้ในการทดลองระยะที่ 2 โดยมีข้อแม้",
@@ -2923,7 +2941,9 @@
    "key_en": "Y ou’re reading the web edition of STAT’s Health Tech newsletter, our guide to how technology is transforming the life sciences.",
    "tags": [
     "fda",
-    "reg"
+    "reg",
+    "glp1",
+    "ai"
    ],
    "points": [
     "คุณกำลังอ่านจดหมายข่าว Health Tech ฉบับเว็บของ STAT คำแนะนำของเราเกี่ยวกับวิธีที่เทคโนโลยีเปลี่ยนแปลงวิทยาศาสตร์เพื่อชีวิต",
@@ -3027,7 +3047,8 @@
    "key_en": "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine.",
    "tags": [
     "research",
-    "deal"
+    "deal",
+    "autoimmune"
    ],
    "points": [
     "ผลการศึกษาใหม่ชี้ให้เห็นแก่นักวิเคราะห์บางคนว่าการบำบัดด้วยภูมิต้านตนเองของ Dianthus อาจเหนือกว่ายา Argenx ที่ได้รับการจับตามองอย่างใกล้ชิด",
@@ -3175,7 +3196,8 @@
     "cgt",
     "research",
     "mab",
-    "reg"
+    "reg",
+    "autoimmune"
    ],
    "points": [
     "Systemic lupus erythematosus (SLE) เป็นโรคภูมิต้านตนเองเรื้อรังที่มีลักษณะเฉพาะคือการผลิตแอนติบอดีอัตโนมัติ การสะสมของระบบภูมิคุ้มกันที่ซับซ้อน และความเสียหายจากการอักเสบของอวัยวะหลายส่วน",
@@ -3211,7 +3233,8 @@
    "key_en": "Sobi is turning to a popular siRNA biotech in Suzhou, China, for a broad development spree in cardiometabolic diseases, nephrology and hematology.",
    "tags": [
     "asia",
-    "deal"
+    "deal",
+    "modality"
    ],
    "points": [
     "Sobi กำลังหันมาใช้เทคโนโลยีชีวภาพ siRNA ที่ได้รับความนิยมในเมืองซูโจว ประเทศจีน เพื่อพัฒนาในด้านโรคหัวใจและเมตาบอลิซึม โรคไต และโลหิตวิทยา",
@@ -3331,7 +3354,8 @@
    "key": "Ro สตาร์ทอัพด้านเทคโนโลยีด้านสุขภาพได้รับเงินทุนสูงถึง 2 พันล้านดอลลาร์จาก General Catalyst เพื่อขับเคลื่อนการเติบโตของลูกค้า ในขณะที่ธุรกิจ GLP-1 กำลังเฟื่องฟู",
    "key_en": "Health tech startup Ro has secured up to $2 billion in funding from General Catalyst to drive customer growth, as the GLP-1 business booms.",
    "tags": [
-    "deal"
+    "deal",
+    "glp1"
    ],
    "points": [
     "Ro สตาร์ทอัพด้านเทคโนโลยีด้านสุขภาพได้รับเงินทุนสูงถึง 2 พันล้านดอลลาร์จาก General Catalyst เพื่อขับเคลื่อนการเติบโตของลูกค้า ในขณะที่ธุรกิจ GLP-1 กำลังเฟื่องฟู",
@@ -3557,7 +3581,8 @@
     "car-t",
     "cgt",
     "research",
-    "onc"
+    "onc",
+    "io"
    ],
    "points": [
     "ความเป็นพิษต่อระบบประสาทยังคงเป็นภาวะแทรกซ้อนที่สำคัญของการบำบัดด้วยเซลล์ CAR T แต่กลไกเบื้องหลังยังคงไม่เข้าใจและไม่มีการบำบัดเชิงป้องกัน",
@@ -3619,7 +3644,8 @@
    "key_en": "Teaching the Immune System to Stop Breast Cancer Before It Starts - Three Investigational Vaccine Strategies Taking Center Stage at SABCS 2026",
    "tags": [
     "dc",
-    "onc"
+    "onc",
+    "vaccine"
    ],
    "points": [
     "การสอนระบบภูมิคุ้มกันให้หยุดมะเร็งเต้านมก่อนที่จะเริ่ม - กลยุทธ์วัคซีนสืบสวน 3 ประการที่กำลังจะเกิดขึ้นที่ SABCS 2026",
@@ -3843,7 +3869,8 @@
    "key_en": "The idea for Manas AI emerged out of dinner conversations between physician-scientist Siddhartha Mukherjee and tech billionaire Reid Hoffman.",
    "tags": [
     "onc",
-    "lifesci"
+    "lifesci",
+    "ai"
    ],
    "points": [
     "แนวคิดสำหรับ Manas AI เกิดขึ้นจากการสนทนาระหว่างรับประทานอาหารค่ำระหว่างแพทย์-นักวิทยาศาสตร์ Siddhartha Mukherjee และเศรษฐีพันล้านด้านเทคโนโลยี Reid Hoffman",
@@ -3992,7 +4019,8 @@
     "dc",
     "io",
     "reg",
-    "onc"
+    "onc",
+    "vaccine"
    ],
    "points": [
     "รัสเซียอนุมัติจำหน่ายวัคซีนป้องกันมะเร็ง 5 ชนิดแล้ว..",
@@ -4020,7 +4048,8 @@
     "cgt",
     "io",
     "onc",
-    "modality"
+    "modality",
+    "car-t"
    ],
    "points": [
     "neldaleucel (MT-601) ของ Marker Therapeutics เป็นทีเซลล์ autologous ที่ไม่ดัดแปลงยีน จับ 6 แอนติเจนมะเร็ง (survivin, PRAME, WT1, NY-ESO-1, SSX2, MAGE-A4)",
@@ -4131,7 +4160,10 @@
     "asia",
     "io",
     "modality",
-    "research"
+    "research",
+    "ai",
+    "vaccine",
+    "onc"
    ],
    "points": [
     "CG Inbytes บริษัทเกาหลีใต้ได้ 'คำวินิจฉัยให้จดทะเบียน' สิทธิบัตรจากสำนักงานสิทธิบัตรญี่ปุ่น (ข่าว 8 ธ.ค. 2026)",
@@ -4203,7 +4235,8 @@
    "tags": [
     "asia",
     "lifesci",
-    "research"
+    "research",
+    "vaccine"
    ],
    "points": [
     "รองนายกฯ และ รมว.อว. ยศชนัน วงศ์สวัสดิ์ นำคณะเยือน Centre for Tropical Medicine and Global Health มหาวิทยาลัย Oxford ระหว่าง 2–7 ธ.ค. 2026",
@@ -4237,7 +4270,8 @@
    "key_en": "74% of 35 participants mounted antigen-specific immunity; Phase 2 neoadjuvant study planned",
    "tags": [
     "io",
-    "onc"
+    "onc",
+    "vaccine"
    ],
    "points": [
     "Anixa ประกาศ 8 ธ.ค. 2026 หลัง Dr. G. Thomas Budd นำเสนอที่ SABCS 2026 ในเซสชันวัคซีนป้องกันมะเร็ง",
@@ -4339,7 +4373,8 @@
    "key_en": "Emil Kakkis exits after 16 years as Ultragenyx posts a $118M Q3 net loss",
    "tags": [
     "cgt",
-    "lifesci"
+    "lifesci",
+    "neuro"
    ],
    "points": [
     "Emil Kakkis ประธานและ CEO ของ Ultragenyx เกษียณหลังนำบริษัทมา 16 ปีตั้งแต่ก่อตั้งปี 2010 และพ้นทุกตำแหน่งแล้ว",
@@ -4375,7 +4410,8 @@
     "io",
     "mfg",
     "reg",
-    "onc"
+    "onc",
+    "vaccine"
    ],
    "points": [
     "บทความ 'Cancer vaccines: how to achieve access for all' ใน Nature 7 ธ.ค. 2026 โดย Vinod Balachandran, Erin Patterson และ CEO Selwyn Vickers ของ MSK",
@@ -4445,7 +4481,8 @@
     "io",
     "onc",
     "research",
-    "modality"
+    "modality",
+    "vaccine"
    ],
    "title": "วัคซีน mRNA เป้า GPC2 ลดขนาดเนื้องอก neuroblastoma ในหนูได้ 70%",
    "title_en": "mRNA vaccine targeting GPC2 shrinks neuroblastoma tumors by 70% in mice",
@@ -4477,7 +4514,8 @@
     "research",
     "modality",
     "asia",
-    "cgt"
+    "cgt",
+    "autoimmune"
    ],
    "points": [
     "การศึกษา Phase 1 ของ Shenzhen Genocury Biotech ร่วมกับ Tongji Hospital ตีพิมพ์ใน NEJM เดือน ก.ย. 2026",
@@ -4515,7 +4553,8 @@
     "fda",
     "reg",
     "modality",
-    "onc"
+    "onc",
+    "vaccine"
    ],
    "title": "FDA ปรับแนวทางกำกับยา mRNA ก่อน Moderna และ MSD ยื่นวัคซีนมะเร็งเฉพาะบุคคล intismeran",
    "title_en": "FDA revamps mRNA policies ahead of Moderna and MSD cancer vaccine filing",
@@ -4758,7 +4797,8 @@
     "io",
     "onc",
     "modality",
-    "research"
+    "research",
+    "mab"
    ],
    "title": "VNX-101 ยีนบำบัดที่ให้ร่างกายผลิต T-cell engager เอง เตรียมนำเสนอข้อมูลในคนครั้งแรกที่ ASH 2026",
    "title_en": "VNX-101, a single-infusion T-cell engager gene therapy, to present first-in-human data at ASH 2026",
@@ -4787,7 +4827,8 @@
    "tags": [
     "probio",
     "research",
-    "lifesci"
+    "lifesci",
+    "glp1"
    ],
    "title": "RCT โพรไบโอติก 4 สายพันธุ์ระหว่างใช้ semaglutide: ไม่ลดอาการข้างเคียงทางเดินอาหาร",
    "title_en": "Four-strain probiotic during semaglutide therapy: no improvement in GI tolerability",
@@ -4821,7 +4862,8 @@
    "key_en": "12 weeks of heat-killed Lactobacillus LB lowered SLEDAI-2K (P=0.038) and urine protein ratio from 37.6 to 17.6",
    "tags": [
     "probio",
-    "research"
+    "research",
+    "autoimmune"
    ],
    "points": [
     "การทดลองแบบสุ่ม open-label 12 สัปดาห์ จาก Ain Shams University ประเทศอียิปต์ (NCT05433857)",
@@ -4888,7 +4930,8 @@
    "title_en": "FDA approves tirabrutinib as first primary CNS lymphoma therapy",
    "tags": [
     "fda",
-    "onc"
+    "onc",
+    "reg"
    ],
    "points": [
     "Tirabrutinib (Velexbru) เป็นยา BTK inhibitor ชนิดรับประทานวันละครั้ง (480 มก.) ของ Deciphera ในเครือ Ono Pharmaceutical",
@@ -4955,7 +4998,8 @@
    "tags": [
     "mab",
     "onc",
-    "research"
+    "research",
+    "modality"
    ],
    "points": [
     "Immunome ให้ยาผู้ป่วยรายแรกใน Phase I ของ IM-1340 (NCT07890246) ADC สำหรับมะเร็งก้อนระยะลุกลาม",
@@ -5030,7 +5074,8 @@
    "key_en": "ALTA3263 plus cetuximab produced 31% responses in advanced colorectal cancer",
    "tags": [
     "deal",
-    "onc"
+    "onc",
+    "mab"
    ],
    "points": [
     "Alterome Therapeutics (ซานดิเอโก) ระดมทุน Series C สูงสุด 140 ล้านดอลลาร์ นำโดย Boxer Capital, Goldman Sachs Alternatives และ Nextech ร่วมกับ Deerfield, OrbiMed และอีกหลายราย",
@@ -5128,7 +5173,9 @@
    "tags": [
     "cgt",
     "fda",
-    "lifesci"
+    "lifesci",
+    "neuro",
+    "reg"
    ],
    "title": "FDA อนุญาต IND ยีนบำบัด LTS-201 ลด MSH3 สำหรับโรคฮันติงตัน",
    "title_en": "FDA clears IND for LTS-201, an MSH3-lowering gene therapy for Huntington’s disease",
@@ -5307,7 +5354,8 @@
    "tags": [
     "mfg",
     "mab",
-    "asia"
+    "asia",
+    "modality"
    ],
    "points": [
     "WuXi Biologics ซื้อไซต์ผลิตทั้ง drug substance และ drug product ใน Hangzhou Biotech Valley ติดสนามบินหางโจว (ประกาศ 1 ธ.ค. 2026) ไม่เปิดเผยผู้ขายและราคา",
@@ -5342,7 +5390,8 @@
     "cgt",
     "mfg",
     "onc",
-    "research"
+    "research",
+    "vaccine"
    ],
    "title": "J Clin Apher: บทเรียนการเก็บ monocyte และผลิตวัคซีน dendritic cell WT1 mRNA ในเด็กเป็นมะเร็งสมอง",
    "title_en": "From vein to vaccine: monocyte apheresis and dendritic cell vaccine manufacturing in children",
@@ -5373,7 +5422,8 @@
     "car-t",
     "research",
     "modality",
-    "cgt"
+    "cgt",
+    "autoimmune"
    ],
    "points": [
     "รายงานเป็นจดหมายใน NEJM เมื่อ ก.ค. 2026 และนำเสนอที่ ACR Convergence วันที่ 30 พ.ย. 2026",
@@ -5592,7 +5642,9 @@
     "asia",
     "onc",
     "cgt",
-    "io"
+    "io",
+    "modality",
+    "fda"
    ],
    "points": [
     "อย. ไทยขึ้นทะเบียน PROTACAR แบบมีเงื่อนไข ลงวันที่ 12 พ.ย. 2026 เป็น CAR-T ตัวแรกที่วิจัยและพัฒนาในประเทศ และ รมว.สาธารณสุขมอบใบทะเบียนเมื่อ 27 พ.ย.",
@@ -5630,7 +5682,8 @@
     "mfg",
     "car-t",
     "research",
-    "cgt"
+    "cgt",
+    "io"
    ],
    "points": [
     "กลุ่ม CART ATLAS ตีพิมพ์ฉันทามติระดับนานาชาติครั้งแรกเรื่องการผลิต CAR-T ใน Nature Reviews Bioengineering (2026)",
@@ -5669,7 +5722,8 @@
    "tags": [
     "cgt",
     "fda",
-    "reg"
+    "reg",
+    "neuro"
    ],
    "points": [
     "FDA รับ BLA ของ AMT-130 (ifezuntirgene inilparvovec) ผ่านเส้นทาง accelerated approval พร้อม Priority Review",
@@ -5707,7 +5761,8 @@
     "patent",
     "mab",
     "io",
-    "reg"
+    "reg",
+    "deal"
    ],
    "points": [
     "Amgen ประกาศเมื่อ 24 พ.ย. 2026 ว่ายุติคดีสิทธิบัตรในสหรัฐฯ กับ BMS, E.R. Squibb และ Ono เรื่อง ABP 206",
@@ -5818,7 +5873,8 @@
    "tags": [
     "asia",
     "reg",
-    "mfg"
+    "mfg",
+    "fda"
    ],
    "points": [
     "กองบังคับการสอบสวนกลาง (บช.ก.) ร่วมกับ อย. บุกค้นคลินิกในเขตคลองเตย กรุงเทพฯ",
@@ -5853,7 +5909,8 @@
     "dc",
     "io",
     "onc",
-    "research"
+    "research",
+    "vaccine"
    ],
    "points": [
     "ทีม MD Anderson (Eugenie Kleinerman) ตีพิมพ์ใน Cells 17 พ.ย. 2026",
@@ -5884,7 +5941,8 @@
    "title_en": "Neladalkib accelerated approval in pretreated ALK+ NSCLC",
    "tags": [
     "fda",
-    "onc"
+    "onc",
+    "reg"
    ],
    "points": [
     "FDA ให้ accelerated approval แก่ neladalkib (Nelkarmi, Nuvalent) ยา TKI ที่จำเพาะต่อ ALK วันที่ 17 พ.ย. 2026",
@@ -5920,7 +5978,8 @@
     "onc",
     "modality",
     "asia",
-    "io"
+    "io",
+    "reg"
    ],
    "points": [
     "FDA ออก Complete Response Letter ไม่อนุมัติ ivonescimab (Summit/Akeso) ร่วมกับเคมีบำบัดใน NSCLC กลายพันธุ์ EGFR ที่เคยรักษามาแล้ว เป็น PD-1×VEGF bispecific ตัวแรกที่ยื่นขออนุมัติในสหรัฐฯ",
