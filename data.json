@@ -3,6 +3,348 @@
  "next_update": "2026-12-16",
  "items": [
   {
+   "id": "fda-approves-first-treatment-for-severe-sj-gren",
+   "kind": "news",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "16:00",
+   "source": "FDA",
+   "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+   "title": "FDA อนุมัติการรักษาโรค Sjögren ที่รุนแรงซึ่งเป็นภาวะภูมิต้านตนเองเรื้อรังเป็นครั้งแรก",
+   "title_en": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
+   "key": "FDA อนุมัติการรักษาโรค Sjögren ที่รุนแรงซึ่งเป็นภาวะภูมิต้านตนเองเรื้อรังเป็นครั้งแรก",
+   "key_en": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
+   "tags": [
+    "fda",
+    "reg",
+    "autoimmune"
+   ],
+   "points": [
+    "FDA อนุมัติการรักษาโรค Sjögren ที่รุนแรงซึ่งเป็นภาวะภูมิต้านตนเองเรื้อรังเป็นครั้งแรก",
+    "ที่มา: อย., 2026-12-15. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition.",
+    "Source: FDA, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "call-for-expressions-of-interest-for-representatives-of",
+   "kind": "news",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "16:00",
+   "source": "EMA",
+   "url": "https://www.ema.europa.eu/en/news/call-expressions-interest-representatives-patients-organisations-emas-committee-orphan-medicinal-products-comp",
+   "title": "เชิญชวนผู้แทนองค์กรผู้ป่วยในคณะกรรมการผลิตภัณฑ์ยาเด็กกำพร้า (COMP) ของ EMA",
+   "title_en": "Call for expressions of interest for representatives of patients’ organisations on EMA’s Committee for Orphan Medicinal Products (COMP)",
+   "key": "เชิญชวนผู้แทนองค์กรผู้ป่วยในคณะกรรมการผลิตภัณฑ์ยาเด็กกำพร้า (COMP) ของ EMA",
+   "key_en": "Call for expressions of interest for representatives of patients’ organisations on EMA’s Committee for Orphan Medicinal Products (COMP)",
+   "tags": [
+    "reg"
+   ],
+   "points": [
+    "เรียกร้องให้ตัวแทนขององค์กรผู้ป่วยแสดงความสนใจในคณะกรรมการผลิตภัณฑ์ยาเด็กกำพร้า (COMP) ของ EMA",
+    "ที่มา: EMA, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Call for expressions of interest for representatives of patients’ organisations on EMA’s Committee for Orphan Medicinal Products (COMP).",
+    "Source: EMA, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-approves-grail-s-multi-cancer-test",
+   "kind": "news",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/fda-approves-grails-multi-cancer-test/",
+   "title": "FDA อนุมัติการทดสอบมะเร็งหลายชนิดของ Grail",
+   "title_en": "FDA approves Grail's multi-cancer test",
+   "key": "นับเป็นครั้งแรกที่ อย. อนุมัติการทดสอบที่สามารถคัดกรองได้หลายประเภท ...",
+   "key_en": "This is the first time the FDA has approved a test that can screen for multiple types ...",
+   "tags": [
+    "fda",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "นับเป็นครั้งแรกที่ อย. อนุมัติการทดสอบที่สามารถคัดกรองได้หลายประเภท ...",
+    "ที่มา: Endpoints News, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "This is the first time the FDA has approved a test that can screen for multiple types ...",
+    "Source: Endpoints News, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "kodiak-gets-another-late-stage-eye-disease-win",
+   "kind": "trial",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/kodiak-gets-another-late-stage-eye-disease-win-but-the-low-dose-beats-the-high/",
+   "title": "Kodiak ชนะโรคตาระยะสุดท้ายอีกครั้ง แต่การได้รับยาในปริมาณต่ำจะเอาชนะค่าสูงได้",
+   "title_en": "Kodiak gets another late-stage eye disease win, but the low dose beats the high",
+   "key": "อย่างไรก็ตาม มีการขาดการตอบสนองต่อขนาดยาที่น่าสนใจ โดยขนาดยาที่ต่ำกว่ามีประสิทธิภาพเหนือกว่าขนาดที่สูงกว่า",
+   "key_en": "However, there was an intriguing lack of a dose-response, with the lower dose outperforming the higher one.",
+   "tags": [
+    "mab",
+    "modality"
+   ],
+   "points": [
+    "อย่างไรก็ตาม มีการขาดการตอบสนองต่อขนาดยาที่น่าสนใจ โดยขนาดยาที่ต่ำกว่ามีประสิทธิภาพเหนือกว่าขนาดที่สูงกว่า",
+    "ที่มา: Endpoints News, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "However, there was an intriguing lack of a dose-response, with the lower dose outperforming the higher one.",
+    "Source: Endpoints News, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "wegovy-plus-novo-may-lean-into-branding-for",
+   "kind": "trial",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/wegovy-plus-novo-may-lean-into-branding-for-cagrisema-launch/",
+   "title": "'วีโกวี่ พลัส'? Novo อาจพึ่งพาการสร้างแบรนด์สำหรับการเปิดตัว CagriSema",
+   "title_en": "'Wegovy Plus'? Novo may lean into branding for CagriSema launch",
+   "key": "การบำบัดโรคอ้วนซึ่งผลลัพธ์ในระยะที่ 3 น่าผิดหวังมีส่วนทำให้มูลค่าตลาดของ Novo ลดลงประมาณ 100,000 ล้านดอลลาร์ จะได้รับการอนุมัติจาก FDA ในไม่ช้า",
+   "key_en": "The obesity therapy whose disappointing Phase 3 results were responsible for wiping roughly $100 billion off Novo’s market cap will soon get an approval decision from the FDA.",
+   "tags": [
+    "glp1",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "การบำบัดโรคอ้วนซึ่งผลลัพธ์ในระยะที่ 3 น่าผิดหวังมีส่วนทำให้มูลค่าตลาดของ Novo ลดลงประมาณ 100,000 ล้านดอลลาร์ จะได้รับการอนุมัติจาก FDA ในไม่ช้า",
+    "คำตัดสินของ CagriSema คาดว่าจะ ...",
+    "ที่มา: Endpoints News, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The obesity therapy whose disappointing Phase 3 results were responsible for wiping roughly $100 billion off Novo’s market cap will soon get an approval decision from the FDA.",
+    "The verdict for CagriSema is expected to ...",
+    "Source: Endpoints News, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "j-j-debuts-calr-drug-immunome-slips-oruka",
+   "kind": "paper",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/j-immunome-slips-orukas-500m-offering/",
+   "title": "J&J เปิดตัวยา CALR; ภูมิคุ้มกันบกพร่อง; การเสนอขาย 500 ล้านดอลลาร์ของ Oruka",
+   "title_en": "J&J debuts CALR drug; Immunome slips; Oruka's $500M offering",
+   "key": "ผลลัพธ์ในช่วงแรกของ J&J สำหรับการมีส่วนร่วมของทีเซลล์ซึ่งกำหนดเป้าหมายไปที่ CALR และ CD3 กลายพันธุ์: บริษัทนำเสนอข้อมูลที่ ASH จากการทดลองระยะที่ 1 ซึ่งคัดเลือกผู้ป่วยที่มีภาวะเกล็ดเลือดต่ำที่จำเป็น",
+   "key_en": "J&J’s early results for T cell engager that targets mutant CALR and CD3: The company presented data at ASH from a Phase 1 trial that recruited patients with essential thrombocythemia ...",
+   "tags": [
+    "io",
+    "modality"
+   ],
+   "points": [
+    "ผลลัพธ์ในช่วงแรกของ J&J สำหรับการมีส่วนร่วมของทีเซลล์ซึ่งกำหนดเป้าหมายไปที่ CALR และ CD3 กลายพันธุ์: บริษัทนำเสนอข้อมูลที่ ASH จากการทดลองระยะที่ 1 ซึ่งคัดเลือกผู้ป่วยที่มีภาวะเกล็ดเลือดต่ำที่จำเป็น",
+    "ที่มา: Endpoints News, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "J&J’s early results for T cell engager that targets mutant CALR and CD3: The company presented data at ASH from a Phase 1 trial that recruited patients with essential thrombocythemia ...",
+    "Source: Endpoints News, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "crispr-was-meant-to-transform-medicine-what-s",
+   "kind": "news",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "16:00",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-04036-5",
+   "title": "CRISPR มีจุดมุ่งหมายเพื่อเปลี่ยนแปลงการแพทย์ อะไรรั้งมันไว้?",
+   "title_en": "CRISPR was meant to transform medicine. What’s holding it back?",
+   "key": "ธรรมชาติ - นักวิจัยมั่นใจว่าการบำบัดด้วยการตัดต่อยีนยุคใหม่กำลังใกล้เข้ามา แต่ก็มีอุปสรรคหลายประการที่ขัดขวาง",
+   "key_en": "Nature - Researchers are confident that a new era of gene-editing therapies is imminent, but several hurdles stand in the way.",
+   "tags": [
+    "cgt",
+    "research"
+   ],
+   "points": [
+    "ธรรมชาติ - นักวิจัยมั่นใจว่าการบำบัดด้วยการตัดต่อยีนยุคใหม่กำลังใกล้เข้ามา แต่ก็มีอุปสรรคหลายประการที่ขัดขวาง",
+    "ที่มา: ธรรมชาติ, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Nature - Researchers are confident that a new era of gene-editing therapies is imminent, but several hurdles stand in the way.",
+    "Source: Nature, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "elranatamab-for-relapsed-or-refractory-multiple-myeloma-after",
+   "kind": "paper",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "16:00",
+   "source": "N Engl J Med (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43190629/",
+   "title": "Elranatamab สำหรับ Multiple Myeloma ที่กำเริบหรือทนไฟหลังการรักษาด้วย Anti-CD38",
+   "title_en": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy",
+   "key": "ผู้ป่วยได้รับการสุ่มให้รับยา elranatamab หรือทางเลือกของแพทย์ผู้วิจัย ได้แก่ elotuzumab-pomalidomide-dexamethasone, pomalidomide-bortezomib-dexamethasone หรือ carfilzomib-dexamethasone",
+   "key_en": "Patients were randomly assigned to receive elranatamab or the investigator's choice of combination therapy: elotuzumab-pomalidomide-dexamethasone, pomalidomide-bortezomib-dexamethasone, or carfilzomib-dexamethasone.",
+   "tags": [
+    "modality",
+    "mab",
+    "onc",
+    "research",
+    "car-t",
+    "cgt"
+   ],
+   "points": [
+    "ผู้ป่วยได้รับการสุ่มให้รับยา elranatamab หรือทางเลือกของแพทย์ผู้วิจัย ได้แก่ elotuzumab-pomalidomide-dexamethasone, pomalidomide-bortezomib-dexamethasone หรือ carfilzomib-dexamethasone",
+    "ความเข้มข้นของขนาดยาเอลรานาทาแมบลดลงจากขนาดยาสัปดาห์ละครั้งในรอบที่ 1 เป็นทุกๆ 2 สัปดาห์ในรอบที่ 2 และ 3 และจากนั้นหนึ่งครั้งทุกๆ 4 สัปดาห์ โดยไม่คำนึงถึงการตอบสนองของโรค",
+    "จุดยุติปฐมภูมิคือการรอดชีวิตที่ปราศจากการลุกลาม ซึ่งประเมินโดยการทบทวนโดยหน่วยงานอิสระ",
+    "จุดสิ้นสุดรองที่สำคัญคือการอยู่รอดโดยรวม",
+    "จุดสิ้นสุดรองเพิ่มเติมรวมถึงการตอบสนองที่สมบูรณ์หรือผลเชิงลบที่ดีขึ้นและมีโรคตกค้างน้อยที่สุด (MRD)",
+    "ที่นี่ เรารายงานผลลัพธ์จากการวิเคราะห์ระหว่างกาลครั้งที่สองที่กำหนดไว้ล่วงหน้า",
+    "ที่มา: N Engl J Med (PubMed), 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Patients were randomly assigned to receive elranatamab or the investigator's choice of combination therapy: elotuzumab-pomalidomide-dexamethasone, pomalidomide-bortezomib-dexamethasone, or carfilzomib-dexamethasone.",
+    "Elranatamab dose intensity was reduced from a once-weekly dose in cycle 1 to once every 2 weeks in cycles 2 and 3 and then once every 4 weeks, regardless of disease response.",
+    "The primary end point was progression-free survival, assessed by independent review.",
+    "The key secondary end point was overall survival.",
+    "Additional secondary end points included a complete response or better and minimal residual disease (MRD) negativity.",
+    "Here, we report the results from the prespecified second interim analysis.",
+    "Source: N Engl J Med (PubMed), 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "platinum-resistant-ovarian-cancer-therapeutic-advances-and-immune",
+   "kind": "paper",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "16:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43189657/",
+   "title": "มะเร็งรังไข่ที่ดื้อต่อแพลตตินัม: ความก้าวหน้าในการรักษาและกลไกภูมิคุ้มกัน",
+   "title_en": "Platinum-resistant ovarian cancer: therapeutic advances and immune mechanisms",
+   "key": "AURELIA กำหนดประโยชน์ของการเพิ่มการรักษาด้วยยาต้าน VEGF และการทดลองระยะที่ 3 ในเวลาต่อมาได้ขยายขอบเขตการรักษา: MIRASOL ตรวจสอบการนำส่งคอนจูเกตแอนติบอดี-ยาที่กำกับโดย FRα, SCORES ให้หลักฐานร่วมสมัยสำหรับการยับยั้ง VEGF, KEYNOTE-B96 แสดงให้เห็นถึงประโยชน์ในการเอาชีวิตรอดจากการเพิ่มเพมโบรลิซูแมบลงในรายสัปดาห์...",
+   "key_en": "AURELIA established the benefit of adding anti-VEGF therapy, and subsequent phase III trials have expanded the therapeutic landscape: MIRASOL validated FRα-directed antibody-drug conjugate delivery, SCORES provided contemporary evidence for VEGF inhibition, KEYNOTE-B96 demonstrated survival benefit from adding pembrolizumab to weekly…",
+   "tags": [
+    "modality",
+    "mab",
+    "onc",
+    "research",
+    "io"
+   ],
+   "points": [
+    "AURELIA กำหนดประโยชน์ของการเพิ่มการบำบัดด้วยยาต้าน VEGF และการทดลองระยะที่ 3 ในเวลาต่อมาได้ขยายขอบเขตการรักษา: MIRASOL ตรวจสอบการนำส่งคอนจูเกตแอนติบอดี-ยาที่กำกับโดยFRα, SCORES ให้หลักฐานร่วมสมัยสำหรับการยับยั้ง VEGF, KEYNOTE-B96 แสดงให้เห็นถึงประโยชน์ในการอยู่รอดจากการเพิ่ม pembrolizumab ลงในยา paclitaxel รายสัปดาห์โดยมีหรือไม่มี bevacizumab ในโรคที่ให้ผลบวกของ PD-L1 และ ROSELLA สนับสนุนการคัดเลือก การต่อต้านตัวรับกลูโคคอร์ติคอยด์กับ nab-paclitaxel",
+    "ในการทบทวนการบรรยายนี้ เราได้รวมความก้าวหน้าทางคลินิกเหล่านี้เข้ากับแกนทางชีววิทยาที่ทับซ้อนกันบางส่วนสี่แกน ได้แก่ ความสามารถในการเข้าถึงแอนติเจนของเนื้องอก อุปสรรคทางภูมิคุ้มกันของหลอดเลือดและไมอีลอยด์ การทำงานของระบบภูมิคุ้มกันแบบปรับตัว และการส่งสัญญาณตอบสนองต่อความเครียด",
+    "เราตรวจสอบโครงสร้างของน้ำเหลืองในระดับอุดมศึกษา ภูมิคุ้มกันของบีเซลล์ ฟีโนไทป์ที่ถูกแยกออกเชิงพื้นที่และอักเสบ มาโครฟาจที่กดทับและน้ำในช่องท้องที่เป็นมะเร็ง และกลไกของการต้านทานจุดตรวจ",
+    "ที่สำคัญ ไม่ควรสับสนระหว่างประโยชน์ทางคลินิกแบบสุ่มกับการพิสูจน์กลไกภูมิคุ้มกันที่เสนอ หลักฐานดังกล่าวยังคงจำกัดสำหรับการกระตุ้นภูมิคุ้มกันโดยอาศัย ADC, การทำให้หลอดเลือดเป็นปกติในฐานะสื่อกลาง และผลกระทบทางภูมิคุ้มกันที่ขึ้นกับตัวรับกลูโคคอร์ติคอยด์",
+    "เราสรุปว่าตัวบ่งชี้ทางชีวภาพ ความเป็นพิษ ผลลัพธ์ที่ผู้ป่วยรายงาน การเข้าถึงตามกฎระเบียบ และลำดับการรักษาที่ไม่แน่นอนอาจแจ้งทางเลือกที่เป็นรายบุคคลได้อย่างไร",
+    "การศึกษาในอนาคตจำเป็นต้องมีตัวบ่งชี้ทางชีวภาพจากเนื้อเยื่อและเลือดตามยาว การทำโปรไฟล์ภูมิคุ้มกันที่ได้รับการแก้ไขเชิงพื้นที่ และการทดลองเปรียบเทียบหรือการจัดลำดับโดยตรง",
+    "ที่มา: Front Immunol (PubMed), 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "AURELIA established the benefit of adding anti-VEGF therapy, and subsequent phase III trials have expanded the therapeutic landscape: MIRASOL validated FRα-directed antibody-drug conjugate delivery, SCORES provided contemporary evidence for VEGF inhibition, KEYNOTE-B96 demonstrated survival benefit from adding pembrolizumab to weekly paclitaxel with or without bevacizumab in PD-L1-positive disease, and ROSELLA supported selective glucocorticoid receptor antagonism with nab-paclitaxel.",
+    "In this narrative review, we integrate these clinical advances with four partially overlapping biological axes: tumor-antigen accessibility, vascular and myeloid immune barriers, adaptive immune function, and stress-response signaling.",
+    "We examine tertiary lymphoid structures, B-cell immunity, spatially excluded and inflamed phenotypes, suppressive macrophages and malignant ascites, and mechanisms of checkpoint resistance.",
+    "Importantly, randomized clinical benefit should not be confused with proof of proposed immune mechanisms; such evidence remains limited for ADC-mediated immune activation, vascular normalization as a mediator, and glucocorticoid receptor-dependent immune effects.",
+    "We outline how biomarkers, toxicity, patient-reported outcomes, regulatory access, and uncertain treatment sequencing may inform individualized choices.",
+    "Future studies require longitudinal tissue- and blood-based biomarkers, spatially resolved immune profiling, and direct comparative or sequencing trials.",
+    "Source: Front Immunol (PubMed), 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "zanidatamab-combined-with-chemotherapy-as-neoadjuvant-therapy-in",
+   "kind": "paper",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "16:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43189212/",
+   "title": "Zanidatamab ร่วมกับเคมีบำบัดเป็นการบำบัดแบบ neoadjuvant ในมะเร็งของต่อมในกระเพาะอาหาร/หลอดอาหารทางแยกขั้นสูงที่มี HER2 สูงในท้องถิ่น: การศึกษาทางคลินิกระยะที่ 2",
+   "title_en": "Zanidatamab combined with chemotherapy as neoadjuvant therapy in HER2-high locally advanced gastric/gastroesophageal junction adenocarcinoma: a phase II clinical study",
+   "key": "การบำบัดแบบ Neoadjuvant มีการใช้กันมากขึ้นเพื่อเพิ่มอัตราการผ่าตัดและความอยู่รอด",
+   "key_en": "Neoadjuvant therapy is increasingly used to improve radical resection rates and survival.",
+   "tags": [
+    "modality",
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "การบำบัดแบบ Neoadjuvant มีการใช้กันมากขึ้นเพื่อเพิ่มอัตราการผ่าตัดและความอยู่รอด",
+    "อย่างไรก็ตาม ข้อมูลเกี่ยวกับประสิทธิภาพและความปลอดภัยเมื่อใช้ร่วมกับเคมีบำบัดในการตั้งค่า neoadjuvant สำหรับมะเร็งต่อมหมวกไตที่มี HER2 สูง (IHC 3+ หรือ IHC 2+/FISH+) G/GEJ มีจำนวนจำกัด",
+    "ด้วยเหตุนี้ การทดลองระยะที่ 2 ในอนาคตจึงรับประกันว่าจะแก้ไขช่องว่างนี้",
+    "นี่คือการศึกษาเชิงสำรวจระยะที่ 2 แบบศูนย์เดียว แบบเปิดฉลาก แบบแขนเดียว",
+    "ผู้ป่วยทุกรายจะได้รับการบำบัดแบบเสริมเสริมด้วยซานิดาตาม็อบและเคมีบำบัด 3-4 รอบ (FLOT Q2W หรือ SOX/CAPOX Q3W) ขึ้นอยู่กับดุลยพินิจของผู้วิจัย ตามด้วยการผ่าตัดกระเพาะแบบรุนแรง D2",
+    "จุดสิ้นสุดหลักคืออัตราการตอบสนองทางพยาธิวิทยาที่สำคัญ (MPR)",
+    "ที่มา: Front Immunol (PubMed), 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Neoadjuvant therapy is increasingly used to improve radical resection rates and survival.",
+    "However, data on its efficacy and safety when combined with chemotherapy in the neoadjuvant setting for HER2-high (IHC 3+ or IHC 2+/FISH+) G/GEJ adenocarcinoma are limited.",
+    "As such, a prospective phase II trial is warranted to address this gap.",
+    "This is a single-center, open-label, single-arm, phase II exploratory study.",
+    "All patients will receive 3-4 cycles of neoadjuvant therapy with zanidatamab and chemotherapy (FLOT Q2W or SOX/CAPOX Q3W) at the investigator's discretion, followed by D2 radical gastrectomy.",
+    "The primary endpoint is major pathological response (MPR) rate.",
+    "Source: Front Immunol (PubMed), 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "targeted-degradation-of-the-mobile-glycocheckpoints-siglec-7",
+   "kind": "paper",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "16:00",
+   "source": "Nature Cancer",
+   "url": "https://www.nature.com/articles/s43018-026-01287-z",
+   "title": "การย่อยสลายแบบกำหนดเป้าหมายของไกลโคเช็คพอยต์แบบเคลื่อนที่ Siglec-7 และ -9 ช่วยเสริมภูมิคุ้มกันของทีเซลล์",
+   "title_en": "Targeted degradation of the mobile glycocheckpoints Siglec-7 and -9 reinvigorates T cell immunity",
+   "key": "วังและคณะ แสดงให้เห็นว่า Siglec-7 และ -9 ถูกถ่ายโอนจากเซลล์ไมอีลอยด์ไปยังทีเซลล์ และมีส่วนช่วยในการกดภูมิคุ้มกัน",
+   "key_en": "Wang et al. demonstrate that Siglec-7 and -9 are transferred from myeloid cells to T cells and contribute to immunosuppression.",
+   "tags": [
+    "onc",
+    "io"
+   ],
+   "points": [
+    "วังและคณะ แสดงให้เห็นว่า Siglec-7 และ -9 ถูกถ่ายโอนจากเซลล์ไมอีลอยด์ไปยังทีเซลล์ และมีส่วนช่วยในการกดภูมิคุ้มกัน",
+    "ด้วยการใช้ไคเมราแบบกำหนดเป้าหมายไลโซโซม พวกมันบรรลุการสลายตัวของไลโซโซมของโปรตีนเหล่านี้และฟื้นฟูการทำงานของทีเซลล์",
+    "ที่มา: มะเร็งธรรมชาติ, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Wang et al. demonstrate that Siglec-7 and -9 are transferred from myeloid cells to T cells and contribute to immunosuppression.",
+    "Using a lysosome-targeting chimera, they achieve lysosomal degradation of these proteins and restore T cell function.",
+    "Source: Nature Cancer, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
    "id": "fda-approval-of-lucamzi-opens-us-commercial-supply",
    "kind": "news",
    "date": "2026-12-15",
@@ -3562,6 +3904,34 @@
     "Source: OncLive, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
+  },
+  {
+   "id": "daily-briefing-how-immortal-jellyfish-wind-back-the",
+   "kind": "news",
+   "date": "2026-12-11",
+   "added": "2026-12-15",
+   "added_time": "16:00",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-04081-0",
+   "title": "สรุปรายวัน: แมงกะพรุนอมตะหมุนย้อนเวลากลับไปได้อย่างไร",
+   "title_en": "Daily briefing: How immortal jellyfish wind back the clock",
+   "key": "การเปลี่ยนแปลงระดับโมเลกุลที่ทำให้แมงกะพรุนอมตะยังอายุน้อยสามารถฟื้นฟูเซลล์ของสัตว์อื่น ๆ ได้",
+   "key_en": "Molecular changes that keep immortal jellyfish young could rejuvenate the cells of other animals.",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "การเปลี่ยนแปลงระดับโมเลกุลที่ทำให้แมงกะพรุนอมตะยังอายุน้อยสามารถฟื้นฟูเซลล์ของสัตว์อื่น ๆ ได้",
+    "นอกจากนี้ การกลายพันธุ์ของเนื้องอกสามารถนำไปสู่อาการหัวใจและหลอดเลือดได้อย่างไร และหลักฐานเบื้องต้นของการฆ่าช้าง",
+    "ที่มา: ธรรมชาติ, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Molecular changes that keep immortal jellyfish young could rejuvenate the cells of other animals.",
+    "Plus, how tumour mutations can lead to cardiovascular symptoms and early evidence of elephant butchery.",
+    "Source: Nature, 2026-12-11. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
   },
   {
    "id": "bridging-post-sepsis-complications-with-accelerated-biological-aging",

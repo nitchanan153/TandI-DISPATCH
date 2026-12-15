@@ -1,32 +1,32 @@
 {
- "run": "2026-12-15T12:02:51+07:00",
+ "run": "2026-12-15T23:45:26+07:00",
  "slot": "16:00",
- "since": "2026-12-14T12:02+07:00",
+ "since": "2026-12-14T23:45+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
    "entries": 20,
-   "kept": 0
+   "kept": 1
   },
   "EMA": {
    "ok": true,
-   "entries": 11,
-   "kept": 1
+   "entries": 14,
+   "kept": 2
   },
   "BioPharma Dive": {
    "ok": true,
    "entries": 10,
-   "kept": 4
+   "kept": 1
   },
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 7
+   "kept": 13
   },
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 7
+   "kept": 4
   },
   "BioSpace": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 47,
-   "kept": 19
+   "entries": 52,
+   "kept": 11
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 31
+   "kept": 24
   },
   "Google News: CGT": {
    "ok": true,
@@ -50,13 +50,13 @@
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 7,
-   "kept": 4
+   "entries": 5,
+   "kept": 3
   },
   "Nature": {
    "ok": true,
    "entries": 75,
-   "kept": 0
+   "kept": 2
   },
   "Nature Biotechnology": {
    "ok": true,
@@ -76,7 +76,7 @@
   "Nature Cancer": {
    "ok": true,
    "entries": 8,
-   "kept": 1
+   "kept": 2
   },
   "Nature Immunology": {
    "ok": true,
@@ -86,52 +86,52 @@
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 8
+   "kept": 5
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 13,
-   "kept": 6
+   "entries": 18,
+   "kept": 7
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 5,
+   "entries": 8,
    "kept": 4
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 6,
-   "kept": 5
+   "entries": 7,
+   "kept": 6
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 38,
-   "kept": 25
+   "entries": 40,
+   "kept": 30
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 69
+   "kept": 75
   },
   "Google News: AI drug discovery": {
    "ok": true,
-   "entries": 2,
-   "kept": 1
+   "entries": 8,
+   "kept": 7
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 48,
-   "kept": 24
+   "entries": 51,
+   "kept": 21
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 50,
-   "kept": 22
+   "entries": 55,
+   "kept": 18
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 27,
-   "kept": 14
+   "entries": 28,
+   "kept": 10
   },
   "Google News: Thai pharma": {
    "ok": true,
@@ -140,8 +140,8 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 30,
-   "kept": 12
+   "entries": 36,
+   "kept": 15
   },
   "PubMed: car-t": {
    "ok": true,
@@ -155,8 +155,8 @@
   },
   "PubMed: modality": {
    "ok": true,
-   "entries": 0,
-   "kept": 0
+   "entries": 3,
+   "kept": 3
   },
   "PubMed: probio": {
    "ok": true,
@@ -169,17 +169,17 @@
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "sarepta-s-muscular-dystrophy-win-and-loss-vanda",
-  "fda-approval-of-lucamzi-opens-us-commercial-supply",
-  "transcend-fl-update-shows-durable-remissions-and-emerging",
-  "oncoinvent-licenses-its-lead-radiopharmaceutical-in-china-for",
-  "one-resistant-melanoma-case-remained-clear-39-months",
-  "roche-s-chugai-taps-frontier-for-1b-oncology",
-  "antibody-drug-conjugates-and-the-next-wave-of",
-  "datam-intelligence-launches-mesenchymal-stem-cells-market-report",
-  "from-first-patients-to-commercial-scale-a-car",
-  "u-s-senate-approves-bill-to-streamline-biosimilar",
-  "epcore-dlbcl-4-epcoritamab-plus-lenalidomide-improves-pfs",
-  "erasca-enters-exclusive-agreements-for-prmt5-drug-rights"
+  "fda-approves-first-treatment-for-severe-sj-gren",
+  "call-for-expressions-of-interest-for-representatives-of",
+  "fda-approves-grail-s-multi-cancer-test",
+  "kodiak-gets-another-late-stage-eye-disease-win",
+  "wegovy-plus-novo-may-lean-into-branding-for",
+  "j-j-debuts-calr-drug-immunome-slips-oruka",
+  "crispr-was-meant-to-transform-medicine-what-s",
+  "daily-briefing-how-immortal-jellyfish-wind-back-the",
+  "elranatamab-for-relapsed-or-refractory-multiple-myeloma-after",
+  "platinum-resistant-ovarian-cancer-therapeutic-advances-and-immune",
+  "zanidatamab-combined-with-chemotherapy-as-neoadjuvant-therapy-in",
+  "targeted-degradation-of-the-mobile-glycocheckpoints-siglec-7"
  ]
 }
