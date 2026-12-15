@@ -1,7 +1,386 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "next_update": "2026-12-15",
  "items": [
+  {
+   "id": "cabaletta-halts-its-autoimmune-car-t-program-following",
+   "kind": "news",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/cabaletta-halts-its-autoimmune-car-t-program-following-patient-death/",
+   "title": "Cabaletta หยุดโปรแกรม autoimmune CAR-T หลังจากผู้ป่วยเสียชีวิต",
+   "title_en": "Cabaletta halts its autoimmune CAR-T program following patient death",
+   "key": "ผู้ป่วยผู้ใหญ่พัฒนากลุ่มอาการปล่อยไซโตไคน์ระดับ 1 เก้า ...",
+   "key_en": "The adult patient developed grade 1 cytokine release syndrome nine ...",
+   "tags": [
+    "car-t",
+    "cgt",
+    "autoimmune",
+    "research"
+   ],
+   "points": [
+    "ผู้ป่วยผู้ใหญ่พัฒนากลุ่มอาการปล่อยไซโตไคน์ระดับ 1 เก้า ...",
+    "ที่มา: Endpoints News, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The adult patient developed grade 1 cytokine release syndrome nine ...",
+    "Source: Endpoints News, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "how-sanofi-and-insmed-negotiated-their-lightning-fast",
+   "kind": "news",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/how-sanofi-and-insmed-negotiated-their-lightning-fast-41-billion-deal/",
+   "title": "Sanofi และ Insmed เจรจาข้อตกลงที่เร็วปานสายฟ้าแลบที่มูลค่า 41 พันล้านดอลลาร์ได้อย่างไร",
+   "title_en": "How Sanofi and Insmed negotiated their lightning-fast $41B deal",
+   "key": "ซาโนฟี่ใช้เวลาเพียงหกสัปดาห์เพื่อล็อคข้อตกลงที่ใหญ่ที่สุดของไบโอฟาร์มาในรอบกว่าสามปี",
+   "key_en": "It took Sanofi just six weeks to lock up biopharma’s biggest deal in more than three years.",
+   "tags": [
+    "deal",
+    "lifesci"
+   ],
+   "points": [
+    "ซาโนฟี่ใช้เวลาเพียงหกสัปดาห์เพื่อล็อคข้อตกลงที่ใหญ่ที่สุดของไบโอฟาร์มาในรอบกว่าสามปี",
+    "เอกสารทางการเงินที่ยื่นเมื่อวันจันทร์แสดงให้เห็นว่า Belén Garijo ซีอีโอคนใหม่ของ Sanofi ออกจากงานเลี้ยงอาหารค่ำในปารีสอย่างไร ...",
+    "ที่มา: Endpoints News, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "It took Sanofi just six weeks to lock up biopharma’s biggest deal in more than three years.",
+    "Financial documents filed on Monday show how Sanofi’s new CEO Belén Garijo went from a dinner in Paris ...",
+    "Source: Endpoints News, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "exagamglogene-autotemcel-crispr-gene-editing-in-severe-sickle",
+   "kind": "paper",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "07:00",
+   "source": "Nature Medicine",
+   "url": "https://www.nature.com/articles/s41591-026-04802-y",
+   "title": "การแก้ไขยีน CRISPR ของ Exagamglogene autotemcel ในโรคเคียวเซลล์ที่รุนแรง: ผลลัพธ์สุดท้ายของการทดลอง CLIMB SCD-121 ระยะที่ 3",
+   "title_en": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
+   "key": "ผู้ป่วยที่เสร็จสิ้นการทดลองได้ลงทะเบียนในการศึกษาต่อเนื่อง 13 ปี (CLIMB-131)",
+   "key_en": "Patients who completed the trial enrolled into a 13-year extension study (CLIMB-131).",
+   "tags": [
+    "cgt"
+   ],
+   "points": [
+    "ผู้ป่วยที่เสร็จสิ้นการทดลองได้ลงทะเบียนในการศึกษาต่อเนื่อง 13 ปี (CLIMB-131)",
+    "ผู้ป่วยสี่สิบหกรายได้รับ exa-cel ใน CLIMB SCD-121; ค่าเฉลี่ยการติดตามผลคือ 4.6 ปี (ช่วง 2.9–7.0)",
+    "ผู้ป่วยทุกราย (100.0%; ช่วงความเชื่อมั่น 95% 92.1–100.0%) ได้รับอิสรภาพจากวิกฤติหลอดเลือดอุดตัน (VOCs) ที่รุนแรงเป็นเวลา ≥12 เดือน (VF12; จุดสิ้นสุดหลัก) และความเป็นอิสระจากการรักษาในโรงพยาบาลสำหรับ VOCs ที่รุนแรง ≥12 เดือน (จุดสิ้นสุดรองที่สำคัญ) ในการศึกษาทั้งสองรวมกัน",
+    "ระยะเวลาปลอดสาร VOC เฉลี่ยอยู่ที่ 3.9 ปี (ช่วง 1.3–6.8)",
+    "หลังจากความสำเร็จของ VF12 ผู้ป่วยแปดราย (18%) โดยเจ็ดรายเป็นผู้ใหญ่ มีประสบการณ์ VOC ภายในวันที่ตัดข้อมูล และสี่รายต้องเข้ารับการรักษาในโรงพยาบาล",
+    "การแก้ไขอัลลีลได้รับการพิสูจน์แล้วว่ามีความเสถียรผ่านการติดตามผล",
+    "ที่มา: ยาธรรมชาติ, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Patients who completed the trial enrolled into a 13-year extension study (CLIMB-131).",
+    "Forty-six patients received exa-cel in CLIMB SCD-121; mean follow-up was 4.6 years (range 2.9–7.0).",
+    "All patients (100.0%; 95% confidence interval 92.1–100.0%) achieved freedom from severe vaso-occlusive crises (VOCs) for ≥12 months (VF12; primary endpoint) and freedom from hospitalizations for severe VOCs ≥12 months (key secondary endpoint) in both studies combined.",
+    "Mean VOC-free duration was 3.9 years (range 1.3–6.8).",
+    "Following achievement of VF12, eight patients (18%), seven of whom were adults, experienced VOC by the data cutoff date, and four required hospitalization.",
+    "Allelic editing proved stable through follow-up.",
+    "Source: Nature Medicine, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "fratricidal-car-t-cells-in-t-cell-malignancies",
+   "kind": "paper",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "07:00",
+   "source": "J Hematol Oncol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43181899/",
+   "title": "เซลล์ CAR T Fratricidal ในมะเร็ง T-cell: กลยุทธ์การแปลเพื่อเอาชนะไฟที่เป็นมิตร",
+   "title_en": "Fratricidal CAR T cells in T-cell malignancies: translational strategies to overcome friendly fire",
+   "key": "การบำบัดด้วยทีเซลล์ไคเมอริกแอนติเจนรีเซพเตอร์ (CAR) สำหรับมะเร็งเม็ดเลือดขาวชนิดเฉียบพลันกลุ่มลิมโฟบลาสติกของทีเซลล์ (T-ALL) ถูกจำกัดโดยการแสดงออกของแอนติเจนที่ใช้ร่วมกันระหว่างเซลล์เนื้อร้าย ทีเซลล์ปกติ และทีเซลล์ CAR สำหรับการรักษา ส่งผลให้เกิด Fratricide และ T-cell aplasia เป็นเวลานาน",
+   "key_en": "Chimeric antigen receptor (CAR) T-cell therapy for T-cell acute lymphoblastic leukemia (T-ALL) is limited by shared antigen expression across malignant cells, normal T cells, and therapeutic CAR T cells, resulting in fratricide and prolonged T-cell aplasia.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "onc"
+   ],
+   "points": [
+    "การบำบัดด้วยทีเซลล์ไคเมอริกแอนติเจนรีเซพเตอร์ (CAR) สำหรับมะเร็งเม็ดเลือดขาวชนิดเฉียบพลันกลุ่มลิมโฟบลาสติกของทีเซลล์ (T-ALL) ถูกจำกัดโดยการแสดงออกของแอนติเจนที่ใช้ร่วมกันระหว่างเซลล์เนื้อร้าย ทีเซลล์ปกติ และทีเซลล์ CAR สำหรับการรักษา ส่งผลให้เกิด Fratricide และ T-cell aplasia เป็นเวลานาน",
+    "แอนติเจนแบบคัดเลือกเนื้องอกและโคลนโนไทป์ของตัวรับทีเซลล์อาจจัดการกับข้อจำกัดทั้งสอง ในขณะที่แอนติเจนที่ถูกควบคุมแบบไดนามิกสามารถลดการจดจำตนเองได้ในขณะที่ยังคงรักษาศักยภาพในการต้านเนื้องอก",
+    "การกำหนดเป้าหมาย Pan-T-cell อาศัยกลยุทธ์ทางวิศวกรรมแทนเพื่อลดการเกิด Fratricide แต่อาจไม่สามารถป้องกันการปราบปรามของระบบภูมิคุ้มกันได้",
+    "แม้จะมีการตอบสนองทางคลินิกที่มีความหมาย แต่การบรรเทาอาการที่ยั่งยืนโดยไม่ต้องมีการปลูกถ่ายอัลโลจีนิกแบบรวมยังคงมีความท้าทาย",
+    "ที่นี่ เราจะตรวจสอบเป้าหมายพรีคลินิก การทดลองทางคลินิกที่กำลังดำเนินอยู่ และแนวทางในการบรรเทา Fratricide ใน T-ALL",
+    "ที่มา: J Hematol Oncol (PubMed), 2026-12-15 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Chimeric antigen receptor (CAR) T-cell therapy for T-cell acute lymphoblastic leukemia (T-ALL) is limited by shared antigen expression across malignant cells, normal T cells, and therapeutic CAR T cells, resulting in fratricide and prolonged T-cell aplasia.",
+    "Tumor-selective antigens and T-cell receptor clonotypes may address both limitations, whereas dynamically regulated antigens can reduce self-recognition while preserving antitumor potency.",
+    "Pan-T-cell targeting instead relies on engineering strategies to mitigate fratricide but may not prevent immune suppression.",
+    "Despite meaningful clinical responses, durable remissions without requiring consolidative allogeneic transplantation remains challenging.",
+    "Here, we review preclinical targets, ongoing clinical trials, and approaches to mitigate fratricide in T-ALL.",
+    "Source: J Hematol Oncol (PubMed), 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "car-t-bispecific-blood-cancer-patients-facing-financial",
+   "kind": "paper",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "07:00",
+   "source": "Fierce Pharma",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRy00ay1FcENMOEpsN1d6QXdXOHUycEg1bmdabVFKSzNuNXRkeklPR29mekVkMzBTb2NjZHFUSHZpRmgxdm1IRlRfay1XMVFmT2w1Vm1uOHNieDdKN1JTRXhPN2hTdmh1Yzh5cTNlMTdnSVdFeVIxY2xmUlR3N0tOczU2ZU1ubndCYmI2TE1vV2dhbFpxS1hKdVI4VVozRWVzQ19QamZ3?oc=5",
+   "title": "CAR-T ผู้ป่วยมะเร็งเลือดแบบจำเพาะที่เผชิญกับ 'ความเป็นพิษทางการเงิน'",
+   "title_en": "CAR-T, bispecific blood cancer patients facing ‘financial toxicity’",
+   "key": "CAR-T ผู้ป่วยมะเร็งเลือดแบบจำเพาะที่เผชิญกับ 'ความเป็นพิษทางการเงิน'",
+   "key_en": "CAR-T, bispecific blood cancer patients facing ‘financial toxicity’",
+   "tags": [
+    "car-t",
+    "cgt",
+    "mab",
+    "modality",
+    "onc"
+   ],
+   "points": [
+    "CAR-T ผู้ป่วยมะเร็งเลือดแบบจำเพาะที่เผชิญกับ 'ความเป็นพิษทางการเงิน'",
+    "ที่มา: Fierce Pharma, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "CAR-T, bispecific blood cancer patients facing ‘financial toxicity’.",
+    "Source: Fierce Pharma, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "q-a-what-mrna-cancer-vaccines-mean-for",
+   "kind": "news",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "added_time": "07:00",
+   "source": "Medical Xpress",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiMjBjckZQbHBmdTRjc2RMZlhvR21JYW5HLThkVE82QndKcVlVY19JWnJScXFKd0VMTjFDTnBnTnA2amdobVRObXZLS1kxT21WZDJSNENkTGg1NFctTl9NTC1NX19DVnBHYjZhYWJuenY5VUxyS2JKZUFMV2FfNTQ?oc=5",
+   "title": "คำถาม & คำตอบ: วัคซีนมะเร็ง mRNA มีความหมายต่ออนาคตของการรักษามะเร็งอย่างไร",
+   "title_en": "Q&A: What mRNA cancer vaccines mean for the future of cancer treatment",
+   "key": "คำถาม & คำตอบ: วัคซีนมะเร็ง mRNA มีความหมายต่ออนาคตของการรักษามะเร็งอย่างไร",
+   "key_en": "Q&A: What mRNA cancer vaccines mean for the future of cancer treatment",
+   "tags": [
+    "dc",
+    "io",
+    "vaccine",
+    "onc"
+   ],
+   "points": [
+    "คำถาม & คำตอบ: วัคซีนมะเร็ง mRNA มีความหมายต่ออนาคตของการรักษามะเร็งอย่างไร",
+    "ที่มา: Medical Xpress, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Q&A: What mRNA cancer vaccines mean for the future of cancer treatment.",
+    "Source: Medical Xpress, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "electronic-product-information-epi-goes-live-submissions-start",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "added_time": "07:00",
+   "source": "EMA",
+   "url": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines",
+   "title": "ข้อมูลผลิตภัณฑ์อิเล็กทรอนิกส์ (ePI) เผยแพร่แล้ว: การส่งเริ่มต้นด้วยวัคซีน",
+   "title_en": "Electronic product information (ePI) goes live: submissions start with vaccines",
+   "key": "ข้อมูลผลิตภัณฑ์อิเล็กทรอนิกส์ (ePI) เผยแพร่แล้ว: การส่งเริ่มต้นด้วยวัคซีน",
+   "key_en": "Electronic product information (ePI) goes live: submissions start with vaccines",
+   "tags": [
+    "reg",
+    "vaccine"
+   ],
+   "points": [
+    "ข้อมูลผลิตภัณฑ์อิเล็กทรอนิกส์ (ePI) เผยแพร่แล้ว: การส่งเริ่มต้นด้วยวัคซีน",
+    "ที่มา: EMA, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Electronic product information (ePI) goes live: submissions start with vaccines.",
+    "Source: EMA, 2026-12-14. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "capricor-s-ceo-resigns-layoffs-coming-after-latest",
+   "kind": "paper",
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/capricors-ceo-resigns-layoffs-coming-after-latest-rejection/",
+   "title": "CEO ของ Capricor ลาออก เลิกจ้างพนักงานหลังถูกปฏิเสธครั้งล่าสุด",
+   "title_en": "Capricor’s CEO resigns, layoffs coming after latest rejection",
+   "key": "Capricor Therapeutics จะมีความเป็นผู้นำคนใหม่ ในขณะที่การต่อสู้ยังคงดำเนินต่อไปกับ FDA เกี่ยวกับการบำบัดเซลล์เสื่อมกล้ามเนื้อ Duchenne ที่ถูกปฏิเสธเป็นครั้งที่สอง",
+   "key_en": "Capricor Therapeutics will have new leadership as the fight continues with the FDA over a Duchenne muscular dystrophy cell therapy that was rejected for the second time.",
+   "tags": [
+    "cgt",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "Capricor Therapeutics จะมีความเป็นผู้นำคนใหม่ ในขณะที่การต่อสู้ยังคงดำเนินต่อไปกับ FDA เกี่ยวกับการบำบัดเซลล์เสื่อมกล้ามเนื้อ Duchenne ที่ถูกปฏิเสธเป็นครั้งที่สอง",
+    "Linda Marbán ซีอีโอที่รู้จักกันมานานได้ลาออกแล้ว บริษัท ...",
+    "ที่มา: Endpoints News, 14-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Capricor Therapeutics will have new leadership as the fight continues with the FDA over a Duchenne muscular dystrophy cell therapy that was rejected for the second time.",
+    "Longtime CEO Linda Marbán has resigned, the company ...",
+    "Source: Endpoints News, 2026-12-14. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "frontier-medicines-teams-with-chugai-on-drug-r",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/exclusive-frontier-medicines-teams-with-chugai-on-drug-rd/",
+   "title": "Frontier Medicines ร่วมมือกับ Chugai ในด้านการวิจัยและพัฒนายา",
+   "title_en": "Frontier Medicines teams with Chugai on drug R&D",
+   "key": "ข้อตกลงดังกล่าวมาพร้อมกับเงินทุนเริ่มต้น 20 ล้านดอลลาร์ และ Chugai จะ...",
+   "key_en": "The deal comes with $20 million to start, and Chugai will ...",
+   "tags": [
+    "onc",
+    "deal"
+   ],
+   "points": [
+    "ข้อตกลงดังกล่าวมาพร้อมกับเงินทุนเริ่มต้น 20 ล้านดอลลาร์ และ Chugai จะ...",
+    "ที่มา: Endpoints News, 14-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The deal comes with $20 million to start, and Chugai will ...",
+    "Source: Endpoints News, 2026-12-14. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "stat-from-two-investors-a-look-at-the",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "added_time": "07:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/?utm_campaign=rss",
+   "title": "STAT+: จากนักลงทุน 2 ราย มองอนาคตของข้อมูลทางการแพทย์",
+   "title_en": "STAT+: From two investors, a look at the future of medical data",
+   "key": "“จากมุมมองของเรา นี่คือช่วงเวลา” Amy Abernethy กล่าว",
+   "key_en": "“From our perspective, this is the moment,” Amy Abernethy says.",
+   "tags": [
+    "fda",
+    "reg",
+    "asia"
+   ],
+   "points": [
+    "“จากมุมมองของเรา นี่คือช่วงเวลา” Amy Abernethy กล่าว",
+    "Abernethy พูดคุยกันมานานหลายทศวรรษว่าอุปสรรคที่ใหญ่ที่สุดสำหรับนวัตกรรมทางการแพทย์คือการสร้างหลักฐานว่าอะไรได้ผลและอะไรไม่ได้ผล",
+    "เธอเป็นผู้ร่วมก่อตั้ง Highlander Health ซึ่งเป็นสถาบันและบริษัทการลงทุนที่มีจุดมุ่งหมายเพื่อสร้างระบบหลักฐานทางการแพทย์แห่งอนาคต",
+    "ก่อนหน้านี้เธอเป็นผู้บริหารระดับสูงของ Verily เจ้าหน้าที่ของ FDA และเป็นผู้บริหารของ Flatiron Health",
+    "มีหลายสิ่งที่กำลังเปลี่ยนแปลงวิธีที่อุตสาหกรรมพิจารณาหลักฐานทางการแพทย์",
+    "การหาวิธีดำเนินการทดลองทางคลินิกให้ดีขึ้น เร็วขึ้น และถูกลง ถือเป็นประเด็นสำคัญประการหนึ่งสำหรับทุกคนที่พยายามทำให้การพัฒนายาของสหรัฐฯ สามารถแข่งขันกับจีนได้",
+    "ที่มา: สถิติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "“From our perspective, this is the moment,” Amy Abernethy says.",
+    "Abernethy has been talking for decades about how the biggest hurdle for medical innovation is generating evidence about what works and what doesn’t.",
+    "She is the co-founder of Highlander Health, an institute and investment firm that aims to build the medical data evidence systems of the future.",
+    "Previously she was a top executive at Verily, an official at the FDA, and an executive at Flatiron Health.",
+    "A lot is happening that is changing the way the industry is looking at medical evidence.",
+    "Figuring out how to run better, faster, and cheaper clinical trials is suddenly one of the top issues for anyone trying to keep U.S. drug development competitive with China.",
+    "Source: STAT, 2026-12-14. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "mrg004a-an-antibody-drug-conjugate-targeting-tissue-factor",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "added_time": "07:00",
+   "source": "Nature Cancer",
+   "url": "https://www.nature.com/articles/s43018-026-01281-5",
+   "title": "MRG004A คอนจูเกตแอนติบอดี-ยาที่มุ่งเป้าไปที่ปัจจัยเนื้อเยื่อ ในเนื้องอกระยะลุกลามและมะเร็งตับอ่อน: ความปลอดภัย เภสัชจลนศาสตร์ และฤทธิ์ต้านเนื้องอกของการศึกษาระยะ Ia/b",
+   "title_en": "MRG004A, an antibody–drug conjugate targeting tissue factor, in advanced solid tumors and pancreatic cancer: safety, pharmacokinetics and antitumor activity of a phase Ia/b study",
+   "key": "เราทำการทดลองระยะ Ia/b แบบเปิดฉลากในมนุษย์ครั้งแรกของ MRG004A ซึ่งเป็น TF-ADC ที่ทำให้มีลักษณะของมนุษย์ที่ผันเข้ากับโมโนเมทิลออริสแตติน E โดยใช้เทคโนโลยีเฉพาะตำแหน่งในเนื้องอกแข็งขั้นสูง โดยมีการขยายขนาดยาใน PDAC",
+   "key_en": "We conducted a first-in-human, open-label phase Ia/b trial of MRG004A, a humanized TF-ADC conjugated to monomethyl auristatin E using site-specific technology in advanced solid tumors, with dose expansion in PDAC.",
+   "tags": [
+    "onc",
+    "mab",
+    "research"
+   ],
+   "points": [
+    "เราทำการทดลองระยะ Ia/b แบบเปิดฉลากในมนุษย์ครั้งแรกของ MRG004A ซึ่งเป็น TF-ADC ที่ทำให้มีลักษณะของมนุษย์ที่ผันเข้ากับโมโนเมทิลออริสแตติน E โดยใช้เทคโนโลยีเฉพาะตำแหน่งในเนื้องอกแข็งขั้นสูง โดยมีการขยายขนาดยาใน PDAC",
+    "จุดสิ้นสุดหลักคือความปลอดภัยและความสามารถในการทนต่อยา และการกำหนดขนาดยาสูงสุดที่ทนได้และขนาดยาระยะที่ 2 ที่แนะนำ จุดสิ้นสุดรองประกอบด้วยเภสัชจลนศาสตร์ ภูมิคุ้มกันและฤทธิ์ต้านมะเร็งที่ประเมินโดยใช้อัตราการตอบสนองตามวัตถุประสงค์ อัตราการควบคุมโรค ระยะเวลาของการตอบสนอง และการอยู่รอดที่ปราศจากการลุกลาม",
+    "โดยรวมแล้ว ผู้ป่วย 161 รายได้รับ MRG004A รวมถึง 89 รายที่ได้รับ PDAC ที่รักษาที่ 2.0 หรือ 2.4 มก. กก. ทุกๆ 3 สัปดาห์",
+    "เหตุการณ์ไม่พึงประสงค์ที่เกี่ยวข้องกับการรักษาระดับ 3 หรือสูงกว่าเกิดขึ้นในผู้ป่วย 37.9% โดยเหตุการณ์ทางตาและผิวหนังส่วนใหญ่เป็นระดับต่ำและสามารถจัดการได้",
+    "การวิเคราะห์ความปลอดภัย เภสัชจลนศาสตร์ และประสิทธิภาพสนับสนุน 2.0 มก. กก. 1 เป็นขนาดยาระยะที่ 2 ที่แนะนำ",
+    "ในกลุ่มย่อยบรรทัดที่สองเชิงสำรวจที่รักษาด้วยขนาดยานี้ (n = 10) อัตราการตอบสนองตามวัตถุประสงค์ที่ยืนยันคือ 20.0% (ช่วงความเชื่อมั่น 95% 2.5–55.6) โดยมีค่ามัธยฐานที่ปราศจากความก้าวหน้าและความอยู่รอดโดยรวมที่ 5.8 และ 13.2 เดือน ตามลำดับ",
+    "ที่มา: มะเร็งธรรมชาติ, 14-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "We conducted a first-in-human, open-label phase Ia/b trial of MRG004A, a humanized TF-ADC conjugated to monomethyl auristatin E using site-specific technology in advanced solid tumors, with dose expansion in PDAC.",
+    "The primary endpoints were safety and tolerability, and determination of the maximum tolerated dose and recommended phase 2 dose; secondary endpoints included pharmacokinetics, immunogenicity and antitumor activity assessed using the objective response rate, disease control rate, duration of response and progression-free survival.",
+    "Overall, 161 patients received MRG004A, including 89 with PDAC treated at 2.0 or 2.4 mg kg−1 every 3 weeks.",
+    "Grade 3 or higher treatment-related adverse events occurred in 37.9% of patients, with most ocular and cutaneous events being low grade and manageable.",
+    "Safety, pharmacokinetic and efficacy analyses supported 2.0 mg kg−1 as the recommended phase 2 dose.",
+    "In an exploratory second-line subgroup treated at this dose (n = 10), the confirmed objective response rate was 20.0% (95% confidence interval 2.5–55.6), with median progression-free and overall survival of 5.8 and 13.2 months, respectively.",
+    "Source: Nature Cancer, 2026-12-14. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "teclistamab-and-car-t-cell-therapy-move-earlier",
+   "kind": "paper",
+   "date": "2026-12-14",
+   "added": "2026-12-15",
+   "added_time": "07:00",
+   "source": "Targeted Oncology",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONXJqWU8tSUFXUUlRYzlFckw5TEpHTWxYa0Z2SzdEZGhCVnJwd1VPcVVmNzk2RVdUVWxERUZoV21PcW9QZTJIaUF5aDRGaDhoS0lDUFRSMHBXQlhhRkN0MDVwdzRNaEhibU85Z2NKS1hmZmZOT09CX281NVFhMTJYNXFOQXpMak4wYnQzTDlIMmdEeVVhSlVZ?oc=5",
+   "title": "Teclistamab และ CAR T-Cell Therapy ดำเนินการก่อนหน้านี้ในการรักษา Myeloma",
+   "title_en": "Teclistamab and CAR T-Cell Therapy Move Earlier in Myeloma Treatment",
+   "key": "Teclistamab และ CAR T-Cell Therapy ดำเนินการก่อนหน้านี้ในการรักษา Myeloma",
+   "key_en": "Teclistamab and CAR T-Cell Therapy Move Earlier in Myeloma Treatment",
+   "tags": [
+    "onc",
+    "car-t",
+    "cgt",
+    "mab"
+   ],
+   "points": [
+    "Teclistamab และ CAR T-Cell Therapy ดำเนินการก่อนหน้านี้ในการรักษา Myeloma",
+    "ที่มา: มะเร็งวิทยาแบบกำหนดเป้าหมาย, 14-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Teclistamab and CAR T-Cell Therapy Move Earlier in Myeloma Treatment.",
+    "Source: Targeted Oncology, 2026-12-14. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
   {
    "id": "from-risk-to-readiness-building-safety-evidence-before",
    "kind": "paper",
@@ -6896,5 +7275,5 @@
    "auto": true
   }
  ],
- "updated_time": "16:00"
+ "updated_time": "07:00"
 }

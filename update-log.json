@@ -1,7 +1,7 @@
 {
- "run": "2026-12-14T17:42:43+07:00",
- "slot": "16:00",
- "since": "2026-12-13T17:42+07:00",
+ "run": "2026-12-15T10:30:09+07:00",
+ "slot": "07:00",
+ "since": "2026-12-14T04:00+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -10,23 +10,23 @@
   },
   "EMA": {
    "ok": true,
-   "entries": 10,
-   "kept": 0
+   "entries": 11,
+   "kept": 1
   },
   "BioPharma Dive": {
    "ok": true,
    "entries": 10,
-   "kept": 1
+   "kept": 4
   },
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 1
+   "kept": 7
   },
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 3
+   "kept": 8
   },
   "BioSpace": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 40,
-   "kept": 3
+   "entries": 47,
+   "kept": 19
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 9
+   "kept": 36
   },
   "Google News: CGT": {
    "ok": true,
@@ -50,8 +50,8 @@
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 3,
-   "kept": 0
+   "entries": 6,
+   "kept": 4
   },
   "Nature": {
    "ok": true,
@@ -76,7 +76,7 @@
   "Nature Cancer": {
    "ok": true,
    "entries": 8,
-   "kept": 1
+   "kept": 2
   },
   "Nature Immunology": {
    "ok": true,
@@ -86,52 +86,52 @@
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 1
+   "kept": 9
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 14,
-   "kept": 5
+   "entries": 12,
+   "kept": 6
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 4,
-   "kept": 0
+   "entries": 5,
+   "kept": 4
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 4,
-   "kept": 3
+   "entries": 6,
+   "kept": 5
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 48,
-   "kept": 31
+   "entries": 39,
+   "kept": 26
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 29
+   "kept": 70
   },
   "Google News: AI drug discovery": {
    "ok": true,
-   "entries": 8,
+   "entries": 3,
    "kept": 1
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 39,
-   "kept": 10
+   "entries": 46,
+   "kept": 28
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 58,
-   "kept": 10
+   "entries": 50,
+   "kept": 24
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 36,
-   "kept": 9
+   "entries": 27,
+   "kept": 15
   },
   "Google News: Thai pharma": {
    "ok": true,
@@ -140,8 +140,8 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 31,
-   "kept": 12
+   "entries": 30,
+   "kept": 21
   },
   "PubMed: car-t": {
    "ok": true,
@@ -164,21 +164,22 @@
    "kept": 4
   }
  },
- "candidates": 147,
+ "translator": "machine",
+ "candidates": 308,
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "from-risk-to-readiness-building-safety-evidence-before",
-  "opinion-invivyd-ceo-the-measles-discussion-to-innovation",
-  "evaxion-pulls-ash-readout-delays-trial-plan-for",
-  "ash-gilead-s-car-t-data-divide-analysts",
-  "thailand-monitors-pj-2-1-covid-variant-as",
-  "fda-clears-gazyva-for-lupus",
-  "hong-kong-stock-market-update-genscript-biotech-01548",
-  "sam-chun-dang-pharm-pushes-global-patents-for",
-  "glp-1-medicines-and-breast-cancer-risk-research",
-  "pioneering-cancer-therapy-being-trialled-in-a-bid",
-  "girl-s-treatment-proves-benefits-of-gene-therapy",
-  "merit-medical-s-750m-acquisition-leads-as-j"
+  "electronic-product-information-epi-goes-live-submissions-start",
+  "cabaletta-halts-its-autoimmune-car-t-program-following",
+  "capricor-s-ceo-resigns-layoffs-coming-after-latest",
+  "frontier-medicines-teams-with-chugai-on-drug-r",
+  "how-sanofi-and-insmed-negotiated-their-lightning-fast",
+  "stat-from-two-investors-a-look-at-the",
+  "exagamglogene-autotemcel-crispr-gene-editing-in-severe-sickle",
+  "fratricidal-car-t-cells-in-t-cell-malignancies",
+  "mrg004a-an-antibody-drug-conjugate-targeting-tissue-factor",
+  "car-t-bispecific-blood-cancer-patients-facing-financial",
+  "q-a-what-mrna-cancer-vaccines-mean-for",
+  "teclistamab-and-car-t-cell-therapy-move-earlier"
  ]
 }
