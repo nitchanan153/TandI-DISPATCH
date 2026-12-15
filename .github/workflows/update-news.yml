@@ -35,6 +35,9 @@ jobs:
       - name: Fetch feeds and write data.json
         env:
           SLOT: ${{ github.event.inputs.slot }}
+          # Optional: with this secret set, Thai text is translated by Claude using the
+          # specialist-translator rules in scripts/update_news.py; without it, machine translation is used.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 scripts/update_news.py
 
       - name: Commit and push

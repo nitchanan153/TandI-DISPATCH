@@ -85,3 +85,7 @@ Each item in `data.json` → `items`:
 `data.json` also holds `calendar` (each with `type`: `pdufa` or `conf`) and `weekly` (Friday summaries).
 
 Content is summarized from public news, journals and press releases for tracking only. Not medical advice.
+
+## Thai translation
+
+New items are translated to Thai inside `scripts/update_news.py`. If the GitHub secret `ANTHROPIC_API_KEY` is set (repo Settings → Secrets and variables → Actions), each item is translated by Claude (`CLAUDE_MODEL`, default `claude-sonnet-5-5`) with the specialist-translator rules in `TRANSLATOR_RULES`: keep meaning and technical detail, concise formal Thai, keep drug/gene/protein/agency names and codes in English, and add short notes for ambiguous terms (shown as "หมายเหตุการแปล" under the details). Each run also re-translates up to 20 older machine-translated items. Without the secret, the free machine translation is used and the card says so.

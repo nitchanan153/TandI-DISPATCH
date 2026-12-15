@@ -150,9 +150,9 @@
    "added_time": "16:00",
    "source": "SelectScience",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ1dSVFNJYkMxSXotUnlWY3ZLQk9tZXA3UUFNOTMzQXNqellTcllfRzlDRzI5b1NyWnVLSERWTGQ5TGsybktFRzJhckNITHV1STdieUpGLWVxQjljZHgxOTd1QjJ1QS1tUC15US1oVTVWSGhWbUNFcjdDNFRQenVCeGNKdTNhUkdHMWJVdVcwTW9DQ21EaW8wZmx4VmFoOTV5bUEybmt0b1RHU2M?oc=5",
-   "title": "FDA เคลียร์ Gazyva สำหรับโรคลูปัส",
+   "title": "FDA อนุมัติ Gazyva สำหรับโรคลูปัส",
    "title_en": "FDA clears Gazyva for lupus",
-   "key": "FDA เคลียร์ Gazyva สำหรับโรคลูปัส",
+   "key": "FDA อนุมัติ Gazyva สำหรับโรคลูปัส",
    "key_en": "FDA clears Gazyva for lupus",
    "tags": [
     "autoimmune",
@@ -160,14 +160,19 @@
     "reg"
    ],
    "points": [
-    "FDA เคลียร์ Gazyva สำหรับโรคลูปัส",
-    "ที่มา: SelectScience, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "FDA อนุมัติ Gazyva สำหรับโรคลูปัส",
+    "แหล่งข่าว: SelectScience, 2026-12-14 สรุปจากข้อความของแหล่งข่าวต้นทาง โปรดเปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "FDA clears Gazyva for lupus.",
-    "Source: SelectScience, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Source: SelectScience, 2026-12-14. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr_notes": [
+    "\"clears\" ในบริบทนี้หมายถึงการอนุมัติจาก FDA (ไม่ได้หมายถึง 510(k) clearance ของเครื่องมือแพทย์)",
+    "\"lupus\" ในข่าวนี้น่าจะหมายถึง systemic lupus erythematosus (SLE) หรือ lupus nephritis ต้นฉบับไม่ได้ระบุชนิด"
+   ],
+   "tr": "claude"
   },
   {
    "id": "hong-kong-stock-market-update-genscript-biotech-01548",
@@ -286,7 +291,6 @@
    "key": "การรักษาของเด็กผู้หญิงพิสูจน์ให้เห็นถึงประโยชน์ของการบำบัดด้วยยีน",
    "key_en": "Girl's treatment proves benefits of gene therapy",
    "tags": [
-    "autoimmune",
     "cgt"
    ],
    "points": [
@@ -363,7 +367,6 @@
    "key": "Zach Roberts ซีอีโอของ Allogene: CAR-T ที่มีจำหน่ายทั่วไปตรงตามการทดสอบ MRD ในมะเร็งต่อมน้ำเหลืองแนวหน้า",
    "key_en": "Allogene CEO Zach Roberts: Off-the-Shelf CAR-T Meets MRD Testing in Frontline Lymphoma",
    "tags": [
-    "autoimmune",
     "car-t",
     "cgt",
     "onc"
@@ -413,24 +416,27 @@
    "added_time": "16:00",
    "source": "Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQzJpRzRHQk13TXA4WXZxWHhsdFByMzhmS1B2Y1pxVWIwZ1d4M3I4T3lUcy1kSzd0OG1zS1lxSXVIR3BkZTRHVmNyVjVtWUZBTFBJeTNuckNWRV9tSXNXRkNxT3V2akFNOTdvckdUNjlDOG9mZy00NzREaDJaNl9jb2pJTVFQN1JkTGlGSGpKMHg3QUc2UXVxRUJJbXRSTzNKZHJBZ1p3?oc=5",
-   "title": "CRISPR Therapeutics นำเสนอข้อมูลทางคลินิกของ Zugocabtagene Geleucel (Zugo-cel) ในมะเร็งต่อมน้ำเหลือง B-Cell ขนาดใหญ่ที่กลับเป็นซ้ำหรือทนไฟ ในการประชุมประจำปีและนิทรรศการ American Society of Hematology (ASH) ครั้งที่ 68",
+   "title": "CRISPR Therapeutics นำเสนอข้อมูลทางคลินิกของ zugocabtagene geleucel (zugo-cel) ในมะเร็งต่อมน้ำเหลืองชนิด large B-cell lymphoma ที่กลับเป็นซ้ำหรือดื้อต่อการรักษา ในงานประชุมประจำปี American Society of Hematology (ASH) ครั้งที่ 68",
    "title_en": "CRISPR Therapeutics Presents Clinical Data for Zugocabtagene Geleucel (Zugo-cel) in Relapsed or Refractory Large B-Cell Lymphoma at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition",
-   "key": "CRISPR Therapeutics นำเสนอข้อมูลทางคลินิกของ Zugocabtagene Geleucel (Zugo-cel) ในมะเร็งต่อมน้ำเหลือง B-Cell ขนาดใหญ่ที่กลับเป็นซ้ำหรือทนไฟ ในการประชุมประจำปีและนิทรรศการ American Society of Hematology (ASH) ครั้งที่ 68",
+   "key": "CRISPR Therapeutics นำเสนอข้อมูลทางคลินิกของ zugo-cel ในมะเร็งต่อมน้ำเหลืองชนิด large B-cell lymphoma ที่กลับเป็นซ้ำหรือดื้อต่อการรักษา ที่งาน ASH ครั้งที่ 68",
    "key_en": "CRISPR Therapeutics Presents Clinical Data for Zugocabtagene Geleucel (Zugo-cel) in Relapsed or Refractory Large B-Cell Lymphoma at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition",
    "tags": [
-    "autoimmune",
     "cgt",
     "onc"
    ],
    "points": [
-    "CRISPR Therapeutics นำเสนอข้อมูลทางคลินิกสำหรับ Zugocabtagene Geleucel (Zugo-cel) ในมะเร็งต่อมน้ำเหลือง B-Cell ขนาดใหญ่ที่กลับเป็นซ้ำหรือทนไฟ ในการประชุมประจำปีและนิทรรศการ American Society of Hematology (ASH) ครั้งที่ 68",
-    "ที่มา: Yahoo Finance, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "CRISPR Therapeutics นำเสนอข้อมูลทางคลินิกของ zugocabtagene geleucel (zugo-cel) ในมะเร็งต่อมน้ำเหลืองชนิด large B-cell lymphoma ที่กลับเป็นซ้ำหรือดื้อต่อการรักษา ในงานประชุมประจำปี American Society of Hematology (ASH) ครั้งที่ 68",
+    "แหล่งข่าว: Yahoo Finance, 2026-12-14 สรุปจากข้อความของแหล่งข่าวต้นทาง โปรดเปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "CRISPR Therapeutics Presents Clinical Data for Zugocabtagene Geleucel (Zugo-cel) in Relapsed or Refractory Large B-Cell Lymphoma at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
-    "Source: Yahoo Finance, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Source: Yahoo Finance, 2026-12-14. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr_notes": [
+    "\"Relapsed or Refractory\" แปลว่า \"กลับเป็นซ้ำหรือดื้อต่อการรักษา\" (การแปลด้วยเครื่องเดิมใช้คำว่า \"ทนไฟ\" ซึ่งผิดความหมาย)"
+   ],
+   "tr": "claude"
   },
   {
    "id": "bavarian-nordic-hits-milestone-in-push-to-make",
@@ -856,23 +862,28 @@
    "added_time": "16:00",
    "source": "OncLive",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTi1oSXJEc3lkN2VyRkpYOEVmRUdZVzRHOUhuZEpidF9TbVVwZU54aHBiaDJ4RVpsVHFnTXMzOEhPNlBFWF9HdXllMW1UNGxQVWVlRTBxM3NlODVPSWVhZHpJRTRGZHJBRWFXWEtJX0lRSFNHZXlPUzlqNldfbWVXaXlmY01wdzRjTFhKYXZadDd5QnljTHVkc0tNdkxRZS0weUR0M1Z0SlhwWXZEM3lUdjZlZHBSOFZsLUpPQ0I2R1A3M0NKWk04Sm5HSGIxdw?oc=5",
-   "title": "MRD-Guided Acalabrutinib/Venetoclax กระตุ้นการตอบสนองเมื่อเปรียบเทียบกับ Venetoclax/Obinutuzumab ใน CLL ที่ไม่ได้รับการรักษา",
+   "title": "การให้ acalabrutinib/venetoclax โดยกำหนดตามผล MRD ให้การตอบสนองใกล้เคียงกับ venetoclax/obinutuzumab ในผู้ป่วย CLL ที่ยังไม่เคยได้รับการรักษา",
    "title_en": "MRD-Guided Acalabrutinib/Venetoclax Elicits Response Comparable to Venetoclax/Obinutuzumab in Untreated CLL",
-   "key": "MRD-Guided Acalabrutinib/Venetoclax กระตุ้นการตอบสนองเมื่อเปรียบเทียบกับ Venetoclax/Obinutuzumab ใน CLL ที่ไม่ได้รับการรักษา",
+   "key": "การให้ acalabrutinib/venetoclax โดยกำหนดตามผล MRD ให้การตอบสนองใกล้เคียงกับ venetoclax/obinutuzumab ในผู้ป่วย CLL ที่ยังไม่เคยได้รับการรักษา",
    "key_en": "MRD-Guided Acalabrutinib/Venetoclax Elicits Response Comparable to Venetoclax/Obinutuzumab in Untreated CLL",
    "tags": [
     "onc",
     "mab"
    ],
    "points": [
-    "MRD-Guided Acalabrutinib/Venetoclax กระตุ้นการตอบสนองเมื่อเปรียบเทียบกับ Venetoclax/Obinutuzumab ใน CLL ที่ไม่ได้รับการรักษา",
-    "ที่มา: OncLive, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "การให้ acalabrutinib/venetoclax โดยกำหนดตามผล MRD ให้การตอบสนองใกล้เคียงกับ venetoclax/obinutuzumab ในผู้ป่วย CLL ที่ยังไม่เคยได้รับการรักษา",
+    "แหล่งข่าว: OncLive, 2026-12-14 สรุปจากข้อความของแหล่งข่าวต้นทาง โปรดเปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "MRD-Guided Acalabrutinib/Venetoclax Elicits Response Comparable to Venetoclax/Obinutuzumab in Untreated CLL.",
-    "Source: OncLive, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Source: OncLive, 2026-12-14. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr_notes": [
+    "\"MRD-guided\" หมายถึงการกำหนดระยะเวลาหรือการหยุดยาตามผลตรวจ minimal residual disease (MRD)",
+    "\"Comparable\" แปลว่า \"ใกล้เคียง/เทียบเท่า\" ต้นฉบับไม่ได้ระบุว่าผ่านเกณฑ์ non-inferiority หรือไม่"
+   ],
+   "tr": "claude"
   },
   {
    "id": "celltrion-s-5-minute-breast-cancer-injection-clears",
@@ -1231,7 +1242,6 @@
    "key": "การเข้าซื้อกิจการ 750 ล้านดอลลาร์ของ Merit Medical นำไปสู่การเปิดตัว J&J MONARCH Robotics และ Medicare เสนอความครอบคลุม CGM ที่กว้างขึ้น",
    "key_en": "Merit Medical’s $750M Acquisition Leads as J&J Launches MONARCH Robotics and Medicare Proposes Broader CGM Coverage",
    "tags": [
-    "autoimmune",
     "deal"
    ],
    "points": [

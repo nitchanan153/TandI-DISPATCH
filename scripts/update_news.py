@@ -74,11 +74,11 @@ FEEDS = [
     ("Google News: China licensing", gnews('Chinese biotech licensing deal upfront'), "news", ["asia", "deal"], False, 5),
     ("Google News: dendritic cell", gnews('"dendritic cell" vaccine'), None, ["dc"], False, 5),
     ("Google News: probiotics", gnews('probiotic OR microbiome (trial OR study OR approval)'), None, ["probio"], True, 4),
-    ("Google News: GLP-1 / obesity", gnews('GLP-1 OR semaglutide OR tirzepatide OR "obesity drug"'), None, ["glp1"], False, 4),
-    ("Google News: AI drug discovery", gnews('"AI drug discovery" OR "AI-designed" drug OR "protein design" biotech'), None, ["ai"], False, 4),
-    ("Google News: autoimmune", gnews('(lupus OR autoimmune OR FcRn OR myasthenia) (trial OR approval OR "CAR-T")'), None, ["autoimmune"], False, 4),
-    ("Google News: neuro", gnews("(Alzheimer's OR Parkinson's OR ALS OR anti-amyloid) (trial OR approval OR drug)"), None, ["neuro"], False, 4),
-    ("Google News: vaccines", gnews('(mRNA vaccine OR RSV vaccine OR influenza vaccine OR pandemic vaccine) (approval OR trial OR FDA)'), None, ["vaccine"], False, 4),
+    ("Google News: GLP-1 / obesity", gnews('GLP-1 OR semaglutide OR tirzepatide OR "obesity drug"'), None, [], False, 4),
+    ("Google News: AI drug discovery", gnews('"AI drug discovery" OR "AI-designed" drug OR "protein design" biotech'), None, [], False, 4),
+    ("Google News: autoimmune", gnews('(lupus OR autoimmune OR FcRn OR myasthenia) (trial OR approval OR "CAR-T")'), None, [], False, 4),
+    ("Google News: neuro", gnews("(Alzheimer's OR Parkinson's OR ALS OR anti-amyloid) (trial OR approval OR drug)"), None, [], False, 4),
+    ("Google News: vaccines", gnews('(mRNA vaccine OR RSV vaccine OR influenza vaccine OR pandemic vaccine) (approval OR trial OR FDA)'), None, [], False, 4),
     ("Google News: Thai pharma", gnews('"Government Pharmaceutical Organization" OR "องค์การเภสัชกรรม" OR TILSNA OR Mahidol OR Siriraj OR Chulalongkorn drug'), "news", ["asia"], False, 4),
     ("Google News: biosimilar", gnews('biosimilar approval OR launch'), "news", ["biosim"], False, 5),
 ]
@@ -302,6 +302,79 @@ def to_thai(text):
     return text
 
 
+# ---------- specialist translation with Claude (used when ANTHROPIC_API_KEY is set) ----------
+ANTHROPIC_KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()
+CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
+RETRANSLATE_PER_RUN = int(os.environ.get("RETRANSLATE_PER_RUN", "20"))
+_llm_fail = 0
+
+TRANSLATOR_RULES = """คุณคือผู้เชี่ยวชาญด้านการแปลเฉพาะทางที่ครอบคลุมหลายด้าน ได้แก่ ไบโอเทค / การแพทย์ / กฎหมาย / การลงทุน และอื่นๆ แปลจากภาษาต้นฉบับเป็นภาษาไทยอย่างแม่นยำและเป็นมืออาชีพ
+กติกา:
+* รักษาความหมายเดิมและรายละเอียดเชิงเทคนิคให้ครบถ้วน ห้ามตีความเกินจริงหรือตัดสาระสำคัญออก
+* ใช้ภาษาไทยที่กระชับ ชัดเจน และเป็นทางการตามบริบทของวงการนั้นๆ
+* คงคำศัพท์เฉพาะ ชื่อสาร ชื่อยีน/โปรตีน ชื่อหน่วยงาน หรือรหัสมาตรฐานเป็นภาษาอังกฤษตามต้นฉบับ
+* หากมีคำที่กำกวมหรือแปลได้หลายนัย ให้แปลตามบริบทหลักและใส่หมายเหตุสั้นๆ แยกไว้ท้ายคำตอบ
+
+รูปแบบงาน: ผู้ใช้จะส่ง JSON ที่มี "title", "key" และ "points" (ข้อความภาษาอังกฤษ) ของข่าวหรืองานวิจัยหนึ่งเรื่อง
+ให้ตอบเป็น JSON อย่างเดียว ไม่มีข้อความอื่น ในรูปแบบ {"title": "...", "key": "...", "points": ["...", ...], "notes": ["...", ...]}
+- "points" ต้องมีจำนวนและลำดับเท่ากับต้นฉบับ แปลทีละข้อ ห้ามรวมหรือแยกข้อ
+- "notes" คือหมายเหตุสั้นๆ ภาษาไทยสำหรับคำที่กำกวมหรือแปลได้หลายนัย ถ้าไม่มีให้เป็น []
+- ห้ามเพิ่มข้อเท็จจริงที่ไม่มีในต้นฉบับ"""
+
+
+def claude_translate(title, key, points):
+    """Translate one item with the specialist rules. Returns (title, key, points, notes) or None."""
+    global _llm_fail
+    if not ANTHROPIC_KEY or _llm_fail >= 3:
+        return None
+    payload = json.dumps({"title": title, "key": key, "points": points}, ensure_ascii=False)
+    body = json.dumps({"model": CLAUDE_MODEL, "max_tokens": 4000, "system": TRANSLATOR_RULES,
+                       "messages": [{"role": "user", "content": payload}]}).encode()
+    req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, headers={
+        "x-api-key": ANTHROPIC_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+    err = ""
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                out = json.loads(r.read().decode())
+            text = "".join(b.get("text", "") for b in out.get("content", []) if b.get("type") == "text")
+            j = json.loads(text[text.index("{"): text.rindex("}") + 1])
+            tp = [clean(x) for x in j.get("points", [])]
+            if len(tp) != len(points) or not j.get("title"):
+                raise ValueError("shape mismatch")
+            notes = [clean(x) for x in j.get("notes", []) if clean(x)]
+            return clean(j["title"]), clean(j.get("key", "")), tp, notes[:4]
+        except Exception as e:
+            err = str(e)[:150]
+            time.sleep(3 * (attempt + 1))
+    _llm_fail += 1
+    print("Claude translation failed:", err, file=sys.stderr)
+    return None
+
+
+def apply_translation(item, r):
+    item["title"], item["key"], item["points"], notes = r
+    if not item["key"]:
+        item["key"] = to_thai(item.get("key_en", ""))
+    if notes:
+        item["tr_notes"] = notes
+    else:
+        item.pop("tr_notes", None)
+    item["tr"] = "claude"
+
+
+def translate_item(item):
+    """Fill the Thai fields: Claude with the specialist rules if available, else machine translation."""
+    r = claude_translate(item["title_en"], item["key_en"], item["points_en"])
+    if r:
+        apply_translation(item, r)
+        return
+    item["title"] = to_thai(item["title_en"])
+    item["key"] = to_thai(item["key_en"])
+    item["points"] = [to_thai(p) for p in item["points_en"]]
+    item["tr"] = "mt"
+
+
 # ---------- collect ----------
 def collect_feeds(log, since):
     cands = []
@@ -405,21 +478,23 @@ def build_item(c, today, slot, used_ids):
     points_en = sents[:6]
     if not points_en:
         points_en = [c["title"] + "."]
-    points_en.append(f"Source: {c['source']}, {c['date'].astimezone(BKK):%Y-%m-%d}. Summary taken from the source's own text and machine translated; open the original for full details.")
+    points_en.append(f"Source: {c['source']}, {c['date'].astimezone(BKK):%Y-%m-%d}. Summary taken from the source's own text; open the original for full details.")
     base = slug(c["title"])
     iid, n = base, 2
     while iid in used_ids:
         iid, n = f"{base}-{n}", n + 1
     used_ids.add(iid)
-    return {
+    item = {
         "id": iid, "kind": c["kind"], "date": c["date"].astimezone(BKK).strftime("%Y-%m-%d"),
         "added": today, "added_time": slot, "source": c["source"], "url": c["url"],
-        "title": to_thai(c["title"]), "title_en": c["title"],
-        "key": to_thai(key_en), "key_en": key_en,
+        "title": "", "title_en": c["title"],
+        "key": "", "key_en": key_en,
         "tags": c["tags"],
-        "points": [to_thai(p) for p in points_en], "points_en": points_en,
+        "points": [], "points_en": points_en,
         "auto": True,
     }
+    translate_item(item)
+    return item
 
 
 def prune(items, today):
@@ -530,6 +605,21 @@ def main():
             new.append(build_item(c, today, slot, used_ids))
         except Exception as e:
             log.setdefault("errors", []).append(f"{c['url']}: {e}"[:200])
+
+    # Re-translate earlier machine-translated items with the specialist rules, newest first.
+    if ANTHROPIC_KEY:
+        redo = [i for i in items if i.get("auto") and i.get("tr") != "claude" and i.get("points_en")]
+        redo.sort(key=lambda i: (i.get("date", ""), i.get("added", "")), reverse=True)
+        done = 0
+        for i in redo[:RETRANSLATE_PER_RUN]:
+            i["points_en"] = [p.replace(" and machine translated;", ";") for p in i["points_en"]]
+            r = claude_translate(i.get("title_en", ""), i.get("key_en", ""), i["points_en"])
+            if not r:
+                break
+            apply_translation(i, r)
+            done += 1
+        log["retranslated"] = done
+    log["translator"] = "claude" if ANTHROPIC_KEY and _llm_fail < 3 else "machine"
 
     data["items"], old_items = prune(new + items, today)
     data["calendar"] = [c for c in data.get("calendar", []) if (c.get("end") or c.get("date", "")) >= today]
