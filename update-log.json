@@ -1,7 +1,7 @@
 {
- "run": "2026-12-15T10:30:09+07:00",
- "slot": "07:00",
- "since": "2026-12-14T04:00+07:00",
+ "run": "2026-12-15T12:02:51+07:00",
+ "slot": "16:00",
+ "since": "2026-12-14T12:02+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -26,7 +26,7 @@
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 8
+   "kept": 7
   },
   "BioSpace": {
    "ok": true,
@@ -41,7 +41,7 @@
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 36
+   "kept": 31
   },
   "Google News: CGT": {
    "ok": true,
@@ -50,13 +50,13 @@
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 6,
+   "entries": 7,
    "kept": 4
   },
   "Nature": {
    "ok": true,
    "entries": 75,
-   "kept": 1
+   "kept": 0
   },
   "Nature Biotechnology": {
    "ok": true,
@@ -76,7 +76,7 @@
   "Nature Cancer": {
    "ok": true,
    "entries": 8,
-   "kept": 2
+   "kept": 1
   },
   "Nature Immunology": {
    "ok": true,
@@ -86,11 +86,11 @@
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 9
+   "kept": 8
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 12,
+   "entries": 13,
    "kept": 6
   },
   "Google News: China licensing": {
@@ -105,33 +105,33 @@
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 39,
-   "kept": 26
+   "entries": 38,
+   "kept": 25
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 70
+   "kept": 69
   },
   "Google News: AI drug discovery": {
    "ok": true,
-   "entries": 3,
+   "entries": 2,
    "kept": 1
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 46,
-   "kept": 28
+   "entries": 48,
+   "kept": 24
   },
   "Google News: neuro": {
    "ok": true,
    "entries": 50,
-   "kept": 24
+   "kept": 22
   },
   "Google News: vaccines": {
    "ok": true,
    "entries": 27,
-   "kept": 15
+   "kept": 14
   },
   "Google News: Thai pharma": {
    "ok": true,
@@ -141,7 +141,7 @@
   "Google News: biosimilar": {
    "ok": true,
    "entries": 30,
-   "kept": 21
+   "kept": 12
   },
   "PubMed: car-t": {
    "ok": true,
@@ -150,8 +150,8 @@
   },
   "PubMed: dc": {
    "ok": true,
-   "entries": 2,
-   "kept": 2
+   "entries": 0,
+   "kept": 0
   },
   "PubMed: modality": {
    "ok": true,
@@ -160,26 +160,26 @@
   },
   "PubMed: probio": {
    "ok": true,
-   "entries": 4,
-   "kept": 4
+   "entries": 3,
+   "kept": 3
   }
  },
  "translator": "machine",
- "candidates": 308,
+ "candidates": 278,
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "electronic-product-information-epi-goes-live-submissions-start",
-  "cabaletta-halts-its-autoimmune-car-t-program-following",
-  "capricor-s-ceo-resigns-layoffs-coming-after-latest",
-  "frontier-medicines-teams-with-chugai-on-drug-r",
-  "how-sanofi-and-insmed-negotiated-their-lightning-fast",
-  "stat-from-two-investors-a-look-at-the",
-  "exagamglogene-autotemcel-crispr-gene-editing-in-severe-sickle",
-  "fratricidal-car-t-cells-in-t-cell-malignancies",
-  "mrg004a-an-antibody-drug-conjugate-targeting-tissue-factor",
-  "car-t-bispecific-blood-cancer-patients-facing-financial",
-  "q-a-what-mrna-cancer-vaccines-mean-for",
-  "teclistamab-and-car-t-cell-therapy-move-earlier"
+  "sarepta-s-muscular-dystrophy-win-and-loss-vanda",
+  "fda-approval-of-lucamzi-opens-us-commercial-supply",
+  "transcend-fl-update-shows-durable-remissions-and-emerging",
+  "oncoinvent-licenses-its-lead-radiopharmaceutical-in-china-for",
+  "one-resistant-melanoma-case-remained-clear-39-months",
+  "roche-s-chugai-taps-frontier-for-1b-oncology",
+  "antibody-drug-conjugates-and-the-next-wave-of",
+  "datam-intelligence-launches-mesenchymal-stem-cells-market-report",
+  "from-first-patients-to-commercial-scale-a-car",
+  "u-s-senate-approves-bill-to-streamline-biosimilar",
+  "epcore-dlbcl-4-epcoritamab-plus-lenalidomide-improves-pfs",
+  "erasca-enters-exclusive-agreements-for-prmt5-drug-rights"
  ]
 }
