@@ -1,7 +1,360 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "next_update": "2026-12-16",
  "items": [
+  {
+   "id": "fda-approves-novartis-targeted-sj-gren-s-disease",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment/",
+   "title": "FDA อนุมัติการรักษาโรคโจเกรนแบบกำหนดเป้าหมายของ Novartis",
+   "title_en": "FDA approves Novartis' targeted Sjögren’s disease treatment",
+   "key": "ianalumab มีตราสินค้าว่า Kondaya เป็นการฉีดเดือนละครั้งโดยมีเป้าหมายไปที่เซลล์ B ที่โจมตี ...",
+   "key_en": "Branded as Khondaya, ianalumab is a once-a-month injection that targets B cells that attack ...",
+   "tags": [
+    "autoimmune",
+    "mab",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "ianalumab มีตราสินค้าว่า Kondaya เป็นการฉีดเดือนละครั้งโดยมีเป้าหมายไปที่เซลล์ B ที่โจมตี ...",
+    "ที่มา: Endpoints News, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Branded as Khondaya, ianalumab is a once-a-month injection that targets B cells that attack ...",
+    "Source: Endpoints News, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "ai-audit-raises-concerns-over-research-from-nobel",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/ai-audit-raises-concerns-over-research-from-nobel-laureate-david-bakers-lab/",
+   "title": "การตรวจสอบ AI ทำให้เกิดข้อกังวลเกี่ยวกับการวิจัยจากห้องทดลองของ David Baker ผู้ได้รับรางวัลโนเบล",
+   "title_en": "AI audit raises concerns over research from Nobel laureate David Baker's lab",
+   "key": "David Baker ผู้ได้รับรางวัลโนเบลในปี 2024 จากการสร้างโปรตีนด้วยปัญญาประดิษฐ์ กำลังตกเป็นประเด็นถกเถียงเรื่องการอ้างว่าห้องทดลองของเขาอาจสร้างตัวเลขที่สร้างขึ้นในช่วงไม่กี่ปีที่ผ่านมา",
+   "key_en": "David Baker, who won a Nobel Prize in 2024 for generating proteins with artificial intelligence, is now caught in a controversy over claims that his lab may have also generated made-up numbers in a recently ...",
+   "tags": [
+    "ai",
+    "deal"
+   ],
+   "points": [
+    "David Baker ผู้ได้รับรางวัลโนเบลในปี 2024 จากการสร้างโปรตีนด้วยปัญญาประดิษฐ์ กำลังตกเป็นประเด็นถกเถียงเรื่องการอ้างว่าห้องทดลองของเขาอาจสร้างตัวเลขที่สร้างขึ้นในช่วงไม่กี่ปีที่ผ่านมา",
+    "ที่มา: Endpoints News, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "David Baker, who won a Nobel Prize in 2024 for generating proteins with artificial intelligence, is now caught in a controversy over claims that his lab may have also generated made-up numbers in a recently ...",
+    "Source: Endpoints News, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "shine-raises-310m-to-bet-on-fusion-tech",
+   "kind": "mfg",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/shine-raises-310-million-to-bet-on-fusion-tech-for-isotope-manufacturing/",
+   "title": "Shine ระดมทุน 310 ล้านดอลลาร์เพื่อเดิมพันเทคโนโลยีฟิวชันสำหรับการผลิตไอโซโทป",
+   "title_en": "Shine raises $310M to bet on fusion tech for isotope manufacturing",
+   "key": "การระดมทุนครั้งนี้ประกอบด้วยประมาณ 180 ล้านดอลลาร์ในรอบ Series F และ 130 ล้านดอลลาร์เป็นเครดิต ...",
+   "key_en": "The raise was made up of roughly $180 million in a Series F round and $130 million in credit ...",
+   "tags": [
+    "deal",
+    "mfg"
+   ],
+   "points": [
+    "การระดมทุนครั้งนี้ประกอบด้วยประมาณ 180 ล้านดอลลาร์ในรอบ Series F และ 130 ล้านดอลลาร์เป็นเครดิต ...",
+    "ที่มา: Endpoints News, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The raise was made up of roughly $180 million in a Series F round and $130 million in credit ...",
+    "Source: Endpoints News, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "pfizer-s-patent-cliff-gets-steeper-with-12",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/pfizers-patent-cliff-gets-steeper-with-12-5b-hit-through-2028/",
+   "title": "หน้าผาสิทธิบัตรของไฟเซอร์สูงชันมากขึ้นโดยมีมูลค่าถึง 12.5 พันล้านดอลลาร์จนถึงปี 2571",
+   "title_en": "Pfizer's patent cliff gets steeper with $12.5B hit through 2028",
+   "key": "หน้าผาสิทธิบัตรของไฟเซอร์สูงชันมากขึ้นโดยมีมูลค่าถึง 12.5 พันล้านดอลลาร์จนถึงปี 2571",
+   "key_en": "Pfizer's patent cliff gets steeper with $12.5B hit through 2028",
+   "tags": [
+    "patent",
+    "biosim"
+   ],
+   "points": [
+    "หน้าผาสิทธิบัตรของไฟเซอร์สูงชันมากขึ้นโดยมีมูลค่าถึง 12.5 พันล้านดอลลาร์จนถึงปี 2571",
+    "ที่มา: Endpoints News, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Pfizer's patent cliff gets steeper with $12.5B hit through 2028.",
+    "Source: Endpoints News, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "astrazeneca-with-10b-rhythm-buy-doubles-down-on",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "07:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
+   "title": "AstraZeneca ด้วยการซื้อ Rhythm มูลค่า 10 พันล้านดอลลาร์ ส่งผลให้โรคหายากเพิ่มขึ้นเป็นสองเท่า",
+   "title_en": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
+   "key": "การซื้อกิจการดังกล่าวมอบแฟรนไชส์ยาให้กับ AstraZeneca ซึ่งต่อยอดจากการซื้อกิจการ Alexion ในปี 2563 และสามารถสร้างยอดขายได้มากกว่า 5 พันล้านดอลลาร์ต่อปี ผู้บริหารกล่าวในการประชุมทางโทรศัพท์",
+   "key_en": "The acquisition hands AstraZeneca a drug franchise that builds upon a 2020 buyout of Alexion and could generate more than $5 billion in yearly sales, executives said on a conference call.",
+   "tags": [
+    "deal",
+    "lifesci"
+   ],
+   "points": [
+    "การซื้อกิจการดังกล่าวมอบแฟรนไชส์ยาให้กับ AstraZeneca ซึ่งต่อยอดจากการซื้อกิจการ Alexion ในปี 2563 และสามารถสร้างยอดขายได้มากกว่า 5 พันล้านดอลลาร์ต่อปี ผู้บริหารกล่าวในการประชุมทางโทรศัพท์",
+    "ที่มา: BioPharma Dive, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The acquisition hands AstraZeneca a drug franchise that builds upon a 2020 buyout of Alexion and could generate more than $5 billion in yearly sales, executives said on a conference call.",
+    "Source: BioPharma Dive, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "stat-ash-highlights-astrazeneca-aims-to-help-car",
+   "kind": "paper",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "07:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
+   "title": "STAT+: ไฮไลท์ของ ASH: AstraZeneca ตั้งเป้าที่จะช่วยให้ CAR-T บรรลุศักยภาพ และยาเม็ดเคียว Novo แสดงให้เห็นสัญญาณที่ดี",
+   "title_en": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
+   "key": "นี่คือจดหมายข่าว “ASH in 30” ของ STAT เวอร์ชันเว็บ",
+   "key_en": "This is the web version of STAT’s “ASH in 30” newsletter.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research"
+   ],
+   "points": [
+    "นี่คือจดหมายข่าว “ASH in 30” ของ STAT เวอร์ชันเว็บ",
+    "การประชุมทางการแพทย์เป็นเรื่องสนุกแต่ก็เครียดเช่นกัน",
+    "นั่นคือที่มาของเพื่อนใหม่ในภาพด้านล่าง พวกมันเป็นหนึ่งในลูกสุนัขที่อยู่ในพื้นที่จัดแสดงนิทรรศการพิเศษที่ ASH",
+    "ผู้จัดงานประชุมกล่าวว่าการมีสุนัขในงานต่างๆ สามารถช่วยให้แพทย์และนักวิจัยคลายเครียดได้ และยังช่วยให้องค์กรช่วยเหลือสัตว์หาบ้านให้ลูกสุนัขและระดมทุนได้อีกด้วย",
+    "นี่เป็นจดหมายข่าวฉบับสุดท้ายของเราจากนิวออร์ลีนส์ แต่เราจะสรุป ASH ที่เต็มไปด้วยแอ็คชั่นนี้ที่งานสรุปเสมือนจริงของเราในวันพฤหัสบดี!",
+    "ไปที่ STAT+ เพื่ออ่านเรื่องราวทั้งหมด...",
+    "ที่มา: สถิติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "This is the web version of STAT’s “ASH in 30” newsletter.",
+    "Medical conferences are fun, but also stressful.",
+    "That’s where the new friends pictured below come in: They were among the puppies that were on the exhibit floor at a special display at ASH.",
+    "Conference organizers say having dogs at events can help doctors and researchers decompress, and also help animal rescue organizations find homes for the puppies and raise funds.",
+    "This is our last newsletter from New Orleans, but we’ll recap this action-packed ASH at our virtual recap event on Thursday!",
+    "Continue to STAT+ to read the full story…",
+    "Source: STAT, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "stat-bernie-sanders-plans-to-use-fda-funding",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "07:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss",
+   "title": "สถิติ+: เบอร์นี แซนเดอร์สวางแผนที่จะใช้ร่างกฎหมายระดมทุนของ FDA เพื่อผลักดันการลดราคายา และการปฏิรูปหน่วยงาน",
+   "title_en": "STAT+: Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
+   "key": "วอชิงตัน - ประธานคณะกรรมการด้านสุขภาพของวุฒิสภาที่เข้ามา เบอร์นี แซนเดอร์ส (I-Vt.) วางแผนที่จะผลักดันการเปลี่ยนแปลงโครงสร้างของระบบค่าธรรมเนียมผู้ใช้ที่ช่วยสนับสนุนเงินทุนให้กับสำนักงานคณะกรรมการอาหารและยาในการอนุมัติกฎหมายที่กำลังจะมีขึ้นใหม่ เขาบอกกับ STAT เมื่อวันอังคาร",
+   "key_en": "WASHINGTON — Incoming Senate health committee chair Bernie Sanders (I-Vt.) plans to push for structural changes to the user fee system that helps fund the Food and Drug Administration in the legislation’s upcoming reauthorization, he told STAT on Tuesday.",
+   "tags": [
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "วอชิงตัน - ประธานคณะกรรมการด้านสุขภาพของวุฒิสภาที่เข้ามา เบอร์นี แซนเดอร์ส (I-Vt.) วางแผนที่จะผลักดันการเปลี่ยนแปลงโครงสร้างของระบบค่าธรรมเนียมผู้ใช้ที่ช่วยสนับสนุนเงินทุนให้กับสำนักงานคณะกรรมการอาหารและยาในการอนุมัติกฎหมายที่กำลังจะมีขึ้นใหม่ เขาบอกกับ STAT เมื่อวันอังคาร",
+    "ในฐานะประธานคณะกรรมการด้านสุขภาพ แซนเดอร์สจะมีอำนาจกำหนดร่างกฎหมายค่าธรรมเนียมผู้ใช้ ซึ่งมีกำหนดต่ออายุห้าปีภายในเดือนกันยายน",
+    "แซนเดอร์สวิพากษ์วิจารณ์ระบบค่าธรรมเนียมผู้ใช้มานานสำหรับสิ่งที่เขามองว่าเป็นการอนุญาตให้บริษัทยามีอิทธิพลต่อ FDA",
+    "เขาเป็นผู้ลงคะแนนเสียงเพียงผู้เดียวที่คัดค้านกฎหมาย \"ต้องผ่าน\" ในรอบการอนุมัติซ้ำสามครั้ง ซึ่งเกิดขึ้นทุกๆ ห้าปี",
+    "(เขาโหวตร่างกฎหมายนี้ในปี 2022) แซนเดอร์สบอกกับ STAT ว่านอกเหนือจากการสนับสนุนการเปลี่ยนแปลงโครงสร้างแล้ว เขายังวางแผนที่จะผลักดันให้ราคายาลดลงด้วย",
+    "ไปที่ STAT+ เพื่ออ่านเรื่องราวทั้งหมด...",
+    "ที่มา: สถิติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "WASHINGTON — Incoming Senate health committee chair Bernie Sanders (I-Vt.) plans to push for structural changes to the user fee system that helps fund the Food and Drug Administration in the legislation’s upcoming reauthorization, he told STAT on Tuesday.",
+    "As chair of the health committee, Sanders will have the power to shape user fee legislation, which is due for its five-year renewal by September.",
+    "Sanders has long criticized the user fee system for what he sees as allowing pharmaceutical companies to influence the FDA.",
+    "He was the sole vote against the “must-pass” legislation in three reauthorization cycles, which take place every five years.",
+    "(He voted for the bill in 2022.) Sanders told STAT that beyond advocating for structural changes, he also plans to push for lower drug prices.",
+    "Continue to STAT+ to read the full story…",
+    "Source: STAT, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "cellular-immunotherapy-across-solid-tumors-from-melanoma-milestones",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "07:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeHFoQ2hLR3pWdF9ZTWZkQmNVSERoLUVZaEpkSXJlT3pydk9ULVFxUVhlU3dSaU1ZbjhYOEc0VTZKRVRSbEtyMDhBUFgxUFRkOTZzSjk1N19ZZDN0clI5WXFrOFJPY1NxOEY2ZUpyQmhReUR1bDFqamptNXo0V3pRUllOVDhKMXNTUHNhMFpxSmlVOVZiOTY1amNHUnc3R0Y1M0hmYzZJc0xPclE2RDdBZzJYemtNeFVVdHpEXw?oc=5",
+   "title": "การบำบัดด้วยภูมิคุ้มกันระดับเซลล์ข้ามเนื้องอกที่เป็นของแข็ง: จากเหตุการณ์สำคัญของมะเร็งผิวหนังไปจนถึงขอบเขตของเนื้องอกหลายตัว",
+   "title_en": "Cellular Immunotherapy Across Solid Tumors: From Melanoma Milestones to Multi-Tumor Horizons",
+   "key": "การบำบัดด้วยภูมิคุ้มกันระดับเซลล์ข้ามเนื้องอกที่เป็นของแข็ง: จากเหตุการณ์สำคัญของมะเร็งผิวหนังไปจนถึงขอบเขตของเนื้องอกหลายตัว",
+   "key_en": "Cellular Immunotherapy Across Solid Tumors: From Melanoma Milestones to Multi-Tumor Horizons",
+   "tags": [
+    "onc",
+    "io",
+    "deal"
+   ],
+   "points": [
+    "การบำบัดด้วยภูมิคุ้มกันระดับเซลล์ข้ามเนื้องอกที่เป็นของแข็ง: จากเหตุการณ์สำคัญของมะเร็งผิวหนังไปจนถึงขอบเขตของเนื้องอกหลายตัว",
+    "ที่มา: OncLive, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Cellular Immunotherapy Across Solid Tumors: From Melanoma Milestones to Multi-Tumor Horizons.",
+    "Source: OncLive, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "first-fda-approval-for-multi-cancer-detection-blood",
+   "kind": "news",
+   "date": "2026-12-15",
+   "added": "2026-12-16",
+   "added_time": "07:00",
+   "source": "FDA",
+   "url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+   "title": "การอนุมัติครั้งแรกของ FDA สำหรับการตรวจเลือดเพื่อตรวจหามะเร็งหลายชนิดสำหรับผู้ใหญ่อายุ 50 ปีขึ้นไป",
+   "title_en": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+   "key": "การอนุมัติครั้งแรกของ FDA สำหรับการตรวจเลือดเพื่อตรวจหามะเร็งหลายชนิดสำหรับผู้ใหญ่อายุ 50 ปีขึ้นไป",
+   "key_en": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+   "tags": [
+    "fda",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "การอนุมัติครั้งแรกของ FDA สำหรับการตรวจเลือดเพื่อตรวจหามะเร็งหลายชนิดสำหรับผู้ใหญ่อายุ 50 ปีขึ้นไป",
+    "ที่มา: อย., 2026-12-15. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older.",
+    "Source: FDA, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "merck-s-next-gen-immune-drug-underwhelms-in",
+   "kind": "trial",
+   "date": "2026-12-15",
+   "added": "2026-12-16",
+   "added_time": "07:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
+   "title": "ยาภูมิคุ้มกันเจเนอเรชันถัดไปของเมอร์ค 'ไม่เพียงพอ' ในการศึกษาโรคลำไส้ใหญ่บวมเป็นแผล",
+   "title_en": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
+   "key": "ในขณะที่ tulisokibart ประสบความสำเร็จในการทดสอบระยะที่ 3 นักวิเคราะห์ตั้งคำถามถึงขนาดผลกระทบของยาตลอดจนความสามารถในการแข่งขันกับยาที่เกิดขึ้นใหม่และวางตลาดสำหรับโรคลำไส้อักเสบ",
+   "key_en": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease.",
+   "tags": [
+    "autoimmune",
+    "research"
+   ],
+   "points": [
+    "ในขณะที่ tulisokibart ประสบความสำเร็จในการทดสอบระยะที่ 3 นักวิเคราะห์ตั้งคำถามถึงขนาดผลกระทบของยาตลอดจนความสามารถในการแข่งขันกับยาที่เกิดขึ้นใหม่และวางตลาดสำหรับโรคลำไส้อักเสบ",
+    "ที่มา: BioPharma Dive, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease.",
+    "Source: BioPharma Dive, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "capletta-car-t-death-wipes-70-off-shares",
+   "kind": "news",
+   "date": "2026-12-15",
+   "added": "2026-12-16",
+   "added_time": "07:00",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mM0pfaWhOMzBjUkpRS1JmNldRU1A2RjhER19rbV9pN3NXZllJM19kZnk0VkJ2UlJkd1lGWU1KdEpvMERZeGZLZzlvTmN5M1BLb1NiV1hqUlNmSnc?oc=5",
+   "title": "Capletta CAR-T Death เช็ดหุ้น 70% เนื่องจากข้อมูล ASH และเหรียญทำหน้าที่ปรับโฉมแคลคูลัสของจีนของ Biotech",
+   "title_en": "Capletta CAR-T Death Wipes 70% Off Shares as ASH Data and COINS Act Reshape Biotech's China Calculus",
+   "key": "Capletta CAR-T Death เช็ดหุ้น 70% เนื่องจากข้อมูล ASH และเหรียญทำหน้าที่ปรับโฉมแคลคูลัสของจีนของ Biotech",
+   "key_en": "Capletta CAR-T Death Wipes 70% Off Shares as ASH Data and COINS Act Reshape Biotech's China Calculus",
+   "tags": [
+    "asia",
+    "deal",
+    "car-t",
+    "cgt"
+   ],
+   "points": [
+    "Capletta CAR-T Death เช็ดหุ้น 70% เนื่องจากข้อมูล ASH และเหรียญทำหน้าที่ปรับโฉมแคลคูลัสของจีนของ Biotech",
+    "ที่มา: BigGo Finance, 2026-12-15 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Capletta CAR-T Death Wipes 70% Off Shares as ASH Data and COINS Act Reshape Biotech's China Calculus.",
+    "Source: BigGo Finance, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "india-u-s-trade-deal-retains-tariff-free",
+   "kind": "news",
+   "date": "2026-12-15",
+   "added": "2026-12-16",
+   "added_time": "07:00",
+   "source": "NAVLIN DAILY",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMHNnRHhxemxCNklpMU1DUWF1anU1Uk9yY2g4QlNfdHJwUjlxTnRRVEwyc2h0YVB6S1lkcUJLMm1qaUtsd2xjRlVjOG9DM3ZzbnU5ZUNFb1pNazNzTXo2dVhVTmQxd3dEMWNNWnlBRXJTU2F5dlh4UXJXaDZ2aEhNbng4ZlhmRi0xZFNUaGdxaWRtSEp2RzBkQjY4QU1yTDVnak9iVDEySk1EQ0xxb2g2MFcxREc?oc=5",
+   "title": "อินเดีย-สหรัฐฯ ข้อตกลงทางการค้ายังคงการเข้าถึงยาสามัญของอินเดียโดยปลอดภาษี",
+   "title_en": "India-U.S. Trade Deal Retains Tariff-Free Access for Indian Generic Drugs",
+   "key": "อินเดีย-สหรัฐฯ ข้อตกลงทางการค้ายังคงการเข้าถึงยาสามัญของอินเดียโดยปลอดภาษี",
+   "key_en": "India-U.S. Trade Deal Retains Tariff-Free Access for Indian Generic Drugs",
+   "tags": [
+    "biosim",
+    "asia",
+    "deal",
+    "mfg"
+   ],
+   "points": [
+    "อินเดีย-สหรัฐฯ ข้อตกลงทางการค้ายังคงการเข้าถึงยาสามัญของอินเดียโดยปลอดภาษี",
+    "ที่มา: NAVLIN DAILY, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "India-U.S. Trade Deal Retains Tariff-Free Access for Indian Generic Drugs.",
+    "Source: NAVLIN DAILY, 2026-12-15. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
   {
    "id": "fda-approves-first-treatment-for-severe-sj-gren",
    "kind": "news",
@@ -7744,18 +8097,6 @@
  ],
  "calendar": [
   {
-   "date": "2026-12-12",
-   "tag": "research",
-   "label": "ASH 2026 Annual Meeting (ถึง 15 ธ.ค.)",
-   "label_en": "ASH 2026 Annual Meeting (to Dec 15)",
-   "why": "เวทีใหญ่สุดด้านมะเร็งเม็ดเลือด: ข้อมูล CAR-T และ bispecific ใหม่ รวม 23 abstracts จาก Gilead/Kite",
-   "why_en": "Biggest hematology meeting: new CAR-T and bispecific data, incl. 23 Gilead/Kite abstracts",
-   "source": "Gilead",
-   "url": "https://www.gilead.com/news/news-details/2026/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-portfolio-at-ash-2026",
-   "type": "conf",
-   "end": "2026-12-15"
-  },
-  {
    "date": "2026-12-23",
    "tag": "car-t",
    "label": "PDUFA: anito-cel (CAR-T ต้าน BCMA) ใน multiple myeloma",
@@ -7982,5 +8323,5 @@
    "auto": true
   }
  ],
- "updated_time": "16:00"
+ "updated_time": "07:00"
 }

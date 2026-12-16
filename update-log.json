@@ -1,12 +1,12 @@
 {
- "run": "2026-12-15T23:45:26+07:00",
- "slot": "16:00",
- "since": "2026-12-14T23:45+07:00",
+ "run": "2026-12-16T10:43:00+07:00",
+ "slot": "07:00",
+ "since": "2026-12-15T04:00+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
    "entries": 20,
-   "kept": 1
+   "kept": 2
   },
   "EMA": {
    "ok": true,
@@ -16,17 +16,17 @@
   "BioPharma Dive": {
    "ok": true,
    "entries": 10,
-   "kept": 1
+   "kept": 2
   },
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 13
+   "kept": 18
   },
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 4
+   "kept": 6
   },
   "BioSpace": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 52,
-   "kept": 11
+   "entries": 58,
+   "kept": 10
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 24
+   "kept": 31
   },
   "Google News: CGT": {
    "ok": true,
@@ -50,8 +50,8 @@
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 5,
-   "kept": 3
+   "entries": 3,
+   "kept": 2
   },
   "Nature": {
    "ok": true,
@@ -86,7 +86,7 @@
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 5
+   "kept": 6
   },
   "Google News: Thailand": {
    "ok": true,
@@ -95,42 +95,41 @@
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 8,
-   "kept": 4
+   "entries": 14,
+   "kept": 9
   },
   "Google News: dendritic cell": {
-   "ok": true,
-   "entries": 7,
-   "kept": 6
-  },
-  "Google News: probiotics": {
-   "ok": true,
-   "entries": 40,
-   "kept": 30
-  },
-  "Google News: GLP-1 / obesity": {
-   "ok": true,
-   "entries": 100,
-   "kept": 75
-  },
-  "Google News: AI drug discovery": {
    "ok": true,
    "entries": 8,
    "kept": 7
   },
+  "Google News: probiotics": {
+   "ok": true,
+   "entries": 42,
+   "kept": 30
+  },
+  "Google News: GLP-1 / obesity": {
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Google News: AI drug discovery": {
+   "ok": true,
+   "entries": 10,
+   "kept": 9
+  },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 51,
-   "kept": 21
+   "entries": 53,
+   "kept": 27
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 55,
-   "kept": 18
+   "entries": 47,
+   "kept": 22
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 28,
+   "entries": 33,
    "kept": 10
   },
   "Google News: Thai pharma": {
@@ -140,8 +139,8 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 36,
-   "kept": 15
+   "entries": 40,
+   "kept": 17
   },
   "PubMed: car-t": {
    "ok": true,
@@ -165,21 +164,21 @@
   }
  },
  "translator": "machine",
- "candidates": 278,
+ "candidates": 238,
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "fda-approves-first-treatment-for-severe-sj-gren",
-  "call-for-expressions-of-interest-for-representatives-of",
-  "fda-approves-grail-s-multi-cancer-test",
-  "kodiak-gets-another-late-stage-eye-disease-win",
-  "wegovy-plus-novo-may-lean-into-branding-for",
-  "j-j-debuts-calr-drug-immunome-slips-oruka",
-  "crispr-was-meant-to-transform-medicine-what-s",
-  "daily-briefing-how-immortal-jellyfish-wind-back-the",
-  "elranatamab-for-relapsed-or-refractory-multiple-myeloma-after",
-  "platinum-resistant-ovarian-cancer-therapeutic-advances-and-immune",
-  "zanidatamab-combined-with-chemotherapy-as-neoadjuvant-therapy-in",
-  "targeted-degradation-of-the-mobile-glycocheckpoints-siglec-7"
+  "first-fda-approval-for-multi-cancer-detection-blood",
+  "fda-approves-novartis-targeted-sj-gren-s-disease",
+  "ai-audit-raises-concerns-over-research-from-nobel",
+  "shine-raises-310m-to-bet-on-fusion-tech",
+  "pfizer-s-patent-cliff-gets-steeper-with-12",
+  "astrazeneca-with-10b-rhythm-buy-doubles-down-on",
+  "merck-s-next-gen-immune-drug-underwhelms-in",
+  "stat-ash-highlights-astrazeneca-aims-to-help-car",
+  "stat-bernie-sanders-plans-to-use-fda-funding",
+  "capletta-car-t-death-wipes-70-off-shares",
+  "india-u-s-trade-deal-retains-tariff-free",
+  "cellular-immunotherapy-across-solid-tumors-from-melanoma-milestones"
  ]
 }
