@@ -1,7 +1,380 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "next_update": "2026-12-17",
  "items": [
+  {
+   "id": "mar-a-lamas-nominated-as-new-executive-director",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "EMA",
+   "url": "https://www.ema.europa.eu/en/news/maria-lamas-nominated-new-executive-director-ema",
+   "title": "María Lamas ได้รับการเสนอชื่อเข้าชิงเป็นผู้อำนวยการบริหารคนใหม่ของ EMA",
+   "title_en": "María Lamas nominated as new Executive Director of EMA",
+   "key": "ในการประชุมวิสามัญเมื่อวันพุธที่ 16 ธันวาคม 2569 นั้น...",
+   "key_en": "At an extraordinary session held on Wednesday, 16 December 2026, the…",
+   "tags": [
+    "reg"
+   ],
+   "points": [
+    "ในการประชุมวิสามัญเมื่อวันพุธที่ 16 ธันวาคม 2569 นั้น...",
+    "Source: EMA, 2026-12-16. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "At an extraordinary session held on Wednesday, 16 December 2026, the…",
+    "Source: EMA, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "adicet-cuts-staff-gives-up-on-autoimmune-cell",
+   "kind": "paper",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+   "title": "Adicet ปลดพนักงาน เลิกใช้เซลล์บำบัดแบบแพ้ภูมิตนเอง",
+   "title_en": "Adicet cuts staff, gives up on autoimmune cell therapy",
+   "key": "เนื่องจากสภาพแวดล้อมทางการเงินที่ท้าทาย Adicet ได้ละทิ้งผลการศึกษาในระยะเริ่มแรกเกี่ยวกับโรคลูปัสที่มีแนวโน้มดี เพื่อมุ่งเน้นไปที่การรักษาเซลล์มะเร็ง \"ในร่างกาย\" ที่ยังไม่มีในคลินิก",
+   "key_en": "Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic.",
+   "tags": [
+    "cgt",
+    "autoimmune",
+    "onc",
+    "research",
+    "deal"
+   ],
+   "points": [
+    "เนื่องจากสภาพแวดล้อมทางการเงินที่ท้าทาย Adicet ได้ละทิ้งผลการศึกษาในระยะเริ่มแรกเกี่ยวกับโรคลูปัสที่มีแนวโน้มดี เพื่อมุ่งเน้นไปที่การรักษาเซลล์มะเร็ง \"ในร่างกาย\" ที่ยังไม่มีในคลินิก",
+    "ที่มา: BioPharma Dive, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic.",
+    "Source: BioPharma Dive, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "absci-dips-on-noisy-hair-loss-data-capricor",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
+   "title": "Absci ลดข้อมูลผมร่วงที่ 'มีเสียงดัง'; ซีอีโอแคปปิคอร์ลาออก",
+   "title_en": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
+   "key": "ยาที่ออกแบบโดย AI แสดงให้เห็น \"การพิสูจน์แนวคิด\" ในรูปแบบศีรษะล้าน แต่ทำให้นักลงทุนเกิดความสงสัย",
+   "key_en": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical.",
+   "tags": [
+    "ai",
+    "reg"
+   ],
+   "points": [
+    "ยาที่ออกแบบโดย AI แสดงให้เห็น \"การพิสูจน์แนวคิด\" ในรูปแบบศีรษะล้าน แต่ทำให้นักลงทุนเกิดความสงสัย",
+    "ที่อื่น การอนุมัติของ Novartis ที่แคบกว่าที่คาดไว้ได้เปิดประตูให้คู่แข่ง",
+    "ที่มา: BioPharma Dive, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical.",
+    "Elsewhere, a narrower-than-expected Novartis approval opened the door for competitors.",
+    "Source: BioPharma Dive, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "ai-bio-terray-raises-157m-series-c-from",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/ai-bio-terray-raises-157m-series-c-from-nvidia-jane-street/",
+   "title": "AI bio Terray ระดมทุน Series C มูลค่า 157 ล้านดอลลาร์จาก Nvidia, Jane Street",
+   "title_en": "AI bio Terray raises $157M Series C from Nvidia, Jane Street",
+   "key": "Terray Therapeutics ซึ่งมีชิปเคมีขนาดนิกเกิลสามารถวัดโมเลกุลได้หลายล้านโมเลกุลในคราวเดียว ได้ระดมทุน Series C มูลค่า 157 ล้านดอลลาร์ เพื่อทดสอบเทคโนโลยีในคลินิกในปีหน้า",
+   "key_en": "Terray Therapeutics, whose nickel-sized chemical chips can measure millions of molecules at once, has raised a $157 million Series C to test its technology in the clinic next year.",
+   "tags": [
+    "ai",
+    "deal"
+   ],
+   "points": [
+    "Terray Therapeutics ซึ่งมีชิปเคมีขนาดนิกเกิลสามารถวัดโมเลกุลได้หลายล้านโมเลกุลในคราวเดียว ได้ระดมทุน Series C มูลค่า 157 ล้านดอลลาร์ เพื่อทดสอบเทคโนโลยีในคลินิกในปีหน้า",
+    "Terray ซึ่งตั้งอยู่ในลอสแอนเจลิสก่อตั้งขึ้นใน ...",
+    "ที่มา: Endpoints News, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Terray Therapeutics, whose nickel-sized chemical chips can measure millions of molecules at once, has raised a $157 million Series C to test its technology in the clinic next year.",
+    "Los Angeles-based Terray was co-founded in ...",
+    "Source: Endpoints News, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "harmony-to-buy-neurelis-and-commercial-epilepsy-drug",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/harmony-to-buy-neurelis-and-commercial-epilepsy-drug-for-585m-upfront/",
+   "title": "Harmony ซื้อ Neurelis และยารักษาโรคลมบ้าหมูเชิงพาณิชย์ในราคา 585 ล้านเหรียญสหรัฐล่วงหน้า",
+   "title_en": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
+   "key": "ความเคลื่อนไหวในวันพุธทำให้ Harmony สามารถควบคุมเทคโนโลยีชีวภาพส่วนตัวที่มี ...",
+   "key_en": "Wednesday's move gives Harmony control of a private biotech that had ...",
+   "tags": [
+    "deal",
+    "lifesci"
+   ],
+   "points": [
+    "ความเคลื่อนไหวในวันพุธทำให้ Harmony สามารถควบคุมเทคโนโลยีชีวภาพส่วนตัวที่มี ...",
+    "ที่มา: Endpoints News, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Wednesday's move gives Harmony control of a private biotech that had ...",
+    "Source: Endpoints News, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "more-than-1m-medicare-users-got-glp-1s",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/more-than-1-million-medicare-users-got-glp-1s-under-us-weight-loss-access-program/",
+   "title": "ผู้ใช้ Medicare มากกว่า 1 ล้านคนได้รับ GLP-1 ภายใต้โครงการเข้าถึงการลดน้ำหนักของสหรัฐอเมริกา",
+   "title_en": "More than 1M Medicare users got GLP-1s under US weight loss access program",
+   "key": "ข้อมูลที่ครอบคลุมมากกว่า ...",
+   "key_en": "The data, covering more than ...",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "ข้อมูลที่ครอบคลุมมากกว่า ...",
+    "ที่มา: Endpoints News, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The data, covering more than ...",
+    "Source: Endpoints News, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "stat-medicare-s-obesity-drug-pilot-is-taking",
+   "kind": "trial",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
+   "title": "สถิติ+: โครงการนำร่องด้านยาลดความอ้วนของ Medicare กำลังได้รับความนิยม แต่ไม่เท่ากัน",
+   "title_en": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
+   "key": "ต้องการอยู่เหนือวิทยาศาสตร์และการเมืองที่ขับเคลื่อนเทคโนโลยีชีวภาพในปัจจุบันหรือไม่?",
+   "key_en": "Want to stay on top of the science and politics driving biotech today?",
+   "tags": [
+    "glp1",
+    "ai",
+    "fda",
+    "reg",
+    "research",
+    "deal"
+   ],
+   "points": [
+    "ต้องการอยู่เหนือวิทยาศาสตร์และการเมืองที่ขับเคลื่อนเทคโนโลยีชีวภาพในปัจจุบันหรือไม่?",
+    "ลงทะเบียนเพื่อรับจดหมายข่าวเทคโนโลยีชีวภาพของเราในกล่องจดหมายของคุณ",
+    "เป็นมาตรฐานสำหรับบริษัทยาในการออกใบอนุญาตให้ยา แต่ในยุคใหม่ของการใช้ AI นี้ พวกเขาจะออกใบอนุญาตข้อมูลผู้ป่วยมากขึ้นหรือไม่",
+    "อ่านข้อตกลงใหม่ของบริษัทหนึ่งต่อไป",
+    "ความจำเป็นที่ต้องรู้เมื่อเช้านี้ FDA ปฏิเสธยาจาก Praxis Precision Medicines ที่มีจุดประสงค์เพื่อรักษาโรคลมบ้าหมูชนิดรุนแรงที่หายาก",
+    "Alkermes กล่าวว่า Alixorexton ซึ่งเป็นสารยับยั้ง orexin ในการทดลอง ช่วยให้อาการง่วงนอนตอนกลางวันดีขึ้นในผู้ป่วยที่มีปัญหาการนอนหลับทางระบบประสาทซึ่งพบได้ยาก โดยบรรลุเป้าหมายของการทดลองทางคลินิกระยะกลาง",
+    "ที่มา: สถิติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Want to stay on top of the science and politics driving biotech today?",
+    "Sign up to get our biotech newsletter in your inbox.",
+    "It’s standard for pharma companies to license drugs, but in this new age of AI usage, will they increasingly license patient data?",
+    "Read on for one company’s new deal.",
+    "The need-to-know this morning The FDA rejected a drug from Praxis Precision Medicines intended to treat a rare type of severe epilepsy.",
+    "Alkermes said alixorexton, an experimental orexin inhibitor, improved daytime sleepiness in patients with a rare neurologic sleep disorder, achieving the goal of a mid-stage clinical trial.",
+    "Source: STAT, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "stat-gsk-hungry-for-data-to-fuel-ai",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
+   "title": "สถิติ+: GSK ต้องการข้อมูลเพื่อเติมเชื้อเพลิงให้กับโมเดล AI ของระบบภูมิคุ้มกัน โจมตีข้อตกลงกับ Onyx Bio",
+   "title_en": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
+   "key": "การที่อุตสาหกรรมวิทยาศาสตร์เพื่อชีวิตหันมาใช้ปัญญาประดิษฐ์เพิ่มมากขึ้น กำลังผลักดันการแข่งขันที่มีเดิมพันสูงเพื่อรวบรวมทรัพยากรหนึ่งเดียวที่ขาดไม่ได้สำหรับ AI: ข้อมูล",
+   "key_en": "The life science industry’s growing embrace of artificial intelligence is driving a high-stakes race to amass the one resource indispensable for AI: data.",
+   "tags": [
+    "ai",
+    "autoimmune",
+    "onc",
+    "research",
+    "deal"
+   ],
+   "points": [
+    "การที่อุตสาหกรรมวิทยาศาสตร์เพื่อชีวิตหันมาใช้ปัญญาประดิษฐ์เพิ่มมากขึ้น กำลังผลักดันการแข่งขันที่มีเดิมพันสูงเพื่อรวบรวมทรัพยากรหนึ่งเดียวที่ขาดไม่ได้สำหรับ AI: ข้อมูล",
+    "ข้อตกลงใหม่ที่เกี่ยวข้องกับ GSK นำเสนอข้อมูลเชิงลึกเกี่ยวกับประเภทของข้อมูลที่บริษัทยักษ์ใหญ่ด้านเภสัชกรรมกำลังมองหา และยินดีจ่าย",
+    "GSK ได้ลงนามข้อตกลงใบอนุญาตข้อมูลกับ Onyx Bio ซึ่งจะทำให้บริษัทสามารถเข้าถึงข้อมูลที่บริษัทสตาร์ทอัพ Bay Area รวบรวมไว้เพื่อติดตามการตอบสนองทางภูมิคุ้มกันของคนที่มีสุขภาพแข็งแรงและผู้ป่วยภูมิต้านทานตนเองเมื่อเวลาผ่านไป",
+    "Onyx ได้รวบรวมขุมสมบัติจากผู้เข้าร่วมการศึกษา รวมถึงตัวชี้วัดทางคลินิกตลอดจนข้อมูลเกี่ยวกับลำดับ DNA โปรตีนที่เกี่ยวข้องกับภูมิคุ้มกัน และการดัดแปลงทางเคมีที่มีอิทธิพลต่อการเปิดและปิดยีน หรือที่เรียกว่าการเปลี่ยนแปลงอีพิเจเนติกส์",
+    "GSK วางแผนที่จะใช้ข้อมูลนี้ รวมถึงข้อมูลอื่นๆ ที่สร้างขึ้นร่วมกับ Onyx เพื่อขับเคลื่อนอัลกอริธึม AI ที่จะสร้างแบบจำลองการเปลี่ยนแปลงปกติในระบบภูมิคุ้มกันเมื่อเวลาผ่านไป รวมถึงผลกระทบของโรค",
+    "เป็นความพยายามที่ทั้งสองฝ่ายกล่าวว่าสามารถสร้างข้อมูลเชิงลึกที่เป็นประโยชน์ได้มากกว่าโรคแพ้ภูมิตนเองและการอักเสบ โดยสังเกตว่าระบบภูมิคุ้มกันเกี่ยวข้องกับทุกสิ่งตั้งแต่การตอบสนองของเนื้องอกไปจนถึงโรคทางระบบประสาท",
+    "ที่มา: สถิติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The life science industry’s growing embrace of artificial intelligence is driving a high-stakes race to amass the one resource indispensable for AI: data.",
+    "A new deal involving GSK offers insight into the kinds of data that pharma giants are seeking — and willing to pay for.",
+    "GSK has signed a data license agreement with Onyx Bio that will give it access to data the Bay Area startup is collecting to track the immune responses of healthy people and autoimmune patients over time.",
+    "Onyx has amassed a treasure trove from study participants, including clinical metrics as well as data on DNA sequences, immune-related proteins, and chemical modifications that influence what genes are turned on and off, known as epigenetic changes.",
+    "GSK plans to use this data — as well as more it generates together with Onyx — to power AI algorithms that will model normal changes in the immune system over time as well as the impact of disease.",
+    "It’s an endeavor both partners say could generate useful insights for far more than autoimmune and inflammatory disease, noting that the immune system is involved in everything from tumor responses to neurologic disease.",
+    "Source: STAT, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "autoantibody-bound-extracellular-mda5-filaments-on-line-rna",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/s41586-026-11405-7",
+   "title": "เส้นใย MDA5 ภายนอกเซลล์ที่จับกับแอนติบอดีอัตโนมัติบน LINE RNA ขับเคลื่อนภูมิต้านทานตนเอง",
+   "title_en": "Autoantibody-bound extracellular MDA5 filaments on LINE RNA drive autoimmunity",
+   "key": "แอนติบอดีอัตโนมัติเป็นจุดเด่นของโรคภูมิต้านตนเองหลายชนิด แต่บทบาทในการทำให้เกิดโรคที่อาจเกิดขึ้น โดยเฉพาะอย่างยิ่งต่อโปรตีนในเซลล์ ยังไม่ชัดเจน",
+   "key_en": "Autoantibodies are hallmarks of many autoimmune diseases, but their potential pathogenic roles, particularly against intracellular proteins, remain unclear.",
+   "tags": [
+    "autoimmune",
+    "mab"
+   ],
+   "points": [
+    "แอนติบอดีอัตโนมัติเป็นจุดเด่นของโรคภูมิต้านตนเองหลายชนิด แต่บทบาทในการทำให้เกิดโรคที่อาจเกิดขึ้น โดยเฉพาะอย่างยิ่งต่อโปรตีนในเซลล์ ยังไม่ชัดเจน",
+    "Anti-MDA5-positive dermatomyositis มีลักษณะพิเศษคือ autoantibodies ต่อโปรตีนในเซลล์ MDA51,2 ซึ่งเป็นตัวรับภูมิคุ้มกันโดยธรรมชาติที่จดจำ RNA แบบเกลียวคู่ของไวรัส (dsRNA) โดยการสร้างเส้นใย",
+    "ที่นี่โดยใช้โมโนโคลนอลออโตแอนติบอดีที่ได้มาจากผู้ป่วยสี่ตัว เราสร้างและกำหนดสถาปัตยกรรมโมเลกุล การสร้างทางชีวภาพ และกิจกรรมทางภูมิคุ้มกันของคอมเพล็กซ์ภูมิคุ้มกัน MDA5 ที่ทำให้เกิดโรค",
+    "โครงสร้างกล้องจุลทรรศน์ไครโออิเล็กตรอนของเราเผยให้เห็นว่าโมโนโคลนอลออโตแอนติบอดีเหล่านี้จับกับเส้นใย MDA5 แบบนั่งร้าน dsRNA ในสองโหมดที่แตกต่างกัน โดยแต่ละโหมดแสดงการบรรจบกันของอีพิโทปที่ทำเครื่องหมายไว้โดยใช้เรซิดิวที่เข้ารหัสของเจิร์มไลน์",
+    "คอมเพล็กซ์ภูมิคุ้มกันภายนอกเซลล์ที่เกิดขึ้นระหว่างโมโนโคลนอลออโตแอนติบอดีและเส้นใย แต่ไม่ใช่โมโนเมอร์ MDA5 กระตุ้นวิถีทางภูมิคุ้มกันโดยธรรมชาติหลายวิถี โดยขนาดของการกระตุ้นถูกกำหนดโดยโหมดการจับกับแอนติบอดีและปริมาณสัมพันธ์เชิงซ้อนของภูมิคุ้มกัน",
+    "การแบ่งคู่ของแอนติบอดียังเชื่อมโยงข้ามเส้นใย MDA5 ไปสู่มวลรวมที่มีลำดับสูงกว่าด้วยฤทธิ์กระตุ้นภูมิคุ้มกันที่เพิ่มขึ้น ซึ่งแสดงให้เห็นว่าแอนติบอดีอัตโนมัติสร้างรูปแบบใหม่อย่างแข็งขันแทนที่จะผูกกับแอนติเจนของพวกมันเท่านั้น",
+    "ที่มา: ธรรมชาติ, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Autoantibodies are hallmarks of many autoimmune diseases, but their potential pathogenic roles, particularly against intracellular proteins, remain unclear.",
+    "Anti-MDA5-positive dermatomyositis is characterized by autoantibodies against the intracellular protein MDA51,2, an innate immune receptor that recognizes viral double-stranded RNA (dsRNA) by forming filaments3.",
+    "Here, using four patient-derived monoclonal autoantibodies, we reconstitute and define the molecular architecture, biogenesis and immunological activity of pathogenic MDA5 immune complexes.",
+    "Our cryo-electron microscopy structures reveal that these monoclonal autoantibodies bind to dsRNA-scaffolded MDA5 filaments in two distinct modes, each exhibiting marked epitope convergence using germline-encoded residues.",
+    "Extracellular immune complexes formed between monoclonal autoantibodies and filamentous, but not monomeric, MDA5 activate multiple innate immune pathways, with the magnitude of activation determined by antibody binding mode and immune complex stoichiometry.",
+    "Antibody bivalency further cross-links MDA5 filaments into higher-order aggregates with heightened immunostimulatory activity, demonstrating that autoantibodies actively remodel rather than merely bind to their antigen.",
+    "Source: Nature, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "gene-therapy-improves-signs-of-a-severe-genetic",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-03955-7",
+   "title": "การบำบัดด้วยยีนช่วยเพิ่มสัญญาณของออทิสติกในรูปแบบทางพันธุกรรมที่รุนแรงในสัตว์ทดลอง",
+   "title_en": "Gene therapy improves signs of a severe genetic form of autism in animal models",
+   "key": "บุคคลที่สูญเสียยีน SHANK3 จะเป็นออทิสติกขั้นรุนแรงและมีความบกพร่องทางสติปัญญา และไม่มีการรักษาที่มีประสิทธิภาพ",
+   "key_en": "Individuals with loss of the SHANK3 gene have severe autism with intellectual disability, and no effective treatment is available.",
+   "tags": [
+    "cgt",
+    "lifesci"
+   ],
+   "points": [
+    "บุคคลที่สูญเสียยีน SHANK3 จะเป็นออทิสติกขั้นรุนแรงและมีความบกพร่องทางสติปัญญา และไม่มีการรักษาที่มีประสิทธิภาพ",
+    "ในหนูและมาร์โมเซ็ตที่มีการกลายพันธุ์ของ SHANK3 การบำบัดด้วยยีนเพียงครั้งเดียวช่วยปรับปรุงการทำงานของสมองและพฤติกรรม ซึ่งสนับสนุนการพัฒนาทางคลินิก",
+    "ที่มา: ธรรมชาติ, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Individuals with loss of the SHANK3 gene have severe autism with intellectual disability, and no effective treatment is available.",
+    "In mice and marmosets with SHANK3 mutations, a single dose of gene therapy improved brain function and behaviour, supporting clinical development.",
+    "Source: Nature, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "tdp-43-toxic-gain-of-function-links-als",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/s41586-026-11394-7",
+   "title": "TDP-43 ความเป็นพิษของฟังก์ชันเชื่อมโยง ALS, FTD และโรคอัลไซเมอร์ผ่านการประกบผิด",
+   "title_en": "TDP-43 toxic gain of function links ALS, FTD and Alzheimer’s disease via mis-splicing",
+   "key": "นอกจากนี้ยังพบได้บ่อยในโรคอัลไซเมอร์ (AD) และโรคสมองจากโรคสมองเสื่อม TDP-43 ที่เกี่ยวข้องกับอายุแบบลิมบิก (LATE) 2,3 แต่ผลที่ตามมาจากการทำงานของมันไม่ชัดเจน",
+   "key_en": "It is also common in Alzheimer’s disease (AD) and limbic-predominant age-related TDP-43 encephalopathy (LATE)2,3, but its functional consequences are unclear.",
+   "tags": [
+    "neuro"
+   ],
+   "points": [
+    "นอกจากนี้ยังพบได้บ่อยในโรคอัลไซเมอร์ (AD) และโรคสมองจากโรคสมองเสื่อม TDP-43 ที่เกี่ยวข้องกับอายุแบบลิมบิก (LATE) 2,3 แต่ผลที่ตามมาจากการทำงานของมันไม่ชัดเจน",
+    "ที่นี่เราแสดงให้เห็นว่าพยาธิวิทยาของ TDP-43 ใน AD มีความสัมพันธ์ในวงกว้างกับความผิดปกติของการประกบกัน",
+    "เรากำหนดลายเซ็นประกบที่ขึ้นกับ TDP-43 ที่อนุรักษ์ไว้ใน AD ซึ่งรวมถึง mRNA ที่ประกบผิดที่เกี่ยวข้องกับ AD เช่นโปรตีนสารตั้งต้นอะไมลอยด์ (APP)",
+    "ความไม่สมดุลของไอโซฟอร์มของ APP มีความสัมพันธ์และเป็นสื่อกลางบางส่วนระหว่างพยาธิวิทยาของ TDP-43 และภาระของ amyloid-β และมีความสัมพันธ์เชิงพื้นที่กับ phosphorylated TDP-43 (pTDP-43) และ STMN2 ที่เชื่อมต่อผิดพลาดใน LATE hippocampus",
+    "ที่มา: ธรรมชาติ, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "It is also common in Alzheimer’s disease (AD) and limbic-predominant age-related TDP-43 encephalopathy (LATE)2,3, but its functional consequences are unclear.",
+    "Here we show that TDP-43 pathology in AD is broadly associated with splicing abnormalities.",
+    "We define a conserved TDP-43-dependent splicing signature in AD that includes AD-relevant mis-spliced mRNAs such as amyloid precursor protein (APP).",
+    "APP isoform imbalance correlates with and partially mediates the association between TDP-43 pathology and amyloid-β burden and is spatially associated with phosphorylated TDP-43 (pTDP-43) and mis-spliced STMN2 in LATE hippocampus.",
+    "Source: Nature, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "trex1-mislocalization-enables-protac-therapy-for-a-genetic",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/s41586-026-11373-y",
+   "title": "การแปลผิด TREX1 ช่วยให้สามารถบำบัด PROTAC สำหรับโรคทางพันธุกรรมได้",
+   "title_en": "TREX1 mislocalization enables PROTAC therapy for a genetic disease",
+   "key": "ไคเมราที่มุ่งเป้าสลายโปรตีนเดี่ยวจะกำจัดตัวแปร TREX1 ทั่วไปทั้งหมดที่ทำให้เกิดหลอดเลือดจอประสาทตาที่มีภาวะลิวโคเอนเซ็ปฟาโลพาทีในสมอง ในขณะที่ประหยัด TREX1 ชนิดไวด์ที่ยึดด้วยเยื่อหุ้มเซลล์",
+   "key_en": "A single proteolysis-targeting chimera eliminates all common TREX1 variants causing retinal vasculopathy with cerebral leukoencephalopathy while sparing membrane-anchored wild-type TREX1.",
+   "tags": [
+    "modality",
+    "lifesci"
+   ],
+   "points": [
+    "ไคเมราที่มุ่งเป้าสลายโปรตีนเดี่ยวจะกำจัดตัวแปร TREX1 ทั่วไปทั้งหมดที่ทำให้เกิดหลอดเลือดจอประสาทตาที่มีภาวะลิวโคเอนเซ็ปฟาโลพาทีในสมอง ในขณะที่ประหยัด TREX1 ชนิดไวด์ที่ยึดด้วยเยื่อหุ้มเซลล์",
+    "ที่มา: ธรรมชาติ, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "A single proteolysis-targeting chimera eliminates all common TREX1 variants causing retinal vasculopathy with cerebral leukoencephalopathy while sparing membrane-anchored wild-type TREX1.",
+    "Source: Nature, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
   {
    "id": "bayer-ramps-up-cardio-r-d-striking-multiprogram",
    "kind": "news",
@@ -8433,47 +8806,6 @@
     "After ≥2 TKIs and chemo (n=155): ORR 32%; 51% of responders lasted ≥1 year",
     "Designed to be ALK-selective against resistance mutations; confirmatory evidence is required"
    ]
-  },
-  {
-   "id": "ivonescimab-crl",
-   "date": "2026-11-16",
-   "source": "BioPharm International",
-   "url": "https://www.biopharminternational.com/view/fda-rejects-summit-s-pd-1-vegf-bispecific-ivonescimab-in-egfr-mutated-nsclc-citing-lack-of-survival-benefit",
-   "title": "FDA ปฏิเสธ ivonescimab (PD-1×VEGF bispecific) ในมะเร็งปอด EGFR เพราะไม่มีประโยชน์ด้านการรอดชีวิต",
-   "title_en": "FDA rejects Summit's PD-1×VEGF bispecific ivonescimab in EGFR-mutated NSCLC",
-   "tags": [
-    "mab",
-    "fda",
-    "onc",
-    "modality",
-    "asia",
-    "io",
-    "reg"
-   ],
-   "points": [
-    "FDA ออก Complete Response Letter ไม่อนุมัติ ivonescimab (Summit/Akeso) ร่วมกับเคมีบำบัดใน NSCLC กลายพันธุ์ EGFR ที่เคยรักษามาแล้ว เป็น PD-1×VEGF bispecific ตัวแรกที่ยื่นขออนุมัติในสหรัฐฯ",
-    "เหตุผล: ไม่มีประโยชน์ด้านอัตรารอดชีวิต (OS) อย่างมีนัยสำคัญ และ FDA เห็นว่าประโยชน์ด้าน PFS อย่างเดียวไม่พอให้สมดุลประโยชน์-ความเสี่ยงเป็นบวก",
-    "การศึกษา Phase 3 HARMONi (NCT06396065) แบบ double-blind ผู้ป่วย 438 ราย เทียบ ivonescimab 20 มก./กก. กับยาหลอก ร่วมกับ carboplatin + pemetrexed",
-    "PFS มัธยฐาน 6.8 vs 4.4 เดือน (HR 0.52) แต่ OS 16.8 vs 14.0 เดือน (HR 0.79, p=0.057) ไม่ถึงเกณฑ์นัยสำคัญ",
-    "ผลข้างเคียงร้ายแรงจากยาสูงกว่า (28.0% vs 15.1%) และผลข้างเคียงเกรด ≥3 จากยา 50.0% vs 42.2%",
-    "จีนอนุมัติ ivonescimab + เคมีบำบัดเป็นการรักษาแรกใน squamous NSCLC แล้วเมื่อ ส.ค. (HARMONi-6)",
-    "Summit ระบุว่ามีผล Phase 3 เป็นบวก 5 การศึกษาและจะพัฒนาต่อ ยายังไม่ได้รับอนุมัติในสหรัฐฯ และยุโรป",
-    "คู่แข่งในกลุ่ม PD-1×VEGF เช่น Pfizer ที่ซื้อสิทธิ์ tivunatamig จาก 3SBio จึงต้องจับตาว่ามาตรฐาน OS ของ FDA จะกระทบทั้งกลุ่ม"
-   ],
-   "kind": "news",
-   "key": "FDA ไม่อนุมัติ ivonescimab เพราะไม่ช่วยให้รอดชีวิตนานขึ้นอย่างมีนัยสำคัญ",
-   "added": "2026-12-08",
-   "key_en": "FDA rejects ivonescimab because it did not significantly extend survival",
-   "points_en": [
-    "FDA issued a complete response letter for ivonescimab (Summit/Akeso) plus chemo in previously treated EGFR-mutated NSCLC; the first PD-1×VEGF bispecific to seek US approval",
-    "Reason: no statistically significant overall survival gain; FDA said a PFS benefit alone did not support a favorable benefit-risk",
-    "Phase 3 HARMONi (NCT06396065), double-blind, 438 patients: ivonescimab 20 mg/kg vs placebo, each with carboplatin + pemetrexed",
-    "Median PFS 6.8 vs 4.4 months (HR 0.52), but OS 16.8 vs 14.0 months (HR 0.79, p=0.057) missed significance",
-    "More serious treatment-related AEs (28.0% vs 15.1%) and grade ≥3 treatment-related AEs (50.0% vs 42.2%)",
-    "China approved ivonescimab + chemo for first-line squamous NSCLC in August (HARMONi-6)",
-    "Summit cites five positive Phase 3 studies and will keep developing the drug; it is not approved in the US or Europe",
-    "Rival PD-1×VEGF programs include Pfizer’s tivunatamig (from 3SBio), so the FDA’s OS bar matters for the whole class"
-   ]
   }
  ],
  "calendar": [
@@ -8704,5 +9036,5 @@
    "auto": true
   }
  ],
- "updated_time": "16:00"
+ "updated_time": "07:00"
 }

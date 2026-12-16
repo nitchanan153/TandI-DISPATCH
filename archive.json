@@ -1,7 +1,48 @@
 {
  "note": "Items older than 30 days (kept up to 90 days; dc/probio/patent up to 180). Loaded by index.html after data.json.",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
+  {
+   "id": "ivonescimab-crl",
+   "date": "2026-11-16",
+   "source": "BioPharm International",
+   "url": "https://www.biopharminternational.com/view/fda-rejects-summit-s-pd-1-vegf-bispecific-ivonescimab-in-egfr-mutated-nsclc-citing-lack-of-survival-benefit",
+   "title": "FDA ปฏิเสธ ivonescimab (PD-1×VEGF bispecific) ในมะเร็งปอด EGFR เพราะไม่มีประโยชน์ด้านการรอดชีวิต",
+   "title_en": "FDA rejects Summit's PD-1×VEGF bispecific ivonescimab in EGFR-mutated NSCLC",
+   "tags": [
+    "mab",
+    "fda",
+    "onc",
+    "modality",
+    "asia",
+    "io",
+    "reg"
+   ],
+   "points": [
+    "FDA ออก Complete Response Letter ไม่อนุมัติ ivonescimab (Summit/Akeso) ร่วมกับเคมีบำบัดใน NSCLC กลายพันธุ์ EGFR ที่เคยรักษามาแล้ว เป็น PD-1×VEGF bispecific ตัวแรกที่ยื่นขออนุมัติในสหรัฐฯ",
+    "เหตุผล: ไม่มีประโยชน์ด้านอัตรารอดชีวิต (OS) อย่างมีนัยสำคัญ และ FDA เห็นว่าประโยชน์ด้าน PFS อย่างเดียวไม่พอให้สมดุลประโยชน์-ความเสี่ยงเป็นบวก",
+    "การศึกษา Phase 3 HARMONi (NCT06396065) แบบ double-blind ผู้ป่วย 438 ราย เทียบ ivonescimab 20 มก./กก. กับยาหลอก ร่วมกับ carboplatin + pemetrexed",
+    "PFS มัธยฐาน 6.8 vs 4.4 เดือน (HR 0.52) แต่ OS 16.8 vs 14.0 เดือน (HR 0.79, p=0.057) ไม่ถึงเกณฑ์นัยสำคัญ",
+    "ผลข้างเคียงร้ายแรงจากยาสูงกว่า (28.0% vs 15.1%) และผลข้างเคียงเกรด ≥3 จากยา 50.0% vs 42.2%",
+    "จีนอนุมัติ ivonescimab + เคมีบำบัดเป็นการรักษาแรกใน squamous NSCLC แล้วเมื่อ ส.ค. (HARMONi-6)",
+    "Summit ระบุว่ามีผล Phase 3 เป็นบวก 5 การศึกษาและจะพัฒนาต่อ ยายังไม่ได้รับอนุมัติในสหรัฐฯ และยุโรป",
+    "คู่แข่งในกลุ่ม PD-1×VEGF เช่น Pfizer ที่ซื้อสิทธิ์ tivunatamig จาก 3SBio จึงต้องจับตาว่ามาตรฐาน OS ของ FDA จะกระทบทั้งกลุ่ม"
+   ],
+   "kind": "news",
+   "key": "FDA ไม่อนุมัติ ivonescimab เพราะไม่ช่วยให้รอดชีวิตนานขึ้นอย่างมีนัยสำคัญ",
+   "added": "2026-12-08",
+   "key_en": "FDA rejects ivonescimab because it did not significantly extend survival",
+   "points_en": [
+    "FDA issued a complete response letter for ivonescimab (Summit/Akeso) plus chemo in previously treated EGFR-mutated NSCLC; the first PD-1×VEGF bispecific to seek US approval",
+    "Reason: no statistically significant overall survival gain; FDA said a PFS benefit alone did not support a favorable benefit-risk",
+    "Phase 3 HARMONi (NCT06396065), double-blind, 438 patients: ivonescimab 20 mg/kg vs placebo, each with carboplatin + pemetrexed",
+    "Median PFS 6.8 vs 4.4 months (HR 0.52), but OS 16.8 vs 14.0 months (HR 0.79, p=0.057) missed significance",
+    "More serious treatment-related AEs (28.0% vs 15.1%) and grade ≥3 treatment-related AEs (50.0% vs 42.2%)",
+    "China approved ivonescimab + chemo for first-line squamous NSCLC in August (HARMONi-6)",
+    "Summit cites five positive Phase 3 studies and will keep developing the drug; it is not approved in the US or Europe",
+    "Rival PD-1×VEGF programs include Pfizer’s tivunatamig (from 3SBio), so the FDA’s OS bar matters for the whole class"
+   ]
+  },
   {
    "id": "ema-chmp-nov",
    "kind": "news",

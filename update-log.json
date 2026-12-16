@@ -1,16 +1,16 @@
 {
- "run": "2026-12-16T17:11:43+07:00",
- "slot": "16:00",
- "since": "2026-12-15T17:11+07:00",
+ "run": "2026-12-17T01:55:50+07:00",
+ "slot": "07:00",
+ "since": "2026-12-16T01:55+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
    "entries": 20,
-   "kept": 2
+   "kept": 0
   },
   "EMA": {
    "ok": true,
-   "entries": 14,
+   "entries": 15,
    "kept": 1
   },
   "BioPharma Dive": {
@@ -21,7 +21,7 @@
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 17
+   "kept": 9
   },
   "STAT": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 63,
-   "kept": 10
+   "entries": 71,
+   "kept": 9
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 25
+   "kept": 18
   },
   "Google News: CGT": {
    "ok": true,
@@ -56,7 +56,7 @@
   "Nature": {
    "ok": true,
    "entries": 75,
-   "kept": 1
+   "kept": 8
   },
   "Nature Biotechnology": {
    "ok": true,
@@ -76,7 +76,7 @@
   "Nature Cancer": {
    "ok": true,
    "entries": 8,
-   "kept": 2
+   "kept": 3
   },
   "Nature Immunology": {
    "ok": true,
@@ -86,17 +86,17 @@
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 4
+   "kept": 7
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 16,
-   "kept": 3
+   "entries": 23,
+   "kept": 6
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 17,
-   "kept": 8
+   "entries": 20,
+   "kept": 11
   },
   "Google News: dendritic cell": {
    "ok": true,
@@ -105,33 +105,33 @@
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 46,
-   "kept": 32
+   "entries": 52,
+   "kept": 36
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 57
+   "kept": 55
   },
   "Google News: AI drug discovery": {
    "ok": true,
-   "entries": 11,
-   "kept": 5
+   "entries": 12,
+   "kept": 2
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 55,
-   "kept": 26
+   "entries": 54,
+   "kept": 19
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 51,
-   "kept": 14
+   "entries": 53,
+   "kept": 19
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 31,
-   "kept": 5
+   "entries": 34,
+   "kept": 1
   },
   "Google News: Thai pharma": {
    "ok": true,
@@ -140,8 +140,8 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 47,
-   "kept": 15
+   "entries": 49,
+   "kept": 8
   },
   "PubMed: car-t": {
    "ok": true,
@@ -150,8 +150,8 @@
   },
   "PubMed: dc": {
    "ok": true,
-   "entries": 0,
-   "kept": 0
+   "entries": 2,
+   "kept": 2
   },
   "PubMed: modality": {
    "ok": true,
@@ -160,26 +160,26 @@
   },
   "PubMed: probio": {
    "ok": true,
-   "entries": 0,
-   "kept": 0
+   "entries": 1,
+   "kept": 1
   }
  },
  "translator": "machine",
- "candidates": 255,
+ "candidates": 243,
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "bayer-ramps-up-cardio-r-d-striking-multiprogram",
-  "arul-health-raises-2m-to-build-a-personal",
-  "how-a-top-fda-official-talks-about-cder",
-  "fda-rejects-praxis-rare-epilepsy-drug-company-says",
-  "stat-best-biopharma-ceo-of-2026-it-s",
-  "timing-of-immunotherapy-exposure-correlates-with-rash-severity",
-  "ivonescimab-versus-separately-administered-pd-l-1-inhibitor",
-  "mosunetuzumab-plus-lenalidomide-versus-rituximab-plus-lenalidomide-for",
-  "china-s-ribo-jumps-after-inking-heart-directed",
-  "is-teva-pharmaceutical-industries-teva-cheap-on-its",
-  "ferroptosis-can-help-or-hinder-antitumor-immunity-review",
-  "5-china-storylines-that-highlight-biopharma-s-shifting"
+  "mar-a-lamas-nominated-as-new-executive-director",
+  "adicet-cuts-staff-gives-up-on-autoimmune-cell",
+  "absci-dips-on-noisy-hair-loss-data-capricor",
+  "ai-bio-terray-raises-157m-series-c-from",
+  "harmony-to-buy-neurelis-and-commercial-epilepsy-drug",
+  "more-than-1m-medicare-users-got-glp-1s",
+  "stat-medicare-s-obesity-drug-pilot-is-taking",
+  "stat-gsk-hungry-for-data-to-fuel-ai",
+  "autoantibody-bound-extracellular-mda5-filaments-on-line-rna",
+  "gene-therapy-improves-signs-of-a-severe-genetic",
+  "tdp-43-toxic-gain-of-function-links-als",
+  "trex1-mislocalization-enables-protac-therapy-for-a-genetic"
  ]
 }
