@@ -1,7 +1,359 @@
 {
  "updated": "2026-12-16",
- "next_update": "2026-12-16",
+ "next_update": "2026-12-17",
  "items": [
+  {
+   "id": "bayer-ramps-up-cardio-r-d-striking-multiprogram",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/bayer-ramps-up-cardio-rd-striking-multiprogram-sirna-deal-with-ribo/",
+   "title": "ไบเออร์เพิ่มการวิจัยและพัฒนาคาร์ดิโอ จัดการ siRNA หลายโปรแกรมที่โดดเด่นกับ Ribo",
+   "title_en": "Bayer ramps up cardio R&D, striking multiprogram siRNA deal with Ribo",
+   "key": "ไบเออร์ได้ลงนามความร่วมมือครั้งที่สองในจีนในรอบหลายเดือน โดยใช้ประโยชน์จากการวิจัยและพัฒนาพรีคลินิกเพิ่มเติม ในขณะที่กลุ่มบริษัทในเยอรมนีกำลังสร้างเส้นทางการรักษาโรคหัวใจและหลอดเลือด",
+   "key_en": "Bayer has signed its second China collaboration in as many months, tapping into additional preclinical R&D as the German conglomerate builds its pipeline in cardiovascular disease.",
+   "tags": [
+    "modality",
+    "asia",
+    "research",
+    "deal"
+   ],
+   "points": [
+    "ไบเออร์ได้ลงนามความร่วมมือครั้งที่สองในจีนในรอบหลายเดือน โดยใช้ประโยชน์จากการวิจัยและพัฒนาพรีคลินิกเพิ่มเติม ในขณะที่กลุ่มบริษัทในเยอรมนีกำลังสร้างเส้นทางการรักษาโรคหัวใจและหลอดเลือด",
+    "ที่มา: Endpoints News, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Bayer has signed its second China collaboration in as many months, tapping into additional preclinical R&D as the German conglomerate builds its pipeline in cardiovascular disease.",
+    "Source: Endpoints News, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "how-a-top-fda-official-talks-about-cder",
+   "kind": "trial",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/how-a-top-fda-official-talks-about-cders-new-trials-modernization-office/",
+   "title": "เจ้าหน้าที่ระดับสูงของ FDA พูดถึงสำนักงานปรับปรุงการทดลองให้ทันสมัยแห่งใหม่ของ CDER อย่างไร",
+   "title_en": "How a top FDA official talks about CDER's new trials modernization office",
+   "key": "เจ้าหน้าที่ระดับสูงของ FDA พูดถึงสำนักงานปรับปรุงการทดลองให้ทันสมัยแห่งใหม่ของ CDER อย่างไร",
+   "key_en": "How a top FDA official talks about CDER's new trials modernization office",
+   "tags": [
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "เจ้าหน้าที่ระดับสูงของ FDA พูดถึงสำนักงานปรับปรุงการทดลองให้ทันสมัยแห่งใหม่ของ CDER อย่างไร",
+    "ที่มา: Endpoints News, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "How a top FDA official talks about CDER's new trials modernization office.",
+    "Source: Endpoints News, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-rejects-praxis-rare-epilepsy-drug-company-says",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/fda-rejects-praxis-rare-epilepsy-drug-company-says-agency-inaccurate-in-reasoning/",
+   "title": "FDA ปฏิเสธยารักษาโรคลมบ้าหมูที่หายากของแพรคซิส บริษัทกล่าวว่าหน่วยงาน 'ไม่ถูกต้อง' ในการให้เหตุผล",
+   "title_en": "FDA rejects Praxis’ rare epilepsy drug, company says agency 'inaccurate' in reasoning",
+   "key": "FDA ปฏิเสธการใช้ยา Praxis Precision Medicines ที่เน้นระบบประสาทโดยไม่คาดคิดสำหรับยารักษาโรคลมชักหายากซึ่งแสดงให้เห็นผลลัพธ์ที่ดีเมื่อปีที่แล้ว",
+   "key_en": "The FDA unexpectedly rejected neuro-focused Praxis Precision Medicines’ application for a rare epilepsy drug that showed promise a year ago.",
+   "tags": [
+    "fda",
+    "reg",
+    "research"
+   ],
+   "points": [
+    "FDA ปฏิเสธการใช้ยา Praxis Precision Medicines ที่เน้นระบบประสาทโดยไม่คาดคิดสำหรับยารักษาโรคลมชักหายากซึ่งแสดงให้เห็นผลลัพธ์ที่ดีเมื่อปีที่แล้ว",
+    "FDA มีปัญหากับการศึกษาของบริษัทที่เรียกว่า EMBOLD แพรคซิสกล่าวในสื่อ ...",
+    "ที่มา: Endpoints News, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The FDA unexpectedly rejected neuro-focused Praxis Precision Medicines’ application for a rare epilepsy drug that showed promise a year ago.",
+    "The FDA took issue with the company's study called EMBOLD, Praxis said in a press ...",
+    "Source: Endpoints News, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "stat-best-biopharma-ceo-of-2026-it-s",
+   "kind": "trial",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "16:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
+   "title": "STAT+: CEO Biopharma ที่ดีที่สุดประจำปี 2026? มันไม่ใช่การแข่งขัน",
+   "title_en": "STAT+: Best Biopharma CEO of 2026? It’s no contest",
+   "key": "ประโยชน์ที่จะยืดอายุขัยของยารักษามะเร็งตับอ่อน Rasonque การอนุมัติในภายหลัง และการเปิดตัวเชิงพาณิชย์อย่างรวดเร็ว ถือเป็นเรื่องราวที่ใหญ่ที่สุดและมีผลกระทบมากที่สุดในด้านเทคโนโลยีชีวภาพในปีนี้",
+   "key_en": "The life-extending benefit of the pancreatic cancer drug Rasonque, its subsequent approval, and the whipfast commercial launch was the biggest, most impactful story in biotech this year.",
+   "tags": [
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "ประโยชน์ที่จะยืดอายุขัยของยารักษามะเร็งตับอ่อน Rasonque การอนุมัติในภายหลัง และการเปิดตัวเชิงพาณิชย์อย่างรวดเร็ว ถือเป็นเรื่องราวที่ใหญ่ที่สุดและมีผลกระทบมากที่สุดในด้านเทคโนโลยีชีวภาพในปีนี้",
+    "การเลือกช่างทองเพื่อรับเกียรตินี้เป็นการตัดสินใจที่ง่ายดาย",
+    "เขาและเพื่อนร่วมงานของ Revolution ประหารชีวิตในระดับหัวกะทิ",
+    "ส่งผลให้ผู้ป่วยโรคมะเร็งและครอบครัวมีเวลามากขึ้น",
+    "นักวิทยาศาสตร์มีแผนงานสำหรับความก้าวหน้าในการรักษาในอนาคต",
+    "Rasonque เป็นยาตัวแรกที่ประสบความสำเร็จในการกำหนดเป้าหมายกลุ่มยีนที่เรียกว่า RAS ซึ่งทราบกันมานานแล้วว่าก่อให้เกิดมะเร็งตับอ่อน ลำไส้ใหญ่ และปอด แต่ก่อนหน้านี้เคยคิดว่าไม่สามารถรักษาได้",
+    "ที่มา: สถิติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The life-extending benefit of the pancreatic cancer drug Rasonque, its subsequent approval, and the whipfast commercial launch was the biggest, most impactful story in biotech this year.",
+    "Selecting Goldsmith for this honor was an easy decision.",
+    "He and his Revolution colleagues executed at an elite level.",
+    "Cancer patients and their families received more time as a result.",
+    "Scientists have a roadmap for future treatment breakthroughs.",
+    "Rasonque was the first drug to successfully target a family of genes called RAS that have long been known to cause cancers of the pancreas, colon, and lung, but were previously thought to be undruggable .",
+    "Source: STAT, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "timing-of-immunotherapy-exposure-correlates-with-rash-severity",
+   "kind": "paper",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "16:00",
+   "source": "J Immunother Cancer (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43193121/",
+   "title": "ระยะเวลาของการได้รับภูมิคุ้มกันบำบัดมีความสัมพันธ์กับความรุนแรงของผื่นในผู้ป่วยที่ได้รับ enfortumab vedotin: การศึกษาแบบย้อนหลัง",
+   "title_en": "Timing of immunotherapy exposure correlates with rash severity in patients on enfortumab vedotin: a retrospective cohort study",
+   "key": "Enfortumab vedotin (EV) ซึ่งเป็นคอนจูเกตแอนติบอดี-ยาที่มีเนคติน 4 กำกับ ได้เปลี่ยนแปลงการรักษามะเร็งท่อปัสสาวะ",
+   "key_en": "Enfortumab vedotin (EV), a nectin-4-directed antibody-drug conjugate, has transformed the treatment of urothelial carcinoma.",
+   "tags": [
+    "modality",
+    "mab",
+    "onc",
+    "research",
+    "io",
+    "reg"
+   ],
+   "points": [
+    "Enfortumab vedotin (EV) ซึ่งเป็นคอนจูเกตแอนติบอดี-ยาที่มีเนคติน 4 กำกับ ได้เปลี่ยนแปลงการรักษามะเร็งท่อปัสสาวะ",
+    "อย่างไรก็ตาม ความเป็นพิษต่อผิวหนังเป็นเหตุการณ์ไม่พึงประสงค์ที่เกี่ยวข้องกับการรักษาที่แพร่หลาย (AE) และ EV มีคำเตือนแบบบรรจุกล่องสำหรับกลุ่มอาการสตีเวนส์-จอห์นสัน (SJS) และการตายของผิวหนังชั้นนอกที่เป็นพิษ (TEN)",
+    "โดยทั่วไปจะให้ยาร่วมกับเพมโบรลิซูแมบ แม้ว่าผู้ป่วยจำนวนมากยังคงเริ่มการรักษาด้วย EV เพียงอย่างเดียว หลังจากการลุกลามของการบำบัดด้วยสารยับยั้งจุดตรวจภูมิคุ้มกัน (ICI) ก่อนหน้านี้ ซึ่งได้รับการตั้งทฤษฎีไว้สำหรับผู้ป่วยที่มีภูมิคุ้มกันดีเยี่ยมไปสู่ ​​AE ที่ผิวหนังที่รุนแรงยิ่งขึ้น",
+    "ผู้ป่วยที่ได้รับ EV และ ICI และได้รับการประเมินทางผิวหนังสำหรับ AE ทางผิวหนังที่สถาบันของเราระหว่างเดือนธันวาคม 2023 ถึงเมษายน 2026 จะถูกแบ่งออกเป็นกลุ่มที่เกิดขึ้นพร้อมกัน (EV และ pembrolizumab ที่เริ่มต้นพร้อมกัน) และตามลำดับ (ICI ตามด้วย EV)",
+    "ประวัติด้านประชากรศาสตร์ ประวัติด้านเนื้องอกวิทยา และผลลัพธ์ด้านผิวหนังได้รับการบันทึกผ่านการทบทวนแผนภูมิ โดยมีการวิเคราะห์แบบไม่แปรผันที่ระดับเหตุการณ์",
+    "ผู้ป่วย 47 รายมีส่วนทำให้เกิด AE ทางผิวหนัง 52 ครั้ง",
+    "ที่มา: J Immunother Cancer (PubMed), 2026-12-16 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Enfortumab vedotin (EV), a nectin-4-directed antibody-drug conjugate, has transformed the treatment of urothelial carcinoma.",
+    "However, cutaneous toxicity is a prevalent treatment-related adverse event (AE), and EV carries a boxed warning for Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN).",
+    "It is commonly administered in combination with pembrolizumab, though many patients still initiate EV monotherapy after progression on prior immune checkpoint inhibitor (ICI) therapy, which has been theorized to immunologically prime patients toward more severe cutaneous AEs.",
+    "Patients who received EV and an ICI and underwent dermatologic evaluation for a cutaneous AE at our institution between December 2023 and April 2026 were stratified into concurrent (EV and pembrolizumab initiated simultaneously) and sequential (ICI followed by EV) cohorts.",
+    "Demographics, oncologic history, and dermatologic outcomes were captured via chart review, with univariate analyses performed at the event-level.",
+    "47 patients contributed 52 cutaneous AEs.",
+    "Source: J Immunother Cancer (PubMed), 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "ivonescimab-versus-separately-administered-pd-l-1-inhibitor",
+   "kind": "paper",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "16:00",
+   "source": "J Immunother Cancer (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43193125/",
+   "title": "Ivonescimab เทียบกับสารยับยั้ง PD-(L)1 ที่บริหารแยกกันและการผสมผสานการต่อต้านการสร้างเส้นเลือดใหม่ในการทดลองมะเร็งปอดชนิดไม่ใช่เซลล์ขนาดเล็กระยะที่ 3: การทบทวนอย่างเป็นระบบและการวิเคราะห์เมตาการทดลองแบบมิเรอร์",
+   "title_en": "Ivonescimab versus separately administered PD-(L)1 inhibitor and anti-angiogenic combinations in phase III non-small cell lung cancer trials: a systematic review and mirrored-trial meta-analysis",
+   "key": "สารยับยั้งจุดตรวจสอบภูมิคุ้มกัน (ICIs) และสารยับยั้งปัจจัยการเจริญเติบโตของหลอดเลือด (VEGF) เป็นมาตรฐานของการรักษาพยาบาลในพื้นที่ของมะเร็งหลายแห่ง",
+   "key_en": "Immune checkpoint inhibitors (ICIs) and vascular endothelial growth factor (VEGF) inhibitors are standard of care treatments in multiple cancer settings.",
+   "tags": [
+    "modality",
+    "mab",
+    "onc",
+    "research",
+    "io"
+   ],
+   "points": [
+    "สารยับยั้งจุดตรวจสอบภูมิคุ้มกัน (ICIs) และสารยับยั้งปัจจัยการเจริญเติบโตของหลอดเลือด (VEGF) เป็นมาตรฐานของการรักษาพยาบาลในพื้นที่ของมะเร็งหลายแห่ง",
+    "รีเซพเตอร์การตายแบบโปรแกรม 1 (PD-1)×แอนติบอดีที่มีความจำเพาะแบบคู่ VEGF ได้แสดงให้เห็นประสิทธิภาพในการรักษาโรคที่แข็งแกร่ง อย่างไรก็ตาม ยังไม่ได้รับการเปรียบเทียบโดยตรงกับสารยับยั้ง PD-(L)1 ที่ได้รับการบริหารแยกกันและสารผสมในการต่อต้านการสร้างเส้นเลือดใหม่",
+    "เราใช้ข้อมูลผู้ป่วยแต่ละรายที่สร้างขึ้นใหม่เพื่อเปรียบเทียบผลลัพธ์ด้านประสิทธิภาพและความเป็นพิษระหว่างแอนติบอดีที่มีความจำเพาะแบบคู่ของ PD-1×VEGF กับ ICI แบบผสมผสานและการรักษาแบบต่อต้านการสร้างหลอดเลือดในการทดลองด้านเนื้องอกวิทยาระยะที่ 3 แบบ \"จำลอง\"",
+    "การทบทวนอย่างเป็นระบบและการวิเคราะห์เมตานี้ได้สอบถาม PubMed, EMBASE และ Cochrane Library ตั้งแต่วันที่ 1 มกราคม พ.ศ. 2543 ถึงวันที่ 1 ตุลาคม พ.ศ. 2569 สำหรับการทดลองทางคลินิกด้านเนื้องอกวิทยาแบบสุ่มระยะที่ 3 ที่ศึกษา ICI และการรักษาต่อต้านการสร้างเส้นเลือดใหม่เป็นแอนติบอดีที่มีความจำเพาะแบบคู่หรือการบำบัดแบบผสมผสาน",
+    "กลุ่มที่ทำมิเรอร์ประกอบด้วยการทดลองแบบจำเพาะคู่และแบบรวมกันอย่างน้อยหนึ่งครั้งที่ศึกษาตำแหน่งของโรค ระยะ พยาธิวิทยา ข้อบ่งใช้ในการรักษา และการบำบัดด้วยแขนควบคุมที่เท่าเทียมกัน",
+    "เส้นโค้ง Kaplan-Meier ได้รับการสร้างขึ้นใหม่ด้วยระบบดิจิทัล และมีการเปรียบเทียบอัตราการรอดชีวิตโดยรวม (OS) และการรอดชีวิตโดยปราศจากความก้าวหน้า (PFS) ภายในกลุ่มกระจกเงาเป็นอัตราส่วนของ HR ซึ่งยึดอยู่บนแขนควบคุมของการทดลองแต่ละรายการ โดยใช้ Cox regression แบบแบ่งชั้นตามการทดลอง",
+    "ที่มา: J Immunother Cancer (PubMed), 2026-12-16 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Immune checkpoint inhibitors (ICIs) and vascular endothelial growth factor (VEGF) inhibitors are standard of care treatments in multiple cancer settings.",
+    "Programmed death receptor 1 (PD-1)×VEGF bispecific antibodies have shown strong therapeutic efficacy; however, they have not been directly compared with separately administered PD-(L)1 inhibitors and anti-angiogenic combinations.",
+    "We used reconstructed individual patient data to compare efficacy and toxicity outcomes between PD-1×VEGF bispecific antibodies and combination ICI and anti-angiogenic therapies in \"mirrored\" phase III oncology trials.",
+    "This systematic review and meta-analysis queried PubMed, EMBASE, and Cochrane Library from January 1, 2000, through October 1, 2026 for phase III randomized oncology clinical trials studying ICIs and anti-angiogenic therapies as bispecific antibodies or combination therapy.",
+    "Mirrored groups included at least one bispecific and one combination trial studying equivalent disease site, stage, pathology, treatment indication, and control arm therapy.",
+    "Kaplan-Meier curves were digitally reconstructed, and overall survival (OS) and progression-free survival (PFS) were compared within mirror groups as ratios of HRs, anchored on each trial's own control arm, using trial-stratified Cox regression.",
+    "Source: J Immunother Cancer (PubMed), 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "mosunetuzumab-plus-lenalidomide-versus-rituximab-plus-lenalidomide-for",
+   "kind": "paper",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "16:00",
+   "source": "Lancet (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192597/",
+   "title": "Mosunetuzumab ร่วมกับ lenalidomide เทียบกับ rituximab ร่วมกับ lenalidomide สำหรับมะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์ที่เกิดซ้ำหรือดื้อต่อการรักษา (CELESTIMO): ผลลัพธ์เบื้องต้นของการทดลองระยะที่ 3 แบบสุ่มที่มีฉลากแบบเปิดทั่วโลก",
+   "title_en": "Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial",
+   "key": "การกำเริบของโรค ระยะเวลาการบรรเทาอาการที่ลดลง และการดื้อต่อการรักษามักเกิดขึ้นบ่อยครั้งหลังการรักษาทางเลือกแรกสำหรับมะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์",
+   "key_en": "Relapses, diminishing remission durations, and resistance to treatment are frequent after first-line therapy for follicular lymphoma.",
+   "tags": [
+    "modality",
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "การกำเริบของโรค ระยะเวลาการบรรเทาอาการที่ลดลง และการดื้อต่อการรักษามักเกิดขึ้นบ่อยครั้งหลังการรักษาทางเลือกแรกสำหรับมะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์",
+    "Rituximab plus lenalidomide เป็นมาตรฐานในการดูแลผู้ป่วยที่เป็นโรคที่ได้รับการรักษาก่อนหน้านี้ อย่างไรก็ตาม ไม่ว่าผลลัพธ์จะดีขึ้นหรือไม่เมื่อแทนที่ rituximab ตัวแทน anti-CD20 ด้วย mosunetuzumab แอนติบอดีที่มีความจำเพาะแบบคู่ CD20 × CD3 ในชุดค่าผสมนี้ไม่เป็นที่ทราบแน่ชัด",
+    "การทดลอง CELESTIMO ระยะที่ 3 แบบ open-label แบบสุ่ม ดำเนินการในศูนย์วิชาการและการแพทย์ชุมชน 110 แห่ง ใน 15 ประเทศและดินแดนทั่ว 5 ภูมิภาค",
+    "ผู้ป่วยที่เข้าเกณฑ์มีอายุ 18 ปีขึ้นไป และมีมะเร็งต่อมน้ำเหลืองฟอลลิคิวลาร์กลับเป็นซ้ำหรือดื้อต่อการรักษา หลังจากอย่างน้อยหนึ่งแนวทางการรักษาก่อนหน้านี้",
+    "ผู้ป่วยได้รับการสุ่ม 1:1 ผ่านทางระบบเสียงโต้ตอบหรือเว็บโต้ตอบ เพื่อรับยาโมซูเนซูแมบร่วมกับเลนาลิโดไมด์หรือริตูซิแมบร่วมกับเลนาลิโดไมด์",
+    "การสุ่มตัวอย่างแบ่งตามการลุกลามของโรคภายใน 24 เดือน จำนวนแนวทางการรักษาก่อนหน้านี้ และการดื้อต่อการรักษาด้วยยาต้าน CD20 ก่อนหน้านี้",
+    "ที่มา: มีดหมอ (PubMed), 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Relapses, diminishing remission durations, and resistance to treatment are frequent after first-line therapy for follicular lymphoma.",
+    "Rituximab plus lenalidomide is the standard of care for patients with previously treated disease; however, whether outcomes are improved when replacing the anti-CD20 agent rituximab with the CD20 × CD3 bispecific antibody mosunetuzumab in this combination is unknown.",
+    "The open-label, randomised, phase 3 CELESTIMO trial was conducted in 110 academic and community medical centres in 15 countries and territories across five regions.",
+    "Eligible patients were aged 18 years or older and had relapsed or refractory follicular lymphoma after at least one previous line of therapy.",
+    "Patients were randomly assigned 1:1, via an interactive voice or web response system, to receive either mosunetuzumab plus lenalidomide or rituximab plus lenalidomide.",
+    "Randomisation was stratified by progression of disease within 24 months, number of previous lines of therapy, and refractoriness to previous anti-CD20 therapy.",
+    "Source: Lancet (PubMed), 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "china-s-ribo-jumps-after-inking-heart-directed",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "16:00",
+   "source": "Yicai Global",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX3p5VUctcmluQUtDRkY5OWp3TjhWUzdGVHlzNmtieHJrZm52cWVvSkFFMEFzb3JEQTNVeUNCdUNBQkR5azB4ZERRdHZFbGsyVF9sTllaMmVucGQ4UmZBOHdxYlpNRFdObnRrZ281V2xQQnkya3dSWmp6OVNWOTJrYkhFN0tNTVBBTmJ6QlZVWUhLRFJ0OFQ5YXB1UHFmdEFIRUE?oc=5",
+   "title": "Ribo ของจีนกระโดดขึ้นหลังจาก Inking siRNA ที่กำกับด้วยหัวใจกับ Bayer",
+   "title_en": "China’s Ribo Jumps After Inking Heart-Directed siRNA Deal With Bayer",
+   "key": "Ribo ของจีนกระโดดขึ้นหลังจาก Inking siRNA ที่กำกับด้วยหัวใจกับ Bayer",
+   "key_en": "China’s Ribo Jumps After Inking Heart-Directed siRNA Deal With Bayer",
+   "tags": [
+    "asia",
+    "deal",
+    "modality"
+   ],
+   "points": [
+    "Ribo ของจีนกระโดดขึ้นหลังจาก Inking siRNA ที่กำกับด้วยหัวใจกับ Bayer",
+    "ที่มา: Yicai Global, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "China’s Ribo Jumps After Inking Heart-Directed siRNA Deal With Bayer.",
+    "Source: Yicai Global, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "is-teva-pharmaceutical-industries-teva-cheap-on-its",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "16:00",
+   "source": "Simply Wall St",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQS0NpZTV2ZzNBZ2hteWF5a3BIcHAweVZpT2NTUjlza3hxeE1kR1Bua1pKeWI5bTFvbEltUTVkeE1EMDREQ002SHU4N3hKSUpCbDMzeU1zSUg4ZGFvOGxKbFRtOFJFWnkyckhhSUFyYlU4Z2tzcUZ0X1NhQklPdU1aQVA5Ty1tWVNGQVlkaEtrWExaZDhvTzQ1UFl6R2hLNENESmV6SGd5UGFzUjhEVzNzdXpyVW8tRzlzWXllaGhVS0VnWDgxMmpXaFdzNUZQVHNLTTlmcVdSYnh2aG5QY0xUWlhsejVhUjJmNnY2Q3ZXYmNBeWxX0gH6AUFVX3lxTE5zZVMxMFFXUXdvaW90QWw0ZHpJdkE5elhEb1dnZWxBZ2xYekJ2aXc4aDdZbVdLTU42V2tDX3dNZlc4c2QzdF9sWmlLSm1oZ2pJSVEyUnhiSk4zdTdLemdXSXdyX09oZ0tZSTd2a0pyaFFLWmo5SzQ3ZGhwOXllM2VieGJxZDAyUzl6N3VKUGJwdC1BUjgwQjFkNUxGc0V4MVJidXQ4cGtIaEtTRVlEVUlfSlVmcWJuVkVQTGlyNFpCcS1XbDlZY0JUdkppb2FXRXo4TUw4b3ZORHFrQk91Y09ZQkdpeFNHQmFESmw4cXFDOG1LY1R6YmJNQWc?oc=5",
+   "title": "Teva Pharmaceutical Industries (TEVA) ราคาถูกเมื่อเปิดตัว Denosumab Biosimilar หรือไม่",
+   "title_en": "Is Teva Pharmaceutical Industries (TEVA) Cheap On Its Denosumab Biosimilar Launches?",
+   "key": "Teva Pharmaceutical Industries (TEVA) ราคาถูกเมื่อเปิดตัว Denosumab Biosimilar หรือไม่",
+   "key_en": "Is Teva Pharmaceutical Industries (TEVA) Cheap On Its Denosumab Biosimilar Launches?",
+   "tags": [
+    "biosim",
+    "mab"
+   ],
+   "points": [
+    "Teva Pharmaceutical Industries (TEVA) ราคาถูกเมื่อเปิดตัว Denosumab Biosimilar หรือไม่",
+    "ที่มา: ซิมพลี วอลล์ สตรีท, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Is Teva Pharmaceutical Industries (TEVA) Cheap On Its Denosumab Biosimilar Launches?.",
+    "Source: Simply Wall St, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "ferroptosis-can-help-or-hinder-antitumor-immunity-review",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "16:00",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXNYdmtTSFlxR0hKeFpabnloMTJVSjl5VWVSMzlaazFEekdkd2hrNFgwc2MtMXNyQVYyMk1lZ3AwZ01SaFBrZ3R5WDRWREY5WHNJcmJ4SWJ2SW1iczdvenlQMjdGWk5SOG5URTV1R2luTXVhQ3BveDA2YndocEtMYzI3ejNyV00tYVVvVGlIY2M?oc=5",
+   "title": "Ferroptosis สามารถช่วยหรือขัดขวางภูมิคุ้มกันต่อต้านได้",
+   "title_en": "Ferroptosis Can Help or Hinder Antitumor Immunity, Review Finds",
+   "key": "Ferroptosis สามารถช่วยหรือขัดขวางภูมิคุ้มกันต่อต้านได้",
+   "key_en": "Ferroptosis Can Help or Hinder Antitumor Immunity, Review Finds",
+   "tags": [
+    "dc",
+    "onc"
+   ],
+   "points": [
+    "Ferroptosis สามารถช่วยหรือขัดขวางภูมิคุ้มกันต่อต้านได้",
+    "ที่มา: Bioengineer.org, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Ferroptosis Can Help or Hinder Antitumor Immunity, Review Finds.",
+    "Source: Bioengineer.org, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "5-china-storylines-that-highlight-biopharma-s-shifting",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "added_time": "16:00",
+   "source": "BioSpace",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMWE0NEphYk82VjFucWhrVzhUd1U3SVFFQUlZZlRHdXROWUlwOWVYOF9WNmRBdV8tX3QyZXBqQWNQVm9uckFJLTBoblNYd0Zza0RWMG1wYUtCVWdUb0pweHA2WlJjbGVBRkV3d1VGb0Z4UEkxYmxrcFZldjA2Z25CdXVfVXdGeGVkdzVYMThmMHA1bUJDeXVYYjF5Vm80cTVIcEFsYUI1YWpMU0Z2TzlrTW5n?oc=5",
+   "title": "โครงเรื่องของประเทศจีน 5 เรื่องที่เน้นย้ำภูมิทัศน์ทั่วโลกที่เปลี่ยนแปลงไปของไบโอฟาร์มาในปี 2569",
+   "title_en": "5 China storylines that highlight biopharma’s shifting global landscape in 2026",
+   "key": "โครงเรื่องของประเทศจีน 5 เรื่องที่เน้นย้ำภูมิทัศน์ทั่วโลกที่เปลี่ยนแปลงไปของไบโอฟาร์มาในปี 2569",
+   "key_en": "5 China storylines that highlight biopharma’s shifting global landscape in 2026",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "โครงเรื่องของประเทศจีน 5 เรื่องที่เน้นย้ำภูมิทัศน์ทั่วโลกที่เปลี่ยนแปลงไปของไบโอฟาร์มาในปี 2569",
+    "ที่มา: BioSpace, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "5 China storylines that highlight biopharma’s shifting global landscape in 2026.",
+    "Source: BioSpace, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
   {
    "id": "fda-approves-novartis-targeted-sj-gren-s-disease",
    "kind": "news",
@@ -238,6 +590,35 @@
    "points_en": [
     "Cellular Immunotherapy Across Solid Tumors: From Melanoma Milestones to Multi-Tumor Horizons.",
     "Source: OncLive, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "arul-health-raises-2m-to-build-a-personal",
+   "kind": "news",
+   "date": "2026-12-15",
+   "added": "2026-12-16",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/arul-health-raises-2m-to-build-a-personal-ai-assistant-for-chronic-care/",
+   "title": "Arul Health ระดมทุน 2 ล้านเหรียญสหรัฐเพื่อสร้างผู้ช่วย AI ส่วนบุคคลสำหรับการดูแลเรื้อรัง",
+   "title_en": "Arul Health raises $2M to build a personal AI assistant for chronic care",
+   "key": "เจ้าหน้าที่ AI ส่วนบุคคลได้กลายเป็นช่องทางในการช่วยให้ผู้คนดำเนินงานในแต่ละวันได้",
+   "key_en": "Personal AI agents have emerged as a way to help people carry out everyday tasks.",
+   "tags": [
+    "ai",
+    "deal"
+   ],
+   "points": [
+    "เจ้าหน้าที่ AI ส่วนบุคคลได้กลายเป็นช่องทางในการช่วยให้ผู้คนดำเนินงานในแต่ละวันได้",
+    "สตาร์ทอัพรายหนึ่งที่ต้องการสร้างหนึ่งสำหรับผู้ป่วยโรคเรื้อรังได้ระดมเงินได้ 2.1 ล้านเหรียญสหรัฐ Endpoints News ได้เรียนรู้มาโดยเฉพาะ ...",
+    "ที่มา: Endpoints News, 15-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Personal AI agents have emerged as a way to help people carry out everyday tasks.",
+    "One startup that wants to build one for people with chronic illnesses has raised $2.1 million, Endpoints News learned exclusively. ...",
+    "Source: Endpoints News, 2026-12-15. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -8323,5 +8704,5 @@
    "auto": true
   }
  ],
- "updated_time": "07:00"
+ "updated_time": "16:00"
 }

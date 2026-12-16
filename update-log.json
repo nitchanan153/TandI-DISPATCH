@@ -1,7 +1,7 @@
 {
- "run": "2026-12-16T10:43:00+07:00",
- "slot": "07:00",
- "since": "2026-12-15T04:00+07:00",
+ "run": "2026-12-16T17:11:43+07:00",
+ "slot": "16:00",
+ "since": "2026-12-15T17:11+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -11,7 +11,7 @@
   "EMA": {
    "ok": true,
    "entries": 14,
-   "kept": 2
+   "kept": 1
   },
   "BioPharma Dive": {
    "ok": true,
@@ -21,7 +21,7 @@
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 18
+   "kept": 17
   },
   "STAT": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 58,
+   "entries": 63,
    "kept": 10
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 31
+   "kept": 25
   },
   "Google News: CGT": {
    "ok": true,
@@ -51,12 +51,12 @@
   "Google News: manufacturing": {
    "ok": true,
    "entries": 3,
-   "kept": 2
+   "kept": 0
   },
   "Nature": {
    "ok": true,
    "entries": 75,
-   "kept": 2
+   "kept": 1
   },
   "Nature Biotechnology": {
    "ok": true,
@@ -66,12 +66,12 @@
   "Nature Medicine": {
    "ok": true,
    "entries": 8,
-   "kept": 4
+   "kept": 2
   },
   "Nature Reviews Drug Discovery": {
    "ok": true,
    "entries": 8,
-   "kept": 1
+   "kept": 0
   },
   "Nature Cancer": {
    "ok": true,
@@ -81,56 +81,57 @@
   "Nature Immunology": {
    "ok": true,
    "entries": 8,
-   "kept": 1
+   "kept": 0
   },
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 6
+   "kept": 4
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 18,
-   "kept": 7
+   "entries": 16,
+   "kept": 3
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 14,
-   "kept": 9
+   "entries": 17,
+   "kept": 8
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 8,
-   "kept": 7
+   "entries": 9,
+   "kept": 8
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 42,
-   "kept": 30
+   "entries": 46,
+   "kept": 32
   },
   "Google News: GLP-1 / obesity": {
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "entries": 100,
+   "kept": 57
   },
   "Google News: AI drug discovery": {
    "ok": true,
-   "entries": 10,
-   "kept": 9
+   "entries": 11,
+   "kept": 5
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 53,
-   "kept": 27
+   "entries": 55,
+   "kept": 26
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 47,
-   "kept": 22
+   "entries": 51,
+   "kept": 14
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 33,
-   "kept": 10
+   "entries": 31,
+   "kept": 5
   },
   "Google News: Thai pharma": {
    "ok": true,
@@ -139,8 +140,8 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 40,
-   "kept": 17
+   "entries": 47,
+   "kept": 15
   },
   "PubMed: car-t": {
    "ok": true,
@@ -154,31 +155,31 @@
   },
   "PubMed: modality": {
    "ok": true,
-   "entries": 3,
-   "kept": 3
+   "entries": 5,
+   "kept": 5
   },
   "PubMed: probio": {
    "ok": true,
-   "entries": 3,
-   "kept": 3
+   "entries": 0,
+   "kept": 0
   }
  },
  "translator": "machine",
- "candidates": 238,
+ "candidates": 255,
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "first-fda-approval-for-multi-cancer-detection-blood",
-  "fda-approves-novartis-targeted-sj-gren-s-disease",
-  "ai-audit-raises-concerns-over-research-from-nobel",
-  "shine-raises-310m-to-bet-on-fusion-tech",
-  "pfizer-s-patent-cliff-gets-steeper-with-12",
-  "astrazeneca-with-10b-rhythm-buy-doubles-down-on",
-  "merck-s-next-gen-immune-drug-underwhelms-in",
-  "stat-ash-highlights-astrazeneca-aims-to-help-car",
-  "stat-bernie-sanders-plans-to-use-fda-funding",
-  "capletta-car-t-death-wipes-70-off-shares",
-  "india-u-s-trade-deal-retains-tariff-free",
-  "cellular-immunotherapy-across-solid-tumors-from-melanoma-milestones"
+  "bayer-ramps-up-cardio-r-d-striking-multiprogram",
+  "arul-health-raises-2m-to-build-a-personal",
+  "how-a-top-fda-official-talks-about-cder",
+  "fda-rejects-praxis-rare-epilepsy-drug-company-says",
+  "stat-best-biopharma-ceo-of-2026-it-s",
+  "timing-of-immunotherapy-exposure-correlates-with-rash-severity",
+  "ivonescimab-versus-separately-administered-pd-l-1-inhibitor",
+  "mosunetuzumab-plus-lenalidomide-versus-rituximab-plus-lenalidomide-for",
+  "china-s-ribo-jumps-after-inking-heart-directed",
+  "is-teva-pharmaceutical-industries-teva-cheap-on-its",
+  "ferroptosis-can-help-or-hinder-antitumor-immunity-review",
+  "5-china-storylines-that-highlight-biopharma-s-shifting"
  ]
 }
