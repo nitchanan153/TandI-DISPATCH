@@ -3,6 +3,414 @@
  "next_update": "2026-12-17",
  "items": [
   {
+   "id": "gsk-gains-copd-drug-in-buyout-of-stealthy",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+   "title": "GSK ได้ยาสำหรับโรคปอดอุดกั้นเรื้อรังจากการซื้อกิจการสตาร์ทอัปที่ดำเนินงานอย่างเงียบๆ",
+   "title_en": "GSK gains COPD drug in buyout of stealthy startup",
+   "key": "การเข้าซื้อกิจการ Clement Therapeutics ที่อาจมีมูลค่าถึง 1.4 พันล้านดอลลาร์ทำให้ GSK มียาแอนติบอดีแบบสองทางที่มุ่งเป้าไปที่โรคปอดยอดนิยม 2 ชนิด",
+   "key_en": "A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets.",
+   "tags": [
+    "mab",
+    "deal"
+   ],
+   "points": [
+    "การเข้าซื้อกิจการ Clement Therapeutics ที่อาจมีมูลค่าถึง 1.4 พันล้านดอลลาร์ทำให้ GSK มียาแอนติบอดีแบบสองทางที่มุ่งเป้าไปที่โรคปอดยอดนิยม 2 ชนิด",
+    "แหล่งที่มา: BioPharma Dive, 17/12/2026 บทสรุปนำมาจากข้อความของแหล่งที่มาเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets.",
+    "Source: BioPharma Dive, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "lilly-devoted-billions-to-m-a-this-year",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/",
+   "title": "Lilly ทุ่มเงินหลายพันล้านดอลลาร์ไปกับการควบรวมกิจการและซื้อกิจการในปีนี้ ส่วนที่ยากยังมาไม่ถึง",
+   "title_en": "Lilly devoted billions to M&A this year. The hard part is yet to come",
+   "key": "การซื้อกิจการอย่างต่อเนื่องของ Eli Lilly นั้นวัดปริมาณได้ง่ายในแง่ของค่าใช้จ่าย บริษัทสัญญาว่าจะใช้เงินสูงสุดถึง 34,000 ล้านดอลลาร์ในปีนี้เพื่อซื้อกิจการ ซึ่งทำให้บริษัทนำหน้าคู่แข่งส่วนใหญ่ไปไกล",
+   "key_en": "Eli Lilly’s buying spree is easy to quantify in terms of spending: The company has promised up to $34 billion this year on acquisitions, pushing it far ahead of most of its rivals.",
+   "tags": [
+    "deal"
+   ],
+   "points": [
+    "การซื้อกิจการอย่างต่อเนื่องของ Eli Lilly นั้นวัดปริมาณได้ง่ายในแง่ของค่าใช้จ่าย บริษัทสัญญาว่าจะใช้เงินสูงสุดถึง 34,000 ล้านดอลลาร์ในปีนี้เพื่อซื้อกิจการ ซึ่งทำให้บริษัทนำหน้าคู่แข่งส่วนใหญ่ไปไกล",
+    "แหล่งที่มา: Endpoints News, 17/12/2026 บทสรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Eli Lilly’s buying spree is easy to quantify in terms of spending: The company has promised up to $34 billion this year on acquisitions, pushing it far ahead of most of its rivals.",
+    "Source: Endpoints News, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "crosstalk-between-cancer-associated-fibroblasts-and-natural-killer",
+   "kind": "paper",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195452/",
+   "title": "การสื่อสารระหว่างเซลล์ไฟโบรบลาสต์ที่เกี่ยวข้องกับโรคมะเร็งและเซลล์เพชฌฆาตธรรมชาติในจุลสภาพแวดล้อมของเนื้องอก: กลไกและการนำไปใช้ทางการรักษา",
+   "title_en": "Crosstalk between cancer-associated fibroblasts and natural killer cells in the tumor microenvironment: mechanisms and therapeutic implications",
+   "key": "เซลล์เพชฌฆาตตามธรรมชาติ (NK) เป็นเซลล์ที่มีฤทธิ์สำคัญของภูมิคุ้มกันต้านเนื้องอกโดยกำเนิด และมีบทบาทสำคัญในการเฝ้าระวังภูมิคุ้มกันของเนื้องอกและการรักษาด้วยภูมิคุ้มกันบำบัด",
+   "key_en": "Natural killer (NK) cells are key effector cells of innate antitumor immunity and have important roles in tumor immunosurveillance and immunotherapy.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "io",
+    "mab",
+    "modality",
+    "onc"
+   ],
+   "points": [
+    "เซลล์เพชฌฆาตตามธรรมชาติ (NK) เป็นเซลล์ที่มีฤทธิ์สำคัญของภูมิคุ้มกันต้านเนื้องอกโดยกำเนิด และมีบทบาทสำคัญในการเฝ้าระวังภูมิคุ้มกันของเนื้องอกและการรักษาด้วยภูมิคุ้มกันบำบัด",
+    "อย่างไรก็ตาม โครงสร้างสโตรมาที่ซับซ้อนและสภาวะแวดล้อมขนาดเล็กที่กดภูมิคุ้มกันของก้อนเนื้องอกยังคงจำกัดศักยภาพในการแปลผลของการรักษาด้วยเซลล์เอ็นเค",
+    "ไฟโบรบลาสต์ที่เกี่ยวข้องกับโรคมะเร็ง (CAFs) ซึ่งเป็นประชากรเซลล์สโตรมาที่สำคัญและมีความหลากหลายสูงในสภาวะแวดล้อมขนาดเล็กของเนื้องอก ไม่เพียงแต่มีส่วนร่วมในการปรับโครงสร้างเมทริกซ์นอกเซลล์และการสร้างช่องว่างที่กดภูมิคุ้มกันเท่านั้น แต่ยังเป็นปัจจัยสำคัญในสภาวะแวดล้อมขนาดเล็กที่จำกัดผลการต้านเนื้องอกของเซลล์นักฆ่าธรรมชาติ (NK) อีกด้วย",
+    "บทวิจารณ์นี้แสดงกรอบการทำงานแบบบูรณาการสำหรับการสื่อสารระหว่าง CAF กับเซลล์นักฆ่าธรรมชาติ โดยเน้นเป็นพิเศษถึงวิธีที่ CAF ขัดขวางการแทรกซึมของเซลล์นักฆ่าธรรมชาติเข้าสู่เนื้องอก การจดจำเซลล์เป้าหมาย และการทำงานแบบทำลายเซลล์ผ่านกลไกเสริมหลายประการ",
+    "นอกจากนี้ เรายังกล่าวถึงการควบคุมซึ่งกันและกันของประชากร CAF บางกลุ่มโดยเซลล์ NK ซึ่งเน้นย้ำว่าการสื่อสารระหว่าง CAF กับเซลล์ NK ไม่ใช่กระบวนการยับยั้งแบบทางเดียว แต่เป็นแกนควบคุมระบบภูมิคุ้มกัน-เนื้อเยื่อค้ำจุนแบบไดนามิก แบบสองทาง และขึ้นอยู่กับสภาวะ",
+    "กลยุทธ์การรักษาที่กำลังเกิดขึ้นใหม่จะได้รับการอภิปรายเพิ่มเติมตามหลักฐานเชิงกลไกในปัจจุบัน",
+    "แหล่งที่มา: Front Immunol (PubMed), 17/12/2026 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Natural killer (NK) cells are key effector cells of innate antitumor immunity and have important roles in tumor immunosurveillance and immunotherapy.",
+    "However, the complex stromal architecture and immunosuppressive microenvironment of solid tumors continue to limit the translational potential of NK-cell-based therapies.",
+    "Cancer-associated fibroblasts (CAFs), a major and highly heterogeneous stromal cell population in the tumor microenvironment, not only participate in extracellular matrix remodeling and the establishment of immunosuppressive niches but also constitute a key microenvironmental factor restricting the antitumor effects of NK cells.",
+    "This review provides an integrated framework for CAF-NK-cell crosstalk, with particular emphasis on how CAFs impair NK-cell tumor infiltration, target-cell recognition, and cytotoxic function through multiple complementary mechanisms.",
+    "We also discuss the reciprocal regulation of certain CAF populations by NK cells, underscoring that CAF-NK-cell crosstalk is not a unidirectional suppressive process but a dynamic, bidirectional, and state-dependent immune-stromal regulatory axis.",
+    "Emerging therapeutic strategies are further discussed in light of current mechanistic evidence.",
+    "Source: Front Immunol (PubMed), 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "beyond-b-cell-depletion-do-we-need-engineered",
+   "kind": "paper",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195954/",
+   "title": "นอกเหนือจากการลดจำนวนเซลล์บี: เราจำเป็นต้องใช้การรักษาด้วยทีเซลล์ที่ได้รับการดัดแปลงสำหรับโรคไตชนิดกลอเมอรูลัสที่มีสาเหตุจากภูมิคุ้มกันหรือไม่?",
+   "title_en": "Beyond B-cell depletion: do we need engineered T-cell therapeutics for immune-mediated glomerular diseases?",
+   "key": "บีเซลล์ พลาสมาเซลล์ และออโตแอนติบอดีที่ก่อให้เกิดโรคเป็นตัวการของโรคไตชนิดกลอเมอรูลาร์ที่เกิดจากภูมิคุ้มกันหลายชนิด และในปัจจุบันแอนติบอดีโมโนโคลนัลต้าน CD20 เป็นมาตรฐานการรักษาในโรคหลายชนิด แม้ว่าประสิทธิภาพของแอนติบอดีดังกล่าวจะแตกต่างกันไปในแต่ละโรค และในโรคไตอักเสบจากภูมิคุ้มกันชนิด IgA ริทูซิแมบยังไม่แสดงให้เห็นถึง…",
+   "key_en": "B cells, plasma cells and pathogenic autoantibodies drive several immune-mediated glomerular diseases, and anti-CD20 monoclonal antibodies are now standard of care in several of them, although their efficacy is uneven across diseases and, in IgA nephropathy, rituximab has not shown…",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "io",
+    "autoimmune",
+    "mab",
+    "modality"
+   ],
+   "points": [
+    "บีเซลล์ พลาสมาเซลล์ และออโตแอนติบอดีที่ก่อให้เกิดโรคเป็นตัวขับเคลื่อนโรคไตชนิดกลอเมอรูลาร์ที่เกิดจากภูมิคุ้มกันหลายโรค และในปัจจุบันแอนติบอดีโมโนโคลนัลต้าน CD20 เป็นมาตรฐานการรักษาในหลายโรค แม้ว่าประสิทธิภาพของแอนติบอดีดังกล่าวจะแตกต่างกันไปในแต่ละโรค และในโรคไตอักเสบจากอิมมูโนโกลบูลินเอ ริทูซิแมบก็ไม่แสดงให้เห็นถึงประโยชน์ทางคลินิก",
+    "อย่างไรก็ตาม การลดลงของเซลล์บีที่แสดง CD20 ในกระแสเลือดไม่ได้นำไปสู่การให้อภัยทางภูมิคุ้มกันที่ยั่งยืนเสมอไป: การดื้อต่อการรักษา การกลับมาเป็นโรคอีกครั้งหลังจากการฟื้นฟูเซลล์บี และการคงอยู่ของเซลล์ที่หลั่งแอนติบอดีซึ่งไม่มี CD20 ยังคงเป็นปัญหาที่ยังไม่ได้รับการแก้ไข",
+    "การรักษาด้วยทีเซลล์ที่ผ่านการดัดแปลงนำเสนอแนวทางในอนาคตที่แตกต่างกันสองแนวทางในเชิงแนวคิด",
+    "ทีเซลล์ที่มีตัวรับแอนติเจนแบบไคเมอริก (CAR) ที่มุ่งเป้าไปที่ CD19 และแอนติเจนการเจริญเติบโตของบีเซลล์ (BCMA) ทำให้เกิดการลดลงของเซลล์สายบีอย่างลึกซึ้งและยาวนานขึ้น โดยมีเป้าหมายเพื่อการรีเซ็ตระบบภูมิคุ้มกัน ซึ่งในที่นี้หมายถึงการลดลงอย่างลึกซึ้ง ตามด้วยการสร้างชุดเซลล์ที่ส่วนใหญ่เป็นเซลล์บริสุทธิ์ขึ้นใหม่ ซึ่งไม่เหมือนกับการฟื้นฟูความทนทานทางภูมิคุ้มกัน ในขณะที่ทีเซลล์ที่มีตัวรับแอนติบอดีแบบไคเมอริก (CAAR) และตัวกระตุ้นทีเซลล์ที่ใช้แอนติเจนตนเองมุ่งเน้นไปที่การเลือกสรร โดยกำจัด",
+    "ประสบการณ์ทางคลินิกกำลังขยายตัวอย่างรวดเร็วในโรคแพ้ภูมิตัวเองชนิดลูปัสเอริทีมาโตซัส (Systemic lupus erythematosus) และโรคไตอักเสบลูปัส (Lupus nephritis) ซึ่งการทดลองแบบบาสเก็ต (Basket trial) ระยะที่ 1/2a และการศึกษาผู้ป่วยเด็กแบบต่อเนื่อง (Paediatric case series) ได้บันทึกการอาการสงบโดยไม่ใช้ยาหลังการรักษาด้วยทีเซลล์ดัดแปลงด้วยตัวรับแอนติเจนไคเมอริก (CAR-T) ที่จำเพาะต่อ CD19 หลักฐานในโรคหลอดเลือดอักเสบที่เกี่ยวข้องกับ ANCA (ANCA-associated vasculitis) จำกัดอยู่กับผู้ป่วยแต่ละราย และในโรคไตอักเสบชนิดเยื่อบาง (Membranous nephropathy) โรคพอดอไซต์ (Podocytopathies) และโรคไตอักเสบชนิด IgA (IgA nephropathy) ยังคงเป็นข้อมูลทางพรีคลินิกเป็นส่วนใหญ่",
+    "ในบทความวิชาการนี้ เราโต้แย้งว่าประเด็นที่สำคัญที่สุดไม่ได้อยู่ที่ว่าการลดจำนวนเซลล์บีลงอย่างมากนั้นสามารถทำได้จริงทางเทคนิคหรือไม่ แต่ประเด็นอยู่ที่ว่าการลดจำนวนเซลล์บีลงอย่างมากนั้นมีความจำเป็นทางชีวภาพหรือไม่",
+    "แหล่งที่มา: Front Immunol (PubMed), 17/12/2026 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "B cells, plasma cells and pathogenic autoantibodies drive several immune-mediated glomerular diseases, and anti-CD20 monoclonal antibodies are now standard of care in several of them, although their efficacy is uneven across diseases and, in IgA nephropathy, rituximab has not shown clinical benefit.",
+    "Depletion of circulating CD20-positive B cells, however, does not invariably produce durable immunological remission: treatment resistance, relapse after B-cell reconstitution and persistence of antibody-secreting cells lacking CD20 remain unresolved problems.",
+    "Engineered T-cell therapeutics offer two conceptually different ways forward.",
+    "CD19- and B-cell maturation antigen (BCMA)-directed chimeric antigen receptor (CAR) T cells pursue greater depth and durability of B-lineage depletion, with the goal of an immune reset, used here to mean profound depletion followed by reconstitution of a predominantly naïve repertoire, which is not synonymous with restored immunological tolerance, whereas chimeric autoantibody receptor (CAAR) T cells and autoantigen-based T-cell engagers pursue selectivity, eliminating autoreactive clones while preserving protective humoral immunity.",
+    "Clinical experience is expanding rapidly in systemic lupus erythematosus and lupus nephritis, where a phase 1/2a basket trial and paediatric case series have documented drug-free remission after CD19 CAR-T therapy; evidence in ANCA-associated vasculitis is confined to individual patients, and in membranous nephropathy, podocytopathies and IgA nephropathy it remains largely preclinical.",
+    "In this Review we argue that the decisive question is not whether deeper B-cell depletion is technically achievable, but whether it is biologically necessary.",
+    "Source: Front Immunol (PubMed), 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "polymer-based-strategies-for-enhancing-antigen-cross-presentation",
+   "kind": "paper",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195424/",
+   "title": "กลยุทธ์ที่ใช้พอลิเมอร์เป็นพื้นฐานสำหรับการเพิ่มการนำเสนอแอนติเจนแบบครอส (cross-presentation) ในวัคซีนมะเร็ง",
+   "title_en": "Polymer-based strategies for enhancing antigen cross-presentation in tumor vaccines",
+   "key": "เนื้องอกชนิดก้อนเป็นสาเหตุของการเสียชีวิตจากโรคมะเร็งส่วนใหญ่ และยาต้านโปรตีนควบคุมภูมิคุ้มกัน (Checkpoint Inhibitor) ช่วยผู้ป่วยได้เพียงส่วนน้อย",
+   "key_en": "Solid tumors cause most cancer deaths, and checkpoint inhibitors benefit a minority of patients.",
+   "tags": [
+    "dc",
+    "io",
+    "research",
+    "vaccine",
+    "onc",
+    "mfg"
+   ],
+   "points": [
+    "เนื้องอกชนิดก้อนเป็นสาเหตุของการเสียชีวิตจากโรคมะเร็งส่วนใหญ่ และยาต้านโปรตีนควบคุมภูมิคุ้มกัน (Checkpoint Inhibitor) ช่วยผู้ป่วยได้เพียงส่วนน้อย",
+    "ในทางกลับกัน วัคซีนมะเร็งจะเพิ่มทีเซลล์ CD8+ ที่จำเพาะต่อเนื้องอกในรอยโรคที่มีการแทรกซึมต่ำ และแอนติเจนเปปไทด์หรือโปรตีนให้สูตรผสมที่เรียบง่ายและทนได้",
+    "การนำเสนอแบบครอส (Cross-presentation) ซึ่งโหลดแอนติเจนที่ถูกนำเข้าสู่เซลล์ไปยัง MHC คลาส I (MHC-I) สำหรับทีเซลล์ CD8+ เป็นตัวกำหนดขีดจำกัดสูงสุดของศักยภาพวัคซีน",
+    "ไลโซโซมย่อยสลายสิ่งที่เซลล์เดนไดรต์ดูดซับเข้าไปเป็นส่วนใหญ่ และการคัดแยก การหลบหนี และการบรรจุจะกำหนดสิ่งที่ไปถึงพื้นผิว",
+    "แอนติเจนที่ละลายได้และแอดจูแวนต์จะถูกกำจัดออกอย่างรวดเร็วและขาดความจำเพาะ ดังนั้นจึงไม่ค่อยเข้าถึงเซลล์เดียวกัน",
+    "นาโนวัสดุพอลิเมอร์มีผลต่อแต่ละขั้นตอนจากอนุภาคหนึ่ง เนื่องจากกระบวนการสังเคราะห์จะกำหนดโครงสร้าง สารเคมีบนพื้นผิว ความสามารถในการย่อยสลาย และฤทธิ์ในการปรับภูมิคุ้มกันอย่างเป็นอิสระ",
+    "แหล่งที่มา: Front Immunol (PubMed), 17/12/2026 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Solid tumors cause most cancer deaths, and checkpoint inhibitors benefit a minority of patients.",
+    "Tumor vaccines instead raise tumor-specific CD8+ T cells in poorly infiltrated lesions, and peptide or protein antigens give a simple, tolerable formulation.",
+    "Cross-presentation, which loads internalized antigen onto MHC class I (MHC-I) for CD8+ T cells, sets the ceiling on vaccine potency.",
+    "Lysosomes degrade much of what a dendritic cell takes up, and sorting, escape and loading set what reaches the surface.",
+    "Soluble antigen and adjuvant clear rapidly and lack selectivity, so they rarely reach the same cell.",
+    "Polymeric nanomaterials act on each step from one particle, because synthesis fixes architecture, surface chemistry, degradability and immunomodulatory activity independently.",
+    "Source: Front Immunol (PubMed), 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "extracellular-vesicles-from-immune-cells-for-therapy-guided",
+   "kind": "paper",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195402/",
+   "title": "เวสิเคิลนอกเซลล์จากเซลล์ภูมิคุ้มกันสำหรับการรักษาที่นำโดยกลไกและการประยุกต์ใช้ทางคลินิก",
+   "title_en": "Extracellular vesicles from immune cells for therapy guided by mechanisms and clinical application",
+   "key": "เวสิเคิลนอกเซลล์ (EVs) ที่ได้จากเซลล์ภูมิคุ้มกันมีบทบาท 2 ประการ ได้แก่ มีคุณสมบัติทางเภสัชวิทยาที่เชื่อมโยงกับเซลล์ต้นกำเนิด และมีความสามารถในการนำส่งสารรักษาโรค",
+   "key_en": "Immune cell-derived extracellular vesicles (EVs) have a dual role: they possess pharmacological properties linked to the donor cell and are capable of delivering therapeutic agents.",
+   "tags": [
+    "dc",
+    "io",
+    "research",
+    "onc",
+    "mfg"
+   ],
+   "points": [
+    "เวสิเคิลนอกเซลล์ (EVs) ที่ได้จากเซลล์ภูมิคุ้มกันมีบทบาท 2 ประการ ได้แก่ มีคุณสมบัติทางเภสัชวิทยาที่เชื่อมโยงกับเซลล์ต้นกำเนิด และมีความสามารถในการนำส่งสารรักษาโรค",
+    "เนื่องจากบทบาททั้งสองประการนี้ การเลือกผลิตภัณฑ์จึงเป็นเรื่องซับซ้อน เยื่อหุ้มเซลล์ที่ช่วยเพิ่มการนำส่งสารอาจส่งสัญญาณการอักเสบ สัญญาณการกดภูมิคุ้มกัน หรือสัญญาณการเกิดพังผืดได้เช่นกัน",
+    "บทความทบทวนนี้จะตรวจสอบว่ากลไกของโรค ความต้องการของเซลล์ผู้รับ และระยะการรักษา มีอิทธิพลต่อความเหมาะสมของการเตรียม EV ทางภูมิคุ้มกันสำหรับโรคที่มีการอักเสบ โรคหัวใจและหลอดเลือด โรคที่ต้องได้รับการซ่อมแซม โรคทางระบบประสาท และโรคมะเร็งอย่างไร",
+    "แนวทางของเราแยก EV ที่หลั่งออกมาตามธรรมชาติออกจาก EV ที่ดัดแปลงทางพันธุกรรม เวสิเคิลที่มีเยื่อหุ้มเซลล์เทียม และไฮบริด พร้อมทั้งแยกแยะหลักฐานเชิงประสิทธิภาพออกจากหลักฐานที่เชื่อมโยงกับแหล่งกำเนิดหรือการดัดแปลงเฉพาะ",
+    "การศึกษาที่อธิบายกลไกดังกล่าวเปิดเผยพื้นฐานของการคัดเลือกแบบมีเงื่อนไข: การควบคุมการกลับมาเกิดใหม่ของการบาดเจ็บของระบบภูมิคุ้มกันที่ควบคุมโดยแอนติเจน เซลล์เม็ดเลือดขาวชนิดไมอีลอยด์ที่ได้รับการปรับปรุงทางเมแทบอลิซึมเพื่อเพิ่มความไวต่ออินซูลิน และการดำเนินการซ่อมแซมที่จำกัดอยู่ในช่วงหลังการบาดเจ็บ และความต้องการที่แตกต่างกันสำหรับการทำลายเซลล์มะเร็งเมื่อเทียบกับการกระตุ้นภูมิคุ้มกันของร่างกายเจ้าของ",
+    "การเปรียบเทียบโปรโตคอลเน้นให้เห็นถึงปัญหาที่เกิดขึ้นอย่างต่อเนื่อง เช่น การระบุผลลัพธ์ในแบบจำลองการป้องกันโรค การเปรียบเทียบยาที่ซับซ้อนขึ้นเนื่องจากวิธีการบริหารยา และสูตรยาที่ขาดการควบคุมสำหรับสารพาหะที่ว่างเปล่า",
+    "แหล่งที่มา: Front Immunol (PubMed), 17/12/2026 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Immune cell-derived extracellular vesicles (EVs) have a dual role: they possess pharmacological properties linked to the donor cell and are capable of delivering therapeutic agents.",
+    "Due to this dual role, selecting a product is complex-a membrane that enhances cargo delivery might also transmit inflammatory, immunosuppressive, or profibrotic signals.",
+    "This review examines how the disease mechanism, the requirements of recipient cells, and the treatment stage influence the suitability of an immune EV preparation for inflammatory, cardiometabolic, reparative, neurological, and malignant diseases.",
+    "Our approach separates naturally secreted EVs from engineered versions, artificial membrane vesicles, and hybrids, while also distinguishing evidence of efficacy from evidence tied to a specific source or modification.",
+    "Studies that explain the mechanism reveal the fundamentals of conditional selection: regulation of immune injury recurrence directed by antigens, metabolically optimized myeloid donors for enhancing insulin sensitivity, and reparative actions confined to a post-injury period, and distinct needs for destroying tumor cells compared to activating host immunity.",
+    "Protocol comparisons highlight ongoing issues, such as attributing outcomes in disease prevention models, drug comparisons complicated by administration methods, and formulations lacking controls for empty carriers.",
+    "Source: Front Immunol (PubMed), 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "gsk-caps-2026-m-a-run-with-up",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Fierce Biotech",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFBvQU9TQm5rbEp2SUh2TTYwQktLOGdyb2Y3UVpidzVfYUVfWVJHZTFYbVBsaG0tZXdtbDBacmNaQ05qY3JOZEFxd2RIRklfS3hheXNnTnZnWC1iRGtyelVZTWJSUm5KQS1KUS1JUjJFTlRDbF9GQzZzbTNLemM4RGIzYkl3cUpMTUZwUFYwSjdRMHpU?oc=5",
+   "title": "GSK ปิดท้ายการควบรวมกิจการและซื้อกิจการในปี 2026 ด้วยข้อตกลงยาสำหรับระบบทางเดินหายใจแบบไบสเปซิฟิกมูลค่าสูงสุด $1.4 พันล้าน",
+   "title_en": "GSK caps 2026 M&A run with up to $1.4B respiratory bispecific deal",
+   "key": "GSK ปิดท้ายการควบรวมกิจการและซื้อกิจการในปี 2026 ด้วยข้อตกลงยาสำหรับระบบทางเดินหายใจแบบไบสเปซิฟิกมูลค่าสูงสุด $1.4 พันล้าน",
+   "key_en": "GSK caps 2026 M&A run with up to $1.4B respiratory bispecific deal",
+   "tags": [
+    "mab",
+    "modality",
+    "deal"
+   ],
+   "points": [
+    "GSK ปิดท้ายปี 2026 ด้วยการควบรวมกิจการและซื้อกิจการมูลค่าสูงสุด $1.4 พันล้านจากข้อตกลงเกี่ยวกับยาบำบัดโรคทางเดินหายใจแบบไบสเปซิฟิก",
+    "แหล่งที่มา: Fierce Biotech, 17 ธันวาคม 2026 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "GSK caps 2026 M&A run with up to $1.4B respiratory bispecific deal.",
+    "Source: Fierce Biotech, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "jumpstarting-antitumor-immunity-in-glioblastoma-with-precision-engineered",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Wyss Institute at Harvard",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTUV3M19IRDBVcmo1RmRZZVpoQXJra0dxNXQ0WDB5VDJ1LU1aZEVDblhGcGFZT2dpRDVTTE5rYjJYYmMyVXJoeHlGeFFObWhmVFNSVXoyTVA3UUgyTUZhcVZSVlFIX2pfNkxRTmQ2RmlnZ2V6M1RZMHVUdzVncVd6ZmRuVnMtRnlhT1pFMUtQOXd2RjI3aHBJUWczNGN3NElReEMwXzFPTVZJTXdSaDNxRVdEYW14eTJyRmM3TmdHMkFYUUsxbjY5YkFwbmNPNE9ZM0dudFhtTnBidVh4NGhGOA?oc=5",
+   "title": "การกระตุ้นภูมิคุ้มกันต้านเนื้องอกในโรคมะเร็งสมองชนิดไกลโอบลาสโตมาด้วยวัสดุชีวภาพที่ออกแบบมาอย่างแม่นยำเพื่อใช้ในการรักษาด้วยเคมีบำบัดร่วมกับการรักษาด้วยภูมิคุ้มกันบำบัด",
+   "title_en": "Jumpstarting antitumor immunity in glioblastoma with precision-engineered chemoimmunotherapy-delivering biomaterials",
+   "key": "การกระตุ้นภูมิคุ้มกันต้านเนื้องอกในโรคมะเร็งสมองชนิดไกลโอบลาสโตมาด้วยวัสดุชีวภาพที่ออกแบบมาอย่างแม่นยำเพื่อใช้ในการรักษาด้วยเคมีบำบัดร่วมกับการรักษาด้วยภูมิคุ้มกันบำบัด",
+   "key_en": "Jumpstarting antitumor immunity in glioblastoma with precision-engineered chemoimmunotherapy-delivering biomaterials",
+   "tags": [
+    "dc",
+    "io",
+    "onc"
+   ],
+   "points": [
+    "การกระตุ้นภูมิคุ้มกันต้านเนื้องอกในโรคมะเร็งสมองชนิดไกลโอบลาสโตมาด้วยวัสดุชีวภาพที่ออกแบบมาอย่างแม่นยำเพื่อนำส่งเคมีบำบัดร่วมกับภูมิคุ้มกันบำบัด",
+    "แหล่งที่มา: สถาบันวิสส์แห่งมหาวิทยาลัยฮาร์วาร์ด, 17 ธันวาคม 2026 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Jumpstarting antitumor immunity in glioblastoma with precision-engineered chemoimmunotherapy-delivering biomaterials.",
+    "Source: Wyss Institute at Harvard, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "car-dc1s-drive-polyclonal-neoantigen-specific-immunity",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/s41586-026-11413-7",
+   "title": "CAR-DC1s กระตุ้นภูมิคุ้มกันจำเพาะต่อแอนติเจนใหม่ชนิดโพลีโคลนัล",
+   "title_en": "CAR-DC1s drive polyclonal neoantigen-specific immunity",
+   "key": "การรักษาด้วยเซลล์ที่มีรีเซพเตอร์จดจำแอนติเจนแบบไคเมอริก (CAR) โดยปกติจะมุ่งเป้าไปที่แอนติเจนชนิดเดียว ซึ่งจำกัดการจดจำและเอื้อต่อการหลบหนีของเนื้องอก1–3",
+   "key_en": "Chimeric antigen receptor (CAR) cell therapies typically target single antigens, limiting recognition and favouring tumour escape1–3.",
+   "tags": [
+    "io"
+   ],
+   "points": [
+    "การรักษาด้วยเซลล์ที่มีรีเซพเตอร์จดจำแอนติเจนแบบไคเมอริก (CAR) โดยปกติจะมุ่งเป้าไปที่แอนติเจนชนิดเดียว ซึ่งจำกัดการจดจำและเอื้อต่อการหลบหนีของเนื้องอก1–3",
+    "ในทางกลับกัน เซลล์เดนไดรต์แบบดั้งเดิมชนิดที่ 1 (DC1) มีความเชี่ยวชาญในการกระตุ้นการตอบสนองของทีเซลล์ที่หลากหลาย4–7 แต่ขาดสัญญาณที่มาจากเชื้อโรคซึ่งจำเป็นต่อการกระตุ้นอย่างรุนแรง8 ในเนื้องอกที่เกิดจาก ‘ตัวตน’",
+    "ความพยายามในการเชื่อมต่อสัญญาณดังกล่าวโดยใช้ CAR ใน DC1 ถูกขัดขวางบางส่วนโดยข้อจำกัดที่จำเพาะต่อสายพันธุ์ในการทำให้เกิดการแสดงออกบนพื้นผิวของ CAR ที่เสถียรและมีระดับสูง",
+    "ในที่นี้ เราแสดงให้เห็นว่าการแทนที่ชิ้นส่วนแอนติบอดีแบบดั้งเดิมด้วยนาโนบอดีแบบโดเมนเดียวช่วยเอาชนะข้อจำกัดเฉพาะของ DC1 นี้ได้ และช่วยให้สามารถสร้างรีเซพเตอร์ที่มุ่งเป้าไปยังเนื้องอกที่มีความหนาแน่นบนพื้นผิวสูงได้",
+    "เราได้พัฒนาตัวรับที่เชื่อมโยงการจับกับเนื้องอกเข้ากับการส่งสัญญาณของตัวรับที่คล้ายกับทอลล์ โดยการเพิ่มประสิทธิภาพองค์ประกอบที่ได้จาก TLR4 ภายในโครงสร้างนี้อย่างเป็นระบบ ซึ่งช่วยเพิ่มการกระตุ้น การจับ และการนำเสนอแบบครอสของแอนติเจนภายในร่างกายได้อย่างชัดเจน",
+    "ในแบบจำลองซาร์โคมาแบบ syngeneic ที่มีความหลากหลาย CAR-DC1 กระตุ้นการต่อต้านเนื้องอกอย่างสมบูรณ์และหน่วยความจำที่คงทน",
+    "แหล่งที่มา: Nature, 16/12/2026 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Chimeric antigen receptor (CAR) cell therapies typically target single antigens, limiting recognition and favouring tumour escape1–3.",
+    "Conversely, type 1 conventional dendritic cells (DC1s) are specialized to cross-prime diverse T cell responses4–7, but lack the pathogen-derived signals required for strong activation8 in ‘self’-derived tumours.",
+    "Efforts to hard-wire such signals using CARs in DC1s have been hindered in part by a lineage-specific limitation in achieving stable, high-level CAR surface expression.",
+    "Here we show that replacing conventional antibody fragments with single-domain nanobodies overcomes this DC1-specific constraint and enables construction of tumour-targeted receptors with high surface density.",
+    "By systematically optimizing TLR4-derived elements within this scaffold, we developed a receptor that couples tumour engagement to Toll-like receptor signalling, markedly enhancing activation, capture and cross-presentation of endogenous antigens.",
+    "In a heterogeneous syngeneic sarcoma model, CAR-DC1s induce complete tumour rejection and durable memory.",
+    "Source: Nature, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "mass-manufacturable-448-gbps-class-monolithic-germanium-photodetectors",
+   "kind": "mfg",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/s41586-026-11314-9",
+   "title": "โฟโตดีเทคเตอร์แบบโมโนลิธิกที่ทำจากเจอร์เมเนียมระดับ 448 Gbps ที่สามารถผลิตได้จำนวนมาก",
+   "title_en": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors",
+   "key": "โฟโตดีเทคเตอร์แบบเยอรมาเนียมบนซิลิคอนที่เข้ากันได้กับการหล่อโลหะสามารถส่งข้อมูลได้ด้วยอัตราความเร็วสูงสุด 520 Gbps โดยผสมผสานแบนด์วิดท์ ประสิทธิภาพควอนตัม และความทนทานต่อกำลังแสงที่ยอดเยี่ยมสำหรับการสื่อสารด้วยแสงความเร็วสูงยุคใหม่",
+   "key_en": "A foundry-compatible germanium-on-silicon photodetector achieves data rates up to 520 Gbps, combining exceptional bandwidth, quantum efficiency and optical-power tolerance for next-generation high-speed optical communications.",
+   "tags": [
+    "mfg"
+   ],
+   "points": [
+    "โฟโตดีเทคเตอร์แบบเยอรมาเนียมบนซิลิคอนที่เข้ากันได้กับการหล่อโลหะสามารถส่งข้อมูลได้ด้วยอัตราความเร็วสูงสุด 520 Gbps โดยผสมผสานแบนด์วิดท์ ประสิทธิภาพควอนตัม และความทนทานต่อกำลังแสงที่ยอดเยี่ยมสำหรับการสื่อสารด้วยแสงความเร็วสูงยุคใหม่",
+    "แหล่งที่มา: Nature, 16/12/2026 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "A foundry-compatible germanium-on-silicon photodetector achieves data rates up to 520 Gbps, combining exceptional bandwidth, quantum efficiency and optical-power tolerance for next-generation high-speed optical communications.",
+    "Source: Nature, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "neglected-carbon-leakage-across-global-metal-recycling-supply",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/s41586-026-11371-0",
+   "title": "การรั่วไหลของคาร์บอนที่ถูกละเลยทั่วทั้งห่วงโซ่อุปทานการรีไซเคิลโลหะทั่วโลก",
+   "title_en": "Neglected carbon leakage across global metal recycling supply chains",
+   "key": "แม้ว่าการผลิตทุติยภูมิโดยทั่วไปจะปล่อยก๊าซคาร์บอนน้อยกว่าการผลิตปฐมภูมิ4–6 แต่การติดตามการปล่อยก๊าซไปยังแหล่งกำเนิดทางภูมิศาสตร์และภาคส่วนต่างๆ ทั่วโลกอาจเผยให้เห็นการโยกย้ายข้ามพรมแดนอย่างมีนัยสำคัญ7,8",
+   "key_en": "Although secondary production generally emits less carbon than primary production4–6, tracing emissions to their geographic and sectoral origins across the globe might reveal substantial cross-border displacement7,8.",
+   "tags": [
+    "mfg"
+   ],
+   "points": [
+    "แม้ว่าการผลิตทุติยภูมิโดยทั่วไปจะปล่อยก๊าซคาร์บอนน้อยกว่าการผลิตปฐมภูมิ4–6 แต่การติดตามการปล่อยก๊าซไปยังแหล่งกำเนิดทางภูมิศาสตร์และภาคส่วนต่างๆ ทั่วโลกอาจเผยให้เห็นการโยกย้ายข้ามพรมแดนอย่างมีนัยสำคัญ7,8",
+    "ในที่นี้ เราใช้ข้อมูลจากปี 2017 ซึ่งเป็นข้อมูลล่าสุดที่มีอยู่เกี่ยวกับการค้าโลหะและการรีไซเคิลทั่วโลกใน 160 ภูมิภาค และแสดงให้เห็นว่าการรีไซเคิลโลหะทั่วโลกก่อให้เกิดก๊าซเรือนกระจก 1,171.1 ล้านตัน CO2-eq (ช่วงความไม่แน่นอน 90% อยู่ที่ 1,084.3–1,263.4) ในปี 2017",
+    "การปล่อยก๊าซเรือนกระจก 23.9–40.8% เกิดขึ้นนอกภูมิภาคที่ดำเนินการรีไซเคิลเสร็จสิ้นแล้ว ทั้งนี้ขึ้นอยู่กับประเภทของโลหะ",
+    "ประเทศในยุโรปเป็นศูนย์กลางการรีไซเคิลที่สำคัญ ในขณะที่การปล่อยก๊าซเรือนกระจกต้นน้ำที่เกี่ยวข้องมักเกิดขึ้นที่อื่น เช่น ภาควัสดุของอินเดียที่สนับสนุนเหล็กและเหล็กกล้ารีไซเคิลของอิตาลี",
+    "ผลการศึกษาของเราชี้ให้เห็นว่าประโยชน์ด้านสภาพภูมิอากาศจากการรีไซเคิลไม่ได้ขึ้นอยู่กับการทดแทนการผลิตวัตถุดิบปฐมภูมิเท่านั้น แต่ยังขึ้นอยู่กับการลดการปล่อยก๊าซคาร์บอนไดออกไซด์ในห่วงโซ่อุปทานทั่วโลกที่สนับสนุนการรีไซเคิลด้วย",
+    "จำเป็นต้องมีการดำเนินการเชิงรุกที่ประสานงานกันโดยเฉพาะสำหรับผู้มีส่วนได้ส่วนเสีย เพื่อลดการรั่วไหลของคาร์บอนที่เกี่ยวข้องกับการรีไซเคิลในโลหะทุกชนิด",
+    "แหล่งที่มา: Nature, 16/12/2026 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Although secondary production generally emits less carbon than primary production4–6, tracing emissions to their geographic and sectoral origins across the globe might reveal substantial cross-border displacement7,8.",
+    "Here we use data from 2017, the latest available data for global metal trade and recycling across 160 regions, and show that global metal recycling generates 1,171.1 Mt CO2-eq (90% uncertainty range 1,084.3–1,263.4) in 2017.",
+    "Depending on the metal category, 23.9–40.8% of emissions occur outside the regions in which recycling is completed.",
+    "European countries are major recycling hubs, whereas associated upstream emissions often occur elsewhere, with, for example, the materials sector of India supporting recycled iron and steel of Italy.",
+    "Our findings suggest that the climate benefits of recycling depend not only on replacing primary production but also on decarbonizing the global supply chains that support recycling.",
+    "Coordinated stakeholder-specific interventions are needed to reduce recycling-related carbon leakage across metals.",
+    "Source: Nature, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "tgf-blockade-overcomes-braf-mek-inhibitor-resistance-in",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "07:00",
+   "source": "Nature Cancer",
+   "url": "https://www.nature.com/articles/s43018-026-01294-0",
+   "title": "การยับยั้ง TGFβ ช่วยเอาชนะการดื้อต่อยาต้าน BRAF/MEK ในมะเร็งต่อมไทรอยด์ชนิดอะนาพลาสติกที่มีการกลายพันธุ์ของยีน BRAF พร้อมกับภาวะการสร้างเม็ดเลือดแบบโคลน",
+   "title_en": "TGFβ blockade overcomes BRAF/MEK inhibitor resistance in BRAF -mutant anaplastic thyroid cancer with clonal hematopoiesis",
+   "key": "มะเร็งต่อมไทรอยด์ชนิดอนาพลาสติก (ATC) ที่กลายพันธุ์เป็น BRAFV600E เป็นมะเร็งร้ายแรงที่ยาต้าน BRAF/MEK (BRAF/MEKi) แบบผสมผสานอาจให้ประโยชน์ทางการรักษาได้",
+   "key_en": "BRAFV600E-mutant anaplastic thyroid cancers (ATCs) are aggressive malignancies in which combined BRAF/MEK inhibitors (BRAF/MEKi) can offer a therapeutic benefit.",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "มะเร็งต่อมไทรอยด์ชนิดอนาพลาสติก (ATC) ที่กลายพันธุ์เป็น BRAFV600E เป็นมะเร็งร้ายแรงที่ยาต้าน BRAF/MEK (BRAF/MEKi) แบบผสมผสานอาจให้ประโยชน์ทางการรักษาได้",
+    "อย่างไรก็ตาม อัตราการรอดชีวิตโดยรวมยังคงต่ำ",
+    "ATC มีลักษณะเฉพาะที่การแทรกซึมของมาโครฟาจจำนวนมาก และส่วนใหญ่ส่งผลกระทบต่อบุคคลที่มีอายุมากกว่า ซึ่งมีอัตราการเกิดการสร้างเม็ดเลือดแบบโคลนที่มีการกลายพันธุ์ของ TET2 (CH) สูงกว่า",
+    "อย่างไรก็ตาม บทบาทของโคลนที่มีการกลายพันธุ์ของ CH ต่อชีววิทยาของเนื้องอกชนิดก้อน การพยากรณ์โรค และการตอบสนองต่อการรักษา ยังคงไม่ชัดเจน",
+    "ในที่นี้ เราแสดงให้เห็นว่า CH ที่กลายพันธุ์ TET2 มีความเข้มข้นในสภาวะแวดล้อมจุลภาคของเนื้องอกในผู้ป่วยที่มีเนื้องอกชนิดก้อน และเกี่ยวข้องกับการพยากรณ์โรคที่ไม่พึงประสงค์ในโรคมะเร็งบางชนิด รวมถึง ATC",
+    "จากการใช้แบบจำลองหนูที่ผ่านการดัดแปลงพันธุกรรมที่มีทั้ง CH และ ATC ร่วมกัน เราพบว่ามาโครฟาจที่มีการกลายพันธุ์ของ Tet2 มีจำนวนเพิ่มขึ้นใน ATC ที่มีการกลายพันธุ์ของ BrafV600E ซึ่งการแสดงออกที่มากเกินไปของลิแกนด์ในกลุ่ม TGFβ ของมาโครฟาจเหล่านี้เป็นสื่อกลางของภาวะดื้อยา BRAF/MEKi",
+    "แหล่งที่มา: Nature Cancer, 16-12-2026 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "BRAFV600E-mutant anaplastic thyroid cancers (ATCs) are aggressive malignancies in which combined BRAF/MEK inhibitors (BRAF/MEKi) can offer a therapeutic benefit.",
+    "However, overall survival remains poor.",
+    "ATCs are characterized by extensive macrophage infiltration and predominantly affect older individuals, who have a higher prevalence of TET2-mutant clonal hematopoiesis (CH).",
+    "Yet, the contribution of CH-mutant clones to solid tumor biology, prognosis and therapeutic response remains unclear.",
+    "Here we show that TET2-mutant CH is enriched in the tumor microenvironment of individuals with solid tumors and associated with adverse prognosis in specific cancer types, including ATC.",
+    "Using genetically engineered mouse models of concurrent CH and ATC, we find that Tet2-mutant macrophages are enriched in BrafV600E-mutant ATCs, where their TGFβ-family ligand overexpression mediates BRAF/MEKi resistance.",
+    "Source: Nature Cancer, 2026-12-16. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
    "id": "mar-a-lamas-nominated-as-new-executive-director",
    "kind": "news",
    "date": "2026-12-16",

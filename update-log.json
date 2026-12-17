@@ -1,7 +1,7 @@
 {
- "run": "2026-12-17T01:55:50+07:00",
+ "run": "2026-12-17T10:13:55+07:00",
  "slot": "07:00",
- "since": "2026-12-16T01:55+07:00",
+ "since": "2026-12-16T10:13+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -16,17 +16,17 @@
   "BioPharma Dive": {
    "ok": true,
    "entries": 10,
-   "kept": 2
+   "kept": 3
   },
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 9
+   "kept": 6
   },
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 6
+   "kept": 4
   },
   "BioSpace": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 71,
-   "kept": 9
+   "entries": 73,
+   "kept": 10
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 18
+   "kept": 13
   },
   "Google News: CGT": {
    "ok": true,
@@ -50,7 +50,7 @@
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 3,
+   "entries": 4,
    "kept": 0
   },
   "Nature": {
@@ -86,27 +86,27 @@
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 7
+   "kept": 6
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 23,
-   "kept": 6
+   "entries": 22,
+   "kept": 7
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 20,
-   "kept": 11
+   "entries": 22,
+   "kept": 15
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 9,
-   "kept": 8
+   "entries": 10,
+   "kept": 9
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 52,
-   "kept": 36
+   "entries": 49,
+   "kept": 35
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
@@ -116,21 +116,21 @@
   "Google News: AI drug discovery": {
    "ok": true,
    "entries": 12,
-   "kept": 2
+   "kept": 1
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 54,
-   "kept": 19
+   "entries": 53,
+   "kept": 14
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 53,
-   "kept": 19
+   "entries": 56,
+   "kept": 20
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 34,
+   "entries": 37,
    "kept": 1
   },
   "Google News: Thai pharma": {
@@ -141,7 +141,7 @@
   "Google News: biosimilar": {
    "ok": true,
    "entries": 49,
-   "kept": 8
+   "kept": 11
   },
   "PubMed: car-t": {
    "ok": true,
@@ -165,21 +165,21 @@
   }
  },
  "translator": "machine",
- "candidates": 243,
+ "candidates": 237,
  "added": 12,
  "translation_failures": 0,
  "new_ids": [
-  "mar-a-lamas-nominated-as-new-executive-director",
-  "adicet-cuts-staff-gives-up-on-autoimmune-cell",
-  "absci-dips-on-noisy-hair-loss-data-capricor",
-  "ai-bio-terray-raises-157m-series-c-from",
-  "harmony-to-buy-neurelis-and-commercial-epilepsy-drug",
-  "more-than-1m-medicare-users-got-glp-1s",
-  "stat-medicare-s-obesity-drug-pilot-is-taking",
-  "stat-gsk-hungry-for-data-to-fuel-ai",
-  "autoantibody-bound-extracellular-mda5-filaments-on-line-rna",
-  "gene-therapy-improves-signs-of-a-severe-genetic",
-  "tdp-43-toxic-gain-of-function-links-als",
-  "trex1-mislocalization-enables-protac-therapy-for-a-genetic"
+  "gsk-gains-copd-drug-in-buyout-of-stealthy",
+  "lilly-devoted-billions-to-m-a-this-year",
+  "car-dc1s-drive-polyclonal-neoantigen-specific-immunity",
+  "mass-manufacturable-448-gbps-class-monolithic-germanium-photodetectors",
+  "neglected-carbon-leakage-across-global-metal-recycling-supply",
+  "crosstalk-between-cancer-associated-fibroblasts-and-natural-killer",
+  "beyond-b-cell-depletion-do-we-need-engineered",
+  "polymer-based-strategies-for-enhancing-antigen-cross-presentation",
+  "extracellular-vesicles-from-immune-cells-for-therapy-guided",
+  "tgf-blockade-overcomes-braf-mek-inhibitor-resistance-in",
+  "gsk-caps-2026-m-a-run-with-up",
+  "jumpstarting-antitumor-immunity-in-glioblastoma-with-precision-engineered"
  ]
 }
