@@ -111,8 +111,8 @@ FEEDS = [
     ("Google News: NSTDA / BIOTEC", gnews_th('สวทช. OR ไบโอเทค OR BIOTEC (วิจัย OR วัคซีน OR ยา OR เทคโนโลยีชีวภาพ)'), "news", ["asia"], False, 5),
     ("Google News: Prachachat health", gnews_th('site:prachachat.net (ยา OR วัคซีน OR เภสัช OR โรงพยาบาล OR ไบโอเทค)'), "news", ["asia"], False, 4),
     # ---- Primary sources: company press releases ----
-    ("GlobeNewswire: biotech", "https://www.globenewswire.com/RssFeed/industry/4573-Biotechnology/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Biotechnology", None, [], True, 4),
-    ("GlobeNewswire: pharma", "https://www.globenewswire.com/RssFeed/industry/4577-Pharmaceuticals/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Pharmaceuticals", None, [], True, 4),
+    # GlobeNewswire's own RSS answers 403 to GitHub Actions, so it is read through Google News.
+    ("Google News: GlobeNewswire", gnews("site:globenewswire.com (biotech OR therapeutics OR pharmaceuticals) (trial OR FDA OR approval OR data)"), None, [], True, 4),
     ("Google News: Business Wire", gnews("site:businesswire.com (biotech OR therapeutics OR pharmaceuticals) (trial OR FDA OR approval)"), None, [], True, 4),
     # ---- Preprints (NOT peer reviewed: tagged "preprint" and labelled in the summary) ----
     ("medRxiv: oncology", "https://connect.medrxiv.org/medrxiv_xml.php?subject=Oncology", "paper", ["preprint", "research"], True, 3),
@@ -494,6 +494,8 @@ def collect_feeds(log, since):
             matched = set(tag_item(text, []))
             if need_topic and not matched & TOPIC_TAGS:
                 continue
+            if name == "MHRA" and re.match(r"Class \d+ Medicines? (Recall|Defect)|Company[- ]led|Field Safety", title, re.I):
+                continue  # routine batch recalls and defect notices
             if name.startswith("Nature"):
                 if re.match(r"(Author|Publisher)? ?Correction|Retraction|Addendum|Erratum|Expression of Concern", title, re.I):
                     continue
