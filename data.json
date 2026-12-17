@@ -3,6 +3,435 @@
  "next_update": "2026-12-18",
  "items": [
   {
+   "id": "chmp-backs-moderna-flu-vaccine-approval",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "PharmaTimes",
+   "url": "https://pharmatimes.com/news/chmp-backs-moderna-flu-vaccine-approval/",
+   "title": "CHMP สนับสนุนการอนุมัติวัคซีนไข้หวัดใหญ่ Moderna",
+   "title_en": "CHMP backs Moderna flu vaccine approval",
+   "key": "ความคิดเห็นเชิงบวกสำหรับการฉีดไข้หวัดใหญ่ mRNA ครั้งแรก",
+   "key_en": "Positive opinion for first mRNA flu jab",
+   "tags": [
+    "vaccine",
+    "reg"
+   ],
+   "points": [
+    "ความคิดเห็นเชิงบวกสำหรับการฉีดไข้หวัดใหญ่ mRNA ครั้งแรก",
+    "ที่มา: PharmaTimes, 17-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Positive opinion for first mRNA flu jab",
+    "Source: PharmaTimes, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "japan-s-ruling-coalition-seeks-extra-funding-for",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "NAVLIN DAILY",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXV5VlhNTlQ1dkFjbXlVV3hDb1lLR04wR183cXEwc2lVWjlzOEdHcmMtN2dwUnZEZDR5N3hmV01JaUh6ZGZSQlptbTE3V3ZMWl9kWHlZeThtUFg1MTVEOTZNTFNQd2pmR1M0TzZ3LWUxa0Q0ckNub2daa2RwbFpvSmlzOERoYVpZMGR5TGdGeXdaanUzc3pkdkl5UGtnclpwWWxRTnVfSml0eXJrenltTQ?oc=5",
+   "title": "กลุ่มผู้ปกครองของญี่ปุ่นแสวงหาเงินทุนพิเศษสำหรับมาตรการกำหนดราคา MFN",
+   "title_en": "Japan’s Ruling Coalition Seeks Extra Funding for MFN Pricing Measures",
+   "key": "กลุ่มผู้ปกครองของญี่ปุ่นแสวงหาเงินทุนพิเศษสำหรับมาตรการกำหนดราคา MFN",
+   "key_en": "Japan’s Ruling Coalition Seeks Extra Funding for MFN Pricing Measures",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "กลุ่มผู้ปกครองของญี่ปุ่นแสวงหาเงินทุนพิเศษสำหรับมาตรการกำหนดราคา MFN",
+    "ที่มา: NAVLIN DAILY, 17-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Japan’s Ruling Coalition Seeks Extra Funding for MFN Pricing Measures.",
+    "Source: NAVLIN DAILY, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "running-trials-across-china-and-europe-a-biocentury",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "BioCentury",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcnhxY1NidEI5VHFWd01sUE1mck5scFYyWERVR25wTVdTOVdIUFduQXhmS05uYm14eDdWOW5peHh4bGhaYWZYQ3JDRVZRMmNqb0ZjaVU3VU1SN3hpcnZiYjVlT2QwY2o0b1g4V2pWXzFWQ2tJd2VJaDY0RzQwNnE4b2RLZFVzNHlMeFpxbTdIZG1sc3BEc3hNZms5RXU1aE1xV2RN?oc=5",
+   "title": "ดำเนินการทดลองทั่วประเทศจีนและยุโรป — พอดแคสต์ BioCentury",
+   "title_en": "Running trials across China and Europe — a BioCentury podcast",
+   "key": "ดำเนินการทดลองทั่วประเทศจีนและยุโรป — พอดแคสต์ BioCentury",
+   "key_en": "Running trials across China and Europe — a BioCentury podcast",
+   "tags": [
+    "asia"
+   ],
+   "points": [
+    "ดำเนินการทดลองทั่วประเทศจีนและยุโรป — พอดแคสต์ BioCentury",
+    "ที่มา: BioCentury, 17-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Running trials across China and Europe — a BioCentury podcast.",
+    "Source: BioCentury, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "canada-singapore-collaboration-brings-ai-quantum-ecosystems-together",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "BioSpectrum Asia",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZzJmcnhXcXlUcWFtSzRPejltWEFadExPOVRyLUNfZmtsZW9hdHdiWXRTRGp5dWNDeHUybnBGODE5WmZGc0c0ejJyZGpvOC02QVZjNXFmSEpwN2VrY0NSazFpVUlGd0g2UUZWdnE4NC1Yd1hKNWIwRU9LT0tVOU81VTI5UnpOY0VZRXktbUF5MTcyNm5ocTJQUlh4V2RIaGVqdXlZTnVGUl9nOFZQRmpyZndaVE0xaE1BZjVyX0w4SnhneXlqNmR6MFBCdXptNVFVQnhPRlVrcVJORlNRMDJLVVZFNjBWRTVlaVFn?oc=5",
+   "title": "ความร่วมมือระหว่างแคนาดา-สิงคโปร์นำระบบนิเวศ AI และควอนตัมมารวมกันเพื่อเร่งการค้นหายาใหม่",
+   "title_en": "Canada–Singapore collaboration brings AI & quantum ecosystems together to expedite search for new medicines",
+   "key": "ความร่วมมือระหว่างแคนาดา-สิงคโปร์นำระบบนิเวศ AI และควอนตัมมารวมกันเพื่อเร่งการค้นหายาใหม่",
+   "key_en": "Canada–Singapore collaboration brings AI & quantum ecosystems together to expedite search for new medicines",
+   "tags": [
+    "asia",
+    "ai",
+    "deal"
+   ],
+   "points": [
+    "ความร่วมมือระหว่างแคนาดา-สิงคโปร์นำระบบนิเวศ AI และควอนตัมมารวมกันเพื่อเร่งการค้นหายาใหม่",
+    "ที่มา: BioSpectrum Asia, 2026-12-17 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Canada–Singapore collaboration brings AI & quantum ecosystems together to expedite search for new medicines.",
+    "Source: BioSpectrum Asia, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "maha-fda-suspends-52-manufacturing-licences-seizes-stock",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "pharma.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdkt5WVlnMDNFWklUYVJKYTBzaUl3YjNGeUtBOVJfTTlERWhQTlhod28yY3BvSWFrcDVULWU1SE1Gcy1NX29tQVd3cDhCWERJWDQtTWlCVFFWMUZJVkRwenZvYzd1eDVialllbTR1R1RWX1d0UTFZMUFpSU9jRTNLRE9qZlFsb0dudG4xd3hKNTJjbTNFNUM5dnYxMERJNjdxYVYzTzhVWWxrRG0zOV9PQVk3OEV2RkZ2ZWxWb05PMzJFTTh4Q3RjZlZmUXVHZWJlVE9mRGFTT0lUTkVVbGw00gHkAUFVX3lxTE1yMGs5OEp5YW1fSUtJbWlWRS10N2RFa3VGZ1N6M2pfYUNDR0xEblNyNnlwT21hZ3hXNGJDenNBTlVkeXB3SUNUNUptcTRKT1pqN051aHhzWDVHVC1SUjc0Y3BsSEItbmhmcl9OZXI4Sl9aeVc5UFVtZTdGdldoRzY0eEZiRVBLLXhXenV1VGdVTDVmRmlpWEJKQ0o3NTJEMmFpOE1wTHlPaXNWYUVIdjZFeWVZdG5kV0JsUEVKN0EtN01UdUZUbFVOUEdmMEFWb3JTbmRSSTJWekgycUs4TldTeE1XSA?oc=5",
+   "title": "มาฮา อย. ระงับใบอนุญาตผลิต 52 ฉบับ; ยึดหุ้นมูลค่า ₹2.9 cr",
+   "title_en": "Maha FDA suspends 52 manufacturing licences; seizes stock worth ₹2.9 cr",
+   "key": "มาฮา อย. ระงับใบอนุญาตผลิต 52 ฉบับ; ยึดหุ้นมูลค่า ₹2.9 cr",
+   "key_en": "Maha FDA suspends 52 manufacturing licences; seizes stock worth ₹2.9 cr",
+   "tags": [
+    "asia",
+    "fda",
+    "reg",
+    "mfg"
+   ],
+   "points": [
+    "มาฮา อย. ระงับใบอนุญาตผลิต 52 ฉบับ; ยึดหุ้นมูลค่า ₹2.9 cr.",
+    "ที่มา: pharma.economictimes.indiatimes.com, 17-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Maha FDA suspends 52 manufacturing licences; seizes stock worth ₹2.9 cr.",
+    "Source: pharma.economictimes.indiatimes.com, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "sakonthee-urges-the-government-to-expedite-disbursement-of",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "banmuang.co.th",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UVi13TTFya21PQ3V2QjdNZlg3TzFLejVESzMtRl9iRVpPLTdfLVduUktUSnBFQkxmQ19CQ2NvRXViY2RZZnR5YXlhWU5KUjBPQm91UTBwTDJuUVNseENsNFJLNA?oc=5",
+   "title": "\"สกลธี\" จี้ รัฐเร่งเบิกจ่ายงบโรคหายาก ยันร่างแก้ พ.ร.บ.บัตรทอง ไม่ล้มสิทธิ-ไม่เรียก \"ร่วมจ่าย\" พร้อมแนะตั้งเจ้าภาพคุมสารพิษ-ใช้วิธีทางการทูตกับจีน",
+   "title_en": "\"Sakonthee\" urges the government to expedite disbursement of funds for rare diseases, confirming the draft amendment to the Gold Card Act. Do not give up rights - do not call for \"co-payment\" and recommend setting up a host to control toxic substances - use diplomacy with China.",
+   "key": "“สกลธี” วอนรัฐบาลเร่งเบิกจ่ายโรคหายาก ยืนยันร่างแก้ไข พ.ร.บ.บัตรทอง อย่าสละสิทธิ์ - อย่าเรียก \"ร่วมชำระเงิน\" และแนะนำให้ตั้งโฮสต์เพื่อควบคุม...",
+   "key_en": "\"Sakonthee\" urges the government to expedite disbursement of funds for rare diseases, confirming the draft amendment to the Gold Card Act. Do not give up rights - do not call for \"co-payment\" and recommend setting up a host to control…",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "“สกลธี” วอนรัฐบาลเร่งเบิกจ่ายโรคหายาก ยืนยันร่างแก้ไข พ.ร.บ.บัตรทอง อย่าสละสิทธิ-อย่าเรียกร้อง “ร่วมจ่าย” พร้อมเสนอตั้งเจ้าบ้านควบคุมสารพิษ-ใช้การทูตกับจีน..",
+    "ที่มา: banmuang.co.th, 2026-12-17. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "\"Sakonthee\" urges the government to expedite disbursement of funds for rare diseases, confirming the draft amendment to the Gold Card Act. Do not give up rights - do not call for \"co-payment\" and recommend setting up a host to control toxic substances - use diplomacy with China..",
+    "Source: banmuang.co.th, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "video-students-in-ho-chi-minh-city-will",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSDVmenlqeE1FNk1MNGdLZXpnZ2VOcGw1V0pjZjcyR1Jqa3NVSGpRMVRRUFFHNHRNekNXd05yaXBrTXJyTGtDeHlfQWJObmY2M0VtY19VcTJCcFBfSHA3ZFVZUDcwR05UWWFHbzc4R25zYWlRcGh5Z2djLUQ1VVg5bHd6dklzcksxcUtYZlhVRDQ5MjVlcGxPLXBiWlBqNUk?oc=5",
+   "title": "[วิดีโอ] นักเรียนในนครโฮจิมินห์จะได้หยุดเรียนรวม 10 วันในช่วงเทศกาลตรุษจีนปี 2027",
+   "title_en": "[Video] Students in Ho Chi Minh City will have a total of 10 school days off during the 2027 Chinese New Year.",
+   "key": "[วิดีโอ] นักเรียนในนครโฮจิมินห์จะได้หยุดเรียนรวม 10 วันในช่วงเทศกาลตรุษจีนปี 2027",
+   "key_en": "[Video] Students in Ho Chi Minh City will have a total of 10 school days off during the 2027 Chinese New Year.",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "[วิดีโอ] นักเรียนในโฮจิมินห์ซิตี้จะมีวันหยุดเรียนรวม 10 วันในช่วงตรุษจีนปี 2027..",
+    "ที่มา: Vietnam.vn, 17-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "[Video] Students in Ho Chi Minh City will have a total of 10 school days off during the 2027 Chinese New Year..",
+    "Source: Vietnam.vn, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "zydus-clears-key-fda-hurdle-for-saroglitazar-as",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNGZrM1MzUzEwN1d0akxmektmTHdvMG5UQ2ZUak5CMU9pVDFpaFgzTGpmb3pHNzVmNkhYYnZid1pBYUNQTTNrb21uWHVQNnlDOFdieUFwZUZuUnNveW9DeHZ0Y204cC1mODczdk4wbnpvSm95UUljNG9KT0FYT01nMk5mWlhhcGs1dzJSaHhOUjZ3NDJWdWdleWJKWmRWUktRX2RqZ2U1aTVNdmVIM0ZiNWJldVpzcS1ENTBxc3d2amRWVHI5YXQ3SGJSTFJSU2ItaWNJN0dqamFWWXM3VG5Qa01n0gHnAUFVX3lxTE00a2tUQTFuc2xHbkVZMmlXSHBreVpkd1VzODFGdHltVW41Y3NQTGdIRGRfNW8weWNUYzFEaFktdHB3Y1M4S05CVzAtYklnckpOczZ2bUdiUTB0QjhHYjlIZUNOemJyNlBvVm5EWWJGRVYzcExwOVNnclRvNG9TNzVhcGRUblhWZElKb3JSeFVVTmQtd0toeHp4NzY0N29zS1BoUkxuSXVwUmFOdURFSnlHNnhBU1FtMDZRVVhORHVNSHhHN3U3U0RDcVo5ZjYyWGNTV2kwcFBsWWRZekdCcDNZVVRLckY0OA?oc=5",
+   "title": "Zydus เคลียร์อุปสรรคสำคัญของ FDA สำหรับ Saroglitazar ขณะที่โรงงาน Moraiya ได้รับ EIR",
+   "title_en": "Zydus clears key FDA hurdle for Saroglitazar as Moraiya facility gets EIR",
+   "key": "Zydus เคลียร์อุปสรรคสำคัญของ FDA สำหรับ Saroglitazar ขณะที่โรงงาน Moraiya ได้รับ EIR",
+   "key_en": "Zydus clears key FDA hurdle for Saroglitazar as Moraiya facility gets EIR",
+   "tags": [
+    "asia",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "Zydus เคลียร์อุปสรรคสำคัญของ FDA สำหรับ Saroglitazar ขณะที่โรงงาน Moraiya ได้รับ EIR",
+    "ที่มา: ETPharma, 17-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Zydus clears key FDA hurdle for Saroglitazar as Moraiya facility gets EIR.",
+    "Source: ETPharma, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "ribo-signs-opt-in-licensing-deal-worth-up",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "Bamboo Works",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQamhRSW1rSWNpSEhkQno0YTBXdzAzTno1MXd0SlhMUlpWcGt1cUZBQ09hVFhMV251SEhCeGZRZjZFUkF1VzJqejZlcV9iVmVUM1BIcnNmOVlzeUpLMmUtbGZCblUxMVU0U1VxUG9nZVlyV0Fwa2lxS192aktaUEx2bG0wa3RYSkNKcnBqVg?oc=5",
+   "title": "Ribo ลงนามข้อตกลงอนุญาตใช้สิทธิมูลค่าสูงถึง 4.4 พันล้านดอลลาร์",
+   "title_en": "Ribo signs opt-in licensing deal worth up to $4.4 billion",
+   "key": "Ribo ลงนามข้อตกลงอนุญาตใช้สิทธิมูลค่าสูงถึง 4.4 พันล้านดอลลาร์",
+   "key_en": "Ribo signs opt-in licensing deal worth up to $4.4 billion",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "Ribo ลงนามข้อตกลงอนุญาตให้ใช้สิทธิมูลค่าสูงถึง 4.4 พันล้านดอลลาร์",
+    "ที่มา: Bamboo Works, 2026-12-17 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Ribo signs opt-in licensing deal worth up to $4.4 billion.",
+    "Source: Bamboo Works, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "how-to-close-security-gaps-across-the-pharmaceutical",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "European Pharmaceutical Review",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQck4wem93SUFSVlVMb0hTdm1RSGJzb3c2UlhSUkJQLWpTeUdMUHRCcGU3YjVzbUVhbC1fS0hyMk1yRFh0WW5NbW40UWtpcHNlWHlPcFdGY2xvQzhkcHkyVENHNWtPTG1RSk5QVV9WejFwQml4NW11cy04QXo1dE1ObFZYcWZTWTJGV090Rmh6M0VCMlI4WkZVc0xDUWw1U3FER0lOdWFlTzRZZkRrS2VGVTQ5WXNwal8yNFZzM0NSWEZCOGRNVnR6Y19GNEd5M0V0QmZkNHkwZWRmZ2hhV3RvQlFMY2RpRGRIN3A4ajBEb0R5TWRxVjhZZmFHeFc?oc=5",
+   "title": "วิธีปิดช่องว่างด้านความปลอดภัยในห่วงโซ่อุปทานยา",
+   "title_en": "How to close security gaps across the pharmaceutical supply chain",
+   "key": "วิธีปิดช่องว่างด้านความปลอดภัยในห่วงโซ่อุปทานยา",
+   "key_en": "How to close security gaps across the pharmaceutical supply chain",
+   "tags": [
+    "mfg",
+    "lifesci"
+   ],
+   "points": [
+    "วิธีปิดช่องว่างด้านความปลอดภัยในห่วงโซ่อุปทานยา",
+    "ที่มา: European Pharmaceutical Review, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "How to close security gaps across the pharmaceutical supply chain.",
+    "Source: European Pharmaceutical Review, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "airfield-launches-with-285m-a-tslpxil-33-bispecific",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm/",
+   "title": "Airfield เปิดตัวด้วยเงิน 285 ล้านเหรียญสหรัฐ ซึ่งเป็น TSLPxIL-33 แบบเฉพาะเจาะจงจากจีนและมี Chip Baird เป็นผู้ถือหางเสือเรือ",
+   "title_en": "Airfield launches with $285M, a TSLPxIL-33 bispecific from China and Chip Baird at the helm",
+   "key": "ในขณะที่ Poplar Therapeutics ปิดตัวลงน้อยกว่า 12 เดือนหลังจากขยาย Series A ผู้บริหารหลักบางคนที่อยู่เบื้องหลังสตาร์ทอัพนั้นได้กลับมารวมตัวกันอย่างรวดเร็วในธุรกิจใหม่ ...",
+   "key_en": "While Poplar Therapeutics shut down less than 12 months after extending its Series A, some of the main executives behind that startup have quickly reunited in a new venture ...",
+   "tags": [
+    "mab",
+    "modality",
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "ในขณะที่ Poplar Therapeutics ปิดตัวลงน้อยกว่า 12 เดือนหลังจากขยาย Series A ผู้บริหารหลักบางคนที่อยู่เบื้องหลังสตาร์ทอัพนั้นได้กลับมารวมตัวกันอย่างรวดเร็วในธุรกิจใหม่ ...",
+    "ที่มา: Endpoints News, 17-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "While Poplar Therapeutics shut down less than 12 months after extending its Series A, some of the main executives behind that startup have quickly reunited in a new venture ...",
+    "Source: Endpoints News, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "merck-moderna-push-mrna-vaccine-further-into-bladder",
+   "kind": "trial",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/merck-moderna-push-mrna-vaccine-further-into-bladder-cancer/",
+   "title": "Merck และ Moderna ผลักดันวัคซีน mRNA เข้าสู่มะเร็งกระเพาะปัสสาวะ",
+   "title_en": "Merck, Moderna push mRNA vaccine further into bladder cancer",
+   "key": "Merck และ Moderna ผลักดันวัคซีน mRNA เข้าสู่มะเร็งกระเพาะปัสสาวะ",
+   "key_en": "Merck, Moderna push mRNA vaccine further into bladder cancer",
+   "tags": [
+    "io",
+    "vaccine",
+    "onc"
+   ],
+   "points": [
+    "Merck และ Moderna ผลักดันวัคซีน mRNA เข้าสู่มะเร็งกระเพาะปัสสาวะ",
+    "ที่มา: Endpoints News, 17-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Merck, Moderna push mRNA vaccine further into bladder cancer.",
+    "Source: Endpoints News, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "perceptive-advisors-builds-1-9b-credit-fund-to",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/perceptive-advisors-builds-1-9b-credit-fund-to-help-bring-drugs-to-market/",
+   "title": "Perceptive Advisors สร้างกองทุนเครดิต 1.9 พันล้านดอลลาร์เพื่อช่วยนำยาออกสู่ตลาด",
+   "title_en": "Perceptive Advisors builds $1.9B credit fund to help bring drugs to market",
+   "key": "บริษัทจากนิวยอร์ก...",
+   "key_en": "The New York-based firm ...",
+   "tags": [
+    "deal",
+    "lifesci"
+   ],
+   "points": [
+    "บริษัทจากนิวยอร์ก...",
+    "ที่มา: Endpoints News, 17-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The New York-based firm ...",
+    "Source: Endpoints News, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "stat-epic-s-lobbying-over-ai-laws-in",
+   "kind": "news",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
+   "title": "STAT+: Epic กำลังล็อบบี้เกี่ยวกับกฎหมาย AI ในบ้านเกิด",
+   "title_en": "STAT+: Epic’s lobbying over AI laws in its home state",
+   "key": "สวัสดีตอนเช้าผู้อ่านเทคโนโลยีด้านสุขภาพ!",
+   "key_en": "Good morning health tech readers!",
+   "tags": [
+    "ai"
+   ],
+   "points": [
+    "สวัสดีตอนเช้าผู้อ่านเทคโนโลยีด้านสุขภาพ!",
+    "จดหมายข่าวโหลดวันนี้พร้อมข่าวเกี่ยวกับบทบาทของ Epic ในการช่วยร่างกฎหมาย AI ดูว่าการวิเคราะห์หัวใจของ AI ส่งผลกระทบต่อต้นทุนอย่างไร และเรื่องราวสองเรื่องเกี่ยวกับ AI ในการวิจัยทางวิทยาศาสตร์จากมุมที่แตกต่างกัน",
+    "ติดต่อฉัน: mario.aguilar@statnews.com ไปที่ STAT+ เพื่ออ่านเรื่องราวทั้งหมด...",
+    "ที่มา: สถิติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Good morning health tech readers!",
+    "Loaded newsletter today with news about Epic’s role in helping draft AI laws, a look at how AI heart analysis is impacting costs, and two stories about AI in scientific research from different angles.",
+    "Reach me: mario.aguilar@statnews.com Continue to STAT+ to read the full story…",
+    "Source: STAT, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "pd-l-1-vegf-bispecific-antibodies-reshaping-the",
+   "kind": "paper",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "J Hematol Oncol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43200094/",
+   "title": "แอนติบอดีที่มีความจำเพาะแบบคู่ PD-(L)1/VEGF: การปรับรูปแบบการรักษามะเร็งปอดใหม่",
+   "title_en": "PD-(L)1/VEGF bispecific antibodies: reshaping the treatment landscape of lung cancer",
+   "key": "การปิดกั้นของโปรตีนการตายของเซลล์ที่ถูกโปรแกรมไว้ 1 (PD-1) หรือลิแกนด์ของมัน, ลิแกนด์ความตายที่ถูกโปรแกรมไว้ 1 (PD-L1) เป็นการรักษาทางเลือกแรกมาตรฐานสำหรับมะเร็งปอดระยะลุกลาม ทว่าประโยชน์ที่ยั่งยืนนั้นจำกัดเฉพาะคนส่วนน้อย",
+   "key_en": "Blockade of programmed cell death protein 1 (PD-1) or its ligand, programmed death-ligand 1 (PD-L1), is standard first-line therapy for advanced lung cancer, yet durable benefit is confined to a minority.",
+   "tags": [
+    "modality",
+    "mab",
+    "onc",
+    "research",
+    "dc",
+    "io",
+    "asia"
+   ],
+   "points": [
+    "การปิดกั้นของโปรตีนการตายของเซลล์ที่ถูกโปรแกรมไว้ 1 (PD-1) หรือลิแกนด์ของมัน, ลิแกนด์ความตายที่ถูกโปรแกรมไว้ 1 (PD-L1) เป็นการรักษาทางเลือกแรกมาตรฐานสำหรับมะเร็งปอดระยะลุกลาม ทว่าประโยชน์ที่ยั่งยืนนั้นจำกัดเฉพาะคนส่วนน้อย",
+    "ปัจจัยการเจริญเติบโตของหลอดเลือดบุผนังหลอดเลือด A (VEGF-A) มีส่วนช่วยในการต้านทานโดยการทำให้การเจริญเติบโตของเซลล์เดนไดรต์ลดลง การสรรหาไมอีลอยด์ที่กดขี่และทีเซลล์ควบคุม และจำกัดการเข้าถึงของทีเซลล์ไปยังรังของเนื้องอก",
+    "ในแบบจำลองพรีคลินิก การยับยั้ง VEGF จะทำให้หลอดเลือดของเนื้องอกเป็นปกติชั่วคราว ปรับปรุงการไหลเวียนและการแทรกซึมของทีเซลล์ แต่ผลกระทบเหล่านี้ขึ้นอยู่กับฟีโนไทป์ของการสร้างเส้นเลือดใหม่ และมีแนวโน้มว่าจะเล็กน้อยในเนื้องอกที่เลือกใช้หลอดเลือดที่มีอยู่ร่วมกัน",
+    "หลักฐานที่ครบถ้วนสมบูรณ์ที่สุดมาจากการทดลองระยะที่ 3 ของไอโวเนสซิแมบ ซึ่งเป็นแอนติบอดีที่มีความจำเพาะแบบคู่ PD-1/VEGF-A ใน NSCLC ขั้นสูง",
+    "ใน HARMONi-2 บรรทัดแรก ivonescimab มีค่ามัธยฐานการรอดชีวิตโดยปราศจากการลุกลาม (PFS) เกือบสองเท่าเทียบกับเพมโบรลิซูแมบในโรคที่ให้ผลบวกของ PD-L1 (11.1 เทียบกับ 5.8 เดือน; อัตราส่วนอันตราย (HR) 0.51); มีรายงานผลประโยชน์การรอดชีวิตโดยรวม (OS) ในการประชุมระดับโลกว่าด้วยโรคมะเร็งปอดปี 2026 (HR 0.73, 95% CI 0.57-0.95) แต่ยังไม่ได้เผยแพร่อย่างครบถ้วน",
+    "ใน HARMONi-6 นั้น ivonescimab ร่วมกับเคมีบำบัดปรับปรุง PFS และระบบปฏิบัติการเฉพาะกาล เทียบกับ tislelizumab ร่วมกับเคมีบำบัดใน first-line squamous NSCLC (OS HR 0.66, 95% CI 0.50-0.87)",
+    "ที่มา: J Hematol Oncol (PubMed), 2026-12-17 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Blockade of programmed cell death protein 1 (PD-1) or its ligand, programmed death-ligand 1 (PD-L1), is standard first-line therapy for advanced lung cancer, yet durable benefit is confined to a minority.",
+    "Vascular endothelial growth factor A (VEGF-A) contributes to resistance by impairing dendritic-cell maturation, recruiting suppressive myeloid and regulatory T cells, and limiting T-cell access to tumor nests.",
+    "In preclinical models, VEGF inhibition transiently normalizes tumor vasculature, improving perfusion and T-cell infiltration, but these effects depend on the angiogenic phenotype and are likely modest in tumors that co-opt existing vessels.",
+    "The most mature evidence comes from phase III trials of ivonescimab, a PD-1/VEGF-A bispecific antibody, in advanced NSCLC.",
+    "In HARMONi-2, first-line ivonescimab nearly doubled median progression-free survival (PFS) versus pembrolizumab in PD-L1-positive disease (11.1 vs 5.8 months; hazard ratio [HR] 0.51); an overall survival (OS) benefit was reported at the 2026 World Conference on Lung Cancer (HR 0.73, 95% CI 0.57-0.95) but has not been published in full.",
+    "In HARMONi-6, ivonescimab plus chemotherapy improved PFS and interim OS versus tislelizumab plus chemotherapy in first-line squamous NSCLC (OS HR 0.66, 95% CI 0.50-0.87).",
+    "Source: J Hematol Oncol (PubMed), 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
    "id": "first-in-class-itgb4-targeting-adc-cs5006-achieves",
    "kind": "news",
    "date": "2026-12-17",
@@ -489,6 +918,42 @@
    "points_en": [
     "Jumpstarting antitumor immunity in glioblastoma with precision-engineered chemoimmunotherapy-delivering biomaterials.",
     "Source: Wyss Institute at Harvard, 2026-12-17. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "pancreatic-cancer-cachexia-is-mediated-by-pthrp-driven",
+   "kind": "news",
+   "date": "2026-12-16",
+   "added": "2026-12-17",
+   "added_time": "16:00",
+   "source": "Nature Cancer",
+   "url": "https://www.nature.com/articles/s43018-026-01277-1",
+   "title": "cachexia ของมะเร็งตับอ่อนนั้นถูกสื่อกลางโดยการหยุดชะงักของ adipose de novo lipogenesis ที่ขับเคลื่อนด้วย PTHrP",
+   "title_en": "Pancreatic cancer cachexia is mediated by PTHrP-driven disruption of adipose de novo lipogenesis",
+   "key": "ผู้ป่วยที่เป็นมะเร็งตับอ่อนมีอัตราสูงสุดและรูปแบบที่รุนแรงที่สุดของมะเร็ง cachexia แต่กลไกพื้นฐานของมันยังคงไม่ค่อยเป็นที่เข้าใจและไม่สามารถรักษาได้",
+   "key_en": "Patients with pancreatic cancer have the highest rates and most severe forms of cancer cachexia, but its underlying mechanisms remain poorly understood and therapeutically intractable.",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "ผู้ป่วยที่เป็นมะเร็งตับอ่อนมีอัตราสูงสุดและรูปแบบที่รุนแรงที่สุดของมะเร็ง cachexia แต่กลไกพื้นฐานของมันยังคงไม่ค่อยเป็นที่เข้าใจและไม่สามารถรักษาได้",
+    "โปรตีนที่เกี่ยวข้องกับฮอร์โมนพาราไธรอยด์ (PTHrP) มีส่วนเกี่ยวข้องทางคลินิกใน cachexia โดยมีระดับการไหลเวียนมีความสัมพันธ์กับการลดน้ำหนักที่เพิ่มขึ้นในผู้ป่วยมะเร็งท่อน้ำดีตับอ่อน (PDAC)",
+    "ที่นี่เราแสดงให้เห็นว่าเซลล์เนื้องอก PTHrP ได้รับการยกระดับในผู้ป่วยที่มี cachectic PDAC และใช้แบบจำลองเมาส์เพื่อแสดงให้เห็นการใช้งานว่าการสูญเสีย PTHrP จะบล็อกการสูญเสีย cachectic ซึ่งช่วยยืดอายุการอยู่รอดโดยรวมได้อย่างมาก",
+    "การแสดงออกใหม่ของ PTHrP ในแบบจำลอง cachectic ที่ต่ำต้อยนั้นเพียงพอที่จะกระตุ้นให้เกิดการสูญเสียและลดการอยู่รอด ซึ่งกลับกันโดยการลบ PTHrP receptor แบบมีเงื่อนไข Pth1r ใน adipocytes",
+    "ในทางกลไก PTHrP ที่ได้มาจากเนื้องอกจะยับยั้ง de novo lipogenesis (DNL) ใน adipocytes โดยกำหนดเส้นทางการเผาผลาญเนื้อเยื่อไขมันใหม่เพื่อส่งเสริมการสูญเสีย",
+    "ท้ายที่สุด การหยุดชะงักทางเภสัชวิทยาของแกนการส่งสัญญาณ PTHrP – PTH1R – DNL โดยการบำบัดแบบ anti-PTHrP หรือการบำบัดด้วยการฟื้นฟู DNL จะเป็นการยกเลิกการสูญเสีย โดยเน้นว่าการหยุดชะงักของ crosstalk ของเนื้องอก - ไขมันตามเป้าหมายมีประสิทธิภาพในการ จำกัด cachexia",
+    "ที่มา: มะเร็งธรรมชาติ, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Patients with pancreatic cancer have the highest rates and most severe forms of cancer cachexia, but its underlying mechanisms remain poorly understood and therapeutically intractable.",
+    "Parathyroid hormone-related protein (PTHrP) has been clinically implicated in cachexia, with circulating levels correlating with increased weight loss in patients with pancreatic ductal adenocarcinoma (PDAC).",
+    "Here, we show that tumor cell PTHrP is elevated in patients with cachectic PDAC and use mouse models to functionally demonstrate that the loss of PTHrP blocks cachectic wasting, dramatically extending overall survival.",
+    "The re-expression of PTHrP in lowly cachectic models is sufficient to induce wasting and reduce survival, which is reversed by the conditional deletion of the PTHrP receptor, Pth1r, in adipocytes.",
+    "Mechanistically, tumor-derived PTHrP suppresses de novo lipogenesis (DNL) in adipocytes, rewiring adipose tissue metabolism to promote wasting.",
+    "Lastly, the pharmacological disruption of the PTHrP–PTH1R–DNL signaling axis by anti-PTHrP therapy or DNL restoration therapy abrogates wasting, highlighting that a targeted disruption of tumor–adipose crosstalk is effective at limiting cachexia.",
+    "Source: Nature Cancer, 2026-12-16. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"

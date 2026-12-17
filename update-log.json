@@ -1,7 +1,7 @@
 {
- "run": "2026-12-17T16:02:17+07:00",
+ "run": "2026-12-17T22:03:32+07:00",
  "slot": "16:00",
- "since": "2026-12-16T16:02+07:00",
+ "since": "2026-12-16T22:03+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -11,7 +11,7 @@
   "EMA": {
    "ok": true,
    "entries": 15,
-   "kept": 1
+   "kept": 0
   },
   "BioPharma Dive": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 67,
-   "kept": 9
+   "entries": 61,
+   "kept": 10
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 12
+   "kept": 13
   },
   "Google News: CGT": {
    "ok": true,
@@ -50,7 +50,7 @@
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 3,
+   "entries": 1,
    "kept": 0
   },
   "Nature": {
@@ -86,52 +86,52 @@
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 6
+   "kept": 2
   },
   "Google News: Thailand": {
    "ok": true,
    "entries": 22,
-   "kept": 7
+   "kept": 6
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 21,
-   "kept": 12
+   "entries": 22,
+   "kept": 6
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 9,
-   "kept": 9
+   "entries": 8,
+   "kept": 8
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 49,
-   "kept": 34
+   "entries": 52,
+   "kept": 32
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 56
+   "kept": 44
   },
   "Google News: AI drug discovery": {
    "ok": true,
-   "entries": 12,
-   "kept": 1
+   "entries": 13,
+   "kept": 4
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 53,
-   "kept": 14
+   "entries": 57,
+   "kept": 13
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 54,
-   "kept": 16
+   "entries": 52,
+   "kept": 18
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 36,
-   "kept": 5
+   "entries": 78,
+   "kept": 60
   },
   "Google News: Thai pharma": {
    "ok": true,
@@ -140,13 +140,13 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 53,
-   "kept": 13
+   "entries": 55,
+   "kept": 16
   },
   "PharmaTimes": {
    "ok": true,
    "entries": 10,
-   "kept": 2
+   "kept": 1
   },
   "Labiotech.eu": {
    "ok": true,
@@ -156,12 +156,12 @@
   "MHRA": {
    "ok": true,
    "entries": 20,
-   "kept": 2
+   "kept": 3
   },
   "Google News: European Pharmaceutical Review": {
    "ok": true,
-   "entries": 5,
-   "kept": 2
+   "entries": 10,
+   "kept": 4
   },
   "Google News: BioCentury China": {
    "ok": true,
@@ -170,53 +170,53 @@
   },
   "Google News: PharmaShots": {
    "ok": true,
-   "entries": 7,
+   "entries": 3,
    "kept": 1
   },
   "Google News: Yicai Global": {
    "ok": true,
-   "entries": 5,
+   "entries": 6,
    "kept": 2
   },
   "Google News: NMPA / CDE": {
    "ok": true,
-   "entries": 12,
+   "entries": 14,
    "kept": 5
   },
   "Google News: Nikkei Asia": {
    "ok": true,
-   "entries": 10,
+   "entries": 11,
    "kept": 1
   },
   "Google News: PMDA": {
    "ok": true,
-   "entries": 11,
-   "kept": 3
+   "entries": 12,
+   "kept": 1
   },
   "Korea Biomedical Review": {
    "ok": true,
    "entries": 50,
-   "kept": 26
+   "kept": 18
   },
   "Google News: BioSpectrum Asia": {
    "ok": true,
-   "entries": 26,
+   "entries": 27,
    "kept": 6
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 42,
-   "kept": 3
+   "entries": 44,
+   "kept": 5
   },
   "Google News: Express Pharma": {
    "ok": true,
-   "entries": 16,
-   "kept": 3
+   "entries": 15,
+   "kept": 1
   },
   "Google News: Thai FDA": {
    "ok": true,
    "entries": 60,
-   "kept": 7
+   "kept": 8
   },
   "Google News: NSTDA / BIOTEC": {
    "ok": true,
@@ -225,8 +225,8 @@
   },
   "Google News: Prachachat health": {
    "ok": true,
-   "entries": 55,
-   "kept": 3
+   "entries": 54,
+   "kept": 6
   },
   "GlobeNewswire: biotech": {
    "ok": false,
@@ -238,8 +238,8 @@
   },
   "Google News: Business Wire": {
    "ok": true,
-   "entries": 75,
-   "kept": 6
+   "entries": 85,
+   "kept": 13
   },
   "medRxiv: oncology": {
    "ok": true,
@@ -249,7 +249,7 @@
   "bioRxiv: immunology": {
    "ok": true,
    "entries": 30,
-   "kept": 27
+   "kept": 26
   },
   "bioRxiv: cancer biology": {
    "ok": true,
@@ -283,37 +283,37 @@
   },
   "ClinicalTrials.gov: modality": {
    "ok": true,
-   "entries": 3,
-   "kept": 3
+   "entries": 4,
+   "kept": 4
   }
  },
  "regions": {
   "eu": 2,
-  "cn": 2,
   "jpkr": 2,
-  "th": 2,
-  "in": 2
+  "cn": 2,
+  "in": 2,
+  "th": 2
  },
  "translator": "machine",
- "candidates": 384,
+ "candidates": 424,
  "added": 16,
  "translation_failures": 0,
  "new_ids": [
-  "class-4-medicines-defect-notification-xeal-pharma-ketamine",
-  "decision-marketing-authorisations-granted-in-2026",
-  "first-in-class-itgb4-targeting-adc-cs5006-achieves",
-  "roche-launches-liver-cancer-detection-algorithm-as-korea",
-  "chugai-files-for-japan-approval-of-glofitamab",
-  "gyre-therapeutics-inc-announces-nmpa-approval-of-conpray",
-  "first-time-in-the-us-fda-approves-galleri",
-  "xtalpi-and-jw-holdings-launch-exclusive-commercial-partnership",
-  "novartis-khondaya-drug-gets-fda-approval-to-treat",
-  "akums-receives-cdsco-approval-to-manufacture-cystic-fibrosis",
-  "peptide-cuts-weight-and-appetite-without-side-effects",
-  "paradox-of-non-conformity-a-review-of-out",
-  "japan-cell-therapy-market-global-market-to-reach",
-  "reshaping-the-therapeutic-paradigm-of-chronic-kidney-disease",
-  "gni-group-announces-china-nmpa-approval-for-f351",
-  "mhra-grants-pim-status-to-felzartamab"
+  "chmp-backs-moderna-flu-vaccine-approval",
+  "japan-s-ruling-coalition-seeks-extra-funding-for",
+  "running-trials-across-china-and-europe-a-biocentury",
+  "canada-singapore-collaboration-brings-ai-quantum-ecosystems-together",
+  "maha-fda-suspends-52-manufacturing-licences-seizes-stock",
+  "sakonthee-urges-the-government-to-expedite-disbursement-of",
+  "video-students-in-ho-chi-minh-city-will",
+  "zydus-clears-key-fda-hurdle-for-saroglitazar-as",
+  "ribo-signs-opt-in-licensing-deal-worth-up",
+  "how-to-close-security-gaps-across-the-pharmaceutical",
+  "airfield-launches-with-285m-a-tslpxil-33-bispecific",
+  "merck-moderna-push-mrna-vaccine-further-into-bladder",
+  "perceptive-advisors-builds-1-9b-credit-fund-to",
+  "stat-epic-s-lobbying-over-ai-laws-in",
+  "pd-l-1-vegf-bispecific-antibodies-reshaping-the",
+  "pancreatic-cancer-cachexia-is-mediated-by-pthrp-driven"
  ]
 }
