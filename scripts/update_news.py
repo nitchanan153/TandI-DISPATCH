@@ -37,7 +37,8 @@ ARCHIVE = os.path.join(ROOT, "archive.json")
 UA = "Mozilla/5.0 (compatible; TI-Dispatch-updater/1.0; +https://ti-dispatch.vercel.app/)"
 BKK = dt.timezone(dt.timedelta(hours=7))
 
-MAX_NEW = int(os.environ.get("MAX_NEW", "12"))
+MAX_NEW = int(os.environ.get("MAX_NEW", "16"))
+REGION_MIN = 2   # up to this many new items per run are kept aside for each non-US region (see REGION)
 PER_SOURCE = 4
 MAX_ITEMS = 3000  # safety cap only; retention is by age (see prune)
 RECENT_DAYS = 30  # items newer than this stay in data.json; older ones move to archive.json
@@ -47,6 +48,12 @@ KEEP_DAYS = 90    # search window on the page (dc/probio/patent: 180)
 def gnews(q):
     return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": q + " when:3d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
+
+
+def gnews_th(q):
+    """Google News, Thai edition: headlines come back in Thai."""
+    return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": q + " when:3d", "hl": "th", "gl": "TH", "ceid": "TH:th"})
 
 
 # name, url, default kind (None = guess), extra tags, needs topic match, priority (higher first)
@@ -81,6 +88,57 @@ FEEDS = [
     ("Google News: vaccines", gnews('(mRNA vaccine OR RSV vaccine OR influenza vaccine OR pandemic vaccine) (approval OR trial OR FDA)'), None, [], False, 4),
     ("Google News: Thai pharma", gnews('"Government Pharmaceutical Organization" OR "องค์การเภสัชกรรม" OR TILSNA OR Mahidol OR Siriraj OR Chulalongkorn drug'), "news", ["asia"], False, 4),
     ("Google News: biosimilar", gnews('biosimilar approval OR launch'), "news", ["biosim"], False, 5),
+    # ---- Europe ----
+    ("PharmaTimes", "https://pharmatimes.com/feed/", None, [], True, 6),
+    ("Labiotech.eu", "https://www.labiotech.eu/feed/", None, [], True, 6),
+    ("MHRA", "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency.atom", "news", ["reg"], True, 7),
+    ("Google News: European Pharmaceutical Review", gnews("site:europeanpharmaceuticalreview.com"), None, [], True, 5),
+    # ---- China ----
+    ("Google News: BioCentury China", gnews("site:biocentury.com (China OR Chinese)"), "news", ["asia"], True, 6),
+    ("Google News: PharmaShots", gnews("site:pharmashots.com"), None, [], True, 5),
+    ("Google News: Yicai Global", gnews("site:yicaiglobal.com (pharmaceutical OR biotech OR drug OR medical)"), "news", ["asia"], False, 5),
+    ("Google News: NMPA / CDE", gnews('NMPA OR "National Medical Products Administration" OR "Center for Drug Evaluation" China (approval OR approves OR accepted)'), "news", ["asia", "reg"], False, 6),
+    # ---- Japan / Korea ----
+    ("Google News: Nikkei Asia", gnews("site:asia.nikkei.com (pharmaceutical OR drug OR biotech OR drugmaker)"), "news", ["asia"], False, 5),
+    ("Google News: PMDA", gnews('PMDA OR "Japan\'s health ministry" OR MHLW (drug OR approval OR approves)'), "news", ["asia", "reg"], False, 6),
+    ("Korea Biomedical Review", "https://www.koreabiomed.com/rss/allArticle.xml", "news", ["asia"], True, 6),
+    ("Google News: BioSpectrum Asia", gnews("site:biospectrumasia.com"), "news", ["asia"], True, 5),
+    # ---- India ----
+    ("Google News: ETPharma", gnews("site:pharma.economictimes.indiatimes.com"), "news", ["asia"], True, 5),
+    ("Google News: Express Pharma", gnews("site:expresspharma.in"), "news", ["asia"], True, 5),
+    # ---- Thailand (Thai-language headlines, translated to English for tagging) ----
+    ("Google News: Thai FDA", gnews_th('"อย." OR "สำนักงานคณะกรรมการอาหารและยา" (ยา OR วัคซีน OR ขึ้นทะเบียน OR อนุมัติ)'), "news", ["asia", "reg"], False, 5),
+    ("Google News: NSTDA / BIOTEC", gnews_th('สวทช. OR ไบโอเทค OR BIOTEC (วิจัย OR วัคซีน OR ยา OR เทคโนโลยีชีวภาพ)'), "news", ["asia"], False, 5),
+    ("Google News: Prachachat health", gnews_th('site:prachachat.net (ยา OR วัคซีน OR เภสัช OR โรงพยาบาล OR ไบโอเทค)'), "news", ["asia"], False, 4),
+    # ---- Primary sources: company press releases ----
+    ("GlobeNewswire: biotech", "https://www.globenewswire.com/RssFeed/industry/4573-Biotechnology/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Biotechnology", None, [], True, 4),
+    ("GlobeNewswire: pharma", "https://www.globenewswire.com/RssFeed/industry/4577-Pharmaceuticals/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Pharmaceuticals", None, [], True, 4),
+    ("Google News: Business Wire", gnews("site:businesswire.com (biotech OR therapeutics OR pharmaceuticals) (trial OR FDA OR approval)"), None, [], True, 4),
+    # ---- Preprints (NOT peer reviewed: tagged "preprint" and labelled in the summary) ----
+    ("medRxiv: oncology", "https://connect.medrxiv.org/medrxiv_xml.php?subject=Oncology", "paper", ["preprint", "research"], True, 3),
+    ("bioRxiv: immunology", "https://connect.biorxiv.org/biorxiv_xml.php?subject=immunology", "paper", ["preprint", "research"], True, 3),
+    ("bioRxiv: cancer biology", "https://connect.biorxiv.org/biorxiv_xml.php?subject=cancer_biology", "paper", ["preprint", "research"], True, 3),
+]
+
+# Feeds outside the US: each region gets up to REGION_MIN slots per run before the rest is filled by priority,
+# so the high-priority US feeds do not take all MAX_NEW slots.
+REGION = {
+    "EMA": "eu", "PharmaTimes": "eu", "Labiotech.eu": "eu", "MHRA": "eu", "Google News: European Pharmaceutical Review": "eu",
+    "Google News: China licensing": "cn", "Google News: BioCentury China": "cn", "Google News: PharmaShots": "cn",
+    "Google News: Yicai Global": "cn", "Google News: NMPA / CDE": "cn",
+    "Google News: Nikkei Asia": "jpkr", "Google News: PMDA": "jpkr", "Korea Biomedical Review": "jpkr", "Google News: BioSpectrum Asia": "jpkr",
+    "Google News: ETPharma": "in", "Google News: Express Pharma": "in",
+    "Google News: Thailand": "th", "Google News: Thai pharma": "th", "Google News: Thai FDA": "th",
+    "Google News: NSTDA / BIOTEC": "th", "Google News: Prachachat health": "th",
+}
+THAI_FEEDS = {"Google News: Thai FDA", "Google News: NSTDA / BIOTEC", "Google News: Prachachat health"}
+THAI_PER_FEED = 15  # Thai headlines translated per feed per run (keeps the free translator within its limits)
+PREPRINT_NOTE = "Preprint: not yet peer reviewed. Findings are preliminary and may change; do not treat them as established evidence."
+
+# ClinicalTrials.gov API v2: newly registered interventional studies in the dashboard's core topics.
+CTGOV_QUERIES = [
+    ('"CAR-T" OR "chimeric antigen receptor" OR "dendritic cell vaccine"', ["car-t", "cgt"]),
+    ('bispecific OR "antibody-drug conjugate" OR "antibody drug conjugate"', ["modality", "mab", "onc"]),
 ]
 
 PUBMED_QUERIES = [
@@ -119,6 +177,7 @@ TAG_RULES = {
     "mfg": r"manufactur|bioprocess|\bCDMO\b|\bCMC\b|production facility|plant\b|capacity|continuous process|fill[- ]finish|supply chain|shortage|\bGMP\b|Form 483|\b483\b|warning letter|single[- ]use|perfusion|tech(nology)? transfer|Annex 1|BIOSECURE|tariff|onshor|reshor",
     "lifesci": r"biotech|pharma|drug|therap|biologic|vaccine",
 }
+# "preprint" is never matched by keyword: only the medRxiv/bioRxiv feeds add it.
 NATURE_TAGS = {"car-t", "dc", "cgt", "io", "probio", "glp1", "autoimmune", "neuro", "vaccine", "mab", "modality", "reg", "biosim", "onc", "mfg"}
 TOPIC_TAGS = {"car-t", "dc", "cgt", "io", "probio", "glp1", "ai", "autoimmune", "neuro", "vaccine", "patent", "mab", "modality", "reg", "biosim", "onc", "mfg", "deal", "asia"}
 TRIAL_RX = re.compile(r"phase (1|2|3|i{1,3})\b|phase [123]/[123]|topline|\btrial\b|first patient|dosed|readout|primary endpoint|enrol|clinical hold|\bdata (at|from)\b", re.I)
@@ -267,14 +326,14 @@ _tr_cache = {}
 _tr_fail = 0
 
 
-def _gtx(text):
-    q = urllib.parse.urlencode({"client": "gtx", "sl": "en", "tl": "th", "dt": "t", "q": text})
+def _gtx(text, sl="en", tl="th"):
+    q = urllib.parse.urlencode({"client": "gtx", "sl": sl, "tl": tl, "dt": "t", "q": text})
     j = json.loads(get("https://translate.googleapis.com/translate_a/single?" + q, timeout=15))
     return "".join(seg[0] for seg in j[0] if seg and seg[0])
 
 
-def _mymemory(text):
-    q = urllib.parse.urlencode({"q": text[:480], "langpair": "en|th"})
+def _mymemory(text, sl="en", tl="th"):
+    q = urllib.parse.urlencode({"q": text[:480], "langpair": f"{sl}|{tl}"})
     j = json.loads(get("https://api.mymemory.translated.net/get?" + q, timeout=15))
     t = (j.get("responseData") or {}).get("translatedText") or ""
     if not t or "MYMEMORY WARNING" in t.upper():
@@ -282,18 +341,18 @@ def _mymemory(text):
     return html.unescape(t)
 
 
-def to_thai(text):
+def to_thai(text, sl="en", tl="th"):
     global _tr_fail
     if not text or _tr_fail >= 6:
         return text
-    if text in _tr_cache:
-        return _tr_cache[text]
+    if (sl, text) in _tr_cache:
+        return _tr_cache[(sl, text)]
     for fn in (_gtx, _mymemory):
         for attempt in range(2):
             try:
-                t = fn(text).strip()
+                t = fn(text, sl, tl).strip()
                 if t:
-                    _tr_cache[text] = t
+                    _tr_cache[(sl, text)] = t
                     time.sleep(0.4)
                     return t
             except Exception:
@@ -363,8 +422,19 @@ def apply_translation(item, r):
     item["tr"] = "claude"
 
 
-def translate_item(item):
+def to_english(text):
+    """Thai headline -> English (machine translation), so the English tag rules and the EN view work."""
+    return to_thai(text, "th", "en")
+
+
+def translate_item(item, title_th=""):
     """Fill the Thai fields: Claude with the specialist rules if available, else machine translation."""
+    if title_th:  # Thai-language source: keep its own Thai headline
+        item["title"] = title_th
+        item["key"] = to_thai(item["key_en"]) if item["key_en"] != item["title_en"] else title_th
+        item["points"] = [to_thai(p) for p in item["points_en"]]
+        item["tr"] = "mt"
+        return
     r = claude_translate(item["title_en"], item["key_en"], item["points_en"])
     if r:
         apply_translation(item, r)
@@ -385,12 +455,12 @@ def collect_feeds(log, since):
         except Exception as e:
             log["feeds"][name] = {"ok": False, "error": str(e)[:200]}
             continue
-        kept = 0
+        kept, thai_done = 0, 0
         for f in entries:
             d = f["date"]
             long_life = any(t in LONG_LIFE for t in extra)
             limit = since - dt.timedelta(days=30) if long_life else since
-            if name.startswith("Nature"):
+            if name.startswith(("Nature", "medRxiv", "bioRxiv")):
                 limit = since - dt.timedelta(days=4)  # journals post date-only stamps; duplicates are skipped later
             if d and d < limit:
                 continue
@@ -398,12 +468,23 @@ def collect_feeds(log, since):
                 d = dt.datetime.now(dt.timezone.utc)
             title = f["title"]
             source = name
+            title_th = ""
             if name.startswith("Google News"):
                 m = re.match(r"(.*) - ([^-]{2,60})$", title)
                 if m:
                     title, source = m.group(1).strip(), m.group(2).strip()
                 source = f["src"] or source
                 f["desc"] = ""  # Google News descriptions only repeat the title
+            if name in THAI_FEEDS:
+                if thai_done >= THAI_PER_FEED:
+                    continue
+                thai_done += 1
+                title_th = title
+                title = to_english(title_th)
+                if title == title_th:
+                    continue  # translation failed: the English rules cannot tag it
+            elif name.startswith(("medRxiv", "bioRxiv")):
+                source = name.split(":")[0] + " (preprint)"
             elif name.startswith("Nature"):
                 # Nature feed text is "<Journal>, Published online: <date>; doi:<doi><title>"; keep only real summary text.
                 f["desc"] = re.sub(r"^.*?doi:\S+\s*", "", f["desc"]).strip()
@@ -422,7 +503,7 @@ def collect_feeds(log, since):
                 continue
             tags = tag_item(text, extra)
             cands.append({"title": title, "url": f["link"], "desc": f["desc"], "date": d, "source": source,
-                          "kind": guess_kind(kind, text), "tags": tags, "prio": prio, "feed": name})
+                          "kind": guess_kind(kind, text), "tags": tags, "prio": prio, "feed": name, "title_th": title_th})
             kept += 1
         log["feeds"][name]["kept"] = kept
     return cands
@@ -463,9 +544,50 @@ def collect_pubmed(log):
     return cands
 
 
+def collect_ctgov(log, since):
+    """Newly first-posted interventional studies from the ClinicalTrials.gov API v2."""
+    cands = []
+    start = (since - dt.timedelta(days=2)).date().isoformat()
+    for q, tags in CTGOV_QUERIES:
+        name = "ClinicalTrials.gov: " + tags[0]
+        try:
+            params = {"query.term": q, "pageSize": 10, "format": "json",
+                      "filter.advanced": f"AREA[StudyFirstPostDate]RANGE[{start},MAX] AND AREA[StudyType]INTERVENTIONAL"}
+            j = json.loads(get("https://clinicaltrials.gov/api/v2/studies?" + urllib.parse.urlencode(params)))
+            studies = j.get("studies", [])
+            n = 0
+            for st in studies:
+                ps = st.get("protocolSection", {})
+                ident = ps.get("identificationModule", {})
+                nct, title = ident.get("nctId"), clean(ident.get("briefTitle", ""))
+                if not nct or not title:
+                    continue
+                stat = ps.get("statusModule", {})
+                posted = (stat.get("studyFirstPostDateStruct") or {}).get("date", "")
+                try:
+                    d = dt.datetime.fromisoformat(posted).replace(tzinfo=dt.timezone.utc)
+                except ValueError:
+                    d = dt.datetime.now(dt.timezone.utc)
+                sponsor = ((ps.get("sponsorCollaboratorsModule") or {}).get("leadSponsor") or {}).get("name", "")
+                phases = ", ".join(p.replace("PHASE", "Phase ").replace("EARLY_", "Early ").replace("NA", "N/A")
+                                   for p in (ps.get("designModule") or {}).get("phases", []))
+                conds = ", ".join(((ps.get("conditionsModule") or {}).get("conditions") or [])[:4])
+                summary = clean((ps.get("descriptionModule") or {}).get("briefSummary", ""))
+                lead = f"New {phases + ' ' if phases else ''}study {nct} registered on ClinicalTrials.gov" + (f" by {sponsor}" if sponsor else "") + (f" in {conds}." if conds else ".")
+                desc = lead + " " + summary
+                cands.append({"title": title, "url": f"https://clinicaltrials.gov/study/{nct}", "desc": desc, "date": d,
+                              "source": "ClinicalTrials.gov", "kind": "trial", "tags": tag_item(title + " " + desc, tags),
+                              "prio": 4, "feed": name, "title_th": ""})
+                n += 1
+            log["feeds"][name] = {"ok": True, "entries": len(studies), "kept": n}
+        except Exception as e:
+            log["feeds"][name] = {"ok": False, "error": str(e)[:200]}
+    return cands
+
+
 def build_item(c, today, slot, used_ids):
     desc = c["desc"]
-    if len(desc) < 160 and not c["feed"].startswith("PubMed"):
+    if len(desc) < 160 and not c["feed"].startswith(("PubMed", "ClinicalTrials.gov", "medRxiv", "bioRxiv")):
         md = meta_description(c["url"])
         if len(md) > len(desc):
             desc = md
@@ -478,6 +600,8 @@ def build_item(c, today, slot, used_ids):
     points_en = sents[:6]
     if not points_en:
         points_en = [c["title"] + "."]
+    if "preprint" in c["tags"]:
+        points_en.insert(0, PREPRINT_NOTE)
     points_en.append(f"Source: {c['source']}, {c['date'].astimezone(BKK):%Y-%m-%d}. Summary taken from the source's own text; open the original for full details.")
     base = slug(c["title"])
     iid, n = base, 2
@@ -493,7 +617,7 @@ def build_item(c, today, slot, used_ids):
         "points": [], "points_en": points_en,
         "auto": True,
     }
-    translate_item(item)
+    translate_item(item, c.get("title_th", ""))
     return item
 
 
@@ -579,25 +703,38 @@ def main():
     since = min(last, now - dt.timedelta(hours=12)) - dt.timedelta(hours=12)
 
     log = {"run": now.isoformat(timespec="seconds"), "slot": slot, "since": since.isoformat(timespec="minutes"), "feeds": {}}
-    cands = collect_feeds(log, since) + collect_pubmed(log)
+    cands = collect_feeds(log, since) + collect_pubmed(log) + collect_ctgov(log, since)
 
     seen_urls = {norm_url(i.get("url", "")) for i in items}
     titles = [i.get("title_en") or i.get("title", "") for i in items]
     used_ids = {i["id"] for i in items}
     cands.sort(key=lambda c: (c["prio"], len(set(c["tags"]) & TOPIC_TAGS), c["date"]), reverse=True)
-    chosen, per_src = [], {}
-    for c in cands:
+    chosen, per_src, per_region = [], {}, {}
+
+    def take(c):
         u = norm_url(c["url"])
         if u in seen_urls or any(similar(c["title"], t) for t in titles):
-            continue
+            return False
         if per_src.get(c["source"], 0) >= PER_SOURCE:
-            continue
+            return False
         seen_urls.add(u)
         titles.append(c["title"])
         per_src[c["source"]] = per_src.get(c["source"], 0) + 1
         chosen.append(c)
+        return True
+
+    # 1) Up to REGION_MIN items for each region outside the US, best first.
+    for c in cands:
+        r = REGION.get(c["feed"])
+        if r and per_region.get(r, 0) < REGION_MIN and len(chosen) < MAX_NEW and take(c):
+            per_region[r] = per_region.get(r, 0) + 1
+    # 2) Fill the rest by priority, from every source.
+    for c in cands:
         if len(chosen) >= MAX_NEW:
             break
+        if c not in chosen:
+            take(c)
+    log["regions"] = per_region
 
     new = []
     for c in chosen:

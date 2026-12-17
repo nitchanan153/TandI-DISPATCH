@@ -71,6 +71,20 @@ On Vercel, the page counts one view per browser session in the same Upstash Redi
 - `update-log.json` shows which sources worked in the last run. Run it by hand from the repo's Actions tab → Update news → Run workflow, or locally with `python3 scripts/update_news.py`.
 - Edit the `FEEDS`, `PUBMED_QUERIES` and `TAG_RULES` lists at the top of the script to change sources or topics.
 
+## News sources
+
+The twice-daily update (`scripts/update_news.py`, GitHub Actions) reads the feeds in `FEEDS`, PubMed (`PUBMED_QUERIES`) and new ClinicalTrials.gov studies (`CTGOV_QUERIES`). Besides the US trade press, it covers:
+
+- Europe: EMA, MHRA, PharmaTimes, Labiotech.eu, European Pharmaceutical Review
+- China: BioCentury (China), PharmaShots, Yicai Global, NMPA/CDE news
+- Japan/Korea: Nikkei Asia, PMDA/MHLW news, Korea Biomedical Review, BioSpectrum Asia
+- India: ETPharma, Express Pharma
+- Thailand: Thai FDA (อย.), NSTDA/BIOTEC, Prachachat (Thai headlines, machine translated to English for tagging)
+- Primary sources: GlobeNewswire and Business Wire press releases, ClinicalTrials.gov
+- Preprints: medRxiv (oncology), bioRxiv (immunology, cancer biology). These get the `preprint` tag, a "not peer reviewed" chip on the page and a warning as their first bullet.
+
+Sites that block bots or have no RSS are read through Google News searches (headline only). Each run keeps up to 2 new items for each region outside the US (`REGION`, `REGION_MIN`) before filling the rest of the 16 slots by priority. `update-log.json` shows which feeds worked on the last run.
+
 ## Data format
 
 Each item in `data.json` → `items`:
@@ -78,7 +92,7 @@ Each item in `data.json` → `items`:
 ```json
 {"id":"kebab-case","kind":"news|paper|trial|mfg","date":"YYYY-MM-DD","added":"YYYY-MM-DD",
  "source":"...","url":"https://...","title":"(TH)","title_en":"...",
- "key":"(TH one line)","key_en":"...","tags":["car-t","dc","cgt","io","probio","glp1","ai","autoimmune","neuro","vaccine","patent","mab","fda","onc","research","deal","lifesci","mfg","reg","biosim","modality","asia"],
+ "key":"(TH one line)","key_en":"...","tags":["car-t","dc","cgt","io","probio","glp1","ai","autoimmune","neuro","vaccine","patent","mab","fda","onc","research","deal","lifesci","mfg","reg","biosim","modality","asia","preprint"],
  "points":["(TH)"],"points_en":["..."]}
 ```
 
