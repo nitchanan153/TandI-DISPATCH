@@ -10733,6 +10733,43 @@
     "kite-ash-anitocel"
    ],
    "auto": true
+  },
+  {
+   "id": "2026-w51",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "title": "สรุปสัปดาห์ 14–18 ธ.ค. 2026",
+   "title_en": "Week of Dec 14–18, 2026",
+   "summary": [
+    "FDA อนุมัติหลายตัวในสัปดาห์เดียว: CagriSema ของ Novo (ชื่อการค้า Glemway) ยาลดน้ำหนักกลุ่มใหม่ตัวแรก, Galleri ของ Grail ชุดตรวจเลือดคัดกรองมะเร็งหลายชนิดตัวแรก และ ianalumab (Khondaya) ยาฉีดเดือนละครั้งสำหรับโรคโจเกรน",
+    "เซลล์บำบัดในโรคภูมิต้านตนเองสะดุด: Cabaletta หยุดโครงการ CAR-T หลังผู้ป่วยเสียชีวิต และ Adicet ปลดพนักงานพร้อมเลิกพัฒนาเซลล์บำบัดโรคลูปัสเพื่อหันไปทำเซลล์บำบัดแบบ in vivo ในมะเร็ง",
+    "งานวิจัยใน Nature พัฒนา CAR-DC1s (เซลล์เดนไดรติกชนิดที่ 1 ติด CAR แบบ nanobody ที่ส่งสัญญาณ TLR4) ทำให้ก้อนมะเร็ง sarcoma ในหนูหายหมดและเกิดภูมิความจำระยะยาว",
+    "ดีลใหญ่ปลายปี: AstraZeneca ซื้อ Rhythm มูลค่า 10 พันล้านดอลลาร์ (คาดยอดขายได้เกิน 5 พันล้านดอลลาร์ต่อปี) และ GSK ซื้อ Clement มูลค่าสูงสุด 1.4 พันล้านดอลลาร์ ได้แอนติบอดี bispecific สำหรับโรคปอดอุดกั้นเรื้อรัง",
+    "เอเชีย: Ribo ของจีนเซ็นดีล siRNA กับ Bayer มูลค่าสูงสุด 4.4 พันล้านดอลลาร์ ส่วน Chugai ทำดีลค้นยามะเร็งกับ Frontier มูลค่า 1 พันล้านดอลลาร์และยื่นขออนุมัติ glofitamab ในญี่ปุ่น",
+    "Biosimilar: วุฒิสภาสหรัฐฯ ผ่านร่างกฎหมายที่ทำให้การอนุมัติการสลับใช้ biosimilar ง่ายขึ้น และ Herzuma SC ของ Celltrion ได้รับคำแนะนำให้อนุมัติในยุโรป ลดเวลาให้ยาจาก 90 นาทีเหลือ 5 นาที",
+    "การผลิต: AstraZeneca ลงทุนเพิ่ม 3.5 พันล้านดอลลาร์ด้าน R&D และการผลิตในสหรัฐฯ, Lonza ซื้อเทคโนโลยี ADC และ Made Scientific ลงทุนราว 24 ล้านดอลลาร์ในวิทยาเขตเซลล์บำบัดที่ Princeton"
+   ],
+   "summary_en": [
+    "A busy week of FDA approvals: Novo's CagriSema (sold as Glemway), the first drug in a new weight-loss class; Grail's Galleri, the first multi-cancer screening blood test; and Novartis' ianalumab (Khondaya), a monthly injection for Sjögren's disease",
+    "Setbacks for cell therapy in autoimmunity: Cabaletta halted its autoimmune CAR-T program after a patient death, and Adicet cut staff and dropped its lupus cell therapy to focus on in vivo cancer cell therapies",
+    "A Nature study built CAR-DC1s (type 1 dendritic cells with a nanobody-based CAR that signals through TLR4), which completely rejected sarcoma tumours in mice and left durable memory",
+    "Big year-end deals: AstraZeneca is buying Rhythm for $10B (a franchise it says could exceed $5B in yearly sales), and GSK is buying Clement for up to $1.4B, gaining a bispecific antibody for COPD",
+    "Asia: China's Ribo signed an siRNA deal with Bayer worth up to $4.4B, while Chugai struck a $1B cancer discovery pact with Frontier and filed glofitamab for approval in Japan",
+    "Biosimilars: the US Senate passed a bill to streamline biosimilar switching approvals, and Celltrion's Herzuma SC was recommended for EU approval, cutting administration from 90 minutes to 5",
+    "Manufacturing: AstraZeneca is investing a further $3.5B in US R&D and manufacturing, Lonza acquired ADC technology, and Made Scientific committed about $24M to a Princeton cell therapy campus"
+   ],
+   "watch": "23 ธ.ค. FDA จะตัดสิน anito-cel (CAR-T ต้าน BCMA) ใน multiple myeloma ซึ่งถ้าอนุมัติจะเป็น BCMA CAR-T ตัวที่ 3 ในสหรัฐฯ ก่อนเข้างาน J.P. Morgan Healthcare Conference 11–14 ม.ค.",
+   "watch_en": "Dec 23: FDA decision on anito-cel (BCMA CAR-T) in multiple myeloma, which would be the third US BCMA CAR-T, ahead of the J.P. Morgan Healthcare Conference on Jan 11–14",
+   "top": [
+    "novo-wins-approval-for-cagrisema-first-in-new",
+    "fda-approves-grail-s-multi-cancer-test",
+    "cabaletta-halts-its-autoimmune-car-t-program-following",
+    "car-dc1s-drive-polyclonal-neoantigen-specific-immunity",
+    "astrazeneca-with-10b-rhythm-buy-doubles-down-on",
+    "ribo-signs-opt-in-licensing-deal-worth-up",
+    "u-s-senate-approves-bill-to-streamline-biosimilar",
+    "new-3-5b-astrazeneca-investment-to-accelerate-us"
+   ]
   }
  ],
  "updated_time": "07:00"
