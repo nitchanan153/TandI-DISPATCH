@@ -1,7 +1,114 @@
 {
  "note": "Items older than 30 days (kept up to 90 days; dc/probio/patent up to 180). Loaded by index.html after data.json.",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
+  {
+   "id": "thai-illegal-injectables-raid",
+   "kind": "news",
+   "date": "2026-11-17",
+   "added": "2026-12-10",
+   "added_time": "07:00",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/general/40073599",
+   "title": "บช.ก. และ อย. บุกค้นคลินิกคลองเตย ผลิตยาฉีดเถื่อนไม่ผ่าน GMP มูลค่ากว่า 10 ล้านบาท",
+   "title_en": "Thai police and FDA raid Bangkok clinic making illegal non-GMP injectables worth THB10M+",
+   "key": "ยึดของกลาง 3,367 รายการ รวมยาฉีดไม่มีทะเบียน 776 ขวด ผสมและบรรจุโดยไม่ฆ่าเชื้อ เสี่ยงติดเชื้อในกระแสเลือด",
+   "key_en": "3,367 items seized, including 776 bottles of unregistered injectables mixed and bottled without sterilization",
+   "tags": [
+    "asia",
+    "reg",
+    "mfg",
+    "fda"
+   ],
+   "points": [
+    "กองบังคับการสอบสวนกลาง (บช.ก.) ร่วมกับ อย. บุกค้นคลินิกในเขตคลองเตย กรุงเทพฯ",
+    "ยึดของกลาง 3,367 รายการ มูลค่ากว่า 10 ล้านบาท: ยาฉีดไม่มีทะเบียน 776 ขวด ฉลาก 2,160 ชิ้น และอุปกรณ์ผลิต/บรรจุ 431 รายการ",
+    "ส่วนหนึ่งของคลินิกใช้เป็นห้องแล็บเถื่อน ผสมและบรรจุยาโดยไม่ได้มาตรฐาน GMP และไม่ฆ่าเชื้อ",
+    "ข่าวระบุความเสี่ยงติดเชื้อในกระแสเลือดที่อาจถึงชีวิต",
+    "การสืบสวนเริ่มจากร้านออนไลน์ที่โฆษณายาฉีดไม่มีเลขทะเบียน และดำเนินการมาราว 2 ปี",
+    "ยาส่วนใหญ่อ้างว่าเป็นยานำเข้าด้านผิวพรรณ/ความงาม ขายให้ลูกค้าต่างชาติ คลินิกความงาม และประชาชน",
+    "เจ้าหน้าที่ดำเนินคดีฐานผลิตและขายยาโดยไม่ได้รับอนุญาตและยาไม่ขึ้นทะเบียน (ข่าวไม่ระบุบทลงโทษ)"
+   ],
+   "points_en": [
+    "Thailand's Central Investigation Bureau and Thai FDA raided a clinic in Bangkok's Khlong Toei district",
+    "They seized 3,367 items worth over THB10M: 776 bottles of unregistered injectables, 2,160 labels and 431 production/packaging items",
+    "Part of the clinic was an unauthorized lab mixing and bottling drugs without GMP or sterilization",
+    "The report warns of potentially fatal bloodstream infections",
+    "The probe began with an online shop advertising injectables without registration numbers; the operation ran about two years",
+    "Products were passed off as imported skin and cosmetic treatments, sold to foreign clients, beauty clinics and the public",
+    "Authorities are pursuing charges for unlicensed production and sale of unregistered drugs (penalties not specified)"
+   ]
+  },
+  {
+   "id": "cd70-dc-vaccine-osteosarcoma",
+   "kind": "paper",
+   "date": "2026-11-17",
+   "source": "Cells (MDPI)",
+   "url": "https://www.mdpi.com/2073-4409/15/22/2099",
+   "title": "วัคซีนเซลล์เดนไดรติก cDC1 เป้า CD70 ลดการแพร่กระจายของมะเร็งกระดูกไปปอดในหนู (MD Anderson)",
+   "title_en": "CD70-targeted cDC1 dendritic cell vaccine curbs osteosarcoma lung metastases in mice",
+   "key": "วัคซีน DC ที่ใช้โปรตีน CD70 ลูกผสมได้ผลเทียบวัคซีนจาก tumor lysate โดยไม่ต้องใช้เนื้อเยื่อมะเร็งผู้ป่วย",
+   "key_en": "Recombinant CD70-pulsed DC vaccine matched a tumor-lysate vaccine without needing patient tumor tissue",
+   "tags": [
+    "dc",
+    "io",
+    "onc",
+    "research",
+    "vaccine"
+   ],
+   "points": [
+    "ทีม MD Anderson (Eugenie Kleinerman) ตีพิมพ์ใน Cells 17 พ.ย. 2026",
+    "ผลิต CD103+ cDC1 จากไขกระดูกหนู BALB/c แล้ว pulse ด้วยโปรตีน CD70 ลูกผสม (5 µg/mL) หรือ lysate ร่วมกับ poly I:C 4 ชั่วโมง",
+    "cDC ที่ได้ CD70 เพิ่ม MHC-I/II, CD40, CD80, CD86 เทียบเท่ากลุ่ม lysate และกระตุ้น T cell CD4+/CD8+ ให้แบ่งตัว สร้าง IFNγ และฆ่าเซลล์มะเร็ง",
+    "ในโมเดลป้องกัน วัคซีนลดพื้นที่และจำนวนเนื้องอกในปอดและเพิ่มการรอดชีวิต ส่วนกลุ่มควบคุม CD70-knockdown ไม่มีผล",
+    "ในโมเดลรักษา ลดการแพร่กระจายไปปอดที่เกิดแล้วและเพิ่มการรอดชีวิต พร้อม T cell แทรกในปอดมากขึ้น",
+    "ข้อจำกัด: ข้อมูลในหนูทั้งหมด (n=5–10 ต่อกลุ่ม) ไม่มีวัคซีนโปรตีนควบคุม ไม่ได้กำจัดเนื้องอกหมด และวัดผล immunofluorescence แบบไม่ blind",
+    "ผู้วิจัยเสนอให้ทดสอบเป็นการรักษาเสริมหลังผ่าตัดเนื้องอกในปอด"
+   ],
+   "points_en": [
+    "MD Anderson team (Eugenie Kleinerman) published in Cells on Nov 17, 2026.",
+    "CD103+ cDC1 cells from BALB/c bone marrow were pulsed with recombinant CD70 (5 µg/mL) or lysate plus poly I:C for 4 hours.",
+    "CD70-primed cDCs upregulated MHC-I/II, CD40, CD80, CD86 like lysate-primed cells and drove CD4+/CD8+ T-cell proliferation, IFNγ and tumor killing.",
+    "In a prevention model the vaccine reduced lung tumor area and number and improved survival; the CD70-knockdown control had no effect.",
+    "In a therapy model it reduced established lung metastases and improved survival, with more T cells in the lungs.",
+    "Limitations: mouse-only data (n=5–10 per group), no irrelevant-protein control, no complete eradication, unblinded immunofluorescence.",
+    "The authors suggest testing it as adjuvant therapy after lung metastasectomy."
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "neladalkib",
+   "date": "2026-11-17",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
+   "title": "Neladalkib ได้รับ accelerated approval ในมะเร็งปอด ALK บวกที่ดื้อยาเดิม",
+   "title_en": "Neladalkib accelerated approval in pretreated ALK+ NSCLC",
+   "tags": [
+    "fda",
+    "onc",
+    "reg"
+   ],
+   "points": [
+    "FDA ให้ accelerated approval แก่ neladalkib (Nelkarmi, Nuvalent) ยา TKI ที่จำเพาะต่อ ALK วันที่ 17 พ.ย. 2026",
+    "ข้อบ่งใช้: NSCLC ALK+ ระยะลุกลามที่เคยได้ alectinib หรือเคยได้ ALK TKI ≥2 ตัวร่วมกับเคมีบำบัด platinum",
+    "อิงข้อมูล Phase 1/2 ALKOVE-1 (NCT05384626)",
+    "กลุ่มที่เคยได้ alectinib อย่างเดียว (n=67): ORR 49% และ 52% ของผู้ตอบสนองคงอยู่ ≥1 ปี",
+    "กลุ่มที่เคยได้ TKI ≥2 ตัวและเคมีบำบัด (n=155): ORR 32% และ 51% ของผู้ตอบสนองคงอยู่ ≥1 ปี",
+    "ออกแบบมาให้จำเพาะต่อ ALK เพื่อรับมือการกลายพันธุ์ดื้อยา และต้องมีการศึกษายืนยันประโยชน์ต่อไป"
+   ],
+   "kind": "news",
+   "key": "ALK inhibitor รุ่นใหม่ได้อนุมัติสำหรับมะเร็งปอดที่ดื้อยาเดิม",
+   "added": "2026-12-08",
+   "key_en": "New ALK inhibitor approved for lung cancer resistant to earlier drugs",
+   "points_en": [
+    "FDA granted accelerated approval to neladalkib (Nelkarmi, Nuvalent), an ALK-selective TKI, on Nov 17, 2026",
+    "Indication: ALK+ advanced NSCLC after alectinib, or after ≥2 ALK TKIs plus platinum chemo",
+    "Based on Phase 1/2 ALKOVE-1 (NCT05384626)",
+    "After alectinib only (n=67): ORR 49%; 52% of responders lasted ≥1 year",
+    "After ≥2 TKIs and chemo (n=155): ORR 32%; 51% of responders lasted ≥1 year",
+    "Designed to be ALK-selective against resistance mutations; confirmatory evidence is required"
+   ]
+  },
   {
    "id": "ivonescimab-crl",
    "date": "2026-11-16",
