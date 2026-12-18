@@ -1,7 +1,7 @@
 {
- "run": "2026-12-18T09:15:44+07:00",
- "slot": "07:00",
- "since": "2026-12-17T04:00+07:00",
+ "run": "2026-12-18T21:59:29+07:00",
+ "slot": "16:00",
+ "since": "2026-12-17T19:00+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -11,7 +11,7 @@
   "EMA": {
    "ok": true,
    "entries": 15,
-   "kept": 0
+   "kept": 1
   },
   "BioPharma Dive": {
    "ok": true,
@@ -21,12 +21,12 @@
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 10
+   "kept": 11
   },
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 4
+   "kept": 2
   },
   "BioSpace": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 54,
+   "entries": 46,
    "kept": 10
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 22
+   "kept": 19
   },
   "Google News: CGT": {
    "ok": true,
@@ -50,13 +50,13 @@
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 1,
-   "kept": 0
+   "entries": 2,
+   "kept": 1
   },
   "Nature": {
    "ok": true,
    "entries": 75,
-   "kept": 8
+   "kept": 9
   },
   "Nature Biotechnology": {
    "ok": true,
@@ -86,80 +86,82 @@
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 2
+   "kept": 6
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 24,
-   "kept": 10
+   "entries": 17,
+   "kept": 4
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 21,
-   "kept": 5
+   "entries": 19,
+   "kept": 2
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 9,
-   "kept": 8
+   "entries": 10,
+   "kept": 9
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 47,
-   "kept": 31
+   "entries": 37,
+   "kept": 25
   },
   "Google News: GLP-1 / obesity": {
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "entries": 100,
+   "kept": 76
   },
   "Google News: AI drug discovery": {
    "ok": true,
-   "entries": 13,
-   "kept": 4
+   "entries": 10,
+   "kept": 5
   },
   "Google News: autoimmune": {
    "ok": true,
    "entries": 55,
-   "kept": 13
+   "kept": 9
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 50,
-   "kept": 23
+   "entries": 46,
+   "kept": 27
   },
   "Google News: vaccines": {
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "entries": 100,
+   "kept": 82
   },
   "Google News: Thai pharma": {
    "ok": true,
-   "entries": 1,
-   "kept": 0
+   "entries": 2,
+   "kept": 1
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 50,
-   "kept": 19
+   "entries": 56,
+   "kept": 15
   },
   "PharmaTimes": {
    "ok": true,
    "entries": 10,
-   "kept": 1
+   "kept": 0
   },
   "Labiotech.eu": {
    "ok": true,
    "entries": 12,
-   "kept": 0
+   "kept": 1
   },
   "MHRA": {
    "ok": true,
    "entries": 20,
-   "kept": 3
+   "kept": 4
   },
   "Google News: European Pharmaceutical Review": {
    "ok": true,
-   "entries": 10,
-   "kept": 3
+   "entries": 8,
+   "kept": 1
   },
   "Google News: BioCentury China": {
    "ok": true,
@@ -168,62 +170,63 @@
   },
   "Google News: PharmaShots": {
    "ok": true,
-   "entries": 6,
+   "entries": 4,
    "kept": 2
   },
   "Google News: Yicai Global": {
    "ok": true,
-   "entries": 6,
-   "kept": 2
+   "entries": 5,
+   "kept": 1
   },
   "Google News: NMPA / CDE": {
    "ok": true,
-   "entries": 26,
-   "kept": 9
+   "entries": 25,
+   "kept": 6
   },
   "Google News: Nikkei Asia": {
    "ok": true,
    "entries": 10,
-   "kept": 1
+   "kept": 3
   },
   "Google News: PMDA": {
    "ok": true,
-   "entries": 10,
-   "kept": 1
+   "entries": 7,
+   "kept": 3
   },
   "Korea Biomedical Review": {
    "ok": true,
    "entries": 50,
-   "kept": 18
+   "kept": 25
   },
   "Google News: BioSpectrum Asia": {
    "ok": true,
-   "entries": 23,
-   "kept": 8
+   "entries": 19,
+   "kept": 5
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 67,
-   "kept": 11
+   "entries": 69,
+   "kept": 10
   },
   "Google News: Express Pharma": {
    "ok": true,
-   "entries": 16,
-   "kept": 3
+   "entries": 17,
+   "kept": 4
   },
   "Google News: Thai FDA": {
    "ok": true,
-   "entries": 57,
-   "kept": 10
+   "entries": 50,
+   "kept": 11
   },
   "Google News: NSTDA / BIOTEC": {
    "ok": true,
-   "entries": 1,
-   "kept": 0
+   "entries": 8,
+   "kept": 6
   },
   "Google News: Prachachat health": {
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "entries": 100,
+   "kept": 5
   },
   "GlobeNewswire: biotech": {
    "ok": false,
@@ -235,18 +238,18 @@
   },
   "Google News: Business Wire": {
    "ok": true,
-   "entries": 79,
-   "kept": 12
+   "entries": 64,
+   "kept": 10
   },
   "medRxiv: oncology": {
    "ok": true,
    "entries": 30,
-   "kept": 17
+   "kept": 14
   },
   "bioRxiv: immunology": {
    "ok": true,
    "entries": 30,
-   "kept": 26
+   "kept": 25
   },
   "bioRxiv: cancer biology": {
    "ok": true,
@@ -275,42 +278,42 @@
   },
   "ClinicalTrials.gov: car-t": {
    "ok": true,
-   "entries": 2,
-   "kept": 2
+   "entries": 6,
+   "kept": 6
   },
   "ClinicalTrials.gov: modality": {
    "ok": true,
-   "entries": 3,
-   "kept": 3
+   "entries": 4,
+   "kept": 4
   }
  },
  "regions": {
   "eu": 2,
+  "jpkr": 2,
   "cn": 2,
   "th": 2,
-  "in": 2,
-  "jpkr": 2
+  "in": 2
  },
  "translator": "machine",
- "candidates": 352,
+ "candidates": 511,
  "added": 16,
  "translation_failures": 0,
  "new_ids": [
-  "guidance-medical-devices-list-of-uk-approved-bodies",
-  "china-approves-first-targeted-hepatitis-b-fibrosis-drug",
-  "scivision-biotech-secures-china-nmpa-approval-for-lidocaine",
-  "fairmount-biotech-spac-prices-75-million-ipo-with",
-  "made-scientific-commits-about-24-million-to-princeton",
-  "150-million-injection-devices-annual-capacity",
-  "shaily-engineering-abu-dhabi-plant",
-  "217-medicines-approved-in-china-since-2023-have",
-  "japan-s-murata-eyes-ai-agents-as-electronic",
-  "new-3-5b-astrazeneca-investment-to-accelerate-us",
-  "former-novo-manufacturing-chief-to-advise-thermo-lonza",
-  "ash26-engineered-viruses-from-umoja-and-legend-fight",
-  "zealand-halts-an-obesity-trial-tenaya-stops-gene",
-  "novo-wins-approval-for-cagrisema-first-in-new",
-  "baseline-lactate-dehydrogenase-and-early-car-t-expansion",
-  "unleashing-the-cgas-sting-axis-in-boron-neutron"
+  "ema-business-hours-over-holiday-period",
+  "national-patient-safety-alert-class-1-medicines-recall",
+  "padcev-enfortumab-vedotin-in-combination-with-keytruda-pembrolizumab",
+  "japan-approves-stella-pharma-s-bnct-drug-for",
+  "asymchem-successfully-completes-its-first-ema-coordinated-pre",
+  "insilico-s-zhavoronkov-on-combining-ai-with-china",
+  "european-stock-markets-stabilize-after-ecb-raises-funds",
+  "glenmark-gets-fda-nod-to-initiate-sold-tumor",
+  "novo-gets-us-approval-for-next-gen-obesity",
+  "siam-terra-promotes-human-capital-turning-thailand-into",
+  "enveda-ceo-on-anthropic-partnership-using-ai-in",
+  "endpoints-at-jpm-how-we-re-defining-the",
+  "from-royalties-to-clinical-riches-how-3-trial",
+  "anthropic-launches-claude-conjectures-ai-made-catalog-of",
+  "menin-inhibition-induces-clec12a-expression-and-sensitizes-aml",
+  "telisotuzumab-adizutecan-temab-a-abbv-400-a-novel"
  ]
 }

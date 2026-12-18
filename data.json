@@ -1,7 +1,479 @@
 {
  "updated": "2026-12-18",
- "next_update": "2026-12-18",
+ "next_update": "2026-12-19",
  "items": [
+  {
+   "id": "ema-business-hours-over-holiday-period",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "EMA",
+   "url": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3",
+   "title": "เวลาทำการของ EMA ในช่วงวันหยุด",
+   "title_en": "EMA business hours over holiday period",
+   "key": "เวลาทำการของ EMA ในช่วงวันหยุด",
+   "key_en": "EMA business hours over holiday period",
+   "tags": [
+    "reg"
+   ],
+   "points": [
+    "เวลาทำการของ EMA ในช่วงวันหยุด",
+    "ที่มา: EMA, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "EMA business hours over holiday period.",
+    "Source: EMA, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "national-patient-safety-alert-class-1-medicines-recall",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "MHRA",
+   "url": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
+   "title": "การแจ้งเตือนความปลอดภัยของผู้ป่วยระดับชาติ: การแจ้งเตือนการเรียกคืนยาประเภท 1: การเรียกคืนยาเม็ดที่ออกฤทธิ์เป็นเวลานาน UNIPHYLLIN 200 มก. สองชุด ผลิตโดย Ennogen IP Ltd เนื่องจากการปลดปล่อยยาเร็วกว่าที่คาดไว้ NatPSA/2026/008/MHRA",
+   "title_en": "National Patient Safety Alert: Class 1 Medicines Recall Notification: Recall of two batches of UNIPHYLLIN 200mg prolonged release tablets, manufactured by Ennogen IP Ltd due to faster than expected drug release, NatPSA/2026/008/MHRA",
+   "key": "การแจ้งเตือนความปลอดภัยของผู้ป่วยระดับชาติ: การแจ้งเตือนการเรียกคืนยาประเภท 1: การเรียกคืนยาเม็ดที่ออกฤทธิ์เป็นเวลานาน UNIPHYLLIN 200 มก. สองชุด ผลิตโดย Ennogen IP Ltd เนื่องจากการปลดปล่อยยาเร็วกว่าที่คาดไว้ NatPSA/2026/008/MHRA",
+   "key_en": "National Patient Safety Alert: Class 1 Medicines Recall Notification: Recall of two batches of UNIPHYLLIN 200mg prolonged release tablets, manufactured by Ennogen IP Ltd due to faster than expected drug release, NatPSA/2026/008/MHRA",
+   "tags": [
+    "reg",
+    "mfg"
+   ],
+   "points": [
+    "การแจ้งเตือนความปลอดภัยของผู้ป่วยระดับชาติ: การแจ้งเตือนการเรียกคืนยาประเภท 1: การเรียกคืนยาเม็ดที่ออกฤทธิ์เป็นเวลานาน UNIPHYLLIN 200 มก. สองชุด ซึ่งผลิตโดย Ennogen IP Ltd เนื่องจากการปลดปล่อยยาเร็วกว่าที่คาดไว้ NatPSA/2026/008/MHRA",
+    "ที่มา: MHRA, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "National Patient Safety Alert: Class 1 Medicines Recall Notification: Recall of two batches of UNIPHYLLIN 200mg prolonged release tablets, manufactured by Ennogen IP Ltd due to faster than expected drug release, NatPSA/2026/008/MHRA.",
+    "Source: MHRA, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "padcev-enfortumab-vedotin-in-combination-with-keytruda-pembrolizumab",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "PR Newswire",
+   "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNVnBBWjlfWmJ5X0pnMmNmYzI3cWFhSk51enRHT1Q1emNrTUg2SnkzcDJFT2VhLTFrWnduYTJNSmhaNUVYUUVvcUxZZjYyaDJxRDRrR3RGYTFmcDZLRDdKdmxNR0hrZkNYRGRDeWd5c0JIS292OHFKS050M19sdVZ2bXhVSlNKbUdGT2pZaVJPek5VVzNKdmR6eFcxa3c2UlJCTW1ONXdxcFE4dGw5Y3MwNGNIR3RTc0tETUZWRk1uQWZDMTI5RERqQ2hqTzlvSm02a1JUNFJBQU9mMEpCR1NyYmZ2a0dqejAzTHQ5THRXaGsxZ0xDMFpDSko3a042MDMydFJJck55ajMzUEZNYXBEeWMzZkkzTENEXzlvQXAxYzctR3Nway1DaFV2OU9VRnlsN21XbEFHUmY2cUR3bmJHS3dUaEZMREd6a0luNm12cGM5S3F0TGtES3h1R2NESXVEdjlJQmxpeF80VjQ1emVMdDdqd2xPZVp3dTA0?oc=5",
+   "title": "PADCEV™ (enfortumab vedotin) ร่วมกับ Keytruda® (pembrolizumab) ได้รับการอนุมัติในญี่ปุ่นว่าเป็นทางเลือกแรกและแห่งเดียวในการรักษาระหว่างการผ่าตัดสำหรับผู้ใหญ่ที่ไม่มีสิทธิ์ใช้ Cisplatin ที่เป็นมะเร็งกระเพาะปัสสาวะที่รุกรานกล้ามเนื้อ",
+   "title_en": "PADCEV™ (enfortumab vedotin) in Combination with Keytruda® (pembrolizumab) Approved in Japan as the First and Only Perioperative Treatment Option for Cisplatin-Ineligible Adults with Muscle-Invasive Bladder Cancer",
+   "key": "PADCEV™ (enfortumab vedotin) ร่วมกับ Keytruda® (pembrolizumab) ได้รับการอนุมัติในญี่ปุ่นว่าเป็นทางเลือกแรกและแห่งเดียวในการรักษาระหว่างการผ่าตัดสำหรับผู้ใหญ่ที่ไม่มีสิทธิ์ใช้ Cisplatin ที่เป็นมะเร็งกระเพาะปัสสาวะที่รุกรานกล้ามเนื้อ",
+   "key_en": "PADCEV™ (enfortumab vedotin) in Combination with Keytruda® (pembrolizumab) Approved in Japan as the First and Only Perioperative Treatment Option for Cisplatin-Ineligible Adults with Muscle-Invasive Bladder Cancer",
+   "tags": [
+    "asia",
+    "reg",
+    "mab",
+    "onc"
+   ],
+   "points": [
+    "PADCEV™ (enfortumab vedotin) ร่วมกับ Keytruda® (pembrolizumab) ได้รับการอนุมัติในญี่ปุ่นว่าเป็นทางเลือกแรกและแห่งเดียวในการรักษาระหว่างการผ่าตัดสำหรับผู้ใหญ่ที่ไม่มีสิทธิ์ใช้ Cisplatin ที่เป็นมะเร็งกระเพาะปัสสาวะที่รุกรานกล้ามเนื้อ",
+    "ที่มา: พีอาร์นิวส์ไวร์, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "PADCEV™ (enfortumab vedotin) in Combination with Keytruda® (pembrolizumab) Approved in Japan as the First and Only Perioperative Treatment Option for Cisplatin-Ineligible Adults with Muscle-Invasive Bladder Cancer.",
+    "Source: PR Newswire, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "japan-approves-stella-pharma-s-bnct-drug-for",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "Tokyo Brief",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ092bFFJOEl6VnVTbFBldW85cXY2UENxWE1uY1g3MHhTaHJaT19adGp1NXZsWE9URElPU2VMNVNQU0tGbU1mZmF1REMzd2daRXAtamJBM0JYdXZUT1pKeEk4WWlTam9GS2RmbjRjRGVHT2lzdXY1anU1T292UWQtZVVJRGE?oc=5",
+   "title": "ญี่ปุ่นอนุมัติยา BNCT ของ Stella Pharma รักษามะเร็งหลอดเลือดในผิวหนังที่ผ่าตัดไม่ได้",
+   "title_en": "Japan approves Stella Pharma's BNCT drug for unresectable cutaneous angiosarcoma",
+   "key": "ญี่ปุ่นอนุมัติยา BNCT ของ Stella Pharma รักษามะเร็งหลอดเลือดในผิวหนังที่ผ่าตัดไม่ได้",
+   "key_en": "Japan approves Stella Pharma's BNCT drug for unresectable cutaneous angiosarcoma",
+   "tags": [
+    "asia",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "ญี่ปุ่นอนุมัติยา BNCT ของ Stella Pharma รักษามะเร็งหลอดเลือดในผิวหนังที่ผ่าตัดไม่ได้",
+    "ที่มา: โตเกียวบรีฟ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Japan approves Stella Pharma's BNCT drug for unresectable cutaneous angiosarcoma.",
+    "Source: Tokyo Brief, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "asymchem-successfully-completes-its-first-ema-coordinated-pre",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "The Manila Times",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQaXVUX25aaUg0R3huUzJIQkh3VTJYd1dSeTAtQjlFTnY5eUdpUk5yaWpfeVlpOGdYX2FHVkFYQ0JEcTBrZUFMbG94YWFHQ05tUVdRdkhmUWo2ZGhNOHlnYUUtTTM4RnhNMU9Ib0dCa284aExSbmhTNEpma3JublhBM0NsWm1Zdm04cm1UNGg1N1ZMNW9rSVhJVW55Ql9INGRHSkdDcW9XdUdRSU91Wm9Rc1J4ODQtRndqVTE4OTNyZ2QxMnhZTHM4a1VzMk44ZVNqWlByR1JZalpGVERnY0JEblVqcTdXRHVtRTVaSkM0RjNWT2JlcndhY0NqRVFIWl920gGGAkFVX3lxTE1GTlB3ODlKWHJWMlZ0M1BMcHp0NUxmZ0R5aWJWRlBjcDhZc3ltaUg3MHJXTmN6eW1iS2JCeWo5dTRONms5Q2RxcTZyaGlpX240OW1yQ0hYNlRWMGRHV291NXdpQ00ycmlmTTRYNFd0YlJvakpwQzhrcUJ5QTEyQ3dfUnMwdEt4X05Wa2U2Skt1azZsY1Fhc0pONzZhX3NjcUZFUDRFYlkxMk5fUUtKbXZRcm5YZHRUQzFILXdHTXdkeVdWbGVMYlJBVkZZTUZ5Q2dQc0xDend4VDFkSTlvZXJWTVNhWTBjeUktcUxqUmRRVlBsQzNmVHdXOU1oN0FBMTR6N0tOMmc?oc=5",
+   "title": "Asymchem ประสบความสำเร็จในการตรวจสอบการอนุมัติล่วงหน้าโดยประสานงานกับ EMA ครั้งแรกที่โรงงาน Tianjin 2",
+   "title_en": "Asymchem Successfully Completes Its First EMA-Coordinated Pre-Approval Inspection at Tianjin 2 Site",
+   "key": "Asymchem ประสบความสำเร็จในการตรวจสอบการอนุมัติล่วงหน้าโดยประสานงานกับ EMA ครั้งแรกที่โรงงาน Tianjin 2",
+   "key_en": "Asymchem Successfully Completes Its First EMA-Coordinated Pre-Approval Inspection at Tianjin 2 Site",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "Asymchem ประสบความสำเร็จในการตรวจสอบการอนุมัติล่วงหน้าโดยประสานงานกับ EMA ครั้งแรกที่ไซต์งาน Tianjin 2",
+    "ที่มา: The Manila Times, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Asymchem Successfully Completes Its First EMA-Coordinated Pre-Approval Inspection at Tianjin 2 Site.",
+    "Source: The Manila Times, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "insilico-s-zhavoronkov-on-combining-ai-with-china",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "BioCentury",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcGZGSldKMmNoY2NLZHF1LThHQWxBSFh6dU5HNWFJcG9vMGxwYUthaF9aQm40M3I3NlRfOXZJNElsVW5Kcmoxa1ZIbUZuUWdRcWo2QURJZWlCcUJrdTJMSTN6Y25PN0pzYWxmUWZyaWhvcWstZXVzZDk3d1lmdGpGZjVaSEk5cFBwdWQ3MDlwMG5hcFdGTGpfTTl0c0V3Q1ZyeDduTHBGV29NTDNvNjY4dW84bGEyYndN?oc=5",
+   "title": "Zhavoronkov จาก Insilico ผสมผสาน AI เข้ากับความเร็วในการค้นพบยาของจีน",
+   "title_en": "Insilico’s Zhavoronkov on combining AI with China’s speed in drug discovery",
+   "key": "Zhavoronkov จาก Insilico ผสมผสาน AI เข้ากับความเร็วในการค้นพบยาของจีน",
+   "key_en": "Insilico’s Zhavoronkov on combining AI with China’s speed in drug discovery",
+   "tags": [
+    "asia",
+    "ai"
+   ],
+   "points": [
+    "Zhavoronkov จาก Insilico ผสมผสาน AI เข้ากับความเร็วในการค้นพบยาของจีน",
+    "ที่มา: BioCentury, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Insilico’s Zhavoronkov on combining AI with China’s speed in drug discovery.",
+    "Source: BioCentury, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "european-stock-markets-stabilize-after-ecb-raises-funds",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "RYT9",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10emJ5UGlNalo0X1M2UnN2clpoZ0M4M0ZZQUtWMXpWeVNrQTFsYUJTZmc5ZTY2YVBzc2Q4T3FDaUc4c0Z1Z3ZZRUtB?oc=5",
+   "title": "ตลาดหุ้นยุโรปทรงตัว รับ ECB ขึ้นดบ.ตามคาด หุ้นเฮลท์แคร์หนุนตลาด",
+   "title_en": "European stock markets stabilize after ECB raises funds as expected. Healthcare stocks support the market",
+   "key": "ตลาดหุ้นยุโรปทรงตัว รับ ECB ขึ้นดบ.ตามคาด หุ้นเฮลท์แคร์หนุนตลาด",
+   "key_en": "European stock markets stabilize after ECB raises funds as expected. Healthcare stocks support the market",
+   "tags": [
+    "asia",
+    "reg",
+    "deal"
+   ],
+   "points": [
+    "ตลาดหุ้นยุโรปทรงตัวหลัง ECB ระดมทุนได้ตามคาด หุ้นกลุ่ม Healthcare หนุนตลาด",
+    "ที่มา: RYT9, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "European stock markets stabilize after ECB raises funds as expected. Healthcare stocks support the market.",
+    "Source: RYT9, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "glenmark-gets-fda-nod-to-initiate-sold-tumor",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNXlmNXZNR0x1bUpOSHZvZ29QTnF0LTNvU2ZPSUJSdG9NcFpabkFCb3NXWmFickgwaVlpUlFCdERpWXhiQWJtTzk1Q21QNE9wUXVGRmJ6NjBxUEZJcXF3WHJOWE9WSXN6LWZnMHpaQU9jRHpuOHNaU3JSeFJ0UVI3S04yUWtCVnYwVmNWallCTTBad1cwS1AtbWNZUDBiaWZwOFFPYWN5dnBaNDcxS3J2Rjc1R09nN1h6eUUxZEhfSmtFYmFMRV9hTmJZZUd1UWI3R0FWaTZ5SG5Ib1FuRWI0cDRfY3MyRVd40gHuAUFVX3lxTE1KbEplNnlEU1dkMTVGT2tjRlhrZjhCV1UtRW5EWFlRODA0dVNqYkF1b09hS01VMldlcW5uR01UQjY0QmMyb1d1LTFVdHdGVG1KQ282Mi1RclF2czB3WWdzSGlsSWJpVzNPV1hNUVAwNmY0eVZSblZJVUV2SGk3d1BIbGJvMXhtd3ZWZE51UFlZTFltYmNBVXRyZk1qT1ZkNE9wY29WdkFqUDF2RFVhdUU1YWhrbWxkdVlWUXVEZkJkX1lHdmJsRjZkV1NiWVZoLUZES1FONGV3V3pMQndKUDRFLTRZM21sM3BQTmw2ZkE?oc=5",
+   "title": "Glenmark พยักหน้ารับจาก FDA เพื่อเริ่มการทดลอง ISB 2301 ระยะที่ 1 สำหรับผู้สมัครที่เป็นเนื้องอกที่ขายไปแล้ว",
+   "title_en": "Glenmark gets FDA nod to initiate sold tumor candidate ISB 2301 Phase 1 trials",
+   "key": "Glenmark พยักหน้ารับจาก FDA เพื่อเริ่มการทดลอง ISB 2301 ระยะที่ 1 สำหรับผู้สมัครที่เป็นเนื้องอกที่ขายไปแล้ว",
+   "key_en": "Glenmark gets FDA nod to initiate sold tumor candidate ISB 2301 Phase 1 trials",
+   "tags": [
+    "asia",
+    "fda",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "Glenmark พยักหน้ารับจาก FDA เพื่อเริ่มการทดลอง ISB 2301 ระยะที่ 1 สำหรับผู้สมัครที่เป็นเนื้องอกที่ขายไปแล้ว",
+    "ที่มา: ETPharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Glenmark gets FDA nod to initiate sold tumor candidate ISB 2301 Phase 1 trials.",
+    "Source: ETPharma, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "novo-gets-us-approval-for-next-gen-obesity",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWHA5VEE4dmswQ2hoeVczSHEtM3hzNUxQVWJrSlMtd09vUWJocW1hSkFtaGxoejFzRlZyVkNvWEhqN0VobW5pMWotYjVoeDdBSjFrMkFlZm1vZTJ2M0xzSkNZMm8wOThyd0J4VTVObkl2aVFJelctajcxUDNDakNZVGRmTHowM2hUUE0xeWZSc1Q3NW96cjVKUEtBX2NfME11YzgxcFN5Z2hjUGU5a0F2SlpEZ0VlSzdtZ1ZPMUdrRXNTUW5BaWtVY25yUDBKQjlRMVZ3RTgyUnQ4d9IB3wFBVV95cUxPN0U3OVI1dDZlWGlPcnVFVzNtWUxtdFd2em5YenJrWXZ0dEQ3SDhLeWlkUE5aR1dhVHNDX2xaMkplODdFLUlYU2Y5MTZQU2ltd1VtWktLRWlQOGtBUmpPZkpSN01vemhHMlZWZ3h5bnRQYkY0bU5BdV9iaTZTQmtrcUZ5Xzl3Z1MtSUVFdXZEMjBEOUxSa2ZWT0Y0UXhKN3BzLXZyLTRrakh6UUpVRVM4NDR4TzJDWTVzZUVmM05XcE53a3Z3VVU2VzlrWERQY3o1T0YzZnFrLXVzSDY2aVJR?oc=5",
+   "title": "Novo ได้รับการอนุมัติจากสหรัฐอเมริกาสำหรับยาลดความอ้วน Glemway รุ่นต่อไป",
+   "title_en": "Novo gets US approval for next-gen obesity drug Glemway",
+   "key": "Novo ได้รับการอนุมัติจากสหรัฐอเมริกาสำหรับยาลดความอ้วน Glemway รุ่นต่อไป",
+   "key_en": "Novo gets US approval for next-gen obesity drug Glemway",
+   "tags": [
+    "asia",
+    "glp1",
+    "reg"
+   ],
+   "points": [
+    "Novo ได้รับการอนุมัติจากสหรัฐอเมริกาสำหรับยาลดความอ้วน Glemway รุ่นต่อไป",
+    "ที่มา: ETPharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Novo gets US approval for next-gen obesity drug Glemway.",
+    "Source: ETPharma, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "siam-terra-promotes-human-capital-turning-thailand-into",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "posttoday",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wNjhMODhnQkJTME9EUzItZkVDZExjNE9td1VQRzR3MENaMVJISG02US1MVEJKMjFmV0dERDdJQjdQdG4xc1B4MFR0d2x2dFZlZ01R?oc=5",
+   "title": "SIAM TERRA ชูทุนมนุษย์ ปั้นไทยเป็นฐานผลิตวัคซีนสัตว์อาเซียน",
+   "title_en": "SIAM TERRA promotes human capital, turning Thailand into an ASEAN animal vaccine production base.",
+   "key": "SIAM TERRA ชูทุนมนุษย์ ปั้นไทยเป็นฐานผลิตวัคซีนสัตว์อาเซียน",
+   "key_en": "SIAM TERRA promotes human capital, turning Thailand into an ASEAN animal vaccine production base.",
+   "tags": [
+    "asia",
+    "vaccine"
+   ],
+   "points": [
+    "SIAM TERRA ส่งเสริมทุนมนุษย์ เปลี่ยนไทยเป็นฐานการผลิตวัคซีนสัตว์ในอาเซียน..",
+    "ที่มา: โพสต์ทูเดย์, 2026-12-18. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "SIAM TERRA promotes human capital, turning Thailand into an ASEAN animal vaccine production base..",
+    "Source: posttoday, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "enveda-ceo-on-anthropic-partnership-using-ai-in",
+   "kind": "trial",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/",
+   "title": "CEO ของ Enveda เกี่ยวกับความร่วมมือด้านมานุษยวิทยา โดยใช้ AI ในการยื่นเอกสาร IND",
+   "title_en": "Enveda CEO on Anthropic partnership, using AI in IND filing",
+   "key": "เทคโนโลยีชีวภาพกำลังทำสิ่งที่หาได้ยากในโลกแห่งการพัฒนายาที่เป็นความลับ โดยยอมรับว่าได้ใช้ปัญญาประดิษฐ์เพื่อช่วยเขียนส่วนสำคัญของการยื่นเรื่องตามกฎระเบียบของ FDA ที่จำเป็นในการเริ่มการทดลองทางคลินิก ...",
+   "key_en": "A biotech is doing something rare in the secretive world of drug development: admitting it used artificial intelligence to help write a key part of the FDA regulatory submission required to launch a clinical trial. ...",
+   "tags": [
+    "ai",
+    "fda",
+    "reg",
+    "deal"
+   ],
+   "points": [
+    "เทคโนโลยีชีวภาพกำลังทำสิ่งที่หาได้ยากในโลกแห่งการพัฒนายาที่เป็นความลับ โดยยอมรับว่าได้ใช้ปัญญาประดิษฐ์เพื่อช่วยเขียนส่วนสำคัญของการยื่นเรื่องตามกฎระเบียบของ FDA ที่จำเป็นในการเริ่มการทดลองทางคลินิก ...",
+    "ที่มา: Endpoints News, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "A biotech is doing something rare in the secretive world of drug development: admitting it used artificial intelligence to help write a key part of the FDA regulatory submission required to launch a clinical trial. ...",
+    "Source: Endpoints News, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "endpoints-at-jpm-how-we-re-defining-the",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/endpoints-at-jpm-how-were-defining-the-biopharma-agenda-for-2027/",
+   "title": "จุดสิ้นสุดที่ JPM: เราจะกำหนดวาระด้านชีวเภสัชภัณฑ์สำหรับปี 2027 อย่างไร",
+   "title_en": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
+   "key": "หัวข้อหลักของงาน Endpoints News JPMorgan ในปีนี้ คือ ความสมดุลทางพลังงานที่เปลี่ยนแปลงไปของไบโอฟาร์มา",
+   "key_en": "This year’s theme for the Endpoints News JPMorgan event is biopharma’s changing balance of power.",
+   "tags": [
+    "ai",
+    "asia"
+   ],
+   "points": [
+    "หัวข้อหลักของงาน Endpoints News JPMorgan ในปีนี้ คือ ความสมดุลทางพลังงานที่เปลี่ยนแปลงไปของไบโอฟาร์มา",
+    "เรากำลังอยู่ในช่วงเวลาที่ศูนย์ดั้งเดิมของอุตสาหกรรมบางแห่ง ซึ่งรวมถึงบริษัทเก่าแก่ขนาดใหญ่และศูนย์กลางเทคโนโลยีชีวภาพระดับโลก อยู่ในภาวะซบเซาและถดถอย",
+    "บางคนกำลังเดิมพันครั้งใหญ่และพยายามพัฒนา",
+    "คนอื่นๆ กำลังจัดการตัวเองให้อยู่ในที่ที่เล็กที่สุดในโลก",
+    "มหาอำนาจอื่นๆ เช่น เทคโนโลยีชีวภาพในเซี่ยงไฮ้, ยักษ์ใหญ่ด้าน AI, กลุ่มผู้บริหารระดับกลางที่มีความทะเยอทะยานระดับใหม่ - ล้วนแต่มีอำนาจเหนือกว่า",
+    "หนึ่งในนั้นอาจกลายเป็นบริษัทข้ามชาติรายใหญ่รายถัดไป",
+    "ที่มา: Endpoints News, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "This year’s theme for the Endpoints News JPMorgan event is biopharma’s changing balance of power.",
+    "We’re at a moment when some of the industry’s traditional centers — including large legacy companies as well as global biotech hubs — are in stagnation and decline.",
+    "Some are making big bets and trying to evolve.",
+    "Others are managing themselves to a lesser place in the world.",
+    "Other powers — Shanghai biotechs, the AI giants, a new class of ambitious midcaps — are ascendant.",
+    "One of them might become the next major multinational company.",
+    "Source: Endpoints News, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "from-royalties-to-clinical-riches-how-3-trial",
+   "kind": "trial",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
+   "title": "จากค่าลิขสิทธิ์สู่ความร่ำรวยทางคลินิก: การอ่านข้อมูลการทดลองทั้ง 3 ครั้งอาจเปลี่ยนอนาคตของ Genmab ได้อย่างไร",
+   "title_en": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
+   "key": "รายได้ของ Genmab ส่วนใหญ่มาจากค่าลิขสิทธิ์",
+   "key_en": "Genmab’s revenue is mostly based on royalties.",
+   "tags": [
+    "mab",
+    "deal"
+   ],
+   "points": [
+    "รายได้ของ Genmab ส่วนใหญ่มาจากค่าลิขสิทธิ์",
+    "ขณะนี้ การศึกษาเรื่อง \"จุดสังเกต\" 3 เรื่องได้กระตุ้นให้เกิดการเปลี่ยนแปลงครั้งใหญ่",
+    "ที่มา: BioPharma Dive, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Genmab’s revenue is mostly based on royalties.",
+    "Now, three “landmark” studies have triggered a potential blockbuster turnaround.",
+    "Source: BioPharma Dive, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "anthropic-launches-claude-conjectures-ai-made-catalog-of",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/",
+   "title": "Anthropic เปิดตัว Claude Conjectures แคตตาล็อกแนวคิดการวิจัยที่สร้างโดย AI",
+   "title_en": "Anthropic launches Claude Conjectures, AI-made catalog of research ideas",
+   "key": "ยักษ์ใหญ่ด้านเทคโนโลยีในซานฟรานซิสโกบรรยายถึงงานที่นำโดย AI นี้ ...",
+   "key_en": "The San Francisco tech giant described this AI-led work ...",
+   "tags": [
+    "ai"
+   ],
+   "points": [
+    "ยักษ์ใหญ่ด้านเทคโนโลยีในซานฟรานซิสโกบรรยายถึงงานที่นำโดย AI นี้ ...",
+    "ที่มา: Endpoints News, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The San Francisco tech giant described this AI-led work ...",
+    "Source: Endpoints News, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "menin-inhibition-induces-clec12a-expression-and-sensitizes-aml",
+   "kind": "paper",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "Blood (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43204462/",
+   "title": "การยับยั้ง Menin กระตุ้นการแสดงออกของ CLEC12A และทำให้ AML ไวต่อการบำบัดด้วยเซลล์ CAR",
+   "title_en": "Menin-Inhibition Induces CLEC12A Expression and Sensitizes AML to CAR Cell Therapy",
+   "key": "อย่างไรก็ตาม การบำบัดด้วยเซลล์ CAR ยังไม่ประสบความสำเร็จในการสร้าง AML",
+   "key_en": "However, CAR cell therapies have not yet been successfully established for AML.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "อย่างไรก็ตาม การบำบัดด้วยเซลล์ CAR ยังไม่ประสบความสำเร็จในการสร้าง AML",
+    "เราได้ออกแบบโครงสร้างเซลล์ CAR T ที่ควบคุมโดย CLEC12A รุ่นที่สองซึ่งกำจัด AML ที่เป็นบวกของ CLEC12A ได้อย่างมีประสิทธิภาพ",
+    "การตรวจวิเคราะห์ภายนอกร่างกายและแบบจำลองการปลูกถ่ายซีโนกราฟต์แสดงให้เห็นฤทธิ์ต้านมะเร็งเม็ดเลือดขาวที่เหนือกว่าของการใช้ร่วมกันเมื่อเปรียบเทียบกับการรักษาด้วยวิธีใดวิธีหนึ่ง ซึ่งรวมถึงการควบคุมโรคที่ดีขึ้นและการมีชีวิตรอด ในร่างกาย ที่ยาวนานขึ้นอย่างมีนัยสำคัญ",
+    "เนื่องจากการบำบัดด้วย CAR ที่กำหนดโดย CLEC12A กำลังได้รับการประเมินทางคลินิกอยู่แล้ว การรวมกันนี้จึงพร้อมสำหรับการตรวจสอบทางคลินิก",
+    "ที่มา: เลือด (PubMed), 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "However, CAR cell therapies have not yet been successfully established for AML.",
+    "We engineered a second-generation CLEC12A-directed CAR T cell construct that efficiently eliminated CLEC12A-positive AML.",
+    "In vitro assays and xenograft models demonstrated superior anti-leukemic activity of the combination compared with either monotherapy, including improved disease control and significantly prolonged survival in vivo.",
+    "As CLEC12A-directed CAR therapies are already being evaluated clinically, this combination is readily available for clinical investigation.",
+    "Source: Blood (PubMed), 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "telisotuzumab-adizutecan-temab-a-abbv-400-a-novel",
+   "kind": "paper",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "added_time": "16:00",
+   "source": "J Clin Oncol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43204792/",
+   "title": "Telisotuzumab Adizutecan (Temab-A, ABBV-400) คอนจูเกตแอนติบอดี-ยาที่มีการกำหนดเป้าหมายโปรตีน c-Met แบบใหม่ ในการรักษามะเร็งปอดชนิดเซลล์ไม่เล็กขั้นสูง: ผลลัพธ์จากการทดลองระยะที่ 1",
+   "title_en": "Telisotuzumab Adizutecan (Temab-A, ABBV-400), a Novel c-Met Protein-Targeting Antibody-Drug Conjugate, in Advanced Non-Small Cell Lung Cancer: Results From a Phase I Trial",
+   "key": "การศึกษาระยะที่ 1 ของ Temab-A ในผู้ป่วยที่มีเนื้องอกชนิดแข็งขั้นสูงกำลังดำเนินอยู่ (ตัวระบุ ClinicalTrials.gov: NCT05029882)",
+   "key_en": "A phase I study of Temab-A in patients with advanced solid tumors is ongoing (ClinicalTrials.gov identifier: NCT05029882).",
+   "tags": [
+    "modality",
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "การศึกษาระยะที่ 1 ของ Temab-A ในผู้ป่วยที่มีเนื้องอกชนิดแข็งขั้นสูงกำลังดำเนินอยู่ (ตัวระบุ ClinicalTrials.gov: NCT05029882)",
+    "ผู้ป่วยที่มี Advanced nonsquamous epidermal Growth Factor receptor (EGFR) -wildtype, nonsquamous epidermal-mutant และ squamous NSCLC ได้รับ Temab-A เพียงอย่างเดียวในหลอดเลือดดำทุกๆ 3 สัปดาห์ที่ 2.4 หรือ 3.0 มก./กก.",
+    "จุดสิ้นสุดปฐมภูมิประกอบด้วยความปลอดภัย เภสัชจลนศาสตร์ และประสิทธิภาพของ Temab-A",
+    "โดยรวมแล้ว มีผู้ป่วย 114 รายที่ลงทะเบียนในกลุ่มประชากรตามรุ่น NSCLC ทั้งสามกลุ่ม และได้รับ Temab-A ≥1 โดส (EGFR-wildtype 48 ตัว, EGFR-กลายพันธุ์ 41 ตัว และ NSCLC squamous 25 ตัว)",
+    "อายุเฉลี่ย 65.5 ปี และ 54% เป็นชาย",
+    "ผู้ป่วยส่วนใหญ่ (74%) ไม่ได้ถูกเลือกสำหรับการแสดงออกของโปรตีน c-Met",
+    "ที่มา: J Clin Oncol (PubMed), 2026-12-18 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "A phase I study of Temab-A in patients with advanced solid tumors is ongoing (ClinicalTrials.gov identifier: NCT05029882).",
+    "Patients with advanced nonsquamous epidermal growth factor receptor (EGFR)-wildtype, nonsquamous EGFR-mutant, and squamous NSCLC received Temab-A monotherapy intravenously once every 3 weeks at 2.4 or 3.0 mg/kg.",
+    "Primary end points included safety, pharmacokinetics, and efficacy of Temab-A.",
+    "In total, 114 patients were enrolled across the three NSCLC cohorts and received ≥1 dose of Temab-A (48 EGFR-wildtype, 41 EGFR-mutant, and 25 squamous NSCLC).",
+    "Median age was 65.5 years, and 54% were male.",
+    "Most patients (74%) were unselected for c-Met protein expression.",
+    "Source: J Clin Oncol (PubMed), 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
   {
    "id": "china-approves-first-targeted-hepatitis-b-fibrosis-drug",
    "kind": "news",
@@ -10741,36 +11213,33 @@
    "title": "สรุปสัปดาห์ 14–18 ธ.ค. 2026",
    "title_en": "Week of Dec 14–18, 2026",
    "summary": [
-    "FDA อนุมัติหลายตัวในสัปดาห์เดียว: CagriSema ของ Novo (ชื่อการค้า Glemway) ยาลดน้ำหนักกลุ่มใหม่ตัวแรก, Galleri ของ Grail ชุดตรวจเลือดคัดกรองมะเร็งหลายชนิดตัวแรก และ ianalumab (Khondaya) ยาฉีดเดือนละครั้งสำหรับโรคโจเกรน",
-    "เซลล์บำบัดในโรคภูมิต้านตนเองสะดุด: Cabaletta หยุดโครงการ CAR-T หลังผู้ป่วยเสียชีวิต และ Adicet ปลดพนักงานพร้อมเลิกพัฒนาเซลล์บำบัดโรคลูปัสเพื่อหันไปทำเซลล์บำบัดแบบ in vivo ในมะเร็ง",
-    "งานวิจัยใน Nature พัฒนา CAR-DC1s (เซลล์เดนไดรติกชนิดที่ 1 ติด CAR แบบ nanobody ที่ส่งสัญญาณ TLR4) ทำให้ก้อนมะเร็ง sarcoma ในหนูหายหมดและเกิดภูมิความจำระยะยาว",
-    "ดีลใหญ่ปลายปี: AstraZeneca ซื้อ Rhythm มูลค่า 10 พันล้านดอลลาร์ (คาดยอดขายได้เกิน 5 พันล้านดอลลาร์ต่อปี) และ GSK ซื้อ Clement มูลค่าสูงสุด 1.4 พันล้านดอลลาร์ ได้แอนติบอดี bispecific สำหรับโรคปอดอุดกั้นเรื้อรัง",
-    "เอเชีย: Ribo ของจีนเซ็นดีล siRNA กับ Bayer มูลค่าสูงสุด 4.4 พันล้านดอลลาร์ ส่วน Chugai ทำดีลค้นยามะเร็งกับ Frontier มูลค่า 1 พันล้านดอลลาร์และยื่นขออนุมัติ glofitamab ในญี่ปุ่น",
-    "Biosimilar: วุฒิสภาสหรัฐฯ ผ่านร่างกฎหมายที่ทำให้การอนุมัติการสลับใช้ biosimilar ง่ายขึ้น และ Herzuma SC ของ Celltrion ได้รับคำแนะนำให้อนุมัติในยุโรป ลดเวลาให้ยาจาก 90 นาทีเหลือ 5 นาที",
-    "การผลิต: AstraZeneca ลงทุนเพิ่ม 3.5 พันล้านดอลลาร์ด้าน R&D และการผลิตในสหรัฐฯ, Lonza ซื้อเทคโนโลยี ADC และ Made Scientific ลงทุนราว 24 ล้านดอลลาร์ในวิทยาเขตเซลล์บำบัดที่ Princeton"
+    "การปิดกั้นของโปรตีนการตายของเซลล์ที่ถูกโปรแกรมไว้ 1 (PD-1) หรือลิแกนด์ของมัน, ลิแกนด์ความตายที่ถูกโปรแกรมไว้ 1 (PD-L1) เป็นการรักษาทางเลือกแรกมาตรฐานสำหรับมะเร็งปอดระยะลุกลาม ทว่าประโยชน์ที่ยั่งยืนนั้นจำกัดเฉพาะคนส่วนน้อย",
+    "เซลล์เพชฌฆาตตามธรรมชาติ (NK) เป็นเซลล์ที่มีฤทธิ์สำคัญของภูมิคุ้มกันต้านเนื้องอกโดยกำเนิด และมีบทบาทสำคัญในการเฝ้าระวังภูมิคุ้มกันของเนื้องอกและการรักษาด้วยภูมิคุ้มกันบำบัด",
+    "เนื้องอกชนิดก้อนเป็นสาเหตุของการเสียชีวิตจากโรคมะเร็งส่วนใหญ่ และยาต้านโปรตีนควบคุมภูมิคุ้มกัน (Checkpoint Inhibitor) ช่วยผู้ป่วยได้เพียงส่วนน้อย",
+    "ต้องการอยู่เหนือวิทยาศาสตร์และการเมืองที่ขับเคลื่อนเทคโนโลยีชีวภาพในปัจจุบันหรือไม่?",
+    "การที่อุตสาหกรรมวิทยาศาสตร์เพื่อชีวิตหันมาใช้ปัญญาประดิษฐ์เพิ่มมากขึ้น กำลังผลักดันการแข่งขันที่มีเดิมพันสูงเพื่อรวบรวมทรัพยากรหนึ่งเดียวที่ขาดไม่ได้สำหรับ AI: ข้อมูล",
+    "สารยับยั้งจุดตรวจสอบภูมิคุ้มกัน (ICIs) และสารยับยั้งปัจจัยการเจริญเติบโตของหลอดเลือด (VEGF) เป็นมาตรฐานของการรักษาพยาบาลในพื้นที่ของมะเร็งหลายแห่ง"
    ],
    "summary_en": [
-    "A busy week of FDA approvals: Novo's CagriSema (sold as Glemway), the first drug in a new weight-loss class; Grail's Galleri, the first multi-cancer screening blood test; and Novartis' ianalumab (Khondaya), a monthly injection for Sjögren's disease",
-    "Setbacks for cell therapy in autoimmunity: Cabaletta halted its autoimmune CAR-T program after a patient death, and Adicet cut staff and dropped its lupus cell therapy to focus on in vivo cancer cell therapies",
-    "A Nature study built CAR-DC1s (type 1 dendritic cells with a nanobody-based CAR that signals through TLR4), which completely rejected sarcoma tumours in mice and left durable memory",
-    "Big year-end deals: AstraZeneca is buying Rhythm for $10B (a franchise it says could exceed $5B in yearly sales), and GSK is buying Clement for up to $1.4B, gaining a bispecific antibody for COPD",
-    "Asia: China's Ribo signed an siRNA deal with Bayer worth up to $4.4B, while Chugai struck a $1B cancer discovery pact with Frontier and filed glofitamab for approval in Japan",
-    "Biosimilars: the US Senate passed a bill to streamline biosimilar switching approvals, and Celltrion's Herzuma SC was recommended for EU approval, cutting administration from 90 minutes to 5",
-    "Manufacturing: AstraZeneca is investing a further $3.5B in US R&D and manufacturing, Lonza acquired ADC technology, and Made Scientific committed about $24M to a Princeton cell therapy campus"
+    "Blockade of programmed cell death protein 1 (PD-1) or its ligand, programmed death-ligand 1 (PD-L1), is standard first-line therapy for advanced lung cancer, yet durable benefit is confined to a minority.",
+    "Natural killer (NK) cells are key effector cells of innate antitumor immunity and have important roles in tumor immunosurveillance and immunotherapy.",
+    "Solid tumors cause most cancer deaths, and checkpoint inhibitors benefit a minority of patients.",
+    "Want to stay on top of the science and politics driving biotech today?",
+    "The life science industry’s growing embrace of artificial intelligence is driving a high-stakes race to amass the one resource indispensable for AI: data.",
+    "Immune checkpoint inhibitors (ICIs) and vascular endothelial growth factor (VEGF) inhibitors are standard of care treatments in multiple cancer settings."
    ],
-   "watch": "23 ธ.ค. FDA จะตัดสิน anito-cel (CAR-T ต้าน BCMA) ใน multiple myeloma ซึ่งถ้าอนุมัติจะเป็น BCMA CAR-T ตัวที่ 3 ในสหรัฐฯ ก่อนเข้างาน J.P. Morgan Healthcare Conference 11–14 ม.ค.",
-   "watch_en": "Dec 23: FDA decision on anito-cel (BCMA CAR-T) in multiple myeloma, which would be the third US BCMA CAR-T, ahead of the J.P. Morgan Healthcare Conference on Jan 11–14",
+   "watch": "สัปดาห์หน้า: PDUFA: anito-cel (CAR-T ต้าน BCMA) ใน multiple myeloma; J.P. Morgan Healthcare Conference (ถึง 14 ม.ค.) San Francisco",
+   "watch_en": "Next: PDUFA: anito-cel (BCMA CAR-T) in multiple myeloma; J.P. Morgan Healthcare Conference (to Jan 14), San Francisco",
    "top": [
-    "novo-wins-approval-for-cagrisema-first-in-new",
-    "fda-approves-grail-s-multi-cancer-test",
-    "cabaletta-halts-its-autoimmune-car-t-program-following",
-    "car-dc1s-drive-polyclonal-neoantigen-specific-immunity",
-    "astrazeneca-with-10b-rhythm-buy-doubles-down-on",
-    "ribo-signs-opt-in-licensing-deal-worth-up",
-    "u-s-senate-approves-bill-to-streamline-biosimilar",
-    "new-3-5b-astrazeneca-investment-to-accelerate-us"
-   ]
+    "pd-l-1-vegf-bispecific-antibodies-reshaping-the",
+    "crosstalk-between-cancer-associated-fibroblasts-and-natural-killer",
+    "polymer-based-strategies-for-enhancing-antigen-cross-presentation",
+    "stat-medicare-s-obesity-drug-pilot-is-taking",
+    "stat-gsk-hungry-for-data-to-fuel-ai",
+    "ivonescimab-versus-separately-administered-pd-l-1-inhibitor"
+   ],
+   "auto": true
   }
  ],
- "updated_time": "07:00"
+ "updated_time": "16:00"
 }
