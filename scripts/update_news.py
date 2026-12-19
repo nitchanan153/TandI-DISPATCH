@@ -133,6 +133,40 @@ REGION = {
 }
 THAI_FEEDS = {"Google News: Thai FDA", "Google News: NSTDA / BIOTEC", "Google News: Prachachat health"}
 THAI_PER_FEED = 15  # Thai headlines translated per feed per run (keeps the free translator within its limits)
+# Broad feeds (general Asian/Thai news searches) must also show a clear biopharma/medical signal,
+# because "Thai", "approval" or "deal" alone also match politics, markets, sport and travel.
+BROAD_FEEDS = {n for n, _, _, _, need, _ in FEEDS if not need} | set(THAI_FEEDS) | {
+    "Google News: BioSpectrum Asia", "Google News: ETPharma", "Google News: Express Pharma", "Korea Biomedical Review"}
+BIO_TAGS = {"car-t", "dc", "cgt", "io", "probio", "glp1", "autoimmune", "neuro", "vaccine", "patent", "mab", "modality", "biosim", "onc"}
+BIO_RX = re.compile(r"drug|pharma|biotech|biolog|biosimilar|therap|vaccin|medicin|clinical|\btrials?\b|patient|disease|cancer|tumou?r|"
+                    r"oncolog|antibod|\bcells?\b|\bgenes?\b|genom|diagnos|\bFDA\b|\bEMA\b|NMPA|PMDA|MFDS|CDSCO|MHRA|\bCDMO\b|"
+                    r"microbio|probiotic|syndrome|infection|virus|obesity|diabetes|Alzheimer|hepatitis|"
+                    r"ยา|วัคซีน|เภสัช|มะเร็ง|ชีวภาพ|ผู้ป่วย|โรค", re.I)
+# Never wanted, from any feed (checked on the English and the Thai headline).
+SPORTS_RX = re.compile(r"football|soccer|futsal|\bNFL\b|\bNBA\b|\bMLB\b|\bNHL\b|basketball|baseball|volleyball|badminton|tennis|\bgolf|"
+                       r"cricket|rugby|Olympic|Premier League|Champions League|\bFIFA\b|\bUEFA\b|\bUFC\b|\bboxing\b|Muay Thai|"
+                       r"marathon|SEA Games|Formula 1|\bF1\b|MotoGP|ฟุตบอล|บอลไทย|ฟุตซอล|กีฬา|นักเตะ|ทีมชาติ|ซีเกมส์|วอลเลย์บอล|"
+                       r"แบดมินตัน|มวยไทย|ไทยลีก|พรีเมียร์ลีก", re.I)
+# Items already published that are off-topic; removed from data.json/archive.json on the next run.
+REMOVE_IDS = {
+    "coach-boy-supachai-opens-his-perspective-on-thai", "video-students-in-ho-chi-minh-city-will",
+    "japan-s-murata-eyes-ai-agents-as-electronic", "european-stock-markets-stabilize-after-ecb-raises-funds",
+    "two-chinese-among-three-arrested-in-fathers-for", "thai-hoteliers-oppose-easing-licence-rules-on-safety",
+    "mass-manufacturable-448-gbps-class-monolithic-germanium-photodetectors",
+    "neglected-carbon-leakage-across-global-metal-recycling-supply",
+    "medqu-mica-acquisition-by-biolab-farma-gen-ricos", "150-million-injection-devices-annual-capacity",
+    "shaily-engineering-abu-dhabi-plant",
+}
+
+
+def off_topic(item):
+    """True for published items that should not be on the site (sport, URL-slug headlines, listed ids)."""
+    if item.get("id") in REMOVE_IDS:
+        return True
+    t_en, t_th = item.get("title_en", ""), item.get("title", "")
+    return bool(SPORTS_RX.search(t_en + " " + t_th)) or (t_en.count("+") >= 3 and " " not in t_en)
+
+
 PREPRINT_NOTE = "Preprint: not yet peer reviewed. Findings are preliminary and may change; do not treat them as established evidence."
 
 # ClinicalTrials.gov API v2: newly registered interventional studies in the dashboard's core topics.
@@ -490,8 +524,14 @@ def collect_feeds(log, since):
                 f["desc"] = re.sub(r"^.*?doi:\S+\s*", "", f["desc"]).strip()
                 if similar(f["desc"], title) or len(f["desc"]) < 40:
                     f["desc"] = ""
+            if SPORTS_RX.search(title + " " + title_th):
+                continue
+            if title.count("+") >= 3 and " " not in title:
+                continue  # Google News sometimes gives the URL slug ("a+b+c") instead of a headline
             text = title + " " + f["desc"]
             matched = set(tag_item(text, []))
+            if name in BROAD_FEEDS and not (matched & BIO_TAGS) and not BIO_RX.search(text + " " + title_th):
+                continue
             if need_topic and not matched & TOPIC_TAGS:
                 continue
             if name.startswith("Nature"):
@@ -694,6 +734,8 @@ def main():
         arch = []
     ids = {i["id"] for i in items}
     items = items + [i for i in arch if i.get("id") not in ids]
+    removed = [i["id"] for i in items if off_topic(i)]
+    items = [i for i in items if not off_topic(i)]
 
     # Look back to the previous update, with a 12-hour overlap (duplicates are filtered anyway).
     try:
@@ -769,6 +811,7 @@ def main():
     log["added"] = len(new)
     log["translation_failures"] = _tr_fail
     log["new_ids"] = [i["id"] for i in new]
+    log["removed_off_topic"] = removed
 
     tmp = DATA + ".tmp"
     with open(tmp, "w", encoding="utf-8") as fh:
