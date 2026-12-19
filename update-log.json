@@ -1,7 +1,7 @@
 {
- "run": "2026-12-19T09:04:57+07:00",
- "slot": "07:00",
- "since": "2026-12-18T04:00+07:00",
+ "run": "2026-12-19T21:07:51+07:00",
+ "slot": "16:00",
+ "since": "2026-12-18T19:00+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -11,17 +11,17 @@
   "EMA": {
    "ok": true,
    "entries": 15,
-   "kept": 1
+   "kept": 0
   },
   "BioPharma Dive": {
    "ok": true,
    "entries": 10,
-   "kept": 3
+   "kept": 2
   },
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 6
+   "kept": 4
   },
   "STAT": {
    "ok": true,
@@ -35,13 +35,12 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 48,
-   "kept": 7
+   "entries": 41,
+   "kept": 4
   },
   "Google News: oncology": {
-   "ok": true,
-   "entries": 100,
-   "kept": 27
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Google News: CGT": {
    "ok": true,
@@ -50,8 +49,8 @@
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 9,
-   "kept": 5
+   "entries": 10,
+   "kept": 4
   },
   "Nature": {
    "ok": true,
@@ -76,7 +75,7 @@
   "Nature Cancer": {
    "ok": true,
    "entries": 8,
-   "kept": 4
+   "kept": 3
   },
   "Nature Immunology": {
    "ok": true,
@@ -86,62 +85,61 @@
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 4
+   "kept": 0
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 16,
-   "kept": 3
+   "entries": 14,
+   "kept": 1
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 17,
-   "kept": 1
+   "entries": 15,
+   "kept": 2
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 9,
-   "kept": 9
+   "entries": 7,
+   "kept": 7
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 34,
-   "kept": 23
+   "entries": 31,
+   "kept": 22
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 89
+   "kept": 57
   },
   "Google News: AI drug discovery": {
    "ok": true,
    "entries": 10,
-   "kept": 5
+   "kept": 3
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 56,
-   "kept": 7
+   "entries": 55,
+   "kept": 10
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 44,
-   "kept": 22
+   "entries": 47,
+   "kept": 13
   },
   "Google News: vaccines": {
-   "ok": true,
-   "entries": 100,
-   "kept": 39
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Google News: Thai pharma": {
    "ok": true,
    "entries": 2,
-   "kept": 1
+   "kept": 0
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 48,
-   "kept": 14
+   "entries": 47,
+   "kept": 10
   },
   "PharmaTimes": {
    "ok": true,
@@ -160,96 +158,97 @@
   },
   "Google News: European Pharmaceutical Review": {
    "ok": true,
-   "entries": 9,
+   "entries": 7,
    "kept": 0
   },
   "Google News: BioCentury China": {
    "ok": true,
-   "entries": 1,
-   "kept": 1
-  },
-  "Google News: PharmaShots": {
-   "ok": true,
-   "entries": 6,
-   "kept": 1
-  },
-  "Google News: Yicai Global": {
-   "ok": true,
-   "entries": 5,
+   "entries": 2,
    "kept": 0
   },
-  "Google News: NMPA / CDE": {
-   "ok": true,
-   "entries": 19,
-   "kept": 2
-  },
-  "Google News: Nikkei Asia": {
-   "ok": true,
-   "entries": 8,
-   "kept": 3
-  },
-  "Google News: PMDA": {
+  "Google News: PharmaShots": {
    "ok": true,
    "entries": 10,
    "kept": 6
   },
+  "Google News: Yicai Global": {
+   "ok": true,
+   "entries": 2,
+   "kept": 0
+  },
+  "Google News: NMPA / CDE": {
+   "ok": true,
+   "entries": 14,
+   "kept": 1
+  },
+  "Google News: Nikkei Asia": {
+   "ok": true,
+   "entries": 6,
+   "kept": 1
+  },
+  "Google News: PMDA": {
+   "ok": true,
+   "entries": 10,
+   "kept": 4
+  },
   "Korea Biomedical Review": {
    "ok": true,
    "entries": 50,
-   "kept": 14
+   "kept": 10
   },
   "Google News: BioSpectrum Asia": {
-   "ok": true,
-   "entries": 18,
-   "kept": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 54,
-   "kept": 6
+   "entries": 56,
+   "kept": 7
   },
   "Google News: Express Pharma": {
    "ok": true,
-   "entries": 17,
-   "kept": 4
+   "entries": 16,
+   "kept": 0
   },
   "Google News: Thai FDA": {
    "ok": true,
-   "entries": 53,
-   "kept": 10
+   "entries": 52,
+   "kept": 6
   },
   "Google News: NSTDA / BIOTEC": {
    "ok": true,
-   "entries": 7,
-   "kept": 6
+   "entries": 6,
+   "kept": 2
   },
   "Google News: Prachachat health": {
    "ok": true,
    "entries": 100,
-   "kept": 5
+   "kept": 0
   },
   "GlobeNewswire: biotech": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "entries": 20,
+   "kept": 7
   },
   "GlobeNewswire: pharma": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "entries": 20,
+   "kept": 4
   },
   "Google News: Business Wire": {
    "ok": true,
-   "entries": 54,
+   "entries": 44,
    "kept": 3
   },
   "medRxiv: oncology": {
    "ok": true,
    "entries": 30,
-   "kept": 15
+   "kept": 16
   },
   "bioRxiv: immunology": {
    "ok": true,
    "entries": 30,
-   "kept": 24
+   "kept": 23
   },
   "bioRxiv: cancer biology": {
    "ok": true,
@@ -268,8 +267,8 @@
   },
   "PubMed: modality": {
    "ok": true,
-   "entries": 5,
-   "kept": 5
+   "entries": 3,
+   "kept": 3
   },
   "PubMed: probio": {
    "ok": true,
@@ -289,31 +288,30 @@
  },
  "regions": {
   "jpkr": 2,
-  "eu": 1,
+  "in": 2,
   "cn": 2,
-  "th": 2,
-  "in": 2
+  "th": 2
  },
  "translator": "machine",
- "candidates": 435,
+ "candidates": 291,
  "added": 16,
  "translation_failures": 0,
  "new_ids": [
-  "dupilumab-dupixent-approved-in-japan-for-young-children",
-  "esmo-immuno-oncology-2026-the-readouts-and-innovations",
-  "lek-consulting-s-sean-dyson-30-us-biotech",
-  "line-man-wongnai-acquires-health-at-work-to",
-  "everest-medicines-receives-the-us-fda-s-ind",
-  "us-worldmeds-and-tanner-pharma-ink-oncology-deal",
-  "medqu-mica-acquisition-by-biolab-farma-gen-ricos",
-  "coach-boy-supachai-opens-his-perspective-on-thai",
-  "us-fda-approves-novo-nordisk-s-glemway-for",
-  "fda-proposes-first-major-clinical-trial-regulatory-overhaul",
-  "fda-finalizes-guidances-aimed-at-reducing-risk-of",
-  "behind-the-china-sweden-sirna-biotech-that-landed",
-  "tenaya-to-offload-gene-therapy-work-eyepoint-cuts",
-  "praxis-stopped-a-trial-early-for-efficacy-the",
-  "fda-proposes-streamlined-clinical-trials-paperwork-new-quality",
-  "stat-claude-conjectures-some-very-weird-biology"
+  "new-approval-for-sanofi-and-regeneron-s-dupixent",
+  "car-t-2-0-is-the-best-yet",
+  "adagene-doses-first-patients-in-p-i-trial",
+  "oil-wipada-former-reporter-for-a-famous-channel",
+  "becton-dickinson-and-wuxi-biologics-deepen-strategic-partnership",
+  "aurobindo-pharma-lightning-intermediate-deal",
+  "nikkei-asia-business-politics-economy-and-tech-news",
+  "basilea-pharmaceutica-and-oxford-drug-design-enter-into",
+  "reduced-il-2-intensity-is-associated-with-improved",
+  "in-house-manufacture-of-cellular-therapeutics-opportunities-and",
+  "fierce-pharma-asia-takeda-s-refocus-eisai-s",
+  "development-of-a-noncompeting-nanobody-targeting-human-pd",
+  "defeat-the-crazy-man-drug-haunting-rampage-in",
+  "chasing-down-a-drug-trafficking-gang-that-shoots",
+  "pharma-companies-oppose-patent-rule-reset",
+  "dr-reddy-s-proposed-arthritis-drug-fails-to"
  ]
 }
