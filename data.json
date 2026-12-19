@@ -1,7 +1,454 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "next_update": "2026-12-19",
  "items": [
+  {
+   "id": "medqu-mica-acquisition-by-biolab-farma-gen-ricos",
+   "kind": "news",
+   "date": "2026-12-19",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkM5WHFkUFp6QWIyYkxOQ3dxQmVmb2ZZOFN2TlJvN1F1ZlA2em9RbXl2MGJ5TmtoVTJFU0ZqX3dXd2lmX1V3MUprZm1PMllBU0dlUmN5UDdDUnBjYmtFckx4YTd0Xy1xR3VMMXpSTS0tZmlXOFk2dzVSenFKZmdqeVItOWJSZmI5TGh4VkFkVUp5SlRIejEzZUZYTkFwYi1MQTZiN2g0OXVfdw?oc=5",
+   "title": "Medquímica+การได้มา+โดย+biolab+farma+genéricos",
+   "title_en": "Medquímica+acquisition+by+biolab+farma+genéricos",
+   "key": "Medquímica+การได้มา+โดย+biolab+farma+genéricos",
+   "key_en": "Medquímica+acquisition+by+biolab+farma+genéricos",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "Medquímica+การได้มา+โดย+biolab+farma+genéricos.",
+    "ที่มา: ETPharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Medquímica+acquisition+by+biolab+farma+genéricos.",
+    "Source: ETPharma, 2026-12-19. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "coach-boy-supachai-opens-his-perspective-on-thai",
+   "kind": "news",
+   "date": "2026-12-19",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "Thairath.co.th",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2RHZaX2JvUnAzRTJKUW1sd3o4dk9KalZEMk9NanMxT3F5YU9LejJxUW5ZZUwzdVRZSkNWVjBkUUtYcWJJRm5ZM0Z6TFJVVFVPcU9iRFRtQXEzRV84UnJPRU9WVHVKeVdCNDl1QQ?oc=5",
+   "title": "\"โค้ชบอย ศุภชัย\" เปิดมุมมอง \"ไทยคัลเจอร์\" การทำงานร่วมกันในบอลไทย | เคลียร์ริมเส้น",
+   "title_en": "\"Coach Boy Supachai\" opens his perspective on \"Thai Culture\", working together in Thai football | Clear the lines",
+   "key": "\"โค้ชบอย ศุภชัย\" เปิดมุมมอง \"ไทยคัลเจอร์\" การทำงานร่วมกันในบอลไทย | เคลียร์ริมเส้น",
+   "key_en": "\"Coach Boy Supachai\" opens his perspective on \"Thai Culture\", working together in Thai football | Clear the lines",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "“โค้ชบอย ศุภชัย” เปิดมุมมอง “วัฒนธรรมไทย” ร่วมงานฟุตบอลไทย | ล้างเส้น",
+    "ที่มา: Thairath.co.th, 2026-12-19. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "\"Coach Boy Supachai\" opens his perspective on \"Thai Culture\", working together in Thai football | Clear the lines.",
+    "Source: Thairath.co.th, 2026-12-19. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "praxis-stopped-a-trial-early-for-efficacy-the",
+   "kind": "trial",
+   "date": "2026-12-19",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/",
+   "title": "แพรคซิสหยุดการทดลองตั้งแต่เนิ่นๆ เพื่อประสิทธิภาพ FDA กล่าวว่าการโทรดังกล่าวมีอคติ",
+   "title_en": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
+   "key": "FDA ระบุในจดหมายที่เผยแพร่เมื่อวันศุกร์ว่า กลุ่มผู้สังเกตการณ์ที่แนะนำให้หยุดการทดลองใช้ยาของ Praxis Precision Medicines เนื่องจากได้ผลดีมาก ส่วนใหญ่เป็นพนักงานของบริษัท",
+   "key_en": "A group of observers who recommended stopping a trial of Praxis Precision Medicines' drug because it worked so well was made up mostly of company employees, the FDA said in a letter released Friday.",
+   "tags": [
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "FDA ระบุในจดหมายที่เผยแพร่เมื่อวันศุกร์ว่า กลุ่มผู้สังเกตการณ์ที่แนะนำให้หยุดการทดลองใช้ยาของ Praxis Precision Medicines เนื่องจากได้ผลดีมาก ส่วนใหญ่เป็นพนักงานของบริษัท",
+    "ที่มา: ข่าว Endpoints, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "A group of observers who recommended stopping a trial of Praxis Precision Medicines' drug because it worked so well was made up mostly of company employees, the FDA said in a letter released Friday.",
+    "Source: Endpoints News, 2026-12-19. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-proposes-streamlined-clinical-trials-paperwork-new-quality",
+   "kind": "trial",
+   "date": "2026-12-19",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules/",
+   "title": "FDA เสนอเอกสารการทดลองทางคลินิกที่มีความคล่องตัว กฎคุณภาพใหม่",
+   "title_en": "FDA proposes streamlined clinical-trials paperwork, new quality rules",
+   "key": "การยกเครื่องกฎระเบียบการทดลองทางคลินิกครั้งใหญ่จะเป็น ...",
+   "key_en": "The major overhaul of clinical trial regulations would be ...",
+   "tags": [
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "การยกเครื่องกฎระเบียบการทดลองทางคลินิกครั้งใหญ่จะเป็น ...",
+    "ที่มา: ข่าว Endpoints, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The major overhaul of clinical trial regulations would be ...",
+    "Source: Endpoints News, 2026-12-19. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "dupilumab-dupixent-approved-in-japan-for-young-children",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "BioPharm International",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRGk4djVRWWFqRFJWWEJfbkZBcENYc2o0MzNzcER6T2EyUUZEMGlJV081TmJZZXAwWEFiTTA5dDZqWURNZktKV0FuUDNYY0QtdzZWVTN2NkFtendySzNMME0zQnNYQ1I1Z3BxNWdfem02TC02eWIxQUZwLU5tZG5VTEdiWUdYSWk4a0hza2RUMElDZWR4RV9PXzlhU3lFT01KQk84dUxId2FteVdUVmVrbk1JSjdydw?oc=5",
+   "title": "Dupilumab (Dupixent) ได้รับการอนุมัติในญี่ปุ่นสำหรับเด็กเล็กที่มี CSU",
+   "title_en": "Dupilumab (Dupixent) Approved in Japan for Young Children With CSU",
+   "key": "Dupilumab (Dupixent) ได้รับการอนุมัติในญี่ปุ่นสำหรับเด็กเล็กที่มี CSU",
+   "key_en": "Dupilumab (Dupixent) Approved in Japan for Young Children With CSU",
+   "tags": [
+    "asia",
+    "reg",
+    "mab"
+   ],
+   "points": [
+    "Dupilumab (Dupixent) ได้รับการอนุมัติในญี่ปุ่นสำหรับเด็กเล็กที่มี CSU",
+    "ที่มา: BioPharm International, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Dupilumab (Dupixent) Approved in Japan for Young Children With CSU.",
+    "Source: BioPharm International, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "esmo-immuno-oncology-2026-the-readouts-and-innovations",
+   "kind": "trial",
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "Labiotech.eu",
+   "url": "https://www.labiotech.eu/trends-news/esmo-io-2026-readouts-innovations/",
+   "title": "ESMO Immuno-Oncology 2026: ข้อมูลและนวัตกรรมที่ควรรู้",
+   "title_en": "ESMO Immuno-Oncology 2026: The readouts and innovations to know about",
+   "key": "ESMO Immuno-Oncology 2026: ข้อมูลและนวัตกรรมที่ควรรู้",
+   "key_en": "ESMO Immuno-Oncology 2026: The readouts and innovations to know about",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "ESMO Immuno-Oncology 2026: ข้อมูลและนวัตกรรมที่ควรรู้",
+    "ที่มา: Labiotech.eu, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "ESMO Immuno-Oncology 2026: The readouts and innovations to know about.",
+    "Source: Labiotech.eu, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "lek-consulting-s-sean-dyson-30-us-biotech",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wZ1FiU3ZBNUxfQ042T04yZ2NWaXZhN09oRVVCQloxc2NWeDEyLWw1TlVoVXlybUpyb3VrelhiSGhIYmFDT1daRzNjX05tUThqMjNYSUhFSTZVZDA?oc=5",
+   "title": "Sean Dyson จาก LEK Consulting: การเสนอขายหุ้น IPO เทคโนโลยีชีวภาพของสหรัฐฯ 30 รายการ, การจดสิทธิบัตรมูลค่า 400 พันล้านดอลลาร์ และเหตุใดจีนจึงเป็นผู้จัดหายาอันดับหนึ่งในสาม",
+   "title_en": "LEK Consulting's Sean Dyson: 30 US Biotech IPOs, a $400 Billion Patent Cliff, and Why China Now Supplies a Third of First-in-Class Drugs",
+   "key": "Sean Dyson จาก LEK Consulting: การเสนอขายหุ้น IPO เทคโนโลยีชีวภาพของสหรัฐฯ 30 รายการ, การจดสิทธิบัตรมูลค่า 400 พันล้านดอลลาร์ และเหตุใดจีนจึงเป็นผู้จัดหายาอันดับหนึ่งในสาม",
+   "key_en": "LEK Consulting's Sean Dyson: 30 US Biotech IPOs, a $400 Billion Patent Cliff, and Why China Now Supplies a Third of First-in-Class Drugs",
+   "tags": [
+    "asia",
+    "deal",
+    "patent",
+    "biosim"
+   ],
+   "points": [
+    "Sean Dyson จาก LEK Consulting: การเสนอขายหุ้น IPO เทคโนโลยีชีวภาพของสหรัฐฯ 30 รายการ, การจดสิทธิบัตรมูลค่า 400 พันล้านดอลลาร์ และเหตุใดจีนจึงเป็นผู้จัดหายาชั้นนำอันดับหนึ่งในสาม",
+    "ที่มา: BigGo Finance, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "LEK Consulting's Sean Dyson: 30 US Biotech IPOs, a $400 Billion Patent Cliff, and Why China Now Supplies a Third of First-in-Class Drugs.",
+    "Source: BigGo Finance, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "line-man-wongnai-acquires-health-at-work-to",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "BiztalkNEWS",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOWZUTXFFTWtRRGJnbGVDLWZLU185d2g0VThIdkpfLTJIYjA0MTlMWGxjbWt5R1JOck9oanFYdXZCaGFXRlV3SUN2dGVPUU5iX1hnRmFTdDlaeTJJWnlxbDV2RUJla2cwZS0wUzF3cnlseE1acEd0UzdHZHctbjFyVXpwV1MycG1rZTBZ?oc=5",
+   "title": "LINE MAN Wongnai ซื้อกิจการ Health at Work ลุยเปิดตัว LINE MAN Health รุกตลาดสุขภาพดิจิทัล 77 จังหวัด",
+   "title_en": "LINE MAN Wongnai acquires Health at Work to launch LINE MAN Health, penetrating the digital health market in 77 provinces.",
+   "key": "LINE MAN Wongnai ซื้อกิจการ Health at Work ลุยเปิดตัว LINE MAN Health รุกตลาดสุขภาพดิจิทัล 77 จังหวัด",
+   "key_en": "LINE MAN Wongnai acquires Health at Work to launch LINE MAN Health, penetrating the digital health market in 77 provinces.",
+   "tags": [
+    "asia",
+    "reg",
+    "deal"
+   ],
+   "points": [
+    "LINE MAN Wongnai เข้าซื้อกิจการ Health at Work เปิดตัว LINE MAN Health เจาะตลาดสุขภาพดิจิทัลใน 77 จังหวัด..",
+    "ที่มา: BiztalkNEWS, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "LINE MAN Wongnai acquires Health at Work to launch LINE MAN Health, penetrating the digital health market in 77 provinces..",
+    "Source: BiztalkNEWS, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "everest-medicines-receives-the-us-fda-s-ind",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "PharmaShots",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQUdaY3ZKdGdrLUFZYVRiX2pyejhub1RPZ05xVGhWbXZhNFRTZ2xmODRwN0ZlcDcyNlpCVzVMVS1PemFmaGRxZ1FQTnozaXRVNmkxWUNWQ0xjdmR3dVlKNmd6bWxqTmtEcDRPdmxQX0tUODFaY09Temxoa0l4Ty1CVlZLemxGTFJ5NmpLYTZvYnpua01lTUVn?oc=5",
+   "title": "Everest Medicines ได้รับการรับรอง IND จาก FDA ของสหรัฐอเมริกาสำหรับ EVM16 ซึ่งเป็นการบำบัดด้วยภูมิคุ้มกันแบบนีโอแอนติเจนส่วนบุคคลที่ใช้ mRNA สำหรับเนื้องอกที่เป็นของแข็ง",
+   "title_en": "Everest Medicines Receives the US FDA’s IND Clearance for EVM16, an mRNA-Based Personalized Neoantigen Immunotherapy for Solid Tumors",
+   "key": "Everest Medicines ได้รับการรับรอง IND จาก FDA ของสหรัฐอเมริกาสำหรับ EVM16 ซึ่งเป็นการบำบัดด้วยภูมิคุ้มกันแบบนีโอแอนติเจนส่วนบุคคลที่ใช้ mRNA สำหรับเนื้องอกที่เป็นของแข็ง",
+   "key_en": "Everest Medicines Receives the US FDA’s IND Clearance for EVM16, an mRNA-Based Personalized Neoantigen Immunotherapy for Solid Tumors",
+   "tags": [
+    "io",
+    "fda",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "Everest Medicines ได้รับการรับรอง IND จาก FDA ของสหรัฐอเมริกาสำหรับ EVM16 ซึ่งเป็นการบำบัดด้วยภูมิคุ้มกันแบบนีโอแอนติเจนส่วนบุคคลที่ใช้ mRNA สำหรับเนื้องอกที่เป็นของแข็ง",
+    "ที่มา: PharmaShots, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Everest Medicines Receives the US FDA’s IND Clearance for EVM16, an mRNA-Based Personalized Neoantigen Immunotherapy for Solid Tumors.",
+    "Source: PharmaShots, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "us-worldmeds-and-tanner-pharma-ink-oncology-deal",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "BioSpectrum Asia",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUzBTYUh0QW9Ea09WUUszejhtXzhnZ2dZUURZM0NHOUhWNWRqNEVHVU1kQ282ZnJ0T3hHSmZ4eDFKbTl6NTQ4cnVSN3lDbVhsSU1XN1NKOC0tSHJ3VTIwenhQWTNEOUZJZWkyeXdCa0t5Ui1nYmdHczBwdTZwa0ZNWGYxa1ZxWFlJVFdxRXNXYzcyeTMxUEE3REY2ZGVqejVfWWhiV0FkRF93WkdqQkZYVUptbExtcjdqakVZQm1mQ1BmY1pRZUNmSDljRjQ4QkxxY0VydnVXSG9HOWRRZmY1YkFmMm1EMWdhbzc3Yk1lRzEzZHMwTU9xSWZ4Qm5JQTY2?oc=5",
+   "title": "WorldMeds ของสหรัฐฯ และ Tanner Pharma ลงนามข้อตกลงด้านเนื้องอกวิทยาเพื่อจัดหา IFINWIL® (eflornithine) ในออสเตรเลีย นิวซีแลนด์ และสวิตเซอร์แลนด์",
+   "title_en": "US WorldMeds and Tanner Pharma ink oncology deal to supply IFINWIL® (eflornithine) in Australia, New Zealand and Switzerland",
+   "key": "WorldMeds ของสหรัฐฯ และ Tanner Pharma ลงนามข้อตกลงด้านเนื้องอกวิทยาเพื่อจัดหา IFINWIL® (eflornithine) ในออสเตรเลีย นิวซีแลนด์ และสวิตเซอร์แลนด์",
+   "key_en": "US WorldMeds and Tanner Pharma ink oncology deal to supply IFINWIL® (eflornithine) in Australia, New Zealand and Switzerland",
+   "tags": [
+    "asia",
+    "onc",
+    "deal"
+   ],
+   "points": [
+    "WorldMeds ของสหรัฐอเมริกาและ Tanner Pharma ลงนามข้อตกลงด้านเนื้องอกวิทยาเพื่อจัดหา IFINWIL® (eflornithine) ในออสเตรเลีย นิวซีแลนด์ และสวิตเซอร์แลนด์",
+    "ที่มา: BioSpectrum Asia, 2026-12-18 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "US WorldMeds and Tanner Pharma ink oncology deal to supply IFINWIL® (eflornithine) in Australia, New Zealand and Switzerland.",
+    "Source: BioSpectrum Asia, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "us-fda-approves-novo-nordisk-s-glemway-for",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "Express Pharma",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHR0b0FHQlh2OTZncGc1YUZiTkpQdTl5YTUyRmUxb3F0T0VtNzhOdUVpQUI4V0gyUmNzNEltRlVCM3o0NTF1WU8tSnp3TnY0WTN5YkZfajRLSkk4T3phS0pVOGxiQnp2RnJtM0g3RXBlU3piSTMtZzNKUms2blVfa1dJbGdSejZHZlJLSlFRYXItUkY1cGg4U2pqVklCR0xp?oc=5",
+   "title": "FDA ของสหรัฐอเมริกาอนุมัติ Glemway ของ Novo Nordisk สำหรับการควบคุมน้ำหนักในระยะยาว",
+   "title_en": "US FDA approves Novo Nordisk’s Glemway for long-term weight management",
+   "key": "FDA ของสหรัฐอเมริกาอนุมัติ Glemway ของ Novo Nordisk สำหรับการควบคุมน้ำหนักในระยะยาว",
+   "key_en": "US FDA approves Novo Nordisk’s Glemway for long-term weight management",
+   "tags": [
+    "asia",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "FDA ของสหรัฐอเมริกาอนุมัติ Glemway ของ Novo Nordisk สำหรับการควบคุมน้ำหนักในระยะยาว",
+    "ที่มา: Express Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "US FDA approves Novo Nordisk’s Glemway for long-term weight management.",
+    "Source: Express Pharma, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-proposes-first-major-clinical-trial-regulatory-overhaul",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "FDA",
+   "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+   "title": "FDA เสนอยกเครื่องกฎเกณฑ์การทดลองทางคลินิกครั้งใหญ่ครั้งแรกในรอบ 40 ปี เดินหน้า TrialBlazer",
+   "title_en": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+   "key": "สำนักงานคณะกรรมการอาหารและยาได้ดำเนินการที่สำคัญ 2 ประการเพื่อพัฒนาโครงการ Operation TrialBlazer ของรัฐบาลทรัมป์ ซึ่งเป็นโครงการริเริ่มที่ประกาศเมื่อ 6 เดือนก่อน เพื่อช่วยเร่งและปรับปรุงการทดลองทางคลินิกของสหรัฐฯ ให้ทันสมัย ​​ตั้งแต่การศึกษาในมนุษย์ครั้งแรกในช่วงแรกไปจนถึงการพัฒนาระยะสุดท้าย",
+   "key_en": "Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen",
+   "tags": [
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "สำนักงานคณะกรรมการอาหารและยาได้ดำเนินการที่สำคัญ 2 ประการเพื่อพัฒนาโครงการ Operation TrialBlazer ของรัฐบาลทรัมป์ ซึ่งเป็นโครงการริเริ่มที่ประกาศเมื่อ 6 เดือนก่อน เพื่อช่วยเร่งและปรับปรุงการทดลองทางคลินิกของสหรัฐฯ ให้ทันสมัย ​​ตั้งแต่การศึกษาในมนุษย์ครั้งแรกในช่วงแรกไปจนถึงการพัฒนาระยะสุดท้าย",
+    "ที่มา: อย., 2026-12-18. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen",
+    "Source: FDA, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-finalizes-guidances-aimed-at-reducing-risk-of",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "FDA",
+   "url": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
+   "title": "FDA สรุปคำแนะนำที่มุ่งลดความเสี่ยงของการแพร่เชื้อวัณโรคและความเสี่ยงจากภาวะติดเชื้อในกระแสเลือดผ่านเซลล์และเนื้อเยื่อของมนุษย์ที่ได้รับบริจาค",
+   "title_en": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
+   "key": "สำนักงานคณะกรรมการอาหารและยาประกาศว่าได้สรุปเอกสารคำแนะนำสองฉบับเพื่อช่วยให้ธนาคารเนื้อเยื่อและองค์กรอื่นๆ คัดกรองผู้บริจาคและปกป้องผู้ป่วยจากการติดเชื้อร้ายแรงได้ดีขึ้น",
+   "key_en": "Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.",
+   "tags": [
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "สำนักงานคณะกรรมการอาหารและยาประกาศว่าได้สรุปเอกสารคำแนะนำสองฉบับเพื่อช่วยให้ธนาคารเนื้อเยื่อและองค์กรอื่นๆ คัดกรองผู้บริจาคและปกป้องผู้ป่วยจากการติดเชื้อร้ายแรงได้ดีขึ้น",
+    "ที่มา: อย., 2026-12-18. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.",
+    "Source: FDA, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "behind-the-china-sweden-sirna-biotech-that-landed",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/behind-the-china-sweden-sirna-biotech-that-landed-8-7b-in-biobucks-in-six-days/",
+   "title": "เบื้องหลังเทคโนโลยีชีวภาพ siRNA จีน-สวีเดน ที่ทำเงิน biobucks ได้ 8.7 พันล้านดอลลาร์ภายในหกวัน",
+   "title_en": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
+   "key": "เบื้องหลังเทคโนโลยีชีวภาพ siRNA จีน-สวีเดน ที่ทำเงิน biobucks ได้ 8.7 พันล้านดอลลาร์ภายในหกวัน",
+   "key_en": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
+   "tags": [
+    "modality",
+    "asia"
+   ],
+   "points": [
+    "เบื้องหลังเทคโนโลยีชีวภาพ siRNA จีน-สวีเดน ที่ทำเงิน biobucks ได้ 8.7 พันล้านดอลลาร์ภายในหกวัน",
+    "ที่มา: Endpoints News, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days.",
+    "Source: Endpoints News, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "tenaya-to-offload-gene-therapy-work-eyepoint-cuts",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
+   "title": "Tenaya เลิกงานยีนบำบัด EyePoint ปลดพนักงานเพิ่ม",
+   "title_en": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
+   "key": "ในส่วนอื่นๆ เมอร์คได้ส่งเสริมกรณีนี้สำหรับยาเม็ดคอเลสเตอรอล และไฟเซอร์ก็ใช้เทคโนโลยีวัคซีนจาก Novavax อีกครั้ง",
+   "key_en": "Elsewhere, Merck boosted the case for its cholesterol pill and Pfizer again tapped a vaccine technology from Novavax.",
+   "tags": [
+    "cgt",
+    "vaccine"
+   ],
+   "points": [
+    "ในส่วนอื่นๆ เมอร์คได้ส่งเสริมกรณีนี้สำหรับยาเม็ดคอเลสเตอรอล และไฟเซอร์ก็ใช้เทคโนโลยีวัคซีนจาก Novavax อีกครั้ง",
+    "ที่มา: BioPharma Dive, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Elsewhere, Merck boosted the case for its cholesterol pill and Pfizer again tapped a vaccine technology from Novavax.",
+    "Source: BioPharma Dive, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "stat-claude-conjectures-some-very-weird-biology",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-19",
+   "added_time": "07:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+   "title": "สถิติ+: โคลด 'คาดเดา' ชีววิทยาที่แปลกประหลาดบางอย่าง",
+   "title_en": "STAT+: Claude ‘conjectures’ some very weird biology",
+   "key": "ต้องการอยู่เหนือวิทยาศาสตร์และการเมืองที่ขับเคลื่อนเทคโนโลยีชีวภาพในปัจจุบันหรือไม่?",
+   "key_en": "Want to stay on top of the science and politics driving biotech today?",
+   "tags": [
+    "ai",
+    "reg"
+   ],
+   "points": [
+    "ต้องการอยู่เหนือวิทยาศาสตร์และการเมืองที่ขับเคลื่อนเทคโนโลยีชีวภาพในปัจจุบันหรือไม่?",
+    "ลงทะเบียนเพื่อรับจดหมายข่าวเทคโนโลยีชีวภาพของเราในกล่องจดหมายของคุณ",
+    "วันนี้เรามาดูการอนุมัติยาตัวใหม่ชื่อแบรนด์ที่น่าสนใจกัน",
+    "ฉันนึกถึงวิดีโอนี้ที่ STAT จัดทำขึ้นเมื่อหลายปีก่อนเกี่ยวกับวิธีสร้างชื่อยา",
+    "ไปที่ STAT+ เพื่ออ่านเรื่องราวทั้งหมด...",
+    "ที่มา: สถิติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Want to stay on top of the science and politics driving biotech today?",
+    "Sign up to get our biotech newsletter in your inbox.",
+    "Today, we look at the approval of a new drug with an interesting brand name.",
+    "I’m reminded of this video STAT made years ago about how drug names are created.",
+    "Continue to STAT+ to read the full story…",
+    "Source: STAT, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
   {
    "id": "ema-business-hours-over-holiday-period",
    "kind": "news",
@@ -11241,5 +11688,5 @@
    "auto": true
   }
  ],
- "updated_time": "16:00"
+ "updated_time": "07:00"
 }
