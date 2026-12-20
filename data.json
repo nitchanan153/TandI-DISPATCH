@@ -91,9 +91,9 @@
    "added_time": "16:00",
    "source": "조선일보",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa0dqczlYd09DQWZ0ekxyWWY5QW9xRVNsVkVnR01jTVM5cHNGdlZmTWVGS2xKNUFrMzh3d1FxQ2J0aXNST2F2NDM4clBQZVIwMnNvQ015b0pjc2RKR1FfVHd3emZnUkxHZVBjejNGUGRnNTZTQ1VCNUl5Q2R4UG9TVjZJckItSWVQ?oc=5",
-   "title": "สหราชอาณาจักรกำหนดมาตรฐานการอนุมัติวัคซีนป้องกันมะเร็งเฉพาะบุคคลรายแรกของโลก",
+   "title": "สหราชอาณาจักรกำหนดมาตรฐานการอนุมัติวัคซีนป้องกันมะเร็งส่วนบุคคลรายแรกของโลก",
    "title_en": "UK Sets World's First Approval Standards for Personalized Cancer Vaccines",
-   "key": "สหราชอาณาจักรกำหนดมาตรฐานการอนุมัติวัคซีนป้องกันมะเร็งเฉพาะบุคคลรายแรกของโลก",
+   "key": "สหราชอาณาจักรกำหนดมาตรฐานการอนุมัติวัคซีนป้องกันมะเร็งส่วนบุคคลรายแรกของโลก",
    "key_en": "UK Sets World's First Approval Standards for Personalized Cancer Vaccines",
    "tags": [
     "io",
@@ -195,33 +195,6 @@
    "tr": "mt"
   },
   {
-   "id": "ta-boy-scout-is-shocked-that-pookie-was",
-   "kind": "news",
-   "date": "2026-12-19",
-   "added": "2026-12-20",
-   "added_time": "16:00",
-   "source": "kapook.com",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6UzYzYXZKUVhCaFpDWEROendYY21FYTdGaTlIckE1Uy16blpzblBJaW5RbllScm9wdC02VHhzZjRoRC1VdEJzRTUtYlpERzN3US1KT3piRVBEUQ?oc=5",
-   "title": "ต๊ะ บอยสเก๊าท์ ตกใจ ปุ๊กกี้ โดนจับค้ายา เตือนพลาดแล้วจะถูกตราหน้าตลอดชีวิต รูปที่ 7",
-   "title_en": "Ta Boy Scout is shocked that Pookie was caught dealing drugs. Failing to warn her will mean that she will be branded for the rest of her life. Picture 7",
-   "key": "ต๊ะ บอยสเก๊าท์ ตกใจ ปุ๊กกี้ โดนจับค้ายา เตือนพลาดแล้วจะถูกตราหน้าตลอดชีวิต รูปที่ 7",
-   "key_en": "Ta Boy Scout is shocked that Pookie was caught dealing drugs. Failing to warn her will mean that she will be branded for the rest of her life. Picture 7",
-   "tags": [
-    "asia",
-    "reg"
-   ],
-   "points": [
-    "ตาบอยสเกาท์ตกใจที่ปุ๊กกี้ถูกจับค้ายา การไม่เตือนเธอจะหมายความว่าเธอจะถูกตราหน้าไปตลอดชีวิต ภาพที่ 7",
-    "ที่มา: kapook.com, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Ta Boy Scout is shocked that Pookie was caught dealing drugs. Failing to warn her will mean that she will be branded for the rest of her life. Picture 7.",
-    "Source: kapook.com, 2026-12-19. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
    "id": "autologous-hsct-refusal-in-multiple-myeloma-predictors-trends",
    "kind": "news",
    "date": "2026-12-19",
@@ -229,9 +202,9 @@
    "added_time": "16:00",
    "source": "CancerNetwork",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLXo2NE9vZ0t2UlRjNXhseHJ2bm5KekVjLXRjZVdwNWZMV0tlVFVLVWo4OGhDdmdMV0Y4a25IVC1YU2F4S2tNSW42RGZ1c2xTTmdrTVNHdThMMlpYRzUwLW9KSHJjMUk0cmQ2WFBOZTV2V1dwWDk5N2xrZWZjaWFzdXFYU29vQmoySlgtWkQ0ZzliWjFmN2tJclRBR1ZhbVF2UjlnVkphQjFKS0M3X0pjOXNXYm5UaUdjc1BhTUx2QlE4YkNKZHR3ajhmaEhlaUFuTVM4OVRoVXBlZmstbm81d0pwWkw?oc=5",
-   "title": "การปฏิเสธ HSCT แบบอัตโนมัติใน Multiple Myeloma: ตัวทำนาย แนวโน้ม และผลกระทบการเอาชีวิตรอดจากฐานข้อมูลมะเร็งแห่งชาติ",
+   "title": "การปฏิเสธ HSCT แบบอัตโนมัติใน Multiple Myeloma: ตัวทำนาย แนวโน้ม และผลกระทบต่อการเอาชีวิตรอดจากฐานข้อมูลมะเร็งแห่งชาติ",
    "title_en": "Autologous HSCT Refusal in Multiple Myeloma: Predictors, Trends, and Survival Impact From the National Cancer Database",
-   "key": "การปฏิเสธ HSCT แบบอัตโนมัติใน Multiple Myeloma: ตัวทำนาย แนวโน้ม และผลกระทบการเอาชีวิตรอดจากฐานข้อมูลมะเร็งแห่งชาติ",
+   "key": "การปฏิเสธ HSCT แบบอัตโนมัติใน Multiple Myeloma: ตัวทำนาย แนวโน้ม และผลกระทบต่อการเอาชีวิตรอดจากฐานข้อมูลมะเร็งแห่งชาติ",
    "key_en": "Autologous HSCT Refusal in Multiple Myeloma: Predictors, Trends, and Survival Impact From the National Cancer Database",
    "tags": [
     "onc"
@@ -387,9 +360,9 @@
    "added_time": "16:00",
    "source": "openPR.com",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbWg1S05KNEt4VlAtdXV6UjB2QmU0WnVCdXFpbkprbkZfYUZPNjFERWxJLWJYZHZaNmRMUmdjV3FKUXhFRDUzcTRIQ245Z0huV1V3U2ZWYmJ0TXVpSVhFRGtTa0lDUmJTMHNPbU5aYW1EQnhBVFBzRjVQUUc5Yl81cUZFQUxYLWJ0SHVmT2VYeHBtRFI1RkVxSjF4NVpaX2c?oc=5",
-   "title": "การบำบัดด้วย CD19 CAR-T แสดงให้เห็นถึงความหวังในการรักษาโรคภูมิต้านตนเองที่ดื้อต่อการรักษาได้สามเท่า",
+   "title": "การบำบัดด้วย CD19 CAR-T แสดงให้เห็นถึงความหวังในการบรรเทาอาการโรคภูมิต้านตนเองที่ดื้อต่อยาได้สามเท่า",
    "title_en": "CD19 CAR-T Therapy Shows Promise in Achieving Triple Remission for Refractory Autoimmune Diseases",
-   "key": "การบำบัดด้วย CD19 CAR-T แสดงให้เห็นถึงความหวังในการรักษาโรคภูมิต้านตนเองที่ดื้อต่อการรักษาได้สามเท่า",
+   "key": "การบำบัดด้วย CD19 CAR-T แสดงให้เห็นถึงความหวังในการบรรเทาอาการโรคภูมิต้านตนเองที่ดื้อต่อยาได้สามเท่า",
    "key_en": "CD19 CAR-T Therapy Shows Promise in Achieving Triple Remission for Refractory Autoimmune Diseases",
    "tags": [
     "car-t",
@@ -397,12 +370,40 @@
     "autoimmune"
    ],
    "points": [
-    "การบำบัดด้วย CD19 CAR-T แสดงให้เห็นถึงความหวังในการรักษาโรคภูมิต้านตนเองที่ดื้อต่อการรักษาได้สามเท่า",
+    "การบำบัดด้วย CD19 CAR-T แสดงให้เห็นถึงความหวังในการบรรเทาอาการโรคภูมิต้านตนเองที่ดื้อต่อการรักษาได้สามเท่า",
     "ที่มา: openPR.com, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "CD19 CAR-T Therapy Shows Promise in Achieving Triple Remission for Refractory Autoimmune Diseases.",
     "Source: openPR.com, 2026-12-19. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "routine-antibody-combination-identifies-higher-risk-lupus-subgroup",
+   "kind": "news",
+   "date": "2026-12-19",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "London Daily News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHZpOFQ4Z2hSa00wS0ZjdFBoX3A5SXkxd0RaTU9pTWdvbzFDSGJiTzhpLTE2UjB1Ym5VT1pYTlMxRjdXT1cwSEtvUjdLeGhnLTNYd250U194UFd6LW9zWjJlTFMyVXdTbnhwRXFaSFUtZ3BfaEx3Ym1LdGpPT0RJX294UXZLRGM0RC1hSmhIMXNoUVRVdTBwRnlkWWlaQ0lYTWlMalRYWV8?oc=5",
+   "title": "การรวมกันของแอนติบอดีเป็นประจำระบุกลุ่มย่อยโรคลูปัสที่มีความเสี่ยงสูงในการศึกษา",
+   "title_en": "Routine antibody combination identifies higher-risk lupus subgroup in study",
+   "key": "การรวมกันของแอนติบอดีเป็นประจำระบุกลุ่มย่อยโรคลูปัสที่มีความเสี่ยงสูงในการศึกษา",
+   "key_en": "Routine antibody combination identifies higher-risk lupus subgroup in study",
+   "tags": [
+    "autoimmune",
+    "mab",
+    "research"
+   ],
+   "points": [
+    "การรวมกันของแอนติบอดีเป็นประจำระบุกลุ่มย่อยโรคลูปัสที่มีความเสี่ยงสูงในการศึกษา",
+    "ที่มา: ลอนดอนเดลินิวส์, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Routine antibody combination identifies higher-risk lupus subgroup in study.",
+    "Source: London Daily News, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -1098,7 +1099,7 @@
    "added_time": "16:00",
    "source": "ClinicalTrials.gov",
    "url": "https://clinicaltrials.gov/study/NCT08002345",
-   "title": "ความปลอดภัยและประสิทธิภาพของไซเลวิมิก (GR1801) ร่วมกับวัคซีนป้องกันโรคพิษสุนัขบ้าในเด็กและวัยรุ่นที่สงสัยว่าเป็นโรคพิษสุนัขบ้าประเภท 3",
+   "title": "ความปลอดภัยและประสิทธิภาพของไซเลวิมิก (GR1801) ร่วมกับวัคซีนโรคพิษสุนัขบ้าในเด็กและวัยรุ่นที่สงสัยว่าเป็นโรคพิษสุนัขบ้าประเภท 3",
    "title_en": "Safety and Efficacy of Silevimig (GR1801) Combined With Human Rabies Vaccine in Children and Adolescents With Suspected Category III Rabies Exposure",
    "key": "การศึกษาระยะที่ 3 ใหม่ NCT08002345 ลงทะเบียนบน ClinicalTrials.gov โดย Genrix (Shanghai) Biopharmaceutical Co., Ltd. ในหัวข้อการสัมผัสโรคพิษสุนัขบ้า",
    "key_en": "New Phase 3 study NCT08002345 registered on ClinicalTrials.gov by Genrix (Shanghai) Biopharmaceutical Co., Ltd. in Rabies Exposure.",
@@ -1180,7 +1181,7 @@
    "points": [
     "การศึกษาระยะที่ 1 ใหม่ NCT08004009 ลงทะเบียนบน ClinicalTrials.gov โดยมหาวิทยาลัยสแตนฟอร์ดในซาร์โคมา เนื้องอกชนิดแข็ง",
     "การศึกษานี้จะรับสมัครวัยรุ่นและผู้ใหญ่ที่มีเนื้องอกแข็งที่ดื้อต่อการรักษาขั้นสูงซึ่งแสดงออกถึง B7-H3 ที่ได้รับการยืนยันโดยการทดสอบอิมมูโนฮิสโตเคมี (IHC) ที่ดำเนินการในการศึกษาแบบคัดกรองล่วงหน้าที่แยกกัน",
-    "ผู้เข้าร่วมจะได้รับการลงทะเบียนในกลุ่มประชากรที่มีการเพิ่มขนาดยาอิสระสองกลุ่ม ขึ้นอยู่กับอายุและการวินิจฉัย * กลุ่มที่ 1 รวมถึงวัยรุ่นและผู้ใหญ่วัยหนุ่มสาว (AYA) ที่มีอายุ ≥ 12 ถึง \\< 26 ปีที่มีน้ำหนักอย่างน้อย 30 กก. และผู้ที่มีมะเร็งซาร์โคมาเกรดสูงที่กลับเป็นซ้ำหรือดื้อต่อการรักษา * กลุ่มที่ 2 รวมถึงผู้ใหญ่อายุ ≥ 18 ปีที่เป็นมะเร็งรังไข่กลับเป็นซ้ำหรือดื้อต่อการรักษา, NSCLC หรือมะเร็งผิวหนังชนิด uveal และผู้ใหญ่อายุ ≥ 26 ปีที่มีมะเร็งซาร์โคมาระดับสูง",
+    "ผู้เข้าร่วมจะได้รับการลงทะเบียนในกลุ่มที่มีการเพิ่มขนาดยาอิสระสองกลุ่ม ขึ้นอยู่กับอายุและการวินิจฉัย * กลุ่มที่ 1 รวมถึงวัยรุ่นและผู้ใหญ่วัยหนุ่มสาว (AYA) ที่มีอายุ ≥ 12 ถึง \\< 26 ปีที่มีน้ำหนักอย่างน้อย 30 กก. และผู้ที่มีมะเร็งซาร์โคมาเกรดสูงที่กลับเป็นซ้ำหรือดื้อต่อการรักษา * กลุ่มที่ 2 รวมถึงผู้ใหญ่อายุ ≥ 18 ปีที่เป็นมะเร็งรังไข่กลับเป็นซ้ำหรือดื้อต่อการรักษา, NSCLC หรือมะเร็งผิวหนังชนิด uveal และผู้ใหญ่อายุ ≥ 26 ปีที่มีมะเร็งซาร์โคมาระดับสูง",
     "ที่มา: ClinicalTrials.gov, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [

@@ -1,7 +1,7 @@
 {
- "run": "2026-12-20T14:22:26+07:00",
+ "run": "2026-12-20T14:24:34+07:00",
  "slot": "16:00",
- "since": "2026-12-19T14:22+07:00",
+ "since": "2026-12-19T14:24+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -35,7 +35,7 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 35,
+   "entries": 34,
    "kept": 0
   },
   "Google News: oncology": {
@@ -95,12 +95,12 @@
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 8,
-   "kept": 2
+   "entries": 7,
+   "kept": 1
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 7,
+   "entries": 6,
    "kept": 5
   },
   "Google News: probiotics": {
@@ -120,7 +120,7 @@
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 55,
+   "entries": 53,
    "kept": 6
   },
   "Google News: neuro": {
@@ -160,7 +160,7 @@
   },
   "Google News: European Pharmaceutical Review": {
    "ok": true,
-   "entries": 13,
+   "entries": 12,
    "kept": 0
   },
   "Google News: BioCentury China": {
@@ -180,7 +180,7 @@
   },
   "Google News: NMPA / CDE": {
    "ok": true,
-   "entries": 12,
+   "entries": 13,
    "kept": 0
   },
   "Google News: Nikkei Asia": {
@@ -205,7 +205,7 @@
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 68,
+   "entries": 73,
    "kept": 13
   },
   "Google News: Express Pharma": {
@@ -216,7 +216,7 @@
   "Google News: Thai FDA": {
    "ok": true,
    "entries": 53,
-   "kept": 2
+   "kept": 1
   },
   "Google News: NSTDA / BIOTEC": {
    "ok": true,
@@ -228,13 +228,10 @@
    "entries": 93,
    "kept": 0
   },
-  "GlobeNewswire: biotech": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
-  },
-  "GlobeNewswire: pharma": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+  "Google News: GlobeNewswire": {
+   "ok": true,
+   "entries": 100,
+   "kept": 0
   },
   "Google News: Business Wire": {
    "ok": true,
@@ -288,17 +285,15 @@
   }
  },
  "regions": {
-  "in": 2,
-  "th": 1
+  "in": 2
  },
  "translator": "machine",
- "candidates": 166,
+ "candidates": 164,
  "added": 16,
  "translation_failures": 0,
  "new_ids": [
   "beyond-biosimilars-india-s-next-biotech-leadership-test",
   "cdsco-targets-faster-approvals-with-digital-transformation-and",
-  "ta-boy-scout-is-shocked-that-pookie-was",
   "is-india-s-regulatory-system-agile-enough-for",
   "autologous-hsct-refusal-in-multiple-myeloma-predictors-trends",
   "sandoz-stock-launches-first-insulin-biosimilar-in-europe",
@@ -311,7 +306,8 @@
   "cd19-car-t-therapy-shows-promise-in-achieving",
   "ponatinib-maintenance-dosing-after-cd19-car-t-cell",
   "autologous-drug-regulatable-chimeric-antigen-receptor-t-cells",
-  "genetically-engineered-cells-egfr-il13r-2-pooled-car"
+  "genetically-engineered-cells-egfr-il13r-2-pooled-car",
+  "routine-antibody-combination-identifies-higher-risk-lupus-subgroup"
  ],
  "removed_off_topic": [
   "aurobindo-pharma-lightning-intermediate-deal",
