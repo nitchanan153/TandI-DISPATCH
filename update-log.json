@@ -1,7 +1,7 @@
 {
- "run": "2026-12-20T14:24:34+07:00",
+ "run": "2026-12-20T21:30:58+07:00",
  "slot": "16:00",
- "since": "2026-12-19T14:24+07:00",
+ "since": "2026-12-19T21:30+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 34,
+   "entries": 32,
    "kept": 0
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 8
+   "kept": 3
   },
   "Google News: CGT": {
    "ok": true,
@@ -90,48 +90,45 @@
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 10,
-   "kept": 1
+   "entries": 8,
+   "kept": 0
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 7,
-   "kept": 1
+   "entries": 6,
+   "kept": 2
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 6,
-   "kept": 5
+   "entries": 5,
+   "kept": 3
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 30,
-   "kept": 21
+   "entries": 23,
+   "kept": 17
   },
   "Google News: GLP-1 / obesity": {
-   "ok": true,
-   "entries": 100,
-   "kept": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Google News: AI drug discovery": {
-   "ok": true,
-   "entries": 9,
-   "kept": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 53,
-   "kept": 6
+   "entries": 57,
+   "kept": 5
   },
   "Google News: neuro": {
-   "ok": true,
-   "entries": 44,
-   "kept": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Google News: vaccines": {
    "ok": true,
    "entries": 100,
-   "kept": 3
+   "kept": 6
   },
   "Google News: Thai pharma": {
    "ok": true,
@@ -139,9 +136,8 @@
    "kept": 0
   },
   "Google News: biosimilar": {
-   "ok": true,
-   "entries": 35,
-   "kept": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "PharmaTimes": {
    "ok": true,
@@ -160,32 +156,30 @@
   },
   "Google News: European Pharmaceutical Review": {
    "ok": true,
-   "entries": 12,
+   "entries": 8,
    "kept": 0
   },
   "Google News: BioCentury China": {
    "ok": true,
-   "entries": 1,
-   "kept": 0
-  },
-  "Google News: PharmaShots": {
-   "ok": true,
-   "entries": 15,
-   "kept": 0
-  },
-  "Google News: Yicai Global": {
-   "ok": true,
    "entries": 2,
    "kept": 0
   },
+  "Google News: PharmaShots": {
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Google News: Yicai Global": {
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
   "Google News: NMPA / CDE": {
    "ok": true,
-   "entries": 13,
+   "entries": 9,
    "kept": 0
   },
   "Google News: Nikkei Asia": {
    "ok": true,
-   "entries": 6,
+   "entries": 4,
    "kept": 0
   },
   "Google News: PMDA": {
@@ -199,24 +193,22 @@
    "kept": 0
   },
   "Google News: BioSpectrum Asia": {
-   "ok": true,
-   "entries": 13,
-   "kept": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 73,
-   "kept": 13
+   "entries": 58,
+   "kept": 17
   },
   "Google News: Express Pharma": {
-   "ok": true,
-   "entries": 14,
-   "kept": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Google News: Thai FDA": {
    "ok": true,
-   "entries": 53,
-   "kept": 1
+   "entries": 52,
+   "kept": 5
   },
   "Google News: NSTDA / BIOTEC": {
    "ok": true,
@@ -225,7 +217,7 @@
   },
   "Google News: Prachachat health": {
    "ok": true,
-   "entries": 93,
+   "entries": 86,
    "kept": 0
   },
   "Google News: GlobeNewswire": {
@@ -235,7 +227,7 @@
   },
   "Google News: Business Wire": {
    "ok": true,
-   "entries": 38,
+   "entries": 23,
    "kept": 0
   },
   "medRxiv: oncology": {
@@ -285,42 +277,31 @@
   }
  },
  "regions": {
+  "th": 2,
+  "cn": 1,
   "in": 2
  },
  "translator": "machine",
- "candidates": 164,
+ "candidates": 143,
  "added": 16,
  "translation_failures": 0,
  "new_ids": [
-  "beyond-biosimilars-india-s-next-biotech-leadership-test",
-  "cdsco-targets-faster-approvals-with-digital-transformation-and",
-  "is-india-s-regulatory-system-agile-enough-for",
-  "autologous-hsct-refusal-in-multiple-myeloma-predictors-trends",
-  "sandoz-stock-launches-first-insulin-biosimilar-in-europe",
-  "her2-mutant-nsclc-oral-tki-access-and-financial",
-  "tumor-informed-ctdna-assay-performance-in-head-and",
-  "choosing-tumor-informed-vs-hpv-directed-ctdna-assays",
-  "uk-sets-world-s-first-approval-standards-for",
-  "safety-and-efficacy-of-silevimig-gr1801-combined-with",
-  "medical-minute-car-t-therapy-shows-promise-for",
-  "cd19-car-t-therapy-shows-promise-in-achieving",
-  "ponatinib-maintenance-dosing-after-cd19-car-t-cell",
-  "autologous-drug-regulatable-chimeric-antigen-receptor-t-cells",
-  "genetically-engineered-cells-egfr-il13r-2-pooled-car",
-  "routine-antibody-combination-identifies-higher-risk-lupus-subgroup"
+  "joyce-tk-oh-lucky-to-still-be-here",
+  "us-attacks-ship-suspected-of-carrying-drugs-from",
+  "top-value-biotechs-to-accumulate-in-2027",
+  "proposed-us-law-could-trim-costs-speed-up",
+  "generics-api-to-remain-tariff-exempted-under-indo",
+  "four-more-dead-in-latest-us-airstrikes-shipbuilder",
+  "ta-boy-scout-is-shocked-that-pookie-was",
+  "fda-sends-happy-new-year-2027-gift-of",
+  "drug-facilities-may-be-allowed-to-manufacture-nutraceuticals",
+  "venetoclax-duration-in-aml-dr-borate-on-ctdna",
+  "toxicity-durability-and-biomarker-selection-guide-treatment-intensification",
+  "wockhard-launches-zaynich-in-india-us-rollout-lined",
+  "moderna-stock-surges-over-40-after-a-breakthrough",
+  "breaking-news-us-fda-approves-obinutuzumab-in-sle",
+  "high-fiber-low-fat-diet-before-colorectal-cancer",
+  "diet-and-gut-microbiome-interventions-versus-placebo-usual"
  ],
- "removed_off_topic": [
-  "aurobindo-pharma-lightning-intermediate-deal",
-  "medqu-mica-acquisition-by-biolab-farma-gen-ricos",
-  "coach-boy-supachai-opens-his-perspective-on-thai",
-  "european-stock-markets-stabilize-after-ecb-raises-funds",
-  "150-million-injection-devices-annual-capacity",
-  "shaily-engineering-abu-dhabi-plant",
-  "japan-s-murata-eyes-ai-agents-as-electronic",
-  "video-students-in-ho-chi-minh-city-will",
-  "mass-manufacturable-448-gbps-class-monolithic-germanium-photodetectors",
-  "neglected-carbon-leakage-across-global-metal-recycling-supply",
-  "two-chinese-among-three-arrested-in-fathers-for",
-  "thai-hoteliers-oppose-easing-licence-rules-on-safety"
- ]
+ "removed_off_topic": []
 }

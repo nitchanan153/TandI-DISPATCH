@@ -3,6 +3,388 @@
  "next_update": "2026-12-21",
  "items": [
   {
+   "id": "joyce-tk-oh-lucky-to-still-be-here",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "kapook.com",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tWGFhcGdoSjFrZ1A0WXdsd3dITlFfSGlOdkhzUGtIbjlKcVVDSjZRODExNGFsYzJLVEhWOURvbi11VVlBcGFiSHNiMTZkX0tSemRqMWtyRzZNUQ?oc=5",
+   "title": "จอยซ์ TK โอด...โชคดีที่ยังอยู่หรือซวย ได้วัคซีนล็อตที่มีปัญหา เริ่มสับสนข่าวจริง-เท็จ รูปที่ 7",
+   "title_en": "JOYCE TK Oh...lucky to still be here or unlucky? Got a batch of vaccines that had problems Starting to get confused about real and false news. Picture 7",
+   "key": "จอยซ์ TK โอด...โชคดีที่ยังอยู่หรือซวย ได้วัคซีนล็อตที่มีปัญหา เริ่มสับสนข่าวจริง-เท็จ รูปที่ 7",
+   "key_en": "JOYCE TK Oh...lucky to still be here or unlucky? Got a batch of vaccines that had problems Starting to get confused about real and false news. Picture 7",
+   "tags": [
+    "asia",
+    "reg",
+    "vaccine"
+   ],
+   "points": [
+    "JOYCE TK โอ้...โชคดีที่ยังอยู่ที่นี่หรือโชคร้าย? ได้วัคซีนชุดหนึ่งมีปัญหา เริ่มสับสน ทั้งข่าวจริงข่าวเท็จ ภาพที่ 7",
+    "ที่มา: kapook.com, 2026-12-20. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "JOYCE TK Oh...lucky to still be here or unlucky? Got a batch of vaccines that had problems Starting to get confused about real and false news. Picture 7.",
+    "Source: kapook.com, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "us-attacks-ship-suspected-of-carrying-drugs-from",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSlFVazJha2kxaHBybzdEZi14d1pLS0IxVm4tbFdPdjZZMUxiS0RVR3BrLWladlkybkZmTVdUOHc3WXR3LVNpU3NzSzhidTFXQUxnSktIb1NOcTc4akR2Q2tSWDRLQWgwemFFTWI2Ulo3OXZ3cDF5ZlhrV29lM0pna1o3Rm1BQi04aWdPM0lUS0JvODNRMnI1VA?oc=5",
+   "title": "สหรัฐฯ โจมตีเรือต้องสงสัยขนยาเสพติดจากละตินอเมริกา มีผู้รอดชีวิต 3 ราย",
+   "title_en": "US attacks ship suspected of carrying drugs from Latin America There were 3 survivors.",
+   "key": "สหรัฐฯ โจมตีเรือต้องสงสัยขนยาเสพติดจากละตินอเมริกา มีผู้รอดชีวิต 3 ราย",
+   "key_en": "US attacks ship suspected of carrying drugs from Latin America There were 3 survivors.",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "สหรัฐฯ โจมตีเรือต้องสงสัยขนยาเสพติดจากละตินอเมริกา มีผู้รอดชีวิต 3 ราย..",
+    "ที่มา: Vietnam.vn, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "US attacks ship suspected of carrying drugs from Latin America There were 3 survivors..",
+    "Source: Vietnam.vn, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "top-value-biotechs-to-accumulate-in-2027",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQTIwUTVsSXZ2WXBHUmY0c19Ja1QwTEFxOVBFcUIwVjlfM084NVhMbDBRSjZBTHo2VTN4UjRBX0NENVRvTjk5ZnFBTGdOX3RHY3ZtclhBY0tMZk5BSmdlNk5CX2xobDNmWGkxNEJvd0xsT1JlTzRsMWlLR2lVVHZvU2FDMExyb255MEdKOGp1WkpLVjA0S09PdG5sSFJYVnZrbHc?oc=5",
+   "title": "เทคโนโลยีชีวภาพมูลค่าสูงสุดที่จะสะสมในปี 2570",
+   "title_en": "Top Value Biotechs To Accumulate In 2027",
+   "key": "เทคโนโลยีชีวภาพมูลค่าสูงสุดที่จะสะสมในปี 2570",
+   "key_en": "Top Value Biotechs To Accumulate In 2027",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "เทคโนโลยีชีวภาพมูลค่าสูงสุดที่จะสะสมในปี 2570",
+    "ที่มา: Seeking Alpha, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Top Value Biotechs To Accumulate In 2027.",
+    "Source: Seeking Alpha, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "proposed-us-law-could-trim-costs-speed-up",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxNcERtbmxJZ3UwTk5xMkNfV0N1RE5tRkc0cFFmRkhQNWtuMW9MdE1rMmRmRW5kbWRWMzdnRk5JaXdKWlFMdHA0OFhPdlpBNzFtMzN0NVgxcXNjWWMtU0tHV2wtVjhPanFKcG5OcWZNZWxsYnZBclY3R3hzaWEzUmFUSDJhNkUyazNDR2N4cWI4WmIzbllHbk5LcHJyOTQ1ODkyd215aTRoSjV2bEtYb2hFZGU4VDh1U1BfUWRlTWtydk9sSWdTUjYzUVVaemQ1NXJ5c1dZMGtkU25oZ1FxZnpxVW9zaDdzbjMzdlBORzhPcVNQTkZUalI2UEpmWUcwdlhqSEFYX3gtUlNjVXN5S2hnV3RkbkJSallQYjIyZjRpZzZZQzUzSHdGNUdtSEJFMlo5YXpMWnB0dFd2eWNXRlE2V3FOUEUyQ0ZJZUtjdUJwUXlUVFE2N041eG1tYmtPcmQ4SDNvZ1JLcUVjSWhjN09xTHlKMHI3S3d2V2Zlb1VIV1EwZzA4VVphYXVMNHkwS3Y1c1E0UjBueFl0QVVLaUhyVVBQRFVBRG00c29XcTUydU5raGFlMkxJYm9LRHdhR3JSNWdNRWwxRWhodEk1NUk0T0JWU2xKYkl1QlZOSmJkLUpESzgtNEhwTE8tbE9ZTzRHRTlsbHJaNGlxUWlYSUhRUmg2ZnZ2SkpqMmo5Y2swS2c?oc=5",
+   "title": "กฎหมายที่เสนอของสหรัฐฯ สามารถลดต้นทุน และเร่งการเปิดตัวยาชีววัตถุคล้ายคลึงของอินเดีย - ET Pharma - Indiatimes",
+   "title_en": "Proposed US law could trim costs, speed up Indian biosimilar launches - ET Pharma - Indiatimes",
+   "key": "กฎหมายที่เสนอของสหรัฐฯ สามารถลดต้นทุน และเร่งการเปิดตัวยาชีววัตถุคล้ายคลึงของอินเดีย - ET Pharma - Indiatimes",
+   "key_en": "Proposed US law could trim costs, speed up Indian biosimilar launches - ET Pharma - Indiatimes",
+   "tags": [
+    "asia",
+    "biosim"
+   ],
+   "points": [
+    "กฎหมายที่เสนอของสหรัฐฯ สามารถลดต้นทุน และเร่งการเปิดตัวยาชีววัตถุคล้ายคลึงของอินเดีย - ET Pharma - Indiatimes",
+    "ที่มา: ETPharma, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Proposed US law could trim costs, speed up Indian biosimilar launches - ET Pharma - Indiatimes.",
+    "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "generics-api-to-remain-tariff-exempted-under-indo",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxNVUxSTkExU2p4R1gwdlBvekUwamdQd3k2X2lXLUh2aGlCMjJiNVhidVNIWENpemsxLVpXUWl5b1V5dUxzMDV4aGkyUXFxRlp1aUJaZWFFQk1EQ01pYnI4SmxIQ1BDRHRHcmk2VE9IcktVaEVFRDRqOHV1amc5ZWxtV2dVSHZrdnlLeHhSSW1JUHozdTUtZjRIOURxcUFrMFBTR2FXMTRnRVFsQnBPa1hXcTFjY0JTaUJyLXZzbUc0VkZlQVRqY3dXa3JLN1dIZUVYRHlPYklwVmV4bm05M0FzQnlQeTY2elZYbU4zS1ZfbGh1VGdvSmh4OUhVWXBSa0R4aEIzamh2ZERWZVRXSUptbVdzSDdzUlZVUDFabk1PR2hReUw3WU5oN1RYQXN6MmR5RmNESGV3UGxDdXpxQ2JTbmpNSlIxcE5vUVhMaFJ1bnVURThuaExVWVBkLVNES0o1SGRSUnNYWjd0d2QwSzctLXNYd0plOTRJakhKcU9uYlF3T29zeEdHWkc2MHZ2UVJxcEVWNGdKWXFLM2t3NXVZTWZmaVFKTjUxSlQ1aDdpdEdMcElBbGFXLUFlVXBFc1hEU0NNLXRrZzFwUWFpTGNYc0cwa0J3MEV1QndRUW5PeFJudlUtZ3lBYzFiRks0SFo2S2xLQTI4MExiQUktQk5FYVphNExpd1l4d3c?oc=5",
+   "title": "Generics, API ยังคงได้รับการยกเว้นภาษีภายใต้ข้อตกลงการค้าอินโด - สหรัฐฯ - ET Pharma - Indiatimes",
+   "title_en": "Generics, API to remain tariff exempted under Indo-US trade pact - ET Pharma - Indiatimes",
+   "key": "Generics, API ยังคงได้รับการยกเว้นภาษีภายใต้ข้อตกลงการค้าอินโด - สหรัฐฯ - ET Pharma - Indiatimes",
+   "key_en": "Generics, API to remain tariff exempted under Indo-US trade pact - ET Pharma - Indiatimes",
+   "tags": [
+    "asia",
+    "mfg"
+   ],
+   "points": [
+    "Generics, API ยังคงได้รับการยกเว้นภาษีภายใต้ข้อตกลงการค้าอินโด - สหรัฐฯ - ET Pharma - Indiatimes",
+    "ที่มา: ETPharma, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Generics, API to remain tariff exempted under Indo-US trade pact - ET Pharma - Indiatimes.",
+    "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "four-more-dead-in-latest-us-airstrikes-shipbuilder",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2tnSHVuTUd2a1B1UTgxLU16TWp6RHY5SlloLXprczM1VnQ5VWc0b1RJVWVKYnByM2dqQlNpX2JqTGpRek05VGdUaGNhWV85cWhnRklJX0tYa3pkdTQ2Q05pb3NwenV4WVJWdUlRTkdsb21SUC1zamlaZnV3ZlpJRWVYdV9wYm1oMmdUcklhbkRGb1IzZzVzRWpQMmtYbjhkazFtLTViTHNiMDRmTnVad1FrVF9RdmtY?oc=5",
+   "title": "มีผู้เสียชีวิตเพิ่มอีก 4 รายจากการโจมตีทางอากาศครั้งล่าสุดของสหรัฐฯ ต่อเรือต้องสงสัยว่าขนยาเสพติดในทะเลแคริบเบียน",
+   "title_en": "Four more dead in latest US airstrikes Shipbuilder suspected of carrying drugs in the Caribbean",
+   "key": "มีผู้เสียชีวิตเพิ่มอีก 4 รายจากการโจมตีทางอากาศครั้งล่าสุดของสหรัฐฯ ต่อเรือต้องสงสัยว่าขนยาเสพติดในทะเลแคริบเบียน",
+   "key_en": "Four more dead in latest US airstrikes Shipbuilder suspected of carrying drugs in the Caribbean",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "ผู้เสียชีวิตเพิ่ม 4 รายในการโจมตีทางอากาศครั้งล่าสุดของบริษัทต่อเรือสหรัฐฯ ที่ต้องสงสัยขนยาเสพติดในทะเลแคริบเบียน",
+    "ที่มา: Vietnam.vn, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Four more dead in latest US airstrikes Shipbuilder suspected of carrying drugs in the Caribbean.",
+    "Source: Vietnam.vn, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "ta-boy-scout-is-shocked-that-pookie-was",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "kapook.com",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsU003T05KSTFzOXZ4ZUlqYmVHZVV1V0Zfd3pCbktZcTEyZ3VkSE5ZaWg5YzZ1ZDVRYS0tams4Wjh5NFFYZHJQU2dZVjFaeThVMFRBcE5lZjBudw?oc=5",
+   "title": "ต๊ะ บอยสเก๊าท์ ตกใจ ปุ๊กกี้ โดนจับค้ายา เตือนพลาดแล้วจะถูกตราหน้าตลอดชีวิต รูปที่ 6",
+   "title_en": "Ta Boy Scout is shocked that Pookie was caught dealing drugs. Failure to warn her will mean that she will be branded for the rest of her life. Picture 6",
+   "key": "ต๊ะ บอยสเก๊าท์ ตกใจ ปุ๊กกี้ โดนจับค้ายา เตือนพลาดแล้วจะถูกตราหน้าตลอดชีวิต รูปที่ 6",
+   "key_en": "Ta Boy Scout is shocked that Pookie was caught dealing drugs. Failure to warn her will mean that she will be branded for the rest of her life. Picture 6",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "ตาบอยสเกาต์ตกใจที่ปุ๊กกี้ถูกจับค้ายา การไม่เตือนเธอจะหมายความว่าเธอจะถูกตราหน้าไปตลอดชีวิต ภาพที่ 6.",
+    "ที่มา: kapook.com, 2026-12-20. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Ta Boy Scout is shocked that Pookie was caught dealing drugs. Failure to warn her will mean that she will be branded for the rest of her life. Picture 6.",
+    "Source: kapook.com, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-sends-happy-new-year-2027-gift-of",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "thailandplus",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lQmUwc19rb1FPeTlJeEV1NHJwNVp4MTJNWXlWTEtRS1VscWtwZnRqQVB5NFk4YVJyS1JYTlRTbWJVZWd5TjJIY1ZfMmlFTGxOOU5VTmo0RQ?oc=5",
+   "title": "อย. ส่งสุขปีใหม่ 2570 “Gift of Care \" มอบ 4 ของขวัญแห่งความห่วงใย เพื่อคนไทยสุขภาพดี เศรษฐกิจสุขภาพก้าวไกล",
+   "title_en": "FDA sends Happy New Year 2027 \"Gift of Care\" giving 4 gifts of care For Thai people to have good health Health economy moves forward",
+   "key": "อย. ส่งสุขปีใหม่ 2570 “Gift of Care \" มอบ 4 ของขวัญแห่งความห่วงใย เพื่อคนไทยสุขภาพดี เศรษฐกิจสุขภาพก้าวไกล",
+   "key_en": "FDA sends Happy New Year 2027 \"Gift of Care\" giving 4 gifts of care For Thai people to have good health Health economy moves forward",
+   "tags": [
+    "asia",
+    "reg",
+    "fda"
+   ],
+   "points": [
+    "อย.ส่งของขวัญสวัสดีปีใหม่ 2570 “ของขวัญแห่งการดูแล” มอบ 4 ของขวัญแห่งการดูแล ให้คนไทยมีสุขภาพที่ดี เศรษฐกิจสุขภาพเดินหน้า",
+    "ที่มา: thailandplus, 2026-12-20. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "FDA sends Happy New Year 2027 \"Gift of Care\" giving 4 gifts of care For Thai people to have good health Health economy moves forward.",
+    "Source: thailandplus, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "drug-facilities-may-be-allowed-to-manufacture-nutraceuticals",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxNYTRwaWw1UG1DMHl3Y0pGeDM2cjhYcWw4ZnJzNmhXMlhDbEdVMFRhOElQY05fZ1FRbTNXLS03WVVtRkFYX21tMTRxV0h5bEp4emFsNktqdUotR3lPZno4aVZOQkxsb0Z3cF9CalFIUzcxdFdZcS1CY01aTjRodlBvQkZ0QkdYMmlwd1RZWktrLW5odll5czBub0Q5VTdCME9kTG9TQnQ5VXFLVXBndFF0NGZoQV9abExScm1EZE5Fak1WR2phdHBha2VXRGxfU3FFc21DRVFuUmgzaVl0LXpEOEg3bG9aYWVUQ01ReXhJMXd1THpXQWNqQnA3NXpSNVgwWkVqZElQMDEzUHFIOHhSaXhEa3RvUUQ5bzRjTFpIZl96YzJZOXdDc2xIWXBXWXY2QkkyckJjbE02S1B4SmtDdXc0bHNwUW5qcUlzWnAweWh2T2xUMjVJcGZGT2pHU0dKUmpJUUhlUGNUVlQ1UHF0WTAwU3NwbFFPNmdsUVRIbEhDN08xNHVtamwxX2VxRDF2VXlrXy1vZFJob0xabWExUzlXU2ZDWVJFQnNaTFg0QnUxMGNnU2JyZWwxNmpoUjVhTTNSeHZlRzE3WURqd3F0cm1HM0doMEJYU0RVOEZIdExwUXJ6Q2tDTmwyQk1KSXhJSEtGOGdWOUJvLXo4T1pqMnpfbWdic2E0ajd3T3R6ZjByQXNh?oc=5",
+   "title": "โรงงานผลิตยาอาจได้รับอนุญาตให้ผลิตโภชนเภสัชได้ด้วย - ET Pharma - Indiatimes",
+   "title_en": "Drug Facilities May be Allowed to Manufacture Nutraceuticals, Too - ET Pharma - Indiatimes",
+   "key": "โรงงานผลิตยาอาจได้รับอนุญาตให้ผลิตโภชนเภสัชได้ด้วย - ET Pharma - Indiatimes",
+   "key_en": "Drug Facilities May be Allowed to Manufacture Nutraceuticals, Too - ET Pharma - Indiatimes",
+   "tags": [
+    "asia",
+    "mfg"
+   ],
+   "points": [
+    "โรงงานผลิตยาอาจได้รับอนุญาตให้ผลิตโภชนเภสัชได้ด้วย - ET Pharma - Indiatimes",
+    "ที่มา: ETPharma, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Drug Facilities May be Allowed to Manufacture Nutraceuticals, Too - ET Pharma - Indiatimes.",
+    "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "venetoclax-duration-in-aml-dr-borate-on-ctdna",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "Targeted Onc",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zTVVvWElhMjd6WTNBT2NJRnJ2UUNwTVliMzBNWUJYTUlYZkZYWmhRMHNVMGY1alFzWTdVUk9FSFIzcjdJT2tCbjZLa0o5b0pVSWFaMHp5QkVia0EyUXFXeFVRYkVZOTdVUlFfLURZcE40QWpEZmhRVw?oc=5",
+   "title": "ระยะเวลา Venetoclax ใน AML: Dr Borate ในการค้นพบ ctDNA จาก OPTI-AML",
+   "title_en": "Venetoclax Duration in AML: Dr Borate on ctDNA Findings From OPTI-AML",
+   "key": "ระยะเวลา Venetoclax ใน AML: Dr Borate ในการค้นพบ ctDNA จาก OPTI-AML",
+   "key_en": "Venetoclax Duration in AML: Dr Borate on ctDNA Findings From OPTI-AML",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "ระยะเวลา Venetoclax ใน AML: Dr Borate ในการค้นพบ ctDNA จาก OPTI-AML",
+    "ที่มา: Targeted Onc, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Venetoclax Duration in AML: Dr Borate on ctDNA Findings From OPTI-AML.",
+    "Source: Targeted Onc, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "toxicity-durability-and-biomarker-selection-guide-treatment-intensification",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFhNkFKOHR0bVRDeEdCSVdjcVVUamlQZ044c3ZuQzNOd3dTZWFhYW9xVDlNZHNMM0V3bGFKam82TnlSaFlsQndLRjFsWERYbWJrQ1NnY2JkRXhtc1F6UHVGR0V0Y1BBTWZHV2JHMTh5NU41NV9Ob01IWGltenlYR1FvWm5qaUhaa3BmVDVGLWRGdzcwMGtTNGh0Y1NsMzJITGQ5RWZTZXA4bmUydUtXMWFFcTZ6aHBkUnhzcDNySQ?oc=5",
+   "title": "ความเป็นพิษ ความคงทน และแนวทางการเลือกตัวบ่งชี้ทางชีวภาพ การเพิ่มความเข้มข้นของการรักษาในมะเร็งต่อมลูกหมากระยะลุกลาม",
+   "title_en": "Toxicity, Durability, and Biomarker Selection Guide Treatment Intensification in Advanced Prostate Cancer",
+   "key": "ความเป็นพิษ ความคงทน และแนวทางการเลือกตัวบ่งชี้ทางชีวภาพ การเพิ่มความเข้มข้นของการรักษาในมะเร็งต่อมลูกหมากระยะลุกลาม",
+   "key_en": "Toxicity, Durability, and Biomarker Selection Guide Treatment Intensification in Advanced Prostate Cancer",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "ความเป็นพิษ ความคงทน และแนวทางการเลือกตัวบ่งชี้ทางชีวภาพ การเพิ่มความเข้มข้นของการรักษาในมะเร็งต่อมลูกหมากระยะลุกลาม",
+    "ที่มา: OncLive, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Toxicity, Durability, and Biomarker Selection Guide Treatment Intensification in Advanced Prostate Cancer.",
+    "Source: OncLive, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "wockhard-launches-zaynich-in-india-us-rollout-lined",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMioARBVV95cUxQYzlDQVc0NFZlRmhmN2FnVVlBd0lhMXFXMlpseC1FZzBja1VxRXVSVjlsSzdhcDRXUmY1Sk9LR2p5TFNIRkowaHMxRndKcFo3OWE1SWtKTU8wRVVvMVBuYzh6LXRRc0JiTUpqUVhjSFRxTGdlYUdxNlVEd3ZsMTc2OVUteWFvRzNiWjRpVEozWWpBaF9nYU5yLW5pdFFfdDM1dURZNk9LZ1owdVlvX2IxRFpydzlyNGhNaXlDQWdZa2FLcWdrZEM3U2V3UHh0dm5xYUMzQmpCTnNlSHlsd1RULVRxMGJQSV9kS2J0ZVpGQ3EwNTNvd3RRZWhTNFM2dl8zWWpsYTJzSjBiV1ZLQU9KeGtEUy1jRzRldzQwRmpubzlXRW5HaFdRUkthYlhrNkdfNlhPaWVneFNFOVBIdUUwSVVnUEdfTHpGWFRiRER6cHREUEItUmszX1Z4QzF1NDR3NXVIYTlKYkZkam44YXZKNVdXMzNUdUhMUUtQamZCdDc4SVVld0dSREo2TFpFN0QyRDhrSTdabWs1ZDlQZEpQRG0wZmlIdmJzYjdHaGZGdVQ3aE13WVQ1M1c3azVhTHJudnM0OUg1Slo1ME1FLTZCZHl6OXZuR3dJRnRrb2Vhb1hhVjB0ejNtRGpXdEJZRkZHX0xsRm1yTTR1bEp0LWMzdWJqQWJnQXFoT2dKRk1Dd0IzU1o2ZFdlOHp5a0NsaFRn?oc=5",
+   "title": "Wockhard เปิดตัว Zaynich ในอินเดีย การเปิดตัวในสหรัฐฯ เริ่มขึ้นในเดือนเมษายน 2027 - ET Pharma - Indiatimes",
+   "title_en": "Wockhard launches Zaynich in India; US rollout lined up in April 2027 - ET Pharma - Indiatimes",
+   "key": "Wockhard เปิดตัว Zaynich ในอินเดีย การเปิดตัวในสหรัฐฯ เริ่มขึ้นในเดือนเมษายน 2027 - ET Pharma - Indiatimes",
+   "key_en": "Wockhard launches Zaynich in India; US rollout lined up in April 2027 - ET Pharma - Indiatimes",
+   "tags": [
+    "asia",
+    "lifesci"
+   ],
+   "points": [
+    "Wockhard เปิดตัว Zaynich ในอินเดีย การเปิดตัวในสหรัฐฯ เริ่มขึ้นในเดือนเมษายน 2027 - ET Pharma - Indiatimes",
+    "ที่มา: ETPharma, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Wockhard launches Zaynich in India; US rollout lined up in April 2027 - ET Pharma - Indiatimes.",
+    "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "moderna-stock-surges-over-40-after-a-breakthrough",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "BeInCrypto",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92OHVZOHc4X2xhZkE2OVZWOS1vRFZtYVIwUm9SUEI1dDhJcGZORnhMY3RGdnFnUk9xSWc3d1F0djQ4LXI1RmFsOVN6bHU1TXZmYWZqUGQ4T2hmd1FNSlc0R0FobzZzUDQxa1ZKODhsT0dNdjdlVkE?oc=5",
+   "title": "หุ้น Moderna พุ่งขึ้นกว่า 40% หลังจากมีความก้าวหน้าครั้งสำคัญของวัคซีนป้องกันมะเร็ง",
+   "title_en": "Moderna Stock Surges Over 40% After a Breakthrough Cancer Vaccine Milestone",
+   "key": "หุ้น Moderna พุ่งขึ้นกว่า 40% หลังจากมีความก้าวหน้าครั้งสำคัญของวัคซีนป้องกันมะเร็ง",
+   "key_en": "Moderna Stock Surges Over 40% After a Breakthrough Cancer Vaccine Milestone",
+   "tags": [
+    "io",
+    "vaccine",
+    "onc",
+    "deal"
+   ],
+   "points": [
+    "หุ้น Moderna พุ่งขึ้นกว่า 40% หลังจากมีความก้าวหน้าครั้งสำคัญของวัคซีนป้องกันมะเร็ง",
+    "ที่มา: BeInCrypto, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Moderna Stock Surges Over 40% After a Breakthrough Cancer Vaccine Milestone.",
+    "Source: BeInCrypto, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "breaking-news-us-fda-approves-obinutuzumab-in-sle",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "The Dermatology Digest",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSE9kTE9teGNFcl9TS1YtTmY2LVViaDJYMDVVMHBYdE1ReFNWUGNjYmx1VFYyOWgtamZMeEFRcmdzaEwwaGllOFE4V1RIMnJ6SXdYYVFZNFpYX28xdUZvcE9wRVhjd3JmSENtbFl6ZUhMUE9OVE92cjBDMElyOC1SajV3?oc=5",
+   "title": "ข่าวด่วน: US FDA อนุมัติ Obinutuzumab ใน SLE",
+   "title_en": "Breaking News: US FDA Approves Obinutuzumab in SLE",
+   "key": "ข่าวด่วน: US FDA อนุมัติ Obinutuzumab ใน SLE",
+   "key_en": "Breaking News: US FDA Approves Obinutuzumab in SLE",
+   "tags": [
+    "autoimmune",
+    "mab",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "ข่าวด่วน: US FDA อนุมัติ Obinutuzumab ใน SLE",
+    "ที่มา: The Dermatology Digest, 2026-12-20 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Breaking News: US FDA Approves Obinutuzumab in SLE.",
+    "Source: The Dermatology Digest, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
    "id": "beyond-biosimilars-india-s-next-biotech-leadership-test",
    "kind": "news",
    "date": "2026-12-20",
@@ -190,6 +572,34 @@
    "points_en": [
     "US biosimilars law could boost Indian drugmakers, but access remains a challenge.",
     "Source: Livemint, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "high-fiber-low-fat-diet-before-colorectal-cancer",
+   "kind": "news",
+   "date": "2026-12-19",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "SSBCrack",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ0d6MU9iekhGMVZNa0d6SjFOLVltSExiTUVNTnJ3ckFrNGczSmZYOGpvd2dXZ2NjOEZneUsxd3Z5dHJJdnJBMWZxbDZHRlB1d2FHb3VwMll5bnJicGFhTVdtSWJWX2tBUGJucnNjZTBEX3Q3MU5zSTFLWHgwWS03S25JQjV1RHdQUmxfZVE0Yy14b1p5QzJhMXZRSTZJT2gwR1liXzJRN3NFMTdyRVFsOF9mLUplZnFxRnQwZ0N3cw?oc=5",
+   "title": "การศึกษานำร่องพบว่าอาหารที่มีเส้นใยสูงและไขมันต่ำก่อนการผ่าตัดมะเร็งลำไส้ใหญ่อาจช่วยให้ผลลัพธ์ดีขึ้น",
+   "title_en": "High-Fiber, Low-Fat Diet Before Colorectal Cancer Surgery May Improve Outcomes, Pilot Study Finds",
+   "key": "การศึกษานำร่องพบว่าอาหารที่มีเส้นใยสูงและไขมันต่ำก่อนการผ่าตัดมะเร็งลำไส้ใหญ่อาจช่วยให้ผลลัพธ์ดีขึ้น",
+   "key_en": "High-Fiber, Low-Fat Diet Before Colorectal Cancer Surgery May Improve Outcomes, Pilot Study Finds",
+   "tags": [
+    "probio",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "การศึกษานำร่องพบว่าอาหารที่มีเส้นใยสูงและไขมันต่ำก่อนการผ่าตัดมะเร็งลำไส้ใหญ่อาจช่วยให้ผลลัพธ์ดีขึ้น",
+    "ที่มา: SSBCrack, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "High-Fiber, Low-Fat Diet Before Colorectal Cancer Surgery May Improve Outcomes, Pilot Study Finds.",
+    "Source: SSBCrack, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -1087,6 +1497,33 @@
    "points_en": [
     "The major overhaul of clinical trial regulations would be ...",
     "Source: Endpoints News, 2026-12-19. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "diet-and-gut-microbiome-interventions-versus-placebo-usual",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-20",
+   "added_time": "16:00",
+   "source": "Cureus",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOazhRNlZqLThKLWdHLUlHTFNpMTRaUlFVSEp4a0EwcFdiTUREQXdjYlZhc1hxc1pKNzZ1MVI4MFltYW9UdkpyZDc1aDdNd3FGeGpXM1JvTm1GOG9ady1LSHVyOXcyYzdJYlVTTndDVmF5cjVDMWRBQVd1NWtXMi0zc0dQUlUxcnIwdUt1OHJkNDlLc3hBeDNqYmZzUDFtT2FNdHdXUGdORkpXVW1CRUh2ZEFPeDQ0NUM5UE5wVU05ZUFxLTJxbWRaRTFZcFR5bTJFLXZ1MFlSQ0o1Z0ltT0VybjlpTTQ3SGowQUI5M21JaHNDMzcteDBkZmd2V1FMZHM5YTA0VTR0djh4YlJWNmExUTJ0STBnQjlJMkF5RnJsbWdpZXFRZ3o1WTRidFJpRTZYYWZLWlBuMXBnQQ?oc=5",
+   "title": "การแทรกแซงด้านอาหารและจุลินทรีย์ในลำไส้เทียบกับยาหลอก การดูแลตามปกติ หรือการเปรียบเทียบเชิงรุกสำหรับผลลัพธ์ของลำไส้และระบบประสาทในโรคพาร์กินสันและอัลไซเมอร์: การทบทวนเชิงบรรยาย",
+   "title_en": "Diet and Gut Microbiome Interventions Versus Placebo, Usual Care, or Active Comparators for Bowel and Neurological Outcomes in Parkinson and Alzheimer Disease: A Narrative Review",
+   "key": "การแทรกแซงด้านอาหารและจุลินทรีย์ในลำไส้เทียบกับยาหลอก การดูแลตามปกติ หรือการเปรียบเทียบเชิงรุกสำหรับผลลัพธ์ของลำไส้และระบบประสาทในโรคพาร์กินสันและอัลไซเมอร์: การทบทวนเชิงบรรยาย",
+   "key_en": "Diet and Gut Microbiome Interventions Versus Placebo, Usual Care, or Active Comparators for Bowel and Neurological Outcomes in Parkinson and Alzheimer Disease: A Narrative Review",
+   "tags": [
+    "probio",
+    "neuro"
+   ],
+   "points": [
+    "การแทรกแซงของอาหารและจุลินทรีย์ในลำไส้เทียบกับยาหลอก การดูแลตามปกติ หรือตัวเปรียบเทียบที่ใช้งานอยู่สำหรับผลลัพธ์ของลำไส้และระบบประสาทในโรคพาร์กินสันและอัลไซเมอร์: การทบทวนเชิงบรรยาย",
+    "ที่มา: Cureus, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Diet and Gut Microbiome Interventions Versus Placebo, Usual Care, or Active Comparators for Bowel and Neurological Outcomes in Parkinson and Alzheimer Disease: A Narrative Review.",
+    "Source: Cureus, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
