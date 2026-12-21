@@ -159,12 +159,32 @@ REMOVE_IDS = {
 }
 
 
+# Thailand & Asia items are kept only when their own text matches one of the dashboard's topics
+# (every category on the site except "asia" itself). Feed tags such as "reg" from the Thai FDA search
+# do not count, because those searches also return crime, celebrity and general news.
+ASIA_TOPICS = {"car-t", "dc", "cgt", "io", "probio", "glp1", "ai", "autoimmune", "neuro", "vaccine", "mab", "modality",
+               "fda", "reg", "biosim", "patent", "onc", "research", "deal", "mfg", "lifesci", "preprint"}
+# Illegal-drug and crime stories ("drugs" also matches the lifesci rule); never wanted from any feed.
+CRIME_RX = re.compile(r"drug (trafficking|traffickers?|dealers?|dealing|smuggl\w*|bust|gang|haunt\w*|addict\w*|lords?)|"
+                      r"(dealing|carrying|smuggling|selling) drugs|airstrike|narcotic|methamphetamine|\bmeth\b|\bya ?ba\b|"
+                      r"cocaine|heroin|ยาเสพติด|ยาบ้า|ค้ายา", re.I)
+
+
+def asia_off_topic(tags, text):
+    """True for an Asia item whose text matches none of the listed topics."""
+    if "asia" not in tags or "preprint" in tags:
+        return False
+    return not any(re.search(TAG_RULES[t], text, re.I) for t in ASIA_TOPICS if t in TAG_RULES)
+
+
 def off_topic(item):
-    """True for published items that should not be on the site (sport, URL-slug headlines, listed ids)."""
+    """True for published items that should not be on the site (sport, crime, URL-slug headlines, listed ids, Asia items with no topic)."""
     if item.get("id") in REMOVE_IDS:
         return True
     t_en, t_th = item.get("title_en", ""), item.get("title", "")
-    return bool(SPORTS_RX.search(t_en + " " + t_th)) or (t_en.count("+") >= 3 and " " not in t_en)
+    if asia_off_topic(item.get("tags", []), " ".join([t_en, item.get("key_en", "")] + item.get("points_en", []))):
+        return True
+    return bool(SPORTS_RX.search(t_en + " " + t_th) or CRIME_RX.search(t_en + " " + t_th)) or (t_en.count("+") >= 3 and " " not in t_en)
 
 
 PREPRINT_NOTE = "Preprint: not yet peer reviewed. Findings are preliminary and may change; do not treat them as established evidence."
@@ -748,6 +768,8 @@ def main():
 
     log = {"run": now.isoformat(timespec="seconds"), "slot": slot, "since": since.isoformat(timespec="minutes"), "feeds": {}}
     cands = collect_feeds(log, since) + collect_pubmed(log) + collect_ctgov(log, since)
+    cands = [c for c in cands if not asia_off_topic(c["tags"], c["title"] + " " + c["desc"])
+             and not CRIME_RX.search(c["title"] + " " + c.get("title_th", ""))]
 
     seen_urls = {norm_url(i.get("url", "")) for i in items}
     titles = [i.get("title_en") or i.get("title", "") for i in items]
