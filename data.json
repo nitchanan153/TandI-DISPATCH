@@ -1,36 +1,565 @@
 {
- "updated": "2026-12-21",
- "next_update": "2026-12-21",
+ "updated": "2026-12-22",
+ "next_update": "2026-12-22",
  "items": [
   {
-   "id": "fda-approves-glemway-a-new-weekly-weight-loss",
+   "id": "novartis-immune-drug-inherited-in-buyout-deal-stumbles",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
+   "title": "ยาภูมิคุ้มกันของโนวาร์ติสที่สืบทอดมาจากข้อตกลงการซื้อกิจการสะดุดในการทดสอบที่สำคัญล่าสุด",
+   "title_en": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+   "key": "แม้ว่าการบำบัดด้วย ianalumab เพิ่งออกสู่ตลาดสำหรับโรคSjögren แต่นักวิเคราะห์เชื่อว่าความล้มเหลวของภาวะเกล็ดเลือดต่ำในระบบภูมิคุ้มกันเมื่อวันจันทร์สามารถลดข้อดีของมันได้",
+   "key_en": "Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside.",
+   "tags": [
+    "autoimmune",
+    "mab",
+    "deal"
+   ],
+   "points": [
+    "แม้ว่าการบำบัดด้วย ianalumab เพิ่งออกสู่ตลาดสำหรับโรคSjögren แต่นักวิเคราะห์เชื่อว่าความล้มเหลวของภาวะเกล็ดเลือดต่ำในระบบภูมิคุ้มกันเมื่อวันจันทร์สามารถลดข้อดีของมันได้",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: โรคภูมิต้านตนเอง, mAb / bispecificial / ADC, ข้อเสนอ / เงินทุน",
+    "เผยแพร่โดย BioPharma Dive เมื่อวันที่ 22-12-2569",
+    "ที่มา: BioPharma Dive, 22-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside.",
+    "Type: Industry news.",
+    "Topics: Autoimmune disease, mAb / bispecific / ADC, Deals / funding.",
+    "Published by BioPharma Dive on 2026-12-22.",
+    "Source: BioPharma Dive, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement",
    "kind": "news",
    "date": "2026-12-21",
-   "added": "2026-12-21",
+   "added": "2026-12-22",
    "added_time": "07:00",
-   "source": "NewsNation",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tVEstNGowVDljOE92Y3F1R2ZBSy12Qm94c2NYNTBkTURYTy1nX19MSWMzTElzN2YybXVtTWtWY1U3OGdxeVRROXNFRGl3R1VXS3dGU2x1VFU3a3RLMkxqaHhpa0hBRzRXWDlhZ2NNZ0gweldOQ3Y1ZE9LMNIBgAFBVV95cUxNd1FPWHA4dXdLT2toRHdsNjF3Z0VGV3p5aG55WFVaQlZaa2dheHVrakNlUVhEanRqVHFidjJHM0t6NGRYUUZMeUM1UjFzNXV6N2ItN0U0Z2l2RXpibS1fN0JpczdFLU5EU0dEOUJEUGFHbkhxLXVWaFlDaF92ak9vRQ?oc=5",
-   "title": "FDA อนุมัติ Glemway ยาฉีดลดน้ำหนักแบบรายสัปดาห์ตัวใหม่",
-   "title_en": "FDA approves Glemway, a new weekly weight-loss injection",
-   "key": "FDA อนุมัติ Glemway ยาฉีดลดน้ำหนักแบบรายสัปดาห์ตัวใหม่",
-   "key_en": "FDA approves Glemway, a new weekly weight-loss injection",
+   "source": "MHRA",
+   "url": "https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
+   "title": "Trenibotulinumtoxic E (Boey) ได้รับการอนุมัติสำหรับการปรับปรุงเส้นขมวดคิ้วชั่วคราว",
+   "title_en": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
+   "key": "Trenibotulinumtoxic E (Boey) ได้รับการอนุมัติสำหรับการปรับปรุงเส้นขมวดคิ้วชั่วคราว",
+   "key_en": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
+   "tags": [
+    "reg"
+   ],
+   "points": [
+    "เส้นขมวดคิ้วหรือที่เรียกว่าเส้น glabellar เป็นเส้นแนวตั้งที่ปรากฏระหว่างคิ้วเมื่อบุคคลขมวดคิ้ว",
+    "เกิดขึ้นจากการเคลื่อนไหวของกล้ามเนื้อซ้ำๆ และอาจสังเกตเห็นได้ชัดเจนยิ่งขึ้นเมื่อเวลาผ่านไป",
+    "โบอี้มีส่วนประกอบออกฤทธิ์ เทรนิโบทูลินัมทอกซินอี ซึ่งเป็นโบทูลินั่ม ทอกซินประเภท E ในขณะที่ยาโบทูลินัม ทอกซินที่ได้รับอนุญาตก่อนหน้านี้ในสหราชอาณาจักรมีประเภท A หรือ B",
+    "มันทำงานโดยการปิดกั้นสัญญาณประสาทที่ไปยังกล้ามเนื้อที่ทำหน้าที่ขมวดคิ้วชั่วคราว",
+    "ซึ่งจะช่วยผ่อนคลายกล้ามเนื้อและลดการปรากฏของเส้นขมวดคิ้ว",
+    "“นี่จะทำให้ผู้ใหญ่ที่ได้รับผลกระทบทางจิตใจจากการขมวดคิ้วมีทางเลือกในการรักษาอีกทางหนึ่ง",
+    "“เช่นเดียวกับยาอื่นๆ เราจะติดตามความปลอดภัยและประสิทธิผลของ Boey ต่อไป เนื่องจากมีการใช้กันอย่างแพร่หลายมากขึ้น”",
+    "ที่มา: MHRA, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Frown lines, known as glabellar lines, are the vertical lines that appear between the eyebrows when a person frowns.",
+    "They develop as a result of repeated muscle movements and can become more noticeable over time.",
+    "Boey contains the active ingredient trenibotulinumtoxinE, a botulinum toxin type E, whereas previously authorised botulinum toxin medicines in the UK contain types A or B.",
+    "It works by temporarily blocking nerve signals to the muscles responsible for frowning.",
+    "This relaxes the muscles and reduces the appearance of frown lines.",
+    "“This will give adults who are psychologically impacted by frown lines another treatment option.",
+    "“As with all medicines, we will continue to monitor the safety and effectiveness of Boey as it is used more widely.”",
+    "Source: MHRA, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "guidance-covid-19-test-validation-approved-products",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "MHRA",
+   "url": "https://www.gov.uk/government/publications/covid-19-test-validation-approved-products",
+   "title": "คำแนะนำ: ผลิตภัณฑ์ที่ได้รับการอนุมัติการทดสอบ COVID-19",
+   "title_en": "Guidance: COVID-19 test validation approved products",
+   "key": "คำแนะนำ: ผลิตภัณฑ์ที่ได้รับการอนุมัติการทดสอบ COVID-19",
+   "key_en": "Guidance: COVID-19 test validation approved products",
+   "tags": [
+    "reg"
+   ],
+   "points": [
+    "ไฟล์นี้อาจไม่เหมาะสำหรับผู้ใช้เทคโนโลยีช่วยเหลือ",
+    "อ่านการทบทวนนโยบายกระบวนการอนุมัติอุปกรณ์ทดสอบไวรัสโคโรนา (CTDA) ซึ่งเผยแพร่ในเดือนธันวาคม 2022",
+    "อัปเดตเพื่อแสดงการหมดอายุของเกณฑ์วิธีที่ทำขึ้นภายใต้กฎระเบียบด้านอุปกรณ์การแพทย์ปี 2002",
+    "ลบผลิตภัณฑ์ SD Biosensor และ Acon Biotech(Hangzhou) Co., Ltd ออกจากรายการโปรโตคอลและอัปเดตการลงทะเบียน",
+    "SARS-CoV-2 Antigen Self Test จมูกจากโปรโตคอลการทดสอบตัวเอง - รายการ 6 เดือน",
+    "อัปเดตหน้าโปรโตคอล โดยเปลี่ยน Mediport Ltd เป็น Beijing Beier Bioengineering Co Ltd.",
+    "ที่มา: MHRA, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "This file may not be suitable for users of assistive technology.",
+    "Read the policy review of the Coronavirus Test Device Approvals (CTDA) process , published in December 2022.",
+    "Updated to reflect the expiry of the protocols made under the Medical Devices Regulations 2002.",
+    "Removed SD Biosensor and Acon Biotech(Hangzhou) Co., Ltd products from protocol list and updated the register.",
+    "SARS-CoV-2 Antigen Self Test Nasal from the Self-test protocol - 6 months list.",
+    "Updated protocol page, changing Mediport Ltd to Beijing Beier Bioengineering Co Ltd.",
+    "Source: MHRA, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "mounjaro-use-for-weight-loss-poses-life-threatening",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "The Japan Times",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSnZwV183b2x3ZnA2UE05YXhkd0E5cnd6bXk4c1ppQ2xWdThBQml2NDB2cUt6NTdwRTFkT0Z4SU85bUpQMVdxUzlUVkZqSGZzSHh3TXFjNW9BZXZlMHRBLUI1UGVfOUJtQzZpbjh4ZFR0bjVkUmc3UzlNYzNtSjI3dGRFOC1EQ2lUX0I3SmlDQ05EdGNNQ1o1aw?oc=5",
+   "title": "กระทรวงสาธารณสุขเตือนการใช้ Mounjaro เพื่อลดน้ำหนักก่อให้เกิดอันตรายถึงชีวิต",
+   "title_en": "Mounjaro use for weight loss poses life-threatening risks, health ministry warns",
+   "key": "กระทรวงสาธารณสุขเตือนการใช้ Mounjaro เพื่อลดน้ำหนักก่อให้เกิดอันตรายถึงชีวิต",
+   "key_en": "Mounjaro use for weight loss poses life-threatening risks, health ministry warns",
+   "tags": [
+    "asia",
+    "reg",
+    "glp1"
+   ],
+   "points": [
+    "กระทรวงสาธารณสุขเตือนการใช้ Mounjaro เพื่อลดน้ำหนักก่อให้เกิดอันตรายถึงชีวิต",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, กฎระเบียบและการอนุมัติ, GLP-1 / โรคอ้วนและเมตาบอลิซึม",
+    "ภูมิภาค: ญี่ปุ่น/เกาหลี",
+    "ที่มา: The Japan Times, 21-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Mounjaro use for weight loss poses life-threatening risks, health ministry warns.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Regulatory & approvals, GLP-1 / obesity & metabolic.",
+    "Region: Japan / Korea.",
+    "Source: The Japan Times, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "nmpa-issues-dec-21-2026-clinical-trial-approval",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "TipRanks",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM0tIVjNPMjFsUUJvU3RyMm80M0czU0hEaUJRU0UtOGY2ZWIzdENWWmcybHdxa24wMXA1Yk01TXRJdTU1SXMxalVGdGplVllGaF9ZMEMwaGJPNjN1dHRxa3ZqNnhJX0UtM3dXTFVWdk9FNHJyQ2VEa1VuQVF0Z1lINW5fRUpnRFMzNEV4cGtxTTRzM0hrV3RwS25xUkF4WndDZkV3VWxPMDB2RXo2ekcyUzFPQUE2QlBIUkt3TDlfbC1VT2ZJM2FaLWRB?oc=5",
+   "title": "NMPA ออกวันที่ 21 ธันวาคม 2026 การอนุมัติการทดลองทางคลินิกสำหรับการฉีด HS-20169 ของ Hansoh",
+   "title_en": "NMPA Issues Dec. 21, 2026 Clinical Trial Approval for Hansoh’s HS-20169 Injection",
+   "key": "NMPA ออกวันที่ 21 ธันวาคม 2026 การอนุมัติการทดลองทางคลินิกสำหรับการฉีด HS-20169 ของ Hansoh",
+   "key_en": "NMPA Issues Dec. 21, 2026 Clinical Trial Approval for Hansoh’s HS-20169 Injection",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "NMPA ออกวันที่ 21 ธันวาคม 2026 การอนุมัติการทดลองทางคลินิกสำหรับการฉีด HS-20169 ของ Hansoh",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย กฎระเบียบและการอนุมัติ",
+    "ภูมิภาค: จีน",
+    "ที่มา: TipRanks, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "NMPA Issues Dec. 21, 2026 Clinical Trial Approval for Hansoh’s HS-20169 Injection.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Regulatory & approvals.",
+    "Region: China.",
+    "Source: TipRanks, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "baiyunshan-s-wanglaoji-pharmaceutical-wins-china-nmpa-approval",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1UWlZR2lieDdiZ2ZLQ2MydnItR2U3RTYxYWl3TDBOYjA5amI5X0VWUk54N25zVmR3X3k3eDh4aUVWNG05dThlM3VqZ2dDR3loNkFSZERjS292XzlVQVFUc3NLS1RpTF90cVBqQ1J4RWliWGRKMUE?oc=5",
+   "title": "Wanglaoji Pharmaceutical ของบริษัท Baiyunshan ชนะการอนุมัติ NMPA ของจีนสำหรับการทดลองทางคลินิกเกี่ยวกับอาการอาหารไม่ย่อยในเด็ก Baoji",
+   "title_en": "Baiyunshan's Wanglaoji Pharmaceutical Wins China NMPA Approval for Pediatric Functional Dyspepsia Clinical Trial of Baoji Oral Liquid",
+   "key": "Wanglaoji Pharmaceutical ของบริษัท Baiyunshan ชนะการอนุมัติ NMPA ของจีนสำหรับการทดลองทางคลินิกเกี่ยวกับอาการอาหารไม่ย่อยในเด็ก Baoji",
+   "key_en": "Baiyunshan's Wanglaoji Pharmaceutical Wins China NMPA Approval for Pediatric Functional Dyspepsia Clinical Trial of Baoji Oral Liquid",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "Wanglaoji Pharmaceutical ของ Baiyunshan ชนะการอนุมัติ NMPA ของจีน สำหรับการทดลองทางคลินิกเกี่ยวกับอาการอาหารไม่ย่อยของ Baoji ในเด็ก",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย กฎระเบียบและการอนุมัติ",
+    "ภูมิภาค: จีน",
+    "ที่มา: BigGo Finance, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Baiyunshan's Wanglaoji Pharmaceutical Wins China NMPA Approval for Pediatric Functional Dyspepsia Clinical Trial of Baoji Oral Liquid.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Regulatory & approvals.",
+    "Region: China.",
+    "Source: BigGo Finance, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "united-states-drug-delivery-infusion-system-market-faces",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanJ1LTBRdnMtcUtGcjA0YU4xelgtQ2lmUU5oQ3RXMjJxczduMXhhWlN2MDBFMzBEZEZNMHdkZ0w3RGVwdEZzYVZfWnJuX0tTeUU4MVRzLURMUHVMTU1lYndVY0tGLURrd1ZYT2syYktsMzlqRG54ZWVsV2h5NGU4bEVPMTBiaHozLThwZUY0eWttbjVwMmZn?oc=5",
+   "title": "ใบหน้าของตลาดระบบจัดส่งยาแบบ Infusion System ของสหรัฐอเมริกา",
+   "title_en": "United States Drug Delivery Infusion System Market Faces",
+   "key": "ใบหน้าของตลาดระบบจัดส่งยาแบบ Infusion System ของสหรัฐอเมริกา",
+   "key_en": "United States Drug Delivery Infusion System Market Faces",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "ระบบการให้สารทางหลอดเลือดดำมีความสำคัญในโรงพยาบาล คลินิกเฉพาะทาง และสภาพแวดล้อมด้านการดูแลสุขภาพที่บ้าน โดยสนับสนุนการควบคุมการให้ยา ของเหลว สารอาหาร และสารรักษาโรคอื่นๆ",
+    "ความต้องการที่เพิ่มขึ้นในการจัดการโรคเรื้อรัง การบำบัดรักษาด้านเนื้องอกวิทยา และการส่งมอบยาอย่างต่อเนื่อง กำลังเสริมสร้างความสำคัญของเทคโนโลยีการให้สารทางหลอดเลือดดำที่เชื่อถือได้",
+    "ตลาดแบ่งออกเป็นปั๊มสำหรับให้สารทางหลอดเลือดดำตามปริมาตร ระบบสำหรับให้สารทางหลอดเลือดดำด้วยหลอดฉีดยา ระบบให้สารทางหลอดเลือดดำสำหรับผู้ป่วยนอก ระบบให้สารทางหลอดเลือดดำแบบฝังได้ ปั๊มสำหรับให้สารอินซูลิน และระบบให้สารทางหลอดเลือดดำในลำไส้",
+    "อย่างไรก็ตาม โอกาสทางการค้าขึ้นอยู่กับความแม่นยำของปั๊มมากขึ้นเรื่อยๆ",
+    "ความสามารถในการทำงานร่วมกันของอุปกรณ์ ความเข้ากันได้ของชุดการให้สารทางหลอดเลือดดำ การปฏิบัติตามกฎระเบียบ และความสามารถในการสนับสนุนการรักษานอกสภาพแวดล้อมของโรงพยาบาลแบบเดิมๆ กำลังกลายเป็นข้อพิจารณาทางการแข่งขันที่สำคัญ",
+    "การพัฒนาด้านกฎระเบียบล่าสุดในสหรัฐอเมริกาและญี่ปุ่นยังเน้นย้ำถึงความสำคัญของการตรวจสอบผลิตภัณฑ์และการค้าเชิงพาณิชย์ในท้องถิ่น",
+    "สำหรับผู้ผลิต การพัฒนาเหล่านี้สร้างโอกาสในการเสริมสร้างพอร์ตโฟลิโอผลิตภัณฑ์ ในขณะเดียวกันก็จัดการกับความน่าเชื่อถือในการปฏิบัติงาน ความปลอดภัยของผู้ป่วย และข้อกำหนดโครงสร้างพื้นฐานด้านการดูแลสุขภาพ",
+    "ที่มา: openPR.com, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Infusion systems are essential across hospitals, specialty clinics and home healthcare environments, supporting the controlled administration of medications, fluids, nutrients and other therapeutic substances.",
+    "Increasing demand for chronic disease management, oncology treatments and continuous drug delivery is strengthening the importance of reliable infusion technologies.",
+    "The market is segmented into volumetric infusion pumps, syringe infusion systems, ambulatory infusion systems, implantable infusion systems, insulin infusion pumps and enteral infusion systems.",
+    "However, commercial opportunities increasingly depend on more than pump accuracy.",
+    "Device interoperability, infusion-set compatibility, regulatory compliance and the ability to support treatment outside traditional hospital environments are becoming important competitive considerations.",
+    "Recent regulatory developments in the United States and Japan also highlight the importance of product validation and localized commercialization.",
+    "For manufacturers, these developments create opportunities to strengthen product portfolios while addressing operational reliability, patient safety and healthcare infrastructure requirements.",
+    "Source: openPR.com, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "bsv-signs-agreement-with-immunoact-to-commercialise-car",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "Express Pharma",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWE4wcjBSWXR6RjFCaHhiRUV6SkFiQVpHUzBidDBkd0o3Z0djMDZjOGQyTkdubFRxVmF3TklZb3FnS2ZCMlJsMktYSkFSeW9fcHBHZFBjeXJQRElvUUo2Zy1FZlJod09LUklxd2xwVG9RLXV5T1FoTkhxajdxdk54dUwxdXRldGVncHVFVXVxV1RrcDRhZi1hLTBNcHVERWVEbFRkTzI1WGJ2ODdtUmFaaUdHaGo?oc=5",
+   "title": "BSV ลงนามข้อตกลงกับ ImmunoACT เพื่อจำหน่ายการบำบัดด้วย CAR-T ในฟิลิปปินส์",
+   "title_en": "BSV signs agreement with ImmunoACT to commercialise CAR-T therapy in the Philippines",
+   "key": "BSV ลงนามข้อตกลงกับ ImmunoACT เพื่อจำหน่ายการบำบัดด้วย CAR-T ในฟิลิปปินส์",
+   "key_en": "BSV signs agreement with ImmunoACT to commercialise CAR-T therapy in the Philippines",
+   "tags": [
+    "asia",
+    "car-t",
+    "cgt"
+   ],
+   "points": [
+    "ImmunoACT มีส่วนร่วมในการพัฒนาการบำบัดเซลล์และยีนในอินเดีย",
+    "การบำบัดด้วยเซลล์ CAR-T ซึ่งมีชื่อว่า talicabtagene autoleucel ได้รับการพัฒนาร่วมกับ IIT Bombay และ Tata Memorial Centre",
+    "ภายใต้การได้รับการอนุมัติตามกฎระเบียบที่เกี่ยวข้องทั้งหมด ความร่วมมือครั้งนี้พยายามที่จะตอบสนองความต้องการทางการแพทย์ที่ไม่ได้รับการตอบสนอง โดยนำเสนอตัวเลือกการรักษาเฉพาะบุคคลนี้ให้กับผู้ป่วยที่มีสิทธิ์",
+    "Sanjiv Navangul กรรมการผู้จัดการและซีอีโอของ BSV (บริษัทในเครือ Mankind Group) กล่าวถึงความร่วมมือครั้งนี้ว่า \"ที่ BSV เรามุ่งเน้นที่การตอบสนองความต้องการทางการแพทย์ที่ไม่ได้รับการตอบสนองผ่านนวัตกรรมที่ขับเคลื่อนด้วยวิทยาศาสตร์มาโดยตลอด",
+    "ความร่วมมือของเรากับ ImmunoACT นำมาซึ่งจุดแข็งที่เสริมกันเพื่อพัฒนาการเข้าถึงการบำบัดด้วยเซลล์ CAR-T ในฟิลิปปินส์ และขยายการแสดงตนของเราในด้านโซลูชันการดูแลสุขภาพเฉพาะทางในฟิลิปปินส์",
+    "ความร่วมมือนี้สะท้อนให้เห็นถึงความมุ่งมั่นที่กว้างขึ้นของเราในการทำให้ผู้ป่วยสามารถเข้าถึงการรักษาที่เป็นนวัตกรรมและเฉพาะทางได้มากขึ้น และสร้างผลงานการรักษาที่แตกต่างที่แข็งแกร่งยิ่งขึ้น”",
+    "Simpson Emmanuel ประธาน ImmunoACT กล่าวเสริมว่า “การวัดนวัตกรรมที่แท้จริงไม่ได้ขึ้นอยู่กับสิ่งที่วิทยาศาสตร์ทำให้เป็นไปได้เท่านั้น แต่ยังรวมถึงจำนวนชีวิตที่นวัตกรรมสามารถเข้าถึงได้ด้วย",
+    "ที่มา: Express Pharma, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "ImmunoACT is engaged in the development of cell and gene therapies in India.",
+    "Its CAR-T cell therapy, talicabtagene autoleucel, was developed in collaboration with IIT Bombay and Tata Memorial Centre.",
+    "Subject to obtaining all applicable regulatory approvals, the partnership seeks to address unmet medical needs by bringing this personalised treatment option to eligible patients.",
+    "Commenting on the partnership, Sanjiv Navangul, Managing Director and CEO, BSV (a Mankind Group company), said, “At BSV, our focus has always been on addressing unmet medical needs through science-led innovation.",
+    "Our partnership with ImmunoACT brings together complementary strengths to advance access to CAR-T cell therapy in the Philippines and expand our presence in specialised healthcare solutions in the Philippines.",
+    "This collaboration reflects our broader commitment to making innovative and specialised treatments accessible to more patients and building a stronger portfolio of differentiated therapies.”",
+    "Simpson Emmanuel, President, ImmunoACT, added, “The true measure of innovation lies not just in what science makes possible, but in how many lives it can reach.",
+    "Source: Express Pharma, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "korean-biotech-aribio-signs-global-rights-deal-for",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "더파마뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aLXlNOWtXYzZtTkd4TFNIaEp1QUNnZEpOVGJIMW9mU3puTXQ5Mnpqd2hiblVhTlFTazU5TmJxTVNzYjVJQXF1UEo0cjFJTjQtdEtIVjBDSDBzd0c0YkVZZ2o5cWJ2eWhKZG1RTHQteFUzTjg?oc=5",
+   "title": "AriBio เทคโนโลยีชีวภาพของเกาหลีลงนามข้อตกลงสิทธิ์ระดับโลกสำหรับผู้ป่วยโรคอัลไซเมอร์ AR1001",
+   "title_en": "Korean biotech AriBio signs global rights deal for Alzheimer’s candidate AR1001",
+   "key": "AriBio เทคโนโลยีชีวภาพของเกาหลีลงนามข้อตกลงสิทธิ์ระดับโลกสำหรับผู้ป่วยโรคอัลไซเมอร์ AR1001",
+   "key_en": "Korean biotech AriBio signs global rights deal for Alzheimer’s candidate AR1001",
+   "tags": [
+    "asia",
+    "neuro",
+    "deal"
+   ],
+   "points": [
+    "AriBio เทคโนโลยีชีวภาพของเกาหลีลงนามข้อตกลงสิทธิ์ระดับโลกสำหรับผู้ป่วยอัลไซเมอร์ AR1001",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย ประสาทวิทยา ข้อตกลง / เงินทุน",
+    "ภูมิภาค: ประเทศไทย",
+    "ที่มา: 더파마뉴스, 21-12-2026. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Korean biotech AriBio signs global rights deal for Alzheimer’s candidate AR1001.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Neurology, Deals / funding.",
+    "Region: Thailand.",
+    "Source: 더파마뉴스, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "watch-3-innovations-for-dental-care-created-by",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "posttoday",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWRHlPOFo0bjlCM3dCdDZQakFIRWpYM2VfSC11VmxnR2g3RlB4ZnlqTmwwTHA0aVpMSnNMZ0h1cXp6VVNfTDZPV0FnV2dYYl9sYWEtZzJB?oc=5",
+   "title": "จับตา! 3 นวัตกรรม 'รักษาฟัน' ฝีมือ ม.อ. ลดต้นทุนรักษา จ่อเข้าสิทธิบัตรทอง",
+   "title_en": "watch! 3 innovations for 'dental care' created by PSU, reducing treatment costs About to enter the gold patent",
+   "key": "จับตา! 3 นวัตกรรม 'รักษาฟัน' ฝีมือ ม.อ. ลดต้นทุนรักษา จ่อเข้าสิทธิบัตรทอง",
+   "key_en": "watch! 3 innovations for 'dental care' created by PSU, reducing treatment costs About to enter the gold patent",
+   "tags": [
+    "asia",
+    "reg",
+    "patent"
+   ],
+   "points": [
+    "คณะกรรมการทันตแพทยศาสตร์ มหาวิทยาลัยสงขลานครินทร์ (ม.อ.) นำเสนอแนวทางของนวัตกรรมทันตกรรมฝีมือคนไทยต่อสำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) เพื่อเป็นแนวทางการวิจัยผลการวิจัยในการใช้งานจริง และต่อยอดสู่ความสำเร็จที่เป็นข้อดีของบัตรทองประจำปี 15 ธันวาคม 2569 ปัจจุบัน ณ คณะตตทันแพทยศาสตร์ ม.อ. อ.หาดใหญ่ จ.สงขลาเพิ่มเติม รศ. ทพ.ทรงชัย ฐิตโสมกุล คณบดีคณะทันตแพทยศาสตร์ ม.อ. รศ. นพ.วรวิทย์ วานิชย์สุวรรณ ในสถาบันวิจัยและนวัตกรรมทางการแพทย์ ม.อ. พร้อมด้วยคณะนักวิจัยอีกครั้งกับผู้บริหารสปสช. นำโดย ทพ.อรรถพร ลิ้มอัจฉริยะ รองศาสตราจารย์ สปสช.",
+    "รศ. ทพญ.ศรีสุรางค์ สุทธ ปรียาศรี อาจารย์และนักวิจัยด้านศัลย์ศาสตร์และแม็กซิลโลเฟเชียลคณะทันตแพทยศาสตร์ ม.อ. การดำเนินการนี้ในวันนี้ได้นำเสนอแนวคิดของ 3 นวัตกรรมที่สำคัญดังต่อไปนี้",
+    "รศ. ด.ต.พ.ชัย ประดับพริ้งเป็นเทคโนโลยีที่มีความสำคัญจำนวนครั้งในการเข้าพบทันตแพทย์จากเดิม 7–8 อีกครั้งเหลือการตรวจสอบ 3 เพื่อการนำไปใช้จริงกับผู้สูงอายุบนเกาะสุกร จ.ตรัง ซึ่งจะเป็นช่องทางการเดินทางในเส้นทางครอบครัว",
+    "ขณะเดียวกัน ศ. ดร.รวี เถียรไพศาล จากศูนย์พัฒนานวัตกรรมผลิตภัณฑ์ไบโอติกและโพสต์ไบโอติก ม.อ. ยังคงรายงานผลิตภัณฑ์ของผลิตภัณฑ์ไบโอติกสายพันธุ์ไทย ProMet CA ต่อเนื่องไปจนถึงบัญชีนวัตกรรมไทยและการศึกษาผลิตภัณฑ์ไบโอติกมีภาวะเบาหวานและกลุ่มเสี่ยงที่คาดว่าจะทราบผลการศึกษาในปี 2570",
+    "ทพ.อรรถพร ลิ้มอัจฉริยะ รองศาสตราจารย์ สปสช. ในปัจจุบันมีนวัตกรรมทางการแพทย์ของคนไทยหลายรายการในการต่อยอดสู่ระบบบริการสุขภาพหากสามารถพัฒนาระบบควบคุมการผลิตที่มีคุณภาพความปลอดภัยและคุ้มค่าสปสช. จะพร้อมสนับสนุนให้รับฟังการพิจารณาเพื่อสนับสนุนบัตรทอง",
+    "“ตอนนี้มีรายการอุปกรณ์และต่อเนื่องเทียมกว่า 200 รายการที่เพิ่มขึ้นของต่างประเทศได้เราอยากนำเข้ามาทุกรายการสปสช. พร้อมเป็นตลาดแรก (First Market) ของนวัตกรรมไทย” ทพ.อรรถพร",
+    "ที่มา: โพสต์ทูเดย์, 2026-12-21. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "คณะทันตแพทยศาสตร์ มหาวิทยาลัยสงขลานครินทร์ (ม.อ.) นำเสนอความก้าวหน้าของนวัตกรรมทันตกรรมฝีมือคนไทยต่อสำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) เพื่อผลักดันผลงานวิจัยไปสู่การใช้งานจริง และต่อยอดเข้าสู่การพิจารณาเป็นสิทธิประโยชน์ในระบบบัตรทอง เมื่อวันที่ 15 ธันวาคม 2569 ที่ผ่านมา ณ คณะทันตแพทยศาสตร์ ม.อ. อ.หาดใหญ่ จ.สงขลา โดยมี รศ. ดร.ทพ.ทรงชัย ฐิตโสมกุล คณบดีคณะทันตแพทยศาสตร์ ม.อ. รศ. นพ.วรวิทย์ วาณิชย์สุวรรณ ผู้อำนวยการสถาบันวิจัยและนวัตกรรมทางการแพทย์ ม.อ. พร้อมคณะนักวิจัย ร่วมหารือกับผู้บริหาร สปสช. นำโดย ทพ.อรรถพร ลิ้มปัญญาเลิศ รองเลขาธิการ สปสช.",
+    "รศ. ดร.ทพญ.ศรีสุรางค์ สุทธปรียาศรี อาจารย์และนักวิจัยด้านศัลยศาสตร์ช่องปากและแม็กซิลโลเฟเชียล คณะทันตแพทยศาสตร์ ม.อ. เปิดเผยว่า การหารือครั้งนี้ได้นำเสนอความก้าวหน้าของ 3 นวัตกรรมสำคัญ ได้แก่",
+    "รศ. ดร.ทพ.ชัยมงคล เปี่ยมพริ้ง รายงานว่า เทคโนโลยีดังกล่าวช่วยลดจำนวนครั้งในการเข้าพบทันตแพทย์จากเดิม 7–8 ครั้ง เหลือประมาณ 3 ครั้ง โดยมีการนำไปใช้จริงกับผู้สูงอายุบนเกาะสุกร จ.ตรัง ซึ่งช่วยลดภาระการเดินทางของผู้ป่วยและครอบครัว",
+    "ขณะเดียวกัน ศ. ดร.รวี เถียรไพศาล จากศูนย์พัฒนานวัตกรรมโพรไบโอติกและโพสต์ไบโอติก ม.อ. ยังรายงานความคืบหน้าผลิตภัณฑ์โพรไบโอติกสายพันธุ์ไทย ProMet CA ซึ่งอยู่ระหว่างการพิจารณาขึ้นบัญชีนวัตกรรมไทย รวมถึงการศึกษาผลิตภัณฑ์โพรไบโอติกสำหรับผู้มีภาวะเบาหวานและกลุ่มเสี่ยง ซึ่งคาดว่าจะทราบผลการศึกษาในปี 2570",
+    "ทพ.อรรถพร ลิ้มปัญญาเลิศ รองเลขาธิการ สปสช. กล่าวว่า ปัจจุบันมีนวัตกรรมทางการแพทย์ของคนไทยหลายรายการที่มีศักยภาพในการต่อยอดสู่ระบบบริการสุขภาพ หากสามารถพัฒนาไปสู่การผลิตเชิงพาณิชย์ มีคุณภาพ ความปลอดภัย และความคุ้มค่า สปสช. ก็พร้อมสนับสนุนให้เข้าสู่กระบวนการพิจารณาเพื่อนำมาใช้ในระบบบัตรทอง",
+    "“ตอนนี้มีรายการอุปกรณ์และอวัยวะเทียมกว่า 200 รายการ ถ้าแทนที่ของต่างประเทศได้ เราอยากนำเข้ามาทุกรายการ สปสช. พร้อมเป็นตลาดแรก (First Market) ของนวัตกรรมไทย” ทพ.อรรถพร กล่าว",
+    "Source: posttoday, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "dr-reddy-s-receives-fda-complete-response-letter",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa2pkRDBhSlNDWEUxYjE5V2NaUnhpSkZ0WXlZX1lVNmlabUppVjN0UmpCcVFiM0loRkdFcU1ZcDNsd1doS2E1c2tuUWkybml5WU16SnRueHl5ZEFFWkU3b0lBbE54Z1l2ckRSc2FFTWJxZ1hWWE1vcWNGQjhwNGE2aGdvdmFvM2dBdlZEX24wc3U3dVlVcVM2NUFmcTV3Q1ZqMzFaMUpnVmFINWlzemQtVTU0ZDhMMEFRSXFFaWp2NFVLcmh0V1lnOWw1WFlBMDRIeXk1ZlRGcjVLNUZvZ0FnZNIB5gFBVV95cUxONmE2YnVDRzBHcW5fakdqS3llTHJoUUVTZHJUQWN0ekxSbnNGZlRZenh5LW9UalNUamRHQ09jMDV2LXlpOXRpZFlLaXpaV2ZvUm5ReVVEb3JnNWc0WFlSVWlmNUFhaTRUWVRvMXprTzZpOGtjdEhCLWY4WGxuMlpsM1pBal9WVTBCUXNOWFdnNTFvYzRpN0JWSGRpelpCVnBRQnBpLVp2VXFiYy1ldlVhZ3Y1eE1VYUVKUVNWRDMyRFpXcHJ5TF9nWXhxVXFFZ3R2ZXJtMWtvamExbGdOZjNuMHpNQmdhUQ?oc=5",
+   "title": "ดร. Reddy's ได้รับจดหมายตอบกลับฉบับสมบูรณ์จาก FDA สำหรับ abatacept biosimilar",
+   "title_en": "Dr Reddy’s receives FDA complete response letter for abatacept biosimilar",
+   "key": "ดร. Reddy's ได้รับจดหมายตอบกลับฉบับสมบูรณ์จาก FDA สำหรับ abatacept biosimilar",
+   "key_en": "Dr Reddy’s receives FDA complete response letter for abatacept biosimilar",
+   "tags": [
+    "asia",
+    "fda",
+    "reg",
+    "biosim"
+   ],
+   "points": [
+    "ดร. Reddy's ได้รับจดหมายตอบกลับฉบับสมบูรณ์จาก FDA สำหรับ abatacept biosimilar",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, FDA, กฎระเบียบและการอนุมัติ, ไบโอซิมิลาร์",
+    "ภูมิภาค: อินเดีย",
+    "ที่มา: ETPharma, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Dr Reddy’s receives FDA complete response letter for abatacept biosimilar.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, FDA, Regulatory & approvals, Biosimilars.",
+    "Region: India.",
+    "Source: ETPharma, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "ipsen-adds-corellia-to-blood-cancer-dealmaking-in",
+   "kind": "paper",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/",
+   "title": "Ipsen เพิ่ม Corellia เพื่อทำข้อตกลงเรื่องมะเร็งในเลือดมูลค่าสูงถึง 880 ล้านเหรียญสหรัฐ",
+   "title_en": "Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M",
+   "key": "อิปเซ่นจะรับผิดชอบ...",
+   "key_en": "Ipsen will be responsible ...",
+   "tags": [
+    "mab",
+    "modality",
+    "onc",
+    "deal"
+   ],
+   "points": [
+    "อิปเซ่นจะรับผิดชอบ...",
+    "ประเภท: งานวิจัยที่ตีพิมพ์.",
+    "หัวข้อ: mAb / biSpecific / ADC, รังสีใหม่, ยารักษามะเร็ง, ข้อเสนอ / เงินทุน",
+    "เผยแพร่โดย Endpoints News เมื่อวันที่ 21-12-2569",
+    "ที่มา: Endpoints News, 21-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Ipsen will be responsible ...",
+    "Type: Published research.",
+    "Topics: mAb / bispecific / ADC, New modalities, Cancer drugs, Deals / funding.",
+    "Published by Endpoints News on 2026-12-21.",
+    "Source: Endpoints News, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "abbvie-expands-its-obesity-pipeline-with-a-150m",
+   "kind": "trial",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/abbvie-expands-its-obesity-pipeline-with-a-150m-upfront-deal-in-china/",
+   "title": "AbbVie ขยายท่อส่งโรคอ้วนด้วยข้อตกลงล่วงหน้า 150 ล้านดอลลาร์ในจีน",
+   "title_en": "AbbVie expands its obesity pipeline with a $150M upfront deal in China",
+   "key": "บริษัทยายักษ์ใหญ่ในเขตชิคาโก ...",
+   "key_en": "The Chicago-area pharma giant ...",
+   "tags": [
+    "glp1",
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "บริษัทยายักษ์ใหญ่ในเขตชิคาโก ...",
+    "AbbVie กำลังดำเนินการอีกครั้งในด้านการลดน้ำหนัก — เกือบสองปีหลังจากการโจมตีครั้งแรกกับ Gubra — ด้วยการออกใบอนุญาต Phase 3 GLP-1/GIP dual …",
+    "ประเภท: การทดลองทางคลินิก.",
+    "หัวข้อ: GLP-1 / โรคอ้วน & เมตาบอลิซึม, ประเทศไทยและเอเชีย, ข้อตกลง / เงินทุน",
+    "ที่มา: Endpoints News, 21-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The Chicago-area pharma giant ...",
+    "Ab­b­Vie is mak­ing an­oth­er move in the weight-loss field — near­ly two years af­ter its first for­ay with Gubra — by li­cens­ing a Phase 3 GLP-1/GIP dual …",
+    "Type: Clinical trial.",
+    "Topics: GLP-1 / obesity & metabolic, Thailand & Asia, Deals / funding.",
+    "Source: Endpoints News, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "amgen-leans-heavily-into-sirnas-with-major-souffl",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/amgen-leans-heavily-into-sirnas-with-major-souffle-deal/",
+   "title": "แอมเจนโน้มตัวอย่างหนักใน siRNA ด้วยข้อตกลงSouffléครั้งใหญ่",
+   "title_en": "Amgen leans heavily into siRNAs with major Soufflé deal",
+   "key": "ข้อตกลงดังกล่าวประกาศใน ...",
+   "key_en": "That deal, announced in ...",
+   "tags": [
+    "modality",
+    "deal"
+   ],
+   "points": [
+    "ข้อตกลงดังกล่าวประกาศใน ...",
+    "แอมเจนกำลังเดิมพันครั้งสำคัญกับยา siRNA โดยเชื่อมโยงกับSoufflé Therapeutics ในความร่วมมือในวงกว้างที่รวมมูลค่าสูงถึง 7.1 พันล้านดอลลาร์ใน ...",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: แนวทางใหม่ ข้อเสนอ / เงินทุน",
+    "ที่มา: Endpoints News, 21-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "That deal, announced in ...",
+    "Am­gen is mak­ing a ma­jor bet on siR­NA med­i­cines, link­ing up with Souf­flé Ther­a­peu­tics in a broad col­lab­o­ra­tion that in­cludes up to $7.1 bil­lion in …",
+    "Type: Industry news.",
+    "Topics: New modalities, Deals / funding.",
+    "Source: Endpoints News, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "astrazeneca-ends-silence-partnership-cure-ventures-second-fund",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/astrazeneca-ends-silence-partnership-cure-ventures-second-fund/",
+   "title": "AstraZeneca ยุติความร่วมมือ Silence; กองทุนที่สองของ Cure Ventures",
+   "title_en": "AstraZeneca ends Silence partnership; Cure Ventures' second fund",
+   "key": "พร้อมข่าวสารเกี่ยวกับ Vistagen Therapeutics, Kodiak Sciences, Protara Therapeutics, Jupiter Neurosciences, Vibes Therapeutics, Fosun Pharma, Johnson & Johnson, Veraxa Biotech และ cAMPfield Therapeutics",
+   "key_en": "Plus news about Vistagen Therapeutics, Kodiak Sciences, Protara Therapeutics, Jupiter Neurosciences, Vibes Therapeutics, Fosun Pharma, Johnson & Johnson, Veraxa Biotech and cAMPfield Therapeutics.",
+   "tags": [
+    "modality",
+    "deal"
+   ],
+   "points": [
+    "พร้อมข่าวสารเกี่ยวกับ Vistagen Therapeutics, Kodiak Sciences, Protara Therapeutics, Jupiter Neurosciences, Vibes Therapeutics, Fosun Pharma, Johnson & Johnson, Veraxa Biotech และ cAMPfield Therapeutics",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: แนวทางใหม่ ข้อเสนอ / เงินทุน",
+    "เผยแพร่โดย Endpoints News เมื่อวันที่ 21-12-2569",
+    "ที่มา: Endpoints News, 21-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Plus news about Vistagen Therapeutics, Kodiak Sciences, Protara Therapeutics, Jupiter Neurosciences, Vibes Therapeutics, Fosun Pharma, Johnson & Johnson, Veraxa Biotech and cAMPfield Therapeutics.",
+    "Type: Industry news.",
+    "Topics: New modalities, Deals / funding.",
+    "Published by Endpoints News on 2026-12-21.",
+    "Source: Endpoints News, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-unveils-new-way-to-speed-drug-trials",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "07:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
+   "title": "FDA เปิดตัววิธีใหม่ในการเร่งการทดลองยา Sarepta ปรับปรุงทีมผู้นำให้คล่องตัว",
+   "title_en": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+   "key": "กฎที่เสนออาจกำจัดงานธุรการบางส่วนที่เกี่ยวข้องกับการเริ่มการศึกษาทางคลินิก",
+   "key_en": "A proposed rule could eliminate some of the administrative work involved in starting clinical studies.",
    "tags": [
     "fda",
     "reg"
    ],
    "points": [
-    "FDA อนุมัติ Glemway ยาฉีดลดน้ำหนักแบบรายสัปดาห์ตัวใหม่",
-    "ประเภท: ข่าวอุตสาหกรรม",
+    "กฎที่เสนออาจกำจัดงานธุรการบางส่วนที่เกี่ยวข้องกับการเริ่มการศึกษาทางคลินิก",
+    "ที่อื่น แพรคซิสล้มลงเมื่อจดหมายปฏิเสธยามีความรุนแรงมากกว่าที่นักลงทุนคาดไว้",
+    "ประเภท: ข่าวอุตสาหกรรม.",
     "หัวข้อ: FDA, กฎระเบียบและการอนุมัติ",
-    "เผยแพร่โดย NewsNation เมื่อวันที่ 21 ธันวาคม 2026",
-    "แหล่งที่มา: NewsNation, 21-12-2026 บทสรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ที่มา: BioPharma Dive, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
-    "FDA approves Glemway, a new weekly weight-loss injection.",
+    "A proposed rule could eliminate some of the administrative work involved in starting clinical studies.",
+    "Elsewhere, Praxis tumbled as a drug rejection letter read more harshly than investors had expected.",
     "Type: Industry news.",
     "Topics: FDA, Regulatory & approvals.",
-    "Published by NewsNation on 2026-12-21.",
-    "Source: NewsNation, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+    "Source: BioPharma Dive, 2026-12-21. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -63,38 +592,6 @@
     "Topics: Autoimmune disease.",
     "Published by People.com on 2026-12-21.",
     "Source: People.com, 2026-12-21. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "new-data-2026-on-renting-buying-or-financing",
-   "kind": "news",
-   "date": "2026-12-21",
-   "added": "2026-12-21",
-   "added_time": "07:00",
-   "source": "GlobeNewswire",
-   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxObjU4RlBXUkFIYW1wMW55RzFpWlllMlAyYm9hanJMNWtlT1ByVDZrMEp0cWh1Q2hGLW1JcUNGZzZ0c2w3R0FubEtYcnBGaGlVWHRtNldwbktjREppUk9OalZoc2RWbWxXZ0N6RExxSDJTREp3XzdPV3l5X3RaUV9mdzZ0MmVmN3prcmVpc01XWnFOSGhzc2phb1BMbjFiNVZEdFFNZGtwdUtMYS0yRmFWTk5DN2trQmdWRjVsV3NEZTFvdmw3UTFla01YUWppdk1XeE1HbE41MW9pTHptWmR4Q3BRUDRnS21BYkgtWFRoTUZ3Q3NKYXlhVzBfT3FhaXpwTzhNQ3FuZWpKdnJIaFBnQ215SVZDS0NjeGRfakQ0QTE5Q3gyV0tob2pCTGRRTmlhbUNnVnQ3M0hzdEpta0RfZTJDSmxxQ0xUcWR3OFhSZ0t5UHRTZ1d0M0NFNWhRSVdUUGNfU1k1MDYyb3I5?oc=5",
-   "title": "ข้อมูลใหม่ปี 2026 เกี่ยวกับการเช่า ซื้อ หรือผ่อนเครื่องกรองน้ำในเดลี: ในช่วง 12 เดือนที่ผ่านมา เครื่องกรองน้ำ Nirapure UV+UF ของ Rentomojo ราคา ₹299 ต่อเดือน และเครื่องกรองน้ำ DriftGo RO ราคา ₹399 มีไส้กรองและค่าบริการที่เจ้าของต้องจ่ายแยกต่างหาก",
-   "title_en": "New Data 2026 on Renting, Buying or Financing a Water Purifier in Delhi: Over 12 Months, Rentomojo's Nirapure UV+UF at ₹299 a Month and DriftGo RO at ₹399 Carry the Filters and Servicing Owners Pay For Separately",
-   "key": "ข้อมูลใหม่ปี 2026 เกี่ยวกับการเช่า ซื้อ หรือผ่อนเครื่องกรองน้ำในเดลี: ในช่วง 12 เดือนที่ผ่านมา เครื่องกรองน้ำ Nirapure UV+UF ของ Rentomojo ราคา ₹299 ต่อเดือน และเครื่องกรองน้ำ DriftGo RO ราคา ₹399 มีไส้กรองและค่าบริการที่เจ้าของต้องจ่ายแยกต่างหาก",
-   "key_en": "New Data 2026 on Renting, Buying or Financing a Water Purifier in Delhi: Over 12 Months, Rentomojo's Nirapure UV+UF at ₹299 a Month and DriftGo RO at ₹399 Carry the Filters and Servicing Owners Pay For Separately",
-   "tags": [
-    "deal"
-   ],
-   "points": [
-    "ข้อมูลใหม่ปี 2026 เกี่ยวกับการเช่า ซื้อ หรือผ่อนเครื่องกรองน้ำในเดลี: ในระยะเวลา 12 เดือน Nirapure UV+UF ของ Rentomojo ราคา ₹299 ต่อเดือน และ DriftGo RO ราคา ₹399 มีไส้กรองและค่าบริการที่เจ้าของต้องจ่ายแยกต่างหาก",
-    "ประเภท: ข่าวอุตสาหกรรม",
-    "หัวข้อ: ข้อเสนอ / การระดมทุน",
-    "เผยแพร่โดย GlobeNewswire เมื่อวันที่ 21 ธันวาคม 2026",
-    "แหล่งที่มา: GlobeNewswire, 21-12-2026 บทสรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดดูต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "New Data 2026 on Renting, Buying or Financing a Water Purifier in Delhi: Over 12 Months, Rentomojo's Nirapure UV+UF at ₹299 a Month and DriftGo RO at ₹399 Carry the Filters and Servicing Owners Pay For Separately.",
-    "Type: Industry news.",
-    "Topics: Deals / funding.",
-    "Published by GlobeNewswire on 2026-12-21.",
-    "Source: GlobeNewswire, 2026-12-21. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -569,71 +1066,6 @@
     "ให้ผู้ประกอบการ นักวิจัย และผู้สนใจเริ่มต้นธุรกิจเข้ามาปรึกษาได้ตั้งแต่ยังเป็นไอเดีย ผ่าน 3 ภารกิจหลัก ได้แก่ “ชี้ทางที่ใช่” ให้ข้อมูลและคำแนะนำด้านกฎระเบียบ มาตรฐาน และการเตรียมความพร้อมทางธุรกิจ “เชื่อมสิ่งที่ขาด” ประสานเครือข่ายพันธมิตรด้านการวิจัย การทดสอบ การผลิต และแหล่งทุน และ “ชูศักยภาพ” พัฒนาทักษะและส่งเสริมโอกาสในการเข้าถึงตลาด ช่วยลดระยะเวลาและต้นทุนในการพัฒนาผลิตภัณฑ์ เพิ่มขีดความสามารถในการแข่งขันทั้งในและต่างประเทศ พร้อมเปิดบริการคลินิกอินฟลูเอนเซอร์ (Influencer Clinic) เสริมความรู้และให้คำปรึกษาด้านการโฆษณาผลิตภัณฑ์สุขภาพอย่างสร้างสรรค์และถูกต้องตามกฎหมาย เพื่อสร้างความเชื่อมั่นให้แก่ผู้บริโภค ควบคู่กับการเติบโตของธุรกิจอย่างยั่งยืน",
     "ความห่วงใยที่ อย. ต้องการส่งมอบในปีใหม่นี้ คือการทำให้ประชาชนสามารถดูแลสุขภาพของตนเองและคนที่รักได้ง่ายขึ้น มีข้อมูลที่เชื่อถือได้ มีบริการที่เข้าถึงได้สะดวก และมีทางเลือกที่ดีต่อสุขภาพ ขณะเดียวกัน อย. พร้อมเป็นเพื่อนคู่คิดให้กับผู้ประกอบการไทย ช่วยเปลี่ยนไอเดียและนวัตกรรมให้เป็นโอกาสทางธุรกิจ เพราะเราเชื่อว่าการมีผลิตภัณฑ์สุขภาพที่ดี มีคุณภาพ และปลอดภัย ไม่เพียงช่วยให้คนไทยมีสุขภาพที่ดีขึ้น แต่ยังเป็นรากฐานสำคัญของการเติบโตทางเศรษฐกิจ อย. จึงตั้งใจให้ของขวัญทั้ง 4 กล่องนี้ เป็นจุดเริ่มต้นของความสุขและโอกาสที่จะส่งต่อถึงประชาชนและผู้ประกอบการตลอดปี 2570 และต่อเนื่องในระยะยาว เลขาธิการฯ อย. กล่าวในตอนท้าย",
     "Source: thainewsonline, 2026-12-20. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "top-value-biotechs-to-accumulate-in-2027",
-   "kind": "news",
-   "date": "2026-12-20",
-   "added": "2026-12-21",
-   "added_time": "07:00",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQTIwUTVsSXZ2WXBHUmY0c19Ja1QwTEFxOVBFcUIwVjlfM084NVhMbDBRSjZBTHo2VTN4UjRBX0NENVRvTjk5ZnFBTGdOX3RHY3ZtclhBY0tMZk5BSmdlNk5CX2xobDNmWGkxNEJvd0xsT1JlTzRsMWlLR2lVVHZvU2FDMExyb255MEdKOGp1WkpLVjA0S09PdG5sSFJYVnZrbHc?oc=5",
-   "title": "บริษัทเทคโนโลยีชีวภาพที่มีมูลค่าสูงสุดที่ควรสะสมในปี 2027",
-   "title_en": "Top Value Biotechs To Accumulate In 2027",
-   "key": "บริษัทเทคโนโลยีชีวภาพที่มีมูลค่าสูงสุดที่ควรสะสมในปี 2027",
-   "key_en": "Top Value Biotechs To Accumulate In 2027",
-   "tags": [
-    "asia",
-    "deal"
-   ],
-   "points": [
-    "บริษัทไบโอเทคที่มีมูลค่าสูงสุดที่ควรสะสมในปี 2027",
-    "ประเภท: ข่าวอุตสาหกรรม",
-    "หัวข้อ: ประเทศไทยและเอเชีย, ดีล/การระดมทุน",
-    "ภูมิภาค: จีน",
-    "แหล่งที่มา: Seeking Alpha, 20/12/2026 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดดูต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Top Value Biotechs To Accumulate In 2027.",
-    "Type: Industry news.",
-    "Topics: Thailand & Asia, Deals / funding.",
-    "Region: China.",
-    "Source: Seeking Alpha, 2026-12-20. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "mastering-latin-america-s-supply-chains-to-unlock",
-   "kind": "news",
-   "date": "2026-12-20",
-   "added": "2026-12-21",
-   "added_time": "07:00",
-   "source": "Fierce Pharma",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oZ1hZbHlzbF9mcmpHdXlXenhGX3paS2xxWGNPN3k3dzVHRmpsdU1KMC1TMjQyM0w4d09DOGRteUR5bFFrUlhQcWdoWEw5MmNKalZSTEpXVDc5eGdGVk0yV1lwZDcwR05jWEhZZm9Pa0pxaW8?oc=5",
-   "title": "\"การจัดการห่วงโซ่อุปทานของละตินอเมริกาเพื่อปลดล็อกจุดสนใจของการทดลองทางคลินิก\"",
-   "title_en": "\"Mastering Latin America's Supply Chains to Unlock a Clinical Trials Hotspot\"",
-   "key": "\"การจัดการห่วงโซ่อุปทานของละตินอเมริกาเพื่อปลดล็อกจุดสนใจของการทดลองทางคลินิก\"",
-   "key_en": "\"Mastering Latin America's Supply Chains to Unlock a Clinical Trials Hotspot\"",
-   "tags": [
-    "mfg"
-   ],
-   "points": [
-    "\"การเชี่ยวชาญห่วงโซ่อุปทานของละตินอเมริกาเพื่อปลดล็อกจุดสนใจของการทดลองทางคลินิก\"",
-    "ประเภท: ข่าวอุตสาหกรรม",
-    "หัวข้อ: การผลิต",
-    "เผยแพร่โดย Fierce Pharma เมื่อวันที่ 20-12-2026",
-    "แหล่งที่มา: Fierce Pharma, 20/12/2026 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "\"Mastering Latin America's Supply Chains to Unlock a Clinical Trials Hotspot\".",
-    "Type: Industry news.",
-    "Topics: Manufacturing.",
-    "Published by Fierce Pharma on 2026-12-20.",
-    "Source: Fierce Pharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -10574,13 +11006,21 @@
    ],
    "points": [
     "เกณฑ์วิธีทดลองใช้ทดสอบการปลูกถ่ายจุลินทรีย์ในมะเร็งลำไส้ใหญ่ระยะลุกลาม",
-    "ที่มา: Bioengineer.org, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท : เทคโนโลยีการผลิต",
+    "หัวข้อ: โปรไบโอติก/ไมโครไบโอม, ยารักษาโรคมะเร็ง, การผลิต",
+    "เผยแพร่โดย Bioengineer.org เมื่อวันที่ 12-12-2569",
+    "ที่มา: Bioengineer.org, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Trial Protocol Tests Microbiota Transplant in Advanced Colorectal Cancer.",
-    "Source: Bioengineer.org, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Manufacturing technology.",
+    "Topics: Probiotic / microbiome, Cancer drugs, Manufacturing.",
+    "Published by Bioengineer.org on 2026-12-12.",
+    "Source: Bioengineer.org, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "gastric-microbes-show-distinct-roles-in-cancer-models",
@@ -10600,13 +11040,21 @@
    ],
    "points": [
     "จุลินทรีย์ในกระเพาะอาหารแสดงบทบาทที่แตกต่างในแบบจำลองมะเร็งและหลักฐานทางคลินิก",
-    "ที่มา: Bioengineer.org, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: โปรไบโอติก/ไมโครไบโอม, ยารักษาโรคมะเร็ง.",
+    "เผยแพร่โดย Bioengineer.org เมื่อวันที่ 12-12-2569",
+    "ที่มา: Bioengineer.org, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Gastric Microbes Show Distinct Roles in Cancer Models and Clinical Evidence.",
-    "Source: Bioengineer.org, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Probiotic / microbiome, Cancer drugs.",
+    "Published by Bioengineer.org on 2026-12-12.",
+    "Source: Bioengineer.org, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "a-microbiome-framework-could-guide-immunotherapy-trials-but",
@@ -10625,14 +11073,22 @@
     "io"
    ],
    "points": [
-    "กรอบการทำงานของไมโครไบโอมสามารถเป็นแนวทางในการทดลองภูมิคุ้มกันบำบัดได้ แต่จำเป็นต้องมีการทดสอบ",
-    "ที่มา: Bioengineer.org, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "กรอบการทำงานของไมโครไบโอมสามารถเป็นแนวทางในการทดลองด้านภูมิคุ้มกันบำบัดได้ แต่จำเป็นต้องมีการทดสอบ",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: โปรไบโอติก / ไมโครไบโอม, ภูมิคุ้มกันบำบัด.",
+    "เผยแพร่โดย Bioengineer.org เมื่อวันที่ 12-12-2569",
+    "ที่มา: Bioengineer.org, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "A Microbiome Framework Could Guide Immunotherapy Trials, but Needs Testing.",
-    "Source: Bioengineer.org, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Probiotic / microbiome, Immunotherapy.",
+    "Published by Bioengineer.org on 2026-12-12.",
+    "Source: Bioengineer.org, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "lords-mark-industries-wins-first-in-india-manufacturing",
@@ -10654,13 +11110,27 @@
    ],
    "points": [
     "Lords Mark Industries ได้รับใบอนุญาตการผลิตครั้งแรกในอินเดียสำหรับแพลตฟอร์ม Biomesca",
-    "ที่มา: scanx.trade, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "แพลตฟอร์มดังกล่าวใช้การจัดลำดับเมตาจีโนมทั้งหมดเพื่อให้คำแนะนำด้านอาหารส่วนบุคคล และโปรไฟล์ไมโครไบโอมในลำไส้สำหรับการดูแลสุขภาพเชิงป้องกัน",
+    "บริษัทวางแผนที่จะขยายผ่านเครือข่ายศูนย์สุขภาพและสุขภาพทั่วประเทศโดยร่วมมือกับโรงพยาบาลและแพทย์",
+    "*ภาพนี้สร้างขึ้นโดยใช้ AI เพื่อวัตถุประสงค์ในการอธิบายเท่านั้น",
+    "ใบอนุญาตที่ได้รับภายใต้กฎอุปกรณ์การแพทย์ปี 2017 กำหนดให้แพลตฟอร์มดังกล่าวเป็นเครื่องมือข้อมูลด้านสุขภาพและสุขภาพที่ออกแบบมาเพื่อการดูแลสุขภาพเชิงป้องกันและการประเมินความเสี่ยงด้านสุขภาพในระยะเริ่มต้น",
+    "ความสำเร็จด้านกฎระเบียบนี้ช่วยให้บริษัทสามารถจำหน่ายวิทยาศาสตร์ด้านไมโครไบโอมในลำไส้เพื่อการใช้งานด้านสุขภาพทั่วไปได้",
+    "การเปิดเผยดังกล่าวจัดทำขึ้นตามข้อบังคับ 30 ของข้อบังคับ SEBI (ข้อกำหนดในการจดทะเบียนและข้อกำหนดในการเปิดเผยข้อมูล) ปี 2015",
+    "ที่มา: scanx.trade, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Lords Mark Industries wins first-in-India manufacturing license for Biomesca platform.",
-    "Source: scanx.trade, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "The platform uses whole metagenome sequencing to provide personalized dietary recommendations and gut microbiome profiles for preventive healthcare.",
+    "The company plans to expand via a nationwide network of Health & Wellness Centres in collaboration with hospitals and doctors.",
+    "*this image is generated using AI for illustrative purposes only.",
+    "The license, granted under the Medical Devices Rules, 2017, positions the platform as a wellness and health-information tool designed for preventive healthcare and early health risk assessment.",
+    "This regulatory milestone enables the company to commercialize gut microbiome science for mainstream wellness applications.",
+    "The disclosure was made pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "Source: scanx.trade, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "review-maps-how-tumors-evade-immunotherapy-and-how",
@@ -10681,13 +11151,21 @@
    ],
    "points": [
     "ทบทวนแผนที่วิธีที่เนื้องอกหลบเลี่ยงการบำบัดด้วยภูมิคุ้มกันและกลยุทธ์ที่ตรงกัน",
-    "ที่มา: Bioengineer.org, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: โปรไบโอติก / ไมโครไบโอม, ภูมิคุ้มกันบำบัด, ยารักษาโรคมะเร็ง",
+    "เผยแพร่โดย Bioengineer.org เมื่อวันที่ 12-12-2569",
+    "ที่มา: Bioengineer.org, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Review Maps How Tumors Evade Immunotherapy and How Strategies Match.",
-    "Source: Bioengineer.org, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Probiotic / microbiome, Immunotherapy, Cancer drugs.",
+    "Published by Bioengineer.org on 2026-12-12.",
+    "Source: Bioengineer.org, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "targeted-onc-immunotherapy-biomarkers-and-cancer-pathways",
@@ -10707,13 +11185,21 @@
    ],
    "points": [
     "Targeted Onc - การบำบัดด้วยภูมิคุ้มกัน ตัวชี้วัดทางชีวภาพ และวิถีทางของมะเร็ง",
-    "ที่มา: มะเร็งวิทยาแบบกำหนดเป้าหมาย, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวเรื่อง: ยารักษามะเร็ง, ภูมิคุ้มกันบำบัด.",
+    "เผยแพร่โดย Targeted Oncology เมื่อวันที่ 12-12-2569",
+    "ที่มา: มะเร็งวิทยาแบบกำหนดเป้าหมาย, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Targeted Onc - Immunotherapy, Biomarkers, and Cancer Pathways.",
-    "Source: Targeted Oncology, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Cancer drugs, Immunotherapy.",
+    "Published by Targeted Oncology on 2026-12-12.",
+    "Source: Targeted Oncology, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "genmab",
@@ -10732,13 +11218,21 @@
    ],
    "points": [
     "เกนมาบ.",
-    "ที่มา: Fierce Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: mAb / ความจำเพาะแบบคู่ / ADC",
+    "เผยแพร่โดย Fierce Pharma เมื่อวันที่ 12-12-2569",
+    "ที่มา: Fierce Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Genmab.",
-    "Source: Fierce Pharma, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: mAb / bispecific / ADC.",
+    "Published by Fierce Pharma on 2026-12-12.",
+    "Source: Fierce Pharma, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "experimental-vaccine-slowed-tumor-growth-in-mouse-models",
@@ -10759,13 +11253,27 @@
    ],
    "points": [
     "วัคซีนทดลองชะลอการเติบโตของเนื้องอกในแบบจำลองเมาส์ — ข่าว-การแพทย์",
-    "ที่มา: UA.NEWS, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "วัคซีนมุ่งเป้าไปที่การกลายพันธุ์แบบพลิกกลับทางร่างกายในยีน BRCA1 หรือ BRCA2 ซึ่งฟื้นฟูการทำงานของยีนที่เปลี่ยนแปลง และอาจทำให้สารยับยั้ง PARP ไม่ได้ผล รายงานของ News-Medical",
+    "ข่าวปัจจุบันเพิ่มเติมสามารถดูได้ที่ UA.News Telegram channel Telegram",
+    "สารยับยั้ง PARP จะปิดกั้นเอนไซม์ที่เกี่ยวข้องกับการซ่อมแซม DNA ที่เสียหาย",
+    "มีประสิทธิภาพโดยเฉพาะอย่างยิ่งกับเนื้องอกที่มีการกลายพันธุ์ของ BRCA อย่างไรก็ตาม เนื้องอกบางชนิดพัฒนาความต้านทานโดยการกลายพันธุ์แบบพลิกกลับ ซึ่งฟื้นฟูความสามารถของเซลล์ในการซ่อมแซม DNA",
+    "นักวิจัยใช้วัคซีนที่ใช้เซลล์เดนไดรต์ร่วมกับเปปไทด์สังเคราะห์หรืออาร์เอ็นเอของสารส่งสารในอนุภาคนาโนของไขมัน",
+    "ในเมาส์ดัดแปลงพันธุกรรม การฉีดวัคซีนป้องกันนีโอแอนติเจนที่เกี่ยวข้องไม่ก่อให้เกิดผลข้างเคียงในเซลล์ปกติที่มีการกลายพันธุ์ BRCA2 ที่สืบทอดมา",
+    "ที่มา: UA.NEWS, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Experimental vaccine slowed tumor growth in mouse models — News-Medical.",
-    "Source: UA.NEWS, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "The vaccine targeted secondary somatic reversion mutations in the BRCA1 or BRCA2 genes, which restore the function of altered genes and can render PARP inhibitors ineffective, News-Medical reports .",
+    "More current news is available on the UA.News Telegram channel Telegram .",
+    "PARP inhibitors block an enzyme involved in repairing damaged DNA.",
+    "They are particularly effective against tumors with BRCA mutations; however, some neoplasms develop resistance through reversion mutations that restore cells’ ability to repair DNA.",
+    "The researchers used dendritic cell-based vaccines with synthetic peptides or messenger RNA in lipid nanoparticles.",
+    "In a genetically modified mouse model, vaccination against the relevant neoantigens did not cause side effects in normal cells with an inherited BRCA2 mutation.",
+    "Source: UA.NEWS, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "ash26-j-j-touts-talvey-tecvayli-combination-data",
@@ -10787,13 +11295,21 @@
    ],
    "points": [
     "#ASH26: J&J กล่าวถึงข้อมูลการรวมกันของ Talvey, Tecvayli ใน multiple myeloma ในบรรทัดก่อนหน้า",
-    "ที่มา: Endpoints News, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "นิวออร์ลีนส์ — จอห์นสัน แอนด์ จอห์นสันกล่าวว่าบริษัท Talvey และ Tecvayli ซึ่งเป็นผู้ประกอบทีเซลล์แบบจำเพาะคู่ เป็นตัวเลือกที่ดีสำหรับผู้ป่วยสองกลุ่มที่มี ...",
+    "ประเภท: งานวิจัยที่ตีพิมพ์.",
+    "หัวข้อ: การบำบัดด้วยภูมิคุ้มกัน, mAb / biจำเพาะ / ADC, รังสีใหม่, ยารักษาโรคมะเร็ง",
+    "ที่มา: Endpoints News, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma.",
-    "Source: Endpoints News, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "NEW OR­LEANS — John­son & John­son says that its bis­pe­cif­ic T cell en­gagers Talvey and Tec­vayli are strong op­tions for two groups of pa­tients with …",
+    "Type: Published research.",
+    "Topics: Immunotherapy, mAb / bispecific / ADC, New modalities, Cancer drugs.",
+    "Source: Endpoints News, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "ash26-beone-outlines-phase-3-win-for-brukinsa",
@@ -10814,13 +11330,21 @@
    ],
    "points": [
     "#ASH26: BeOne สรุปชัยชนะระยะที่ 3 สำหรับ Brukinsa ในมะเร็งต่อมน้ำเหลืองของเซลล์ปกคลุม",
-    "ที่มา: Endpoints News, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "BeOne Medicines ให้รายละเอียดเกี่ยวกับการชนะในระยะที่ 3 สำหรับการผสมผสาน Brukinsa ใหม่เมื่อวันเสาร์ ในขณะที่บริษัทเตรียมพร้อมสำหรับการอนุมัติที่เป็นไปได้อีกครั้งในผู้ป่วย ...",
+    "ประเภท : เทคโนโลยีการผลิต",
+    "หัวข้อ: กฎระเบียบและการอนุมัติ, ยารักษาโรคมะเร็ง, การผลิต",
+    "ที่มา: Endpoints News, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma.",
-    "Source: Endpoints News, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "BeOne Med­i­cines de­tailed its Phase 3 win for a new Brukin­sa com­bi­na­tion on Sat­ur­day as the com­pa­ny gears up for an­oth­er po­ten­tial ap­proval in pa­tients …",
+    "Type: Manufacturing technology.",
+    "Topics: Regulatory & approvals, Cancer drugs, Manufacturing.",
+    "Source: Endpoints News, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "ash-as-bispecifics-surge-bms-bets-oral-zenbexus",
@@ -10841,13 +11365,21 @@
    ],
    "points": [
     "ASH: เนื่องจากการเพิ่มขึ้นของความจำเพาะแบบคู่ BMS เดิมพันว่า Zenbexus ในช่องปากสามารถจับตัวมันเองได้ใน multiple myeloma",
-    "ที่มา: Fierce Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: mAb / biความจำเพาะ / ADC, รังสีใหม่, ยารักษามะเร็ง",
+    "เผยแพร่โดย Fierce Pharma เมื่อวันที่ 12-12-2569",
+    "ที่มา: Fierce Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "ASH: As bispecifics surge, BMS bets oral Zenbexus can hold its own in multiple myeloma.",
-    "Source: Fierce Pharma, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: mAb / bispecific / ADC, New modalities, Cancer drugs.",
+    "Published by Fierce Pharma on 2026-12-12.",
+    "Source: Fierce Pharma, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "alvotech-alvo-wins-fda-approvals-is-the-stock",
@@ -10868,13 +11400,27 @@
    ],
    "points": [
     "Alvotech (ALVO) ชนะการอนุมัติจาก FDA สินค้าในคลังยังถูกอยู่หรือไม่",
-    "ที่มา: Yahoo Finance, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "การอนุมัติจาก FDA สำหรับชีววัตถุคล้ายคลึงหลายชนิด รวมถึง AVT03 ในชื่อ SYBDENSI และ FIDONCY, GOMOSDI และ GOMOSDI VICI และ AVT06 ในชื่อ JYELEI",
+    "ขณะนี้นักลงทุนได้รับข้อมูลใหม่เกี่ยวกับพอร์ตโฟลิโอที่กำลังขยายตัว",
+    "แม้ว่าวันนี้จะได้รับการอนุมัติจาก FDA แต่โมเมนตัมของ Alvotech ยังอ่อนแอ โดยราคาหุ้นลดลง 35.35% ในช่วง 30 วัน และ 40.36% ในช่วง 90 วัน",
+    "ส่งผลให้ผลตอบแทนรวมของผู้ถือหุ้นในช่วง 1 ปีลดลง 45.13% และผลตอบแทนรวมของผู้ถือหุ้นในช่วง 3 ปีลดลง 70.65%",
+    "มองหาโอกาสนอกเหนือจาก Alvotech ด้วยการสแกนหุ้นคุณภาพสูงที่มีมูลค่าต่ำกว่ามูลค่า 31 ตัวที่คัดสรรแล้ว ซึ่งปัจจุบันรวมราคาหุ้นที่ถูกกดดันเข้ากับปัจจัยพื้นฐานที่แข็งแกร่งขึ้น",
+    "ขณะนี้ Alvotech ซื้อขายต่ำกว่าทั้งระดับล่าสุดและจุดกึ่งกลางของการประมาณการของนักวิเคราะห์และการประมาณการมูลค่าที่แท้จริง",
+    "ที่มา: Yahoo Finance, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Alvotech (ALVO) Wins FDA Approvals, Is The Stock Still Cheap?.",
-    "Source: Yahoo Finance, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "FDA approval for multiple biosimilars, including AVT03 as SYBDENSI and FIDONCY, GOMOSDI and GOMOSDI VICI, and AVT06 as JYELEI.",
+    "Investors now have fresh information on its expanding portfolio.",
+    "Despite today's FDA approvals, Alvotech's momentum has been weak, with the share price down 35.35% over 30 days and 40.36% over 90 days.",
+    "This has contributed to a 1-year total shareholder return decline of 45.13% and a 3-year total shareholder return decline of 70.65%.",
+    "Spot opportunities beyond Alvotech by scanning a curated 31 high quality undervalued stocks that currently combine pressured share prices with stronger fundamentals.",
+    "Alvotech now trades well below both its recent levels and the midpoint of analyst and intrinsic value estimates.",
+    "Source: Yahoo Finance, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "abemaciclib-benefit-holds-across-molecular-subtypes-in-high",
@@ -10893,13 +11439,27 @@
    ],
    "points": [
     "Abemaciclib Benefit ครอบคลุมกลุ่มย่อยระดับโมเลกุลในมะเร็งเต้านมระยะเริ่มแรกที่มี HR+ ที่มีความเสี่ยงสูง",
-    "ที่มา: OncLive, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ที่ค่ามัธยฐานการติดตามผลที่ 6.3 ปี อัตรา IDFS 5 ปีที่มี abemaciclib บวก ET เทียบกับ ET เพียงอย่างเดียวคือ:",
+    "ขนาดของผลประโยชน์ไม่แตกต่างกันอย่างมีนัยสำคัญตามชนิดย่อย (ปฏิสัมพันธ์ P = .342)",
+    "ในกลุ่มที่มีความเสี่ยงสูงที่จะเกิดซ้ำ (n = 2,676) อัตราตามลำดับคือ 80.4% (95% CI, 78.2%-82.6%) เทียบกับ 73.7% (95% CI, 71.3%-76.2%) ในแต่ละกลุ่ม (HR, 0.78; 95% CI, 0.67-0.91; nominal P = .0012)",
+    "ในคนไข้ที่มีเนื้องอกขยายขนาด MYC (n = 380) อัตราที่สอดคล้องกันคือ 73.2% (95% CI, 67.2%-79.8%) เทียบกับ 80.7% (95% CI, 75.0%-86.9%) ในแต่ละกลุ่ม (HR, 1.34; 95% CI, 0.89-2.03; ปฏิสัมพันธ์ P = .002)",
+    "การวิเคราะห์ตัวชี้วัดทางชีวภาพได้รับการวางแผนในอนาคตแต่ดำเนินการย้อนหลัง และถือเป็นการสำรวจ",
+    "ผู้วิจัยรวมผู้ป่วยทุกรายที่มีตัวอย่างเนื้องอกที่การตรวจวัดพื้นฐานและมีคุณสมบัติตรงตามมาตรฐานคุณภาพที่กำหนดไว้ล่วงหน้า",
+    "ที่มา: OncLive, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Abemaciclib Benefit Holds Across Molecular Subtypes in High-Risk HR+ Early Breast Cancer.",
-    "Source: OncLive, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "At a median follow-up of 6.3 years, 5-year IDFS rates with abemaciclib plus ET vs ET alone were:",
+    "The size of the benefit did not differ significantly by subtype (interaction P = .342).",
+    "In the high risk of recurrence group (n = 2676), these respective rates were 80.4% (95% CI, 78.2%-82.6%) vs 73.7% (95% CI, 71.3%-76.2%) in each group (HR, 0.78; 95% CI, 0.67-0.91; nominal P = .0012).",
+    "In patients with MYC -amplified tumors (n = 380), the corresponding rates were 73.2% (95% CI, 67.2%-79.8%) vs 80.7% (95% CI, 75.0%-86.9%) in each group (HR, 1.34; 95% CI, 0.89-2.03; interaction P = .002).",
+    "The biomarker analysis was planned prospectively but conducted retrospectively, and it is considered exploratory.",
+    "Investigators included every patient whose baseline tumor sample was available and met prespecified quality standards.",
+    "Source: OncLive, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "the-dual-role-of-interleukin-7-in-car",
@@ -11075,15 +11635,19 @@
     "ยินดีต้อนรับกลับสู่ Endpoints Weekly ฉบับใหม่!",
     "เรากำลังเข้าใกล้ปีใหม่อย่างรวดเร็ว แต่นั่นไม่ได้หมายความว่าข่าวจะชะลอตัวลง",
     "ตรวจสอบให้แน่ใจว่าได้ล็อคไว้ใน Endpoints ตลอดเวลา ...",
-    "ที่มา: Endpoints News, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ยินดีต้อนรับกลับสู่ Endpoints Weekly ฉบับใหม่!",
+    "ที่มา: Endpoints News, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Welcome back to another edition of Endpoints Weekly!",
     "We're fast approaching the new year but that doesn't mean the news is slowing down.",
     "Make sure to keep it locked in at Endpoints for all the ...",
-    "Source: Endpoints News, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Wel­come back to an­oth­er edi­tion of End­points Week­ly!",
+    "Source: Endpoints News, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "rethinking-oncology-innovation-genmab-s-integrated-r-d",
@@ -11103,13 +11667,21 @@
    ],
    "points": [
     "ทบทวนนวัตกรรมด้านเนื้องอกวิทยา: โมเดลการวิจัยและพัฒนาแบบบูรณาการของ Genmab",
-    "ที่มา: Fierce Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: mAb / biSpecific / ADC, ยารักษาโรคมะเร็ง",
+    "เผยแพร่โดย Fierce Pharma เมื่อวันที่ 12-12-2569",
+    "ที่มา: Fierce Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Rethinking Oncology Innovation: Genmab's Integrated R&D Model.",
-    "Source: Fierce Pharma, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: mAb / bispecific / ADC, Cancer drugs.",
+    "Published by Fierce Pharma on 2026-12-12.",
+    "Source: Fierce Pharma, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "polo-like-kinase-3-restricts-hiv-1-translation",
@@ -11168,14 +11740,20 @@
    "points": [
     "การรวมกันระหว่าง Pinnacle และ Artiva ถือเป็นปีแห่งการควบรวมกิจการแบบย้อนกลับด้านเทคโนโลยีชีวภาพ",
     "ที่อื่น Alumis หันมาเลิกจ้างพนักงานในขณะที่ MBX ทำคะแนนได้ด้วยยาลดความอ้วนรายเดือน",
-    "ที่มา: BioPharma Dive, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ข้อเสนอ / เงินทุน, วิทยาศาสตร์เพื่อชีวิต",
+    "ที่มา: BioPharma Dive, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers.",
     "Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug.",
-    "Source: BioPharma Dive, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Deals / funding, Life sciences.",
+    "Source: BioPharma Dive, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "lipid-metabolic-reprogramming-of-immune-cells-in-the",
@@ -11271,13 +11849,27 @@
    ],
    "points": [
     "FDA อนุมัติการรักษาครั้งแรกสำหรับภาวะขาดไพรูเวตดีไฮโดรจีเนสชนิดปฐมภูมิ",
-    "ที่มา: อย., 2026-12-12. สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "โดยทั่วไป PDCD จะเกิดขึ้นในวัยเด็กหรือเด็กปฐมวัย และอาจทำให้เกิดปัญหาทางระบบประสาทที่รุนแรงได้",
+    "Kindosys มุ่งเป้าไปที่ข้อบกพร่องของเอนไซม์ที่ทำให้เกิด PDCD หลัก ซึ่งจะช่วยปรับปรุงความสามารถของร่างกายในการผลิตพลังงานในเซลล์ที่ได้รับผลกระทบ",
+    "“นับเป็นครั้งแรกที่ผู้ป่วยและครอบครัวได้รับการรักษาโดยมุ่งเป้าไปที่สาเหตุของโรคโดยตรง และแสดงให้เห็นว่าสามารถเพิ่มความอยู่รอดได้”",
+    "PDCD ปฐมภูมิเป็นโรคที่สืบทอดได้ยากซึ่งร่างกายไม่สามารถเปลี่ยนอาหารให้เป็นพลังงานที่ใช้งานได้ในระดับเซลล์ได้อย่างเหมาะสม",
+    "ความผิดปกตินี้อาจทำให้เกิดปัญหาทางระบบประสาท รวมถึงพัฒนาการล่าช้า กล้ามเนื้ออ่อนแรง และอาการชัก รวมถึงภาวะฉุกเฉินด้านการเผาผลาญที่คุกคามถึงชีวิต",
+    "ยานี้นำมาเป็นสารละลายในช่องปากและอาจให้ผ่านทางท่อให้อาหารด้วย",
+    "ที่มา: อย., 2026-12-12. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency.",
-    "Source: FDA, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "PDCD generally develops in infancy or early childhood and can cause serious neurological problems.",
+    "Kindosys targets the enzyme defect that causes primary PDCD, improving the body's ability to produce energy in affected cells.",
+    "\"For the first time, patients and their families have a treatment that directly targets the underlying cause of the disease and is shown to improve survival.\"",
+    "Primary PDCD is a rare inherited disorder in which the body cannot properly convert food into usable energy at the cellular level.",
+    "The disorder can cause neurological problems, including developmental delays, muscle weakness, and seizures, as well as life-threatening metabolic emergencies.",
+    "The drug is taken as an oral solution and may also be given through a feeding tube.",
+    "Source: FDA, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "eu-committee-recommends-against-authorization-for-merck-kgaa",
@@ -11297,13 +11889,21 @@
    ],
    "points": [
     "ความคิดเห็นดังกล่าวเป็นเรื่องที่น่าผิดหวังสำหรับผู้ผลิตยาในเยอรมนีซึ่งลงทุนในผลิตภัณฑ์โรคหายาก ...",
-    "ที่มา: Endpoints News, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "เมื่อวันศุกร์ที่ผ่านมา หน่วยงานควบคุมยาของยุโรปแนะนำให้ไม่อนุมัติยา pimicotinib ของ Merck KGaA สำหรับเนื้องอกในข้อที่ไม่เป็นมะเร็งซึ่งพบได้ยาก",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: กฎระเบียบและการอนุมัติ, ยารักษาโรคมะเร็ง",
+    "ที่มา: Endpoints News, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "The opinion is a disappointment for the Germany-based drugmaker, which has invested in rare disease products ...",
-    "Source: Endpoints News, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "On Fri­day, Eu­rope’s drug reg­u­la­tor rec­om­mend­ed against ap­prov­ing Mer­ck KGaA’s pim­i­co­tinib for rare non­cancer­ous joint tu­mors.",
+    "Type: Industry news.",
+    "Topics: Regulatory & approvals, Cancer drugs.",
+    "Source: Endpoints News, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "engineering-car-t-cell-therapies-for-glioblastoma-overcoming",
@@ -11473,13 +12073,21 @@
    ],
    "points": [
     "การเสนอขายหุ้น IPO ของบริษัท Biotech ในปี 2569 พุ่งแตะ 31 รายการ เนื่องจาก Sanofi ออกจากวงการเนื้องอกวิทยา และ Sobi จ่ายเงิน 100 ล้านดอลลาร์สำหรับ RNAi ของจีน",
-    "ที่มา: BigGo Finance, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย ข้อเสนอ / เงินทุน ยารักษาโรคมะเร็ง",
+    "เผยแพร่โดย BigGo Finance เมื่อวันที่ 12-12-2569",
+    "ที่มา: BigGo Finance, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Biotech's 2026 IPO Boom Hits 31 Listings as Sanofi Exits Oncology and Sobi Pays $100M for Chinese RNAi.",
-    "Source: BigGo Finance, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Deals / funding, Cancer drugs.",
+    "Published by BigGo Finance on 2026-12-12.",
+    "Source: BigGo Finance, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "approved-cd19-car-t-cell-products-and-how",
@@ -11501,13 +12109,23 @@
    ],
    "points": [
     "ผลิตภัณฑ์ T-Cell ของ CD19 CAR ที่ได้รับการอนุมัติและวิธีการเลือกผลิตภัณฑ์เหล่านี้",
-    "ที่มา: OncLive, 12-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "เธอตั้งข้อสังเกตว่าในอดีตผู้ป่วยมีค่ามัธยฐานของการรอดชีวิตโดยปราศจากความก้าวหน้า (PFS) น้อยกว่า 1 ปี ในขณะที่การทดลอง T-cell ของ CAR ที่สำคัญรายงานการตอบสนองในผู้ป่วยมากกว่า 80% และค่ามัธยฐานของ PFS ใกล้จะถึง 5 ปี",
+    "ผลข้างเคียงจะรุนแรงกว่าในมะเร็งต่อมน้ำเหลืองในเซลล์ขนาดใหญ่ และ lisocabtagene maraleucel และ tisagenlecleucel มีประวัติด้านความปลอดภัยที่ดีกว่า axicabtagene ciloleucel",
+    "เนื่องจากผู้ป่วยส่วนใหญ่สามารถรอการผลิตได้ ความปลอดภัยจึงเป็นตัวขับเคลื่อนทางเลือกของเธอ ได้แก่ ลิโซแคบทาจีน มาราลิวเซลสำหรับโรคที่มีความเสี่ยงมาตรฐาน และแอกซิแคบทายีน ซิโลลิวเซลสำหรับโรคขนาดใหญ่หรือการลุกลามภายใน 24 เดือนของการบำบัดแนวหน้า",
+    "Shah, MD, MSHP จากวิทยาลัยการแพทย์แห่งวิสคอนซินกล่าวเพิ่มเติมว่าอายุ ภาวะสุขภาพอื่นๆ และการสนับสนุนจากผู้ดูแลยังเป็นแนวทางในการเลือกผลิตภัณฑ์อีกด้วย",
+    "ที่มา: OncLive, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Approved CD19 CAR T-Cell Products and How to Choose Among Them.",
-    "Source: OncLive, 2026-12-12. Summary taken from the source's own text and machine translated; open the original for full details."
+    "She notes that patients at this point historically had a median progression-free survival (PFS) of less than 1 year, whereas the pivotal CAR T-cell trials report responses in more than 80% of patients and a median PFS approaching 5 years.",
+    "Side effects are milder than in large cell lymphoma, and lisocabtagene maraleucel and tisagenlecleucel have a more favorable safety profile than axicabtagene ciloleucel.",
+    "Because most patients can wait for manufacturing, safety drives her choice: lisocabtagene maraleucel for standard-risk disease, and axicabtagene ciloleucel for bulky disease or progression within 24 months of frontline therapy.",
+    "Shah, MD, MSHP, of the Medical College of Wisconsin, adds that age, other health conditions, and caregiver support also guide product selection.",
+    "Source: OncLive, 2026-12-12. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "daily-briefing-how-immortal-jellyfish-wind-back-the",
@@ -11527,15 +12145,26 @@
    "points": [
     "การเปลี่ยนแปลงระดับโมเลกุลที่ทำให้แมงกะพรุนอมตะยังอายุน้อยสามารถฟื้นฟูเซลล์ของสัตว์อื่น ๆ ได้",
     "นอกจากนี้ การกลายพันธุ์ของเนื้องอกสามารถนำไปสู่อาการหัวใจและหลอดเลือดได้อย่างไร และหลักฐานเบื้องต้นของการฆ่าช้าง",
+    "แมงกะพรุน 'อมตะ' ( Turritopsis dohrnii ) สามารถโกงความตายได้ด้วยการกลับคืนสู่รุ่นเยาว์ และตอนนี้นักชีววิทยาก็รู้วิธีการแล้ว",
+    "นักวิจัยระบุการเปลี่ยนแปลงระดับโมเลกุลที่แมงกะพรุนใช้ปรับเปลี่ยนเนื้อเยื่อให้มีความอ่อนเยาว์มากขึ้น",
+    "เมื่อนักวิจัยปรับเปลี่ยนวิถีทางพันธุกรรมและการส่งสัญญาณเฉพาะในแมงกะพรุนที่โตเต็มวัย สัตว์เหล่านั้นจะกลับคืนสู่วัยเยาว์ภายในหนึ่งสัปดาห์",
+    "เส้นทางเหล่านี้บางส่วนมีอยู่ในสัตว์ชนิดอื่น ซึ่งบ่งชี้ว่าแมงกะพรุนสามารถสร้างแบบจำลองที่มีประโยชน์ในการทำความเข้าใจการแก่ชราและการงอกใหม่ได้ Maria Pia Miglietta นักชีววิทยาทางทะเลกล่าว",
+    "Google DeepMind ได้เปิดตัว AlphaFold เครื่องมือทำนายโครงสร้างโปรตีนเวอร์ชันใหม่ที่สามารถช่วยนักวิทยาศาสตร์เติมเต็มการเชื่อมต่อที่ขาดหายไปในแผนภาพการเดินสายโมเลกุลของเซลล์",
     "ที่มา: ธรรมชาติ, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Molecular changes that keep immortal jellyfish young could rejuvenate the cells of other animals.",
     "Plus, how tumour mutations can lead to cardiovascular symptoms and early evidence of elephant butchery.",
+    "The ‘immortal’ jellyfish ( Turritopsis dohrnii ) can cheat death by returning to a younger version of itself — and now biologists know how.",
+    "Researchers identified molecular changes that the jellyfish uses to remodel its tissues into a more youthful state .",
+    "When the researchers manipulated specific genetic and signalling pathways in adult jellyfish, the animals reverted to juveniles within one week.",
+    "Some of these pathways are present in other animals, suggesting that jellyfish could make useful models for understanding ageing and regeneration, says marine biologist Maria Pia Miglietta.",
+    "Google DeepMind has unveiled a new version of its protein-structure prediction tool AlphaFold that could help scientists to fill in the missing connections in cells’ molecular wiring diagrams.",
     "Source: Nature, 2026-12-11. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "bridging-post-sepsis-complications-with-accelerated-biological-aging",
@@ -11554,14 +12183,28 @@
     "lifesci"
    ],
    "points": [
-    "Netea และเพื่อนร่วมงานทบทวนการอักเสบเรื้อรัง การกดภูมิคุ้มกัน และกลุ่มอาการแคทาบอลิซึม (PICS) โดยมุ่งเน้นไปที่กลยุทธ์ที่มีศักยภาพในการรับมือกับการเร่งอายุของภูมิคุ้มกันที่เกิดจากการติดเชื้อในกระแสเลือดหรือการติดเชื้อรุนแรง ไม่ว่าจะโดยการฉีดวัคซีนหรือการปรับทางเภสัชวิทยาของความผิดปกติของระบบภูมิคุ้มกันที่พบในผู้ป่วย PICS",
-    "ที่มา: ภูมิคุ้มกันวิทยาธรรมชาติ, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "Netea และเพื่อนร่วมงานทบทวนการอักเสบเรื้อรัง การกดภูมิคุ้มกัน และกลุ่มอาการแคทาบอลิซึม (PICS) โดยมุ่งเน้นไปที่กลยุทธ์ที่มีศักยภาพในการต่อต้านการเร่งอายุของภูมิคุ้มกันที่เกิดจากการติดเชื้อในกระแสเลือดหรือการติดเชื้อรุนแรง ไม่ว่าจะโดยการฉีดวัคซีนหรือการปรับทางเภสัชวิทยาของความผิดปกติของระบบภูมิคุ้มกันที่พบในผู้ป่วย PICS",
+    "หลักฐานที่เกิดขึ้นใหม่บ่งชี้ถึงความเชื่อมโยงแบบสองทิศทางระหว่างความชราของภูมิคุ้มกันและการติดเชื้อที่รุนแรง เช่น ภาวะติดเชื้อในกระแสเลือด",
+    "การแก่ชราของภูมิคุ้มกันจะเพิ่มความเสี่ยงต่อการติดเชื้อ ในขณะที่การติดเชื้อที่รุนแรงจะเร่งการแก่ชราของภูมิคุ้มกัน",
+    "วงจรที่เลวร้ายนี้ก่อให้เกิดโรคแทรกซ้อนที่เพิ่มขึ้น ลดอายุขัยของสุขภาพ และทำให้เสียชีวิตก่อนวัยอันควร",
+    "หลังจากการฟื้นตัวจากระยะเฉียบพลันของการติดเชื้อในกระแสเลือด ผลลัพธ์ในระยะยาวจะสังเกตได้จากการรวมกันของการกดภูมิคุ้มกันและการอักเสบเรื้อรังทั่วร่างกาย ซึ่งร่วมกันแสดงลักษณะการแก่ชราทางชีวภาพ",
+    "สิ่งนี้มักปรากฏเป็นการติดเชื้อซ้ำหรือทุติยภูมิ และมักอธิบายไว้ภายในฟีโนไทป์ทางคลินิกที่เรียกว่าการอักเสบแบบถาวร การกดภูมิคุ้มกัน และกลุ่มอาการแคทาบอลิซึม (PICS)",
+    "เราเสนอว่าการปรับภูมิคุ้มกันในบริบทของ PICS อาจทำได้สำเร็จอย่างมีประสิทธิภาพผ่านการใช้กลยุทธ์ใหม่ของสารบำบัดที่มีอยู่ซึ่งมีศักยภาพในการต้านการอักเสบและต่อต้านภูมิคุ้มกัน",
+    "ที่มา: ภูมิคุ้มกันวิทยาธรรมชาติ, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Netea and colleagues review persistent inflammation, immunosuppression and catabolism syndrome (PICS), focusing on potential strategies to counteract the acceleration of immune aging induced by sepsis or severe infections, either through vaccination or pharmacological modulation of the immune dysfunction observed in patients with PICS.",
-    "Source: Nature Immunology, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Emerging evidence indicates a bidirectional link between immune aging and severe infections such as sepsis.",
+    "Immune aging increases the risk of infection, while severe infections further accelerate immune aging.",
+    "This vicious cycle contributes to increased complications, reduces health span and causes premature death.",
+    "After recovery from the acute phase of sepsis, long-term outcomes are marked by a combination of immunosuppression and chronic systemic inflammation, which together characterize biological aging.",
+    "This often manifests as recurrent or secondary infections and is commonly described within the clinical phenotype known as persistent inflammation, immunosuppression and catabolism syndrome (PICS).",
+    "We propose that immune modulation in the context of PICS may be effectively achieved through the strategic repurposing of existing therapeutic agents with anti-inflammatory and anti-immunosenescence potential.",
+    "Source: Nature Immunology, 2026-12-11. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "delivering-on-the-promise-of-cancer-vaccines",
@@ -11582,13 +12225,27 @@
    ],
    "points": [
     "ผลลัพธ์ล่าสุดของการทดลองวัคซีน mRNA ชนิดนีโอแอนติเจนเฉพาะบุคคลกำลังช่วยกระตุ้นการบำบัดด้วยภูมิคุ้มกันโรคมะเร็ง แต่ความสำเร็จในการปรับใช้และการขยายวัคซีนรักษาโรคไปยังเนื้องอกประเภทอื่นๆ จะต้องอาศัยข้อมูลมากขึ้นและการสื่อสารที่ชัดเจนกับผู้ป่วย",
-    "ที่มา: ยาธรรมชาติ, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "วัคซีนรักษาโรคถือเป็นจอกศักดิ์สิทธิ์สำหรับการรักษาโรคมะเร็งมายาวนาน",
+    "สิ่งนี้อาจเปลี่ยนแปลงในไม่ช้านี้ด้วยผลลัพธ์เชิงบวกที่เผยแพร่เมื่อเร็วๆ นี้จากการทดลอง INTERpath-001 ระยะที่ 3 แบบจดทะเบียน ซึ่งประเมินวัคซีนนีโอแอนติเจนส่วนบุคคลในผู้ป่วยมะเร็งผิวหนัง",
+    "ในการทดลองนี้ ผู้ป่วยที่มีเนื้องอกผิวหนังระยะ IIB ถึง IV ที่ผ่าตัดออกอย่างสมบูรณ์ ได้รับการสุ่มให้รับออโตยีนภายใน (อินทิสเมอแรน) ซึ่งเป็นวัคซีน mRNA ที่ประกอบด้วยนีโอแอนติเจนเฉพาะผู้ป่วยสูงสุด 34 ราย รวมกับเพมโบรลิซูแมบที่ยับยั้ง anti-PD-1 เทียบกับเพมโบรลิซูแมบเพียงอย่างเดียว",
+    "ทั้งการรอดชีวิตที่ปราศจากการเกิดซ้ำ จุดสิ้นสุดหลักของการทดลอง และการรอดชีวิตที่ปราศจากการแพร่กระจายในระยะไกล ซึ่งเป็นจุดสิ้นสุดรองที่สำคัญ มีความยาวมากกว่าในกลุ่มผสมอย่างมีนัยสำคัญ",
+    "Moderna และเมอร์ค ซึ่งเป็นพันธมิตรด้านการทดลอง วางแผนที่จะยื่นเอกสารตามกฎระเบียบกับสำนักงานคณะกรรมการอาหารและยาของสหรัฐอเมริกา (FDA) ภายในสิ้นปีนี้ โดยอาจได้รับการอนุมัติในปี 2570 เพื่อรอการพิจารณาทบทวน 2",
+    "การทดลอง INTERpath-001 ถือเป็นหลักชัยสำคัญในการพัฒนาวัคซีนรักษาโรค และยังแสดงให้เห็นถึงศักยภาพของเทคโนโลยี mRNA ซึ่งใช้ในวัคซีนป้องกันโควิด-19 ที่มีประสิทธิผล 2 ชนิด",
+    "ที่มา: ยาธรรมชาติ, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Recent results of a personalized neoantigen mRNA vaccine trial are invigorating cancer immunotherapy, but successful deployment and expansion of therapeutic vaccines to other tumor types will require more data and clear communication with patients.",
-    "Source: Nature Medicine, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Therapeutic vaccines have long been a holy grail for the treatment of cancer.",
+    "This may soon change with the recently published positive results from the registrational phase 3 INTerpath-001 trial 1 , which evaluated a personalized neoantigen vaccine in patients with melanoma.",
+    "In this trial, patients with completely resected stage IIB to IV cutaneous melanoma were randomly assigned to receive intismeran autogene (intismeran), an mRNA vaccine containing up to 34 patient-specific neoantigens, combined with the anti-PD-1 inhibitor pembrolizumab versus pembrolizumab alone.",
+    "Both recurrence-free survival, the trial primary endpoint, and distant-metastasis-free survival, a key secondary endpoint, were significantly longer in the combination arm.",
+    "Moderna and its trial partner Merck plan to submit a regulatory filing with the US Food and Drug Administration (FDA) by the end of the year, with potential approval in 2027 pending review 2 .",
+    "The INTerpath-001 trial is a milestone for therapeutic vaccine development, and further illustrates the potential for mRNA technology, which was used in two effective COVID-19 vaccines.",
+    "Source: Nature Medicine, 2026-12-11. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "multiomic-determinants-of-adjuvant-abemaciclib-benefit-in-hr",
@@ -11643,13 +12300,21 @@
    ],
    "points": [
     "Nature Reviews Drug Discovery - ค้นพบวิทยาศาสตร์และการแพทย์ที่ดีที่สุดในโลก | เนเจอร์.คอม",
-    "ที่มา: Nature Reviews Drug Discovery, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "สถาบันมะเร็งและโรคเลือดที่ Cincinnati Children's ขอเชิญผู้สมัครเข้ารับตำแหน่งอาจารย์ในสาขาการบำบัดด้วยเซลล์และภูมิคุ้มกัน",
+    "ตำแหน่งงาน: รองบรรณาธิการหรือบรรณาธิการอาวุโส วิศวกรรมการสื่อสาร สถานที่: เซี่ยงไฮ้ มิลาน และปูเน่ - โมเดลการทำงานแบบผสมผสาน",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "ที่มา: Nature Reviews Drug Discovery, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Nature Reviews Drug Discovery - Discover the world’s best science and medicine | Nature.com",
-    "Source: Nature Reviews Drug Discovery, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+    "The Cancer & Blood Diseases Institute at Cincinnati Children’s invites applications for a faculty position in Cellular & Immune Therapy.",
+    "Job Title: Associate Editor or Senior Editor, Communications Engineering Location: Shanghai, Milan and Pune - Hybrid Working Model.",
+    "Type: Industry news.",
+    "Source: Nature Reviews Drug Discovery, 2026-12-11. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "can-a-healthier-gut-help-fight-cancer-texas",
@@ -11669,13 +12334,27 @@
    ],
    "points": [
     "ลำไส้ที่มีสุขภาพดีสามารถช่วยต่อสู้กับมะเร็งได้หรือไม่? การวิจัยของเท็กซัสเสนอเบาะแส",
-    "ที่มา: Dallas Express, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "แบคทีเรียในลำไส้ของผู้ป่วยมะเร็งสามารถช่วยตัดสินว่าการรักษาทำงานได้ดีเพียงใด?",
+    "นักวิจัยจากศูนย์มะเร็ง MD Anderson แห่งมหาวิทยาลัยเท็กซัสในเมืองฮุสตันมีกำหนดจะนำเสนอข้อค้นพบใหม่เกี่ยวกับความสัมพันธ์ระหว่างจุลินทรีย์ในลำไส้กับความเสี่ยงในการติดเชื้อ หลังจากการรักษาด้วยภูมิคุ้มกันบำบัดด้วยโรคมะเร็งประเภทหนึ่ง",
+    "การนำเสนอนี้เป็นส่วนหนึ่งของการประชุมประจำปีของ American Society of Hematology ซึ่งจะเริ่มต้นในวันเสาร์ที่นิวออร์ลีนส์ ไม่กี่วันหลังจากสหรัฐอเมริกา",
+    "รัฐมนตรีกระทรวงสาธารณสุขและบริการมนุษย์ (HHS) Robert F.",
+    "Kennedy Jr. เรียกประชุมนักวิทยาศาสตร์ที่วอชิงตันเมื่อวันจันทร์เพื่อสำรวจว่าอาหาร เกษตรกรรม และจุลินทรีย์ในลำไส้ส่งผลต่อสุขภาพของมนุษย์อย่างไร ตาม NutraIngredients",
+    "ไมโครไบโอมในลำไส้คือชุมชนของแบคทีเรีย ไวรัส เชื้อรา และจุลินทรีย์อื่นๆ ที่อาศัยอยู่ในระบบทางเดินอาหาร",
+    "ที่มา: Dallas Express, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Can A Healthier Gut Help Fight Cancer? Texas Research Offers Clues.",
-    "Source: Dallas Express, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Could the bacteria in a cancer patient’s gut help determine how well treatment works?",
+    "Researchers from Houston’s University of Texas MD Anderson Cancer Center are scheduled to present new findings on the connection between gut microbes and infection risk after a type of cancer immunotherapy.",
+    "The presentation is part of the American Society of Hematology’s annual meeting, which begins Saturday in New Orleans, days after U.S.",
+    "Health and Human Services (HHS) Secretary Robert F.",
+    "Kennedy Jr. convened scientists in Washington on Monday to explore how food, agriculture, and gut microbes affect human health, per NutraIngredients.",
+    "The gut microbiome is the community of bacteria, viruses, fungi, and other microorganisms living in the digestive tract.",
+    "Source: Dallas Express, 2026-12-11. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "can-an-oral-btk-inhibitor-control-lymphoma-in",
@@ -11695,13 +12374,21 @@
    ],
    "points": [
     "สารยับยั้ง BTK ในช่องปากสามารถควบคุมมะเร็งต่อมน้ำเหลืองในสมองได้หรือไม่?",
-    "ที่มา: ข่าวการค้นพบยา, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวเรื่อง: เซลล์เดนไดรติก, ยารักษามะเร็ง.",
+    "เผยแพร่โดย Drug Discovery News เมื่อวันที่ 11-12-2569",
+    "ที่มา: ข่าวการค้นพบยา, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Can an oral BTK inhibitor control lymphoma in the brain?.",
-    "Source: Drug Discovery News, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Dendritic cell, Cancer drugs.",
+    "Published by Drug Discovery News on 2026-12-11.",
+    "Source: Drug Discovery News, 2026-12-11. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "this-week-in-charts-the-year-in-biotech",
@@ -11722,14 +12409,20 @@
    "points": [
     "การใช้จ่ายในการซื้อกิจการบริษัทพุ่งขึ้นสู่ระดับสูงสุดในรอบ 7 ปีในปี 2569 แม้ว่าจะชะลอตัวในช่วงครึ่งหลังก็ตาม",
     "ในขณะเดียวกัน ความอดทนได้ชำระล้างให้กับบริษัทสตาร์ทอัพที่รอภาวะตกต่ำของภาคส่วนนี้",
-    "ที่มา: BioPharma Dive, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ข้อเสนอ / เงินทุน, วิทยาศาสตร์เพื่อชีวิต",
+    "ที่มา: BioPharma Dive, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown.",
     "Meanwhile, patience paid off for the startups who waited out the sector’s downturn.",
-    "Source: BioPharma Dive, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Deals / funding, Life sciences.",
+    "Source: BioPharma Dive, 2026-12-11. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "stat-biontech-s-deal-with-founders-new-startup",
@@ -11782,16 +12475,22 @@
     "reg"
    ],
    "points": [
-    "Lexicon Pharmaceuticals ประสบปัญหากับผลิตภัณฑ์หลักของบริษัท นั่นคือ sotagliflozin",
-    "เนื้อหาดังกล่าวถูกปฏิเสธโดย FDA สองครั้งในฐานะการรักษาโรคเบาหวานประเภท 1 และแม้ว่าจะได้รับการอนุมัติสำหรับภาวะหัวใจล้มเหลวก็ตาม ...",
-    "ที่มา: Endpoints News, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "เล็กซิคอน ฟาร์มาซูติคอล ประสบปัญหากับผลิตภัณฑ์หลักของบริษัท นั่นคือ โซตากลิโฟลซิน",
+    "สินทรัพย์ถูกปฏิเสธโดย FDA สองครั้งในฐานะการรักษาโรคเบาหวานประเภท 1 และแม้ว่าจะได้รับการอนุมัติสำหรับภาวะหัวใจล้มเหลวก็ตาม ...",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: FDA, กฎระเบียบและการอนุมัติ",
+    "ที่มา: Endpoints News, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Lexicon Pharmaceuticals has had a tricky time with its lead product, sotagliflozin.",
     "The asset was rejected twice by the FDA as a type 1 diabetes therapy, and though it was approved in heart failure, it ...",
-    "Source: Endpoints News, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: FDA, Regulatory & approvals.",
+    "Source: Endpoints News, 2026-12-11. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "fda-grants-fast-track-designation-to-invikafusp-alfa",
@@ -11814,13 +12513,21 @@
    ],
    "points": [
     "FDA อนุมัติ Fast Track ให้กับ Invikafusp Alfa Plus Sacituzumab Govitecan ใน First-Line PD-L1–Low Metastatic TNBC",
-    "ที่มา: OncLive, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ยารักษาโรคมะเร็ง, การบำบัดด้วยภูมิคุ้มกัน, mAb / แบบจำเพาะสองประการ / ADC, FDA, กฎระเบียบและการอนุมัติ",
+    "เผยแพร่โดย OncLive เมื่อวันที่ 11-12-2569",
+    "ที่มา: OncLive, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "FDA Grants Fast Track Designation to Invikafusp Alfa Plus Sacituzumab Govitecan in First-Line PD-L1–Low Metastatic TNBC.",
-    "Source: OncLive, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Cancer drugs, Immunotherapy, mAb / bispecific / ADC, FDA, Regulatory & approvals.",
+    "Published by OncLive on 2026-12-11.",
+    "Source: OncLive, 2026-12-11. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "fda-delays-corcept-s-review-astrazeneca-details-phase",
@@ -11842,14 +12549,20 @@
    "points": [
     "รวมถึงข่าวเกี่ยวกับ Novo และ Santa Ana Bio",
     "FDA ขยายการทบทวน Corcept: หน่วยงานกำกับดูแลจะใช้เวลาพิเศษ 90 วันในการตัดสินใจว่าจะอนุมัติ relacorilant ในภาวะฮอร์โมนคอร์ติซอลสูงหรือไม่ โดยผลักดัน PDUFA ...",
-    "ที่มา: Endpoints News, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "FDA ขยายเวลาการทบทวน Corcept: หน่วยงานกำกับดูแลจะใช้เวลาเพิ่มอีก 90 วันในการ...",
+    "ประเภท: การทดลองทางคลินิก.",
+    "ที่มา: Endpoints News, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Plus, news about Novo and Santa Ana Bio.",
     "FDA extends review for Corcept: Regulators will take an extra 90 days to decide whether to approve relacorilant in hypercortisolism, pushing the PDUFA ...",
-    "Source: Endpoints News, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+    "FDA ex­tends re­view for Cor­cept: Reg­u­la­tors will take an ex­tra 90 days to …",
+    "Type: Clinical trial.",
+    "Source: Endpoints News, 2026-12-11. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "car-t-cell-therapy-in-relapsed-or-refractory",
@@ -11870,13 +12583,21 @@
    ],
    "points": [
     "การบำบัดด้วยทีเซลล์ CAR ในมะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์ที่เกิดซ้ำหรือดื้อต่อการรักษา: การระบุผู้ป่วยที่เหมาะสมในเวลาที่เหมาะสม",
-    "ที่มา: OncLive, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "Shah, MD, MSHP จากวิทยาลัยการแพทย์แห่งวิสคอนซิน และ Caron A.",
+    "Jacobson, MD, MMSc จาก Dana-Farber Cancer Institute อธิบายว่าการรักษามะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์ที่เกิดซ้ำหรือดื้อต่อการเปลี่ยนแปลงมีการเปลี่ยนแปลงอย่างไร",
+    "ประเภท: งานวิจัยที่ตีพิมพ์.",
+    "ที่มา: OncLive, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "CAR T-Cell Therapy in Relapsed or Refractory Follicular Lymphoma: Identifying the Right Patient at the Right Time.",
-    "Source: OncLive, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Shah, MD, MSHP, of the Medical College of Wisconsin, and Caron A.",
+    "Jacobson, MD, MMSc, of Dana-Farber Cancer Institute, describe how treatment of relapsed or refractory follicular lymphoma is changing.",
+    "Type: Published research.",
+    "Source: OncLive, 2026-12-11. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "priothera-gets-90m-for-leukemia-candidate-shelved-by",
@@ -11897,14 +12618,20 @@
    "points": [
     "เทคโนโลยีชีวภาพในดับลินระดมทุนได้อีก 90 ล้านดอลลาร์เพื่อพัฒนายารักษาโรคมะเร็งในเลือดที่ Novartis ใส่ไว้ด้านหลัง",
     "Priothera เปิดตัวเมื่อประมาณหกปีที่แล้วด้วย ...",
-    "ที่มา: Endpoints News, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: งานวิจัยที่ตีพิมพ์.",
+    "หัวเรื่อง: ยารักษาโรคมะเร็ง, วิทยาศาสตร์ชีวภาพ.",
+    "ที่มา: Endpoints News, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "A Dublin-based biotech has raised another $90 million to advance a blood cancer drug that was put on the back burner by Novartis.",
     "Priothera launched about six years ago with a ...",
-    "Source: Endpoints News, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Published research.",
+    "Topics: Cancer drugs, Life sciences.",
+    "Source: Endpoints News, 2026-12-11. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "pain-biotech-with-assets-from-korea-china-aims",
@@ -11926,14 +12653,20 @@
    "points": [
     "เทคโนโลยีชีวภาพเกี่ยวกับความเจ็บปวดจากทีมงานที่รวบรวมผู้เชี่ยวชาญด้านโรคอ้วน Metsera ระดมทุนได้ 195 ล้านดอลลาร์ในรอบ Series A และ B เมื่อวันศุกร์",
     "บริษัทที่ตั้งอยู่ในนิวยอร์ค...",
-    "ที่มา: Endpoints News, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย ข้อเสนอ / เงินทุน GLP-1 / โรคอ้วนและเมแทบอลิซึม",
+    "ที่มา: Endpoints News, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "A pain biotech from the team that put together the obesity specialist Metsera broke cover on Friday with $195 million in funding across Series A and B rounds.",
     "The New York-based company ...",
-    "Source: Endpoints News, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Deals / funding, GLP-1 / obesity & metabolic.",
+    "Source: Endpoints News, 2026-12-11. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "new-medicine-for-rare-progressive-bile-duct-disease",
@@ -11952,13 +12685,27 @@
    ],
    "points": [
     "EMA แนะนำให้อนุญาตการตลาดแบบมีเงื่อนไขในสหภาพยุโรปสำหรับ Yorlivi (กรดโนรูโคลิก) สำหรับการรักษาผู้ใหญ่ที่มีภาวะเส้นโลหิตตีบปฐมภูมิท่อขนาดใหญ่...",
-    "ที่มา: EMA, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "โรคท่อน้ำดีอักเสบปฐมภูมิเป็นโรคอักเสบเรื้อรังที่พบไม่บ่อยของท่อน้ำดี ซึ่งเป็นช่องทางที่นำน้ำดีจากตับไปยังลำไส้เล็ก",
+    "ในผู้ที่เป็นโรค PSC ของท่อขนาดใหญ่ การอักเสบและรอยแผลเป็นอาจทำให้ท่อน้ำดีที่ใหญ่กว่าตีบตัน ทำให้เกิดกรดน้ำดีในตับ",
+    "เมื่อเวลาผ่านไป โรคนี้อาจทำให้เกิดแผลเป็นในตับ และผู้ป่วยอาจจำเป็นต้องปลูกถ่ายตับในที่สุด ซึ่งเป็นวิธีการรักษาเดียวที่ทราบกันว่าสามารถยืดอายุขัยของพวกเขาได้",
+    "Yorlivi มีสารออกฤทธิ์คือกรดโนรูโคลิก ซึ่งเป็นกรดน้ำดีดัดแปลงที่คิดว่าออกฤทธิ์โดยช่วยล้างท่อน้ำดี",
+    "เชื่อกันว่ากรดโนรูโคลิกจะทำปฏิกิริยากับกรดคาร์บอนิกในน้ำดีเพื่อสร้างไบคาร์บอเนต ซึ่งจะช่วยดึงน้ำเข้าไปในน้ำดี และเพิ่มการไหลผ่านท่อ",
+    "ไบคาร์บอเนตอาจป้องกันเยื่อบุท่อน้ำดีจากความเสียหายจากกรดน้ำดี",
+    "ที่มา: EMA, 11-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "EMA has recommended granting a conditional marketing authorisation in the European Union for Yorlivi (norucholic acid) for treating adults with large-duct primary sclerosing…",
-    "Source: EMA, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Primary sclerosing cholangitis is a rare, chronic inflammatory disease of the bile ducts, the channels that carry bile from the liver to the small intestine.",
+    "In people with large-duct PSC, inflammation and scarring can cause narrowing of the larger bile ducts, leading to bile acids building up in the liver.",
+    "Over time, the disease can cause scarring in the liver, and patients may eventually need a liver transplant, which is the only treatment known to extend their lives.",
+    "Yorlivi contains the active substance norucholic acid, a modified bile acid that is thought to work by helping to flush the bile ducts.",
+    "Norucholic acid is thought to react with carbonic acid in the bile to form bicarbonate, which helps draw water into the bile, increasing flow through the ducts.",
+    "The bicarbonate may also protect the lining of the bile ducts from damage by bile acids.",
+    "Source: EMA, 2026-12-11. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "meeting-highlights-from-the-committee-for-medicinal-products",
@@ -12056,13 +12803,27 @@
    ],
    "points": [
     "การทำโปรไฟล์เนื้อเยื่อ Multi-omics เกี่ยวข้องกับการส่งสัญญาณการอักเสบในการก่อมะเร็งปอดในระยะเริ่มแรก ในขณะที่การทดลองระยะที่ 2 จะทดสอบการปิดกั้น IL-1β ในผู้ป่วยที่มีก้อนเนื้อในปอดที่มีความเสี่ยงสูง ผลลัพธ์ที่ได้ร่วมกันชี้ให้เห็นถึงเหตุผลของการสกัดกั้นที่แม่นยำและการตรวจสอบความถูกต้องทางคลินิกแบบควบคุม",
-    "ที่มา: ยาธรรมชาติ, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "นี่คือตัวอย่างเนื้อหาการสมัครสมาชิก เข้าถึงได้ผ่านสถาบันของคุณ",
+    "ราคาอาจต้องเสียภาษีท้องถิ่นซึ่งคำนวณระหว่างการชำระเงิน",
+    "ล., เมรัด, เอ็ม., อังเดร, เอฟ. & ซิทโวเกล, แอล.",
+    "29 , 59–74 https://doi.org/10.1038/s41591-022-02193-4 (2023)",
+    "Lopez-Otin, C., Pietrocola, F., Roiz-Valle, D., Galluzzi, L. & Kroemer, G.",
+    "17, 429–436 https://doi.org/10.1158/1940-6207.CAPR-23-0342 (2024)",
+    "ที่มา: ยาธรรมชาติ, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Multi-omics tissue profiling implicates inflammatory signaling in early lung carcinogenesis, while a phase 2 trial tests IL-1β blockade in patients with high-risk lung nodules; together, the results suggest a rationale for precision interception and controlled clinical validation.",
-    "Source: Nature Medicine, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "This is a preview of subscription content, access via your institution",
+    "Prices may be subject to local taxes which are calculated during checkout",
+    "L., Merad, M., Andre, F. & Zitvogel, L.",
+    "29 , 59–74 https://doi.org/10.1038/s41591-022-02193-4 (2023).",
+    "Lopez-Otin, C., Pietrocola, F., Roiz-Valle, D., Galluzzi, L. & Kroemer, G.",
+    "17 , 429–436 https://doi.org/10.1158/1940-6207.CAPR-23-0342 (2024).",
+    "Source: Nature Medicine, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "il-1-neutralizing-antibody-canakinumab-for-lung-precancer",
@@ -12117,13 +12878,27 @@
    ],
    "points": [
     "ธรรมชาติ - การกลายพันธุ์เพียงครั้งเดียวทำให้เกิดการสื่อสารระหว่างเนื้องอกและสมองซึ่งช่วยให้มะเร็งเติบโตได้",
-    "ที่มา: ธรรมชาติ, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ความดันโลหิตสูงและหัวใจเต้นแรงเป็นเรื่องปกติในผู้ที่เป็นมะเร็ง ซึ่งปัญหาหัวใจและหลอดเลือดมักถูกตำหนิว่าเกิดจากการรักษาหรือการเสียชีวิตโดยรวม",
+    "แต่การศึกษาที่ตีพิมพ์ในวารสาร Science เมื่อวันที่ 10 ธันวาคม ระบุว่าเนื้องอกสามารถทำให้เกิดอาการเหล่านี้ได้ โดยการกลายพันธุ์เพียงครั้งเดียวทำให้เกิดห่วงโซ่ของเหตุการณ์ในเนื้องอก สมอง และร่างกายที่เร่งการเติบโตของมะเร็งด้วย",
+    "ราคาอาจต้องเสียภาษีท้องถิ่นซึ่งคำนวณระหว่างการชำระเงิน",
+    "เนื้องอกหลอกสมองให้ปิดเซลล์ที่ต่อสู้กับมะเร็งได้อย่างไร",
+    "เซลล์มะเร็งได้รับพลังงานเพิ่มขึ้นโดยการขโมยไมโตคอนเดรียจากเส้นประสาท",
+    "หน้าจอ Paralogue เผยให้เห็น RNF19A – RNF19B เป็นตัวยับยั้งภูมิคุ้มกันของเนื้องอกที่ซ้ำซ้อน",
+    "ที่มา: ธรรมชาติ, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Nature - A single mutation sparks tumour–brain communication that helps cancer to grow.",
-    "Source: Nature, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "High blood pressure and a racing heart are common in people with cancer, whose cardiovascular problems are often blamed on treatment or the general toll of the illness.",
+    "But a study published in Science on 10 December suggests that tumours themselves can cause these symptoms, with a single mutation responsible for setting off a chain of events in the tumour, brain and body that also accelerates cancer growth 1 .",
+    "Prices may be subject to local taxes which are calculated during checkout",
+    "How tumours trick the brain into shutting down cancer-fighting cells",
+    "Cancer cells get power boost by stealing mitochondria from nerves",
+    "Paralogue screens reveal RNF19A–RNF19B as redundant suppressors of tumour immunity",
+    "Source: Nature, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "brenetafusp-a-prame-targeting-tcr-bispecific-in-advanced",
@@ -12144,13 +12919,27 @@
    ],
    "points": [
     "โลเปซและเพื่อนร่วมงานแสดงให้เห็นว่า brenetafusp ซึ่งเป็นการบำบัดด้วยตัวรับทีเซลล์แบบจำเพาะคู่ของ ImmTAC ที่กำหนดเป้าหมายด้วย PRAME มีความเป็นพิษที่จัดการได้และมีฤทธิ์ทางคลินิกที่น่าหวังในผู้ป่วยที่เป็นมะเร็งที่แสดงออกถึง PRAME ขั้นสูง",
-    "ที่มา: มะเร็งธรรมชาติ, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "เรารายงานผลลัพธ์จากองค์ประกอบการเพิ่มปริมาณยาแบบ open-label แบบหลายศูนย์ ระยะที่ 1 ของการทดลองระยะ 1/2 ในมนุษย์ครั้งแรก",
+    "ในกลุ่มการบำบัดเดี่ยว ผู้ป่วยที่มีผลบวก HLA-A*02:01 จำนวน 126 รายที่มีเนื้องอกชนิดแข็งขั้นสูงได้รับ brenetafusp 0.3–320 ไมโครกรัมรายสัปดาห์ทางหลอดเลือดดำ",
+    "วัตถุประสงค์หลักคือเพื่อประเมินความปลอดภัยและระบุขนาดยาที่ยอมรับได้สูงสุด (MTD) หรือขนาดยาระยะที่ 2 ที่แนะนำ วัตถุประสงค์รอง ได้แก่ ฤทธิ์ต้านเนื้องอก เภสัชจลนศาสตร์ และเภสัชพลศาสตร์",
+    "การทดลองนี้บรรลุวัตถุประสงค์หลัก โดยเลือกขนาดเป้าหมายที่ 40 และ 160 ไมโครกรัมสำหรับการขยาย ไม่ได้ระบุ MTD",
+    "เหตุการณ์ไม่พึงประสงค์ที่พบบ่อยที่สุดคือกลุ่มอาการปล่อยไซโตไคน์ระดับ 1 หรือ 2 และผื่น ซึ่งสอดคล้องกับกลไก ImmTAC",
+    "ไม่มีการเสียชีวิตที่เกี่ยวข้องกับการรักษา",
+    "ที่มา: มะเร็งธรรมชาติ, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Lopez and colleagues show that brenetafusp, a PRAME-targeting ImmTAC bispecific T cell receptor therapy, has manageable toxicity and promising clinical activity in patients with advanced PRAME-expressing malignancies.",
-    "Source: Nature Cancer, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "We report results from the open-label, multicenter, phase 1 dose-escalation component of a first-in-human phase 1/2 trial.",
+    "In monotherapy cohorts, 126 HLA-A*02:01-positive patients with advanced solid tumors received brenetafusp 0.3–320 μg weekly intravenously.",
+    "The primary objectives were to assess safety and identify the maximum tolerated dose (MTD) or recommended phase 2 dose; secondary objectives included antitumor activity, pharmacokinetics and pharmacodynamics.",
+    "The trial met its primary objective, selecting target doses of 40 and 160 μg for expansion; an MTD was not identified.",
+    "The most common adverse events were grade 1 or 2 cytokine release syndrome and rash, consistent with the ImmTAC mechanism.",
+    "There were no treatment-related deaths.",
+    "Source: Nature Cancer, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "efti-plus-pembrolizumab-holds-17-6-month-median",
@@ -12171,14 +12960,28 @@
     "onc"
    ],
    "points": [
-    "Efti Plus Pembrolizumab มีค่ามัธยฐานการรอดชีวิต 17.6 เดือนในมะเร็งศีรษะและคอที่เป็นลบ PD-L1",
-    "ที่มา: BioPharm International, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "Efti Plus Pembrolizumab มีค่ามัธยฐานการรอดชีวิต 17.6 เดือนด้วยโรคมะเร็งศีรษะและคอที่เป็นลบ PD-L1",
+    "“ผู้ป่วยที่เป็นมะเร็งศีรษะและคอที่เป็นซ้ำหรือระยะลุกลาม โดยมีการแสดงออกของ PD-L1 เป็นลบ ถือเป็นกลุ่มประชากรที่ท้าทายอย่างยิ่งในการรักษา” ซานตาคลอส เอ.",
+    "Kristensen, MD, PhD, โรงพยาบาลมหาวิทยาลัยโคเปนเฮเกน - Rigshospitalet ผู้เขียนคนแรกของบทคัดย่อ TACTI-003",
+    "ผู้ป่วยที่ลงทะเบียนตามรุ่นซึ่งมีเนื้องอกมีคะแนนบวก (CPS) รวมของ PD-L1 ต่ำกว่า 1 ซึ่งหมายความว่าพวกมันแสดง PD-L1 เพียงเล็กน้อยหรือไม่มีเลย ซึ่งเป็นโปรตีนที่ใช้ในการทำนายว่าการรักษาด้วยยาต้าน PD-1 มีแนวโน้มที่จะมีประสิทธิผลหรือไม่¹",
+    "เซลล์เดนไดรต์ซึ่งเป็นเซลล์ที่สร้างแอนติเจนชนิดหนึ่ง ยังเป็นรากฐานของวัคซีนป้องกันมะเร็งเดนไดรต์อีกด้วย",
+    "ในการสัมภาษณ์ทางวิดีโอของ BioPharm International® เกี่ยวกับวิธีที่วัคซีนเหล่านั้นสร้างความทรงจำของภูมิคุ้มกัน Keith L.",
+    "ดร.นัตสัน ศาสตราจารย์ด้านภูมิคุ้มกันวิทยาที่ Mayo Clinic กล่าวว่า \"เราต้องการมีความจำระยะยาว และเรายังคงมองหาวิธีที่ดีที่สุดและแนวปฏิบัติที่ดีที่สุดในการทำเช่นนั้นด้วยแนวทางวัคซีนของเรา\"",
+    "ที่มา: BioPharm International, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Efti Plus Pembrolizumab Holds 17.6-Month Median Survival in PD-L1-Negative Head and Neck Cancer.",
-    "Source: BioPharm International, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "\"Patients with recurrent or metastatic head and neck cancer with negative PD-L1 expression represent a particularly challenging population to treat.\" Claus A.",
+    "Kristensen, MD, PhD, Copenhagen University Hospital - Rigshospitalet, first author of the TACTI-003 abstract",
+    "The cohort enrolled patients whose tumors have a PD-L1 combined positive score (CPS) below 1, meaning they show little or no PD-L1, a protein used to predict whether anti-PD-1 therapy is likely to be effective.¹",
+    "Dendritic cells, one type of antigen-presenting cell, are also the foundation of dendritic cell cancer vaccines.",
+    "In a BioPharm International® video interview on how those vaccines generate immune memory, Keith L.",
+    "Knutson, PhD, professor of immunology at Mayo Clinic, said, \"We want to achieve long-term memory, and we're still looking at best ways and best practices to do that with our vaccine approaches.\"",
+    "Source: BioPharm International, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "voyager-shelves-tau-targeting-alzheimer-s-drug-following",
@@ -12199,13 +13002,21 @@
    ],
    "points": [
     "ยานโวเอเจอร์เก็บยารักษาโรคอัลไซเมอร์ที่มุ่งเป้าไปที่เทาหลังจากผลลัพธ์ที่น่าผิดหวัง",
-    "ที่มา: BioPharma Dive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: การบำบัดด้วยเซลล์และยีน, mAb / แบบจำเพาะคู่ / ADC, ประสาทวิทยา",
+    "เผยแพร่โดย BioPharma Dive เมื่อวันที่ 10-12-2569",
+    "ที่มา: BioPharma Dive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results.",
-    "Source: BioPharma Dive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Cell & gene therapy, mAb / bispecific / ADC, Neurology.",
+    "Published by BioPharma Dive on 2026-12-10.",
+    "Source: BioPharma Dive, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "stat-voyager-therapeutics-alzheimer-s-drug-fails-amid",
@@ -12333,18 +13144,22 @@
     "deal"
    ],
    "points": [
-    "Amber Salzman เคยถูกโจมตีด้วยคำขอพัฒนายาในงานปาร์ตี้ครอบครัวของสามีของเธอ",
+    "Amber Salzman เคยถูกโจมตีด้วยคำขอพัฒนายาในงานปาร์ตี้ครอบครัวของสามีเธอ",
     "ญาติของเขาหลายคนเป็นโรคกล้ามเนื้อเสื่อมบริเวณใบหน้า (FSHD) ซึ่งเป็นโรคสูญเสียกล้ามเนื้อที่ไม่ได้รับการรักษาที่ได้รับการอนุมัติจาก FDA",
     "พวกเขารู้ว่าซัลซ์มานทำงาน...",
-    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "Amber Salzman เคยถูกโจมตีด้วยคำขอพัฒนายาในงานปาร์ตี้ครอบครัวของสามีเธอ",
+    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Amber Salzman used to get bombarded with drug development requests at her husband’s family parties.",
     "Many of his relatives have facioscapulohumeral muscular dystrophy (FSHD), a muscle-wasting disease with no FDA-approved treatments.",
     "They knew Salzman worked ...",
-    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Am­ber Salz­man used to get bom­bard­ed with drug de­vel­op­ment re­quests at her hus­band’s fam­i­ly par­ties.",
+    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal",
@@ -12366,14 +13181,20 @@
    "points": [
     "ผลการศึกษาใหม่ชี้ให้เห็นแก่นักวิเคราะห์บางคนว่าการบำบัดด้วยภูมิต้านตนเองของ Dianthus อาจเหนือกว่ายา Argenx ที่ได้รับการจับตามองอย่างใกล้ชิด",
     "ที่อื่น หุ้นเทคโนโลยีชีวภาพทรุดตัวลง และ GSK ก็ได้ก่อตั้งพันธมิตรทางวิชาการที่สำคัญขึ้น",
-    "ที่มา: BioPharma Dive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ข้อเสนอ / เงินทุน โรคแพ้ภูมิตัวเอง",
+    "ที่มา: BioPharma Dive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine.",
     "Elsewhere, a biotech’s shares collapsed and GSK formed a major academic alliance.",
-    "Source: BioPharma Dive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Deals / funding, Autoimmune disease.",
+    "Source: BioPharma Dive, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "bristol-myers-to-buy-blood-disorder-biotech-halia",
@@ -12392,14 +13213,22 @@
     "cgt"
    ],
    "points": [
-    "การช็อปปิ้งช่วงวันหยุดเต็มไปด้วยความผันผวน และ Big Pharma ก็เติมสินค้าลงในรถเข็นด้วยเช่นกัน",
-    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "การช็อปปิ้งในช่วงวันหยุดเต็มไปด้วยความผันผวน และ Big Pharma ก็เติมสินค้าลงในรถเข็นด้วยเช่นกัน",
+    "บริสตอล ไมเยอร์ส สควิบบ์ กล่าวเมื่อวันพฤหัสบดีว่าจะจ่ายเงิน 1.8 พันล้านดอลลาร์ใน...",
+    "ประเภท: งานวิจัยที่ตีพิมพ์.",
+    "หัวข้อ: CAR-T / การบำบัดด้วยเซลล์, เซลล์และยีนบำบัด",
+    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Holiday shopping is in full swing, and Big Pharma is filling its cart too.",
-    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Bris­tol My­ers Squibb said Thurs­day it will pay $1.8 bil­lion in …",
+    "Type: Published research.",
+    "Topics: CAR-T / cell therapy, Cell & gene therapy.",
+    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "zydus-lifesciences-signs-exclusive-guselkumab-biosimilar-deal",
@@ -12420,13 +13249,27 @@
    ],
    "points": [
     "Zydus Lifesciences ลงนามข้อตกลงพิเศษด้านชีววัตถุคล้ายคลึง guselkumab",
-    "ที่มา: scanx.trade, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "*ภาพนี้สร้างขึ้นโดยใช้ AI เพื่อวัตถุประสงค์ในการอธิบายเท่านั้น",
+    "ข้อตกลงดังกล่าวครอบคลุมถึงใบอนุญาต การผลิต การจัดหา และสิทธิ์ทางการค้า ซึ่งอยู่ระหว่างรอการอนุมัติตามกฎระเบียบ",
+    "ภายใต้เงื่อนไขใหม่ Polpharma Biologics จะจัดการการพัฒนาและการผลิต PB019 ในขณะที่ Zydus จะใช้ประโยชน์จากสถานะเชิงพาณิชย์ที่จัดตั้งขึ้นในอเมริกาเหนือเพื่อทำการตลาด",
+    "Guselkumab เป็นการบำบัดทางชีววิทยาที่มุ่งเป้าไปที่ interleukin-23 ซึ่งใช้สำหรับสภาวะต่างๆ เช่น โรคสะเก็ดเงินจากคราบจุลินทรีย์ โรคข้ออักเสบสะเก็ดเงิน โรคลำไส้ใหญ่บวมเป็นแผล และโรคโครห์น",
+    "Patel กรรมการผู้จัดการของ Zydus Lifesciences Ltd. กล่าวว่าอเมริกาเหนือเป็นศูนย์กลางของความทะเยอทะยานด้านชีววัตถุคล้ายคลึงของพวกเขา",
+    "\"โดยการรวมความแข็งแกร่งด้านการพัฒนาและการผลิตของ Polpharma Biologics เข้ากับการเข้าถึงเชิงพาณิชย์ของ Zydus ในสหรัฐอเมริกาและแคนาดา เรากำลังสร้างความร่วมมือที่ออกแบบมาเพื่อส่งมอบ\" เขากล่าว",
+    "ที่มา: scanx.trade, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Zydus Lifesciences signs exclusive guselkumab biosimilar deal.",
-    "Source: scanx.trade, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "*this image is generated using AI for illustrative purposes only.",
+    "The deal covers licence, manufacture, supply, and commercialisation rights, pending regulatory approvals.",
+    "Under the new terms, Polpharma Biologics will handle the development and manufacturing of PB019, while Zydus will leverage its established commercial presence in North America for marketing.",
+    "Guselkumab is a biologic therapy targeting interleukin-23, used for conditions such as plaque psoriasis, psoriatic arthritis, ulcerative colitis, and Crohn’s disease.",
+    "Patel, Managing Director, Zydus Lifesciences Ltd., stated that North America is central to their biosimilars ambitions.",
+    "\"By combining Polpharma Biologics’ development and manufacturing strength with Zydus’ commercial reach in the US and Canada, we are building a partnership designed to deliver,\" he said.",
+    "Source: scanx.trade, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "working-up-fatigue-during-checkpoint-inhibitor-therapy",
@@ -12446,13 +13289,27 @@
    ],
    "points": [
     "ออกกำลังกายเพื่อคลายความเมื่อยล้าระหว่างการบำบัดด้วยสารยับยั้งเช็คพอยต์",
-    "ที่มา: CancerNetwork, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ในรอบที่ 4 หญิงอายุ 74 ปีที่ได้รับ cosibelimab สำหรับมะเร็งเซลล์สความัสผิวหนังขั้นสูงเฉพาะที่ (CSCC) ไม่มาพบเธอ และพบว่านอนอยู่บนเตียงเกือบทั้งวัน ท้องผูก และคลื่นไส้",
+    "Katherine Butcher, NP-C จาก USC Norris Comprehensive Cancer Center ในลอสแอนเจลิส รัฐแคลิฟอร์เนีย กล่าวว่าข้อกังวลแรกของเธอคือปัญหาฮอร์โมนที่เกี่ยวข้องกับระบบภูมิคุ้มกัน",
+    "ความเหนื่อยล้าจากอาการท้องผูกบ่งบอกว่าต่อมไทรอยด์ทำงานน้อย และความเหนื่อยล้าจากอาการคลื่นไส้บ่งบอกถึงภาวะต่อมหมวกไตไม่เพียงพอ",
+    "สาเหตุที่เป็นไปได้อื่นๆ ได้แก่ โรคโลหิตจาง ภาวะขาดน้ำ ยา โภชนาการที่ไม่ดี การนอนหลับไม่ดี ความเจ็บปวด การติดเชื้อ และการลุกลามของโรค",
+    "อย่างน้อยคนขายเนื้อก็จะติดต่อผู้ป่วยทางโทรศัพท์ แต่อยากจะพาเธอเข้ารับการตรวจและห้องทดลองมากกว่า",
+    "เธอยังต้องการเรียนรู้สิ่งที่ผู้ป่วยสามารถทำได้ในแต่ละวัน รวมถึงว่าเธอกำลังรับประทานอาหารอยู่หรือไม่",
+    "ที่มา: CancerNetwork, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Working Up Fatigue During Checkpoint Inhibitor Therapy.",
-    "Source: CancerNetwork, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "At cycle 4, a 74-year-old woman receiving cosibelimab for locally advanced cutaneous squamous cell carcinoma (CSCC) misses her visit and is found to be in bed most of the day, constipated, and nauseated.",
+    "Katherine Butcher, NP-C, of USC Norris Comprehensive Cancer Center in Los Angeles, California, says her first concern is an immune-related hormone problem.",
+    "Fatigue with constipation suggests an underactive thyroid, and fatigue with nausea suggests adrenal insufficiency.",
+    "Other possible causes include anemia, dehydration, medications, poor nutrition, poor sleep, pain, infection, and disease progression.",
+    "Butcher would at least reach the patient by phone but would prefer to bring her in for an exam and labs.",
+    "She also wants to learn what the patient can do each day, including whether she is eating.",
+    "Source: CancerNetwork, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "trastuzumab-deruxtecan-for-active-brain-metastases-in-her2",
@@ -12552,14 +13409,20 @@
    "points": [
     "Sobi กำลังหันมาใช้เทคโนโลยีชีวภาพ siRNA ที่ได้รับความนิยมในเมืองซูโจว ประเทศจีน เพื่อพัฒนาในด้านโรคหัวใจและเมตาบอลิซึม โรคไต และโลหิตวิทยา",
     "ผู้ผลิตยาสัญชาติสวีเดนรายนี้จ่ายเงินล่วงหน้า 100 ล้านดอลลาร์ให้กับพันธมิตรรายใหม่อย่าง Ribo ...",
-    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "Sobi กำลังหันมาใช้เทคโนโลยีชีวภาพ siRNA ที่ได้รับความนิยมในเมืองซูโจว ประเทศจีน เพื่อพัฒนาในด้านโรคหัวใจและเมตาบอลิซึม โรคไต และโลหิตวิทยา",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Sobi is turning to a popular siRNA biotech in Suzhou, China, for a broad development spree in cardiometabolic diseases, nephrology and hematology.",
     "The Swedish drugmaker is paying $100 million upfront to its new partner Ribo ...",
-    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "So­bi is turn­ing to a pop­u­lar siR­NA biotech in Suzhou, Chi­na, for a broad de­vel­op­ment spree in car­diometa­bol­ic dis­eases, nephrol­o­gy and hema­tol­ogy.",
+    "Type: Industry news.",
+    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "six-takeaways-from-bel-n-garijo-s-pipeline",
@@ -12579,14 +13442,20 @@
    "points": [
     "Belén Garijo ไม่ได้มีอารมณ์อ่อนไหวเกี่ยวกับ Sanofi ที่เธอสืบทอดมาเมื่อเดือนพฤษภาคม เมื่อเธอเข้ามารับตำแหน่ง CEO",
     "การอัปเดตกลยุทธ์ในวันพุธรวมถึงการถอยอย่างเด็ดขาดจากเนื้องอกวิทยาและประสาทวิทยาที่ไม่หายาก โดยกำจัด ...",
-    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "อัพเดตกลยุทธ์ประจำวันพุธ…",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO.",
     "Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ...",
-    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Wednes­day’s strat­e­gy up­date …",
+    "Type: Industry news.",
+    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "sacituzumab-tirumotecan-in-untreated-advanced-triple-negative-breast",
@@ -12646,13 +13515,21 @@
    ],
    "points": [
     "Sac-TMT, Famitinib และ Adjuvant Pembrolizumab พาดหัวข้อมูล TNBC ที่ SABCS 2026 เซสชันทั่วไปที่ 1",
-    "ที่มา: Targeted Oncology, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: การทดลองทางคลินิก.",
+    "หัวข้อ: ยารักษามะเร็ง mAb / bispecificial / ADC",
+    "เผยแพร่โดย Targeted Oncology เมื่อวันที่ 10-12-2569",
+    "ที่มา: Targeted Oncology, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Sac-TMT, Famitinib, and Adjuvant Pembrolizumab Headline TNBC Data at SABCS 2026 General Session 1.",
-    "Source: Targeted Oncology, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Clinical trial.",
+    "Topics: Cancer drugs, mAb / bispecific / ADC.",
+    "Published by Targeted Oncology on 2026-12-10.",
+    "Source: Targeted Oncology, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "ro-secures-up-to-2b-from-general-catalyst",
@@ -12672,15 +13549,21 @@
    ],
    "points": [
     "Ro สตาร์ทอัพด้านเทคโนโลยีด้านสุขภาพได้รับเงินทุนสูงถึง 2 พันล้านดอลลาร์จาก General Catalyst เพื่อขับเคลื่อนการเติบโตของลูกค้า ในขณะที่ธุรกิจ GLP-1 กำลังเฟื่องฟู",
-    "แทนที่จะให้ Ro ล่วงหน้า บริษัทร่วมทุนจะ...",
-    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "แทนที่จะให้เงินก้อนล่วงหน้าแก่ Ro บริษัทร่วมทุนจะ...",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ข้อเสนอ / การระดมทุน, GLP-1 / โรคอ้วนและเมตาบอลิซึม",
+    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Health tech startup Ro has secured up to $2 billion in funding from General Catalyst to drive customer growth, as the GLP-1 business booms.",
     "Instead of giving Ro the sum upfront, the venture firm will ...",
-    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Deals / funding, GLP-1 / obesity & metabolic.",
+    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "partnership-that-delivers-for-customers",
@@ -12700,13 +13583,21 @@
    ],
    "points": [
     "ความร่วมมือที่มอบให้กับลูกค้า",
-    "ที่มา: PharmTech.com, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ไบโอซิมิลาร์ ข้อเสนอ / เงินทุน",
+    "เผยแพร่โดย PharmTech.com เมื่อวันที่ 10-12-2569",
+    "ที่มา: PharmTech.com, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Partnership that Delivers for Customers.",
-    "Source: PharmTech.com, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Biosimilars, Deals / funding.",
+    "Published by PharmTech.com on 2026-12-10.",
+    "Source: PharmTech.com, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "neoadjuvant-famitinib-plus-camrelizumab-chemo-improves-pcr-rate",
@@ -12726,13 +13617,21 @@
    ],
    "points": [
     "Neoadjuvant Famitinib Plus Camrelizumab/Chemo ปรับปรุงอัตรา pCR ใน TNBC ระยะ II/III",
-    "ที่มา: OncLive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ยารักษามะเร็ง mAb / bispecificial / ADC",
+    "เผยแพร่โดย OncLive เมื่อวันที่ 10-12-2569",
+    "ที่มา: OncLive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Neoadjuvant Famitinib Plus Camrelizumab/Chemo Improves pCR Rate in Stage II/III TNBC.",
-    "Source: OncLive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Cancer drugs, mAb / bispecific / ADC.",
+    "Published by OncLive on 2026-12-10.",
+    "Source: OncLive, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "keynote-b49-analyses-identify-pd-l1-positive-hr",
@@ -12752,14 +13651,22 @@
     "mab"
    ],
    "points": [
-    "KEYNOTE-B49 วิเคราะห์ระบุ PD-L1–Positive HR+/HER2– กลุ่มย่อยมะเร็งเต้านมที่ได้รับประโยชน์จาก PFS มากกว่าจากเคมีบำบัด Pembrolizumab Plus",
-    "ที่มา: OncLive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "KEYNOTE-B49 การวิเคราะห์ระบุ PD-L1–Positive HR+/HER2– กลุ่มย่อยมะเร็งเต้านมที่ได้รับประโยชน์จาก PFS มากกว่าจากเคมีบำบัด Pembrolizumab Plus",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ยารักษามะเร็ง, ภูมิคุ้มกันบำบัด, mAb / biSpecific / ADC",
+    "เผยแพร่โดย OncLive เมื่อวันที่ 10-12-2569",
+    "ที่มา: OncLive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "KEYNOTE-B49 Analyses Identify PD-L1–Positive HR+/HER2– Breast Cancer Subgroups With Greater PFS Benefit From Pembrolizumab Plus Chemotherapy.",
-    "Source: OncLive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Cancer drugs, Immunotherapy, mAb / bispecific / ADC.",
+    "Published by OncLive on 2026-12-10.",
+    "Source: OncLive, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "intact-mitochondrial-transfer-drives-metabolic-remodeling-and-improves",
@@ -12816,13 +13723,21 @@
    ],
    "points": [
     "การถกเถียงที่สร้างความแตกแยกตลอดทั้งปีว่าสหรัฐฯ ควรจำกัดข้อตกลงกับบริษัทเทคโนโลยีชีวภาพของจีนหรือไม่ จบลงด้วยกระแสการต่อต้านจากบริษัทยา กลุ่มการค้า และนักลงทุนต่อแผนของฝ่ายบริหารของทรัมป์",
-    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "การถกเถียงที่สร้างความแตกแยกตลอดทั้งปีว่าสหรัฐฯ ควรจำกัดข้อตกลงกับบริษัทเทคโนโลยีชีวภาพของจีนหรือไม่ จบลงด้วยการตอบโต้จากบริษัทยาในที่สาธารณะ …",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวเรื่อง: วิทยาศาสตร์เพื่อชีวิต.",
+    "ที่มา: Endpoints News, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "A divisive, yearlong debate over whether the US should restrict deals with Chinese biotech companies culminated in a wave of public pushback from pharmaceutical companies, trade groups and investors to the Trump administration's plans.",
-    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "A di­vi­sive, year­long de­bate over whether the US should re­strict deals with Chi­nese biotech com­pa­nies cul­mi­nat­ed in a wave of pub­lic push­back from phar­ma­ceu­ti­cal com­pa­nies …",
+    "Type: Industry news.",
+    "Topics: Life sciences.",
+    "Source: Endpoints News, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "dr-sharma-on-til-and-mri-adapted-neoadjuvant",
@@ -12843,13 +13758,21 @@
    ],
    "points": [
     "ดร. ชาร์มาเกี่ยวกับการบำบัดด้วยเคมีบำบัด Neoadjuvant แบบ TIL และ MRI ใน TNBC",
-    "ที่มา: OncLive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ยารักษามะเร็ง เซลล์และยีนบำบัด ภูมิคุ้มกันบำบัด",
+    "เผยแพร่โดย OncLive เมื่อวันที่ 10-12-2569",
+    "ที่มา: OncLive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Dr Sharma on TIL- and MRI-Adapted Neoadjuvant Chemoimmunotherapy in TNBC.",
-    "Source: OncLive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Cancer drugs, Cell & gene therapy, Immunotherapy.",
+    "Published by OncLive on 2026-12-10.",
+    "Source: OncLive, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "dr-pusztai-on-adjuvant-pembrolizumab-in-residual-tnbc",
@@ -12869,13 +13792,21 @@
    ],
    "points": [
     "ดร. Pusztai เรื่อง Adjuvant Pembrolizumab ใน TNBC ที่เหลือหลังจากเคมีบำบัด Neoadjuvant",
-    "ที่มา: OncLive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ยารักษามะเร็ง mAb / bispecificial / ADC",
+    "เผยแพร่โดย OncLive เมื่อวันที่ 10-12-2569",
+    "ที่มา: OncLive, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Dr Pusztai on Adjuvant Pembrolizumab in Residual TNBC After Neoadjuvant Chemotherapy.",
-    "Source: OncLive, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Cancer drugs, mAb / bispecific / ADC.",
+    "Published by OncLive on 2026-12-10.",
+    "Source: OncLive, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "depth-of-lymphodepletion-measured-by-il-15-as",
@@ -12934,13 +13865,21 @@
    ],
    "points": [
     "ฟันเฟืองของ COINS เติบโตขึ้นเมื่อเทคโนโลยีชีวภาพเตือนถึงการสูญเสียล้านล้านดอลลาร์",
-    "ที่มา: ข่าว BioWorld, 10-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย ข้อเสนอ / เงินทุน",
+    "เผยแพร่โดย BioWorld News เมื่อวันที่ 10-12-2569",
+    "ที่มา: ข่าว BioWorld, 10-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "COINS backlash grows as biotech warns of trillion-dollar losses.",
-    "Source: BioWorld News, 2026-12-10. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Deals / funding.",
+    "Published by BioWorld News on 2026-12-10.",
+    "Source: BioWorld News, 2026-12-10. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "teaching-the-immune-system-to-stop-breast-cancer",
@@ -12961,13 +13900,21 @@
    ],
    "points": [
     "การสอนระบบภูมิคุ้มกันให้หยุดมะเร็งเต้านมก่อนที่จะเริ่ม - กลยุทธ์วัคซีนสืบสวน 3 ประการที่กำลังจะเกิดขึ้นที่ SABCS 2026",
-    "ที่มา: Onco'Zine, 09-12-2026 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: เซลล์เดนไดรติก, ยารักษามะเร็ง, วัคซีน",
+    "เผยแพร่โดย Onco'Zine เมื่อวันที่ 12-09-2026",
+    "ที่มา: Onco'Zine, 09-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Teaching the Immune System to Stop Breast Cancer Before It Starts - Three Investigational Vaccine Strategies Taking Center Stage at SABCS 2026.",
-    "Source: Onco'Zine, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Dendritic cell, Cancer drugs, Vaccines.",
+    "Published by Onco'Zine on 2026-12-09.",
+    "Source: Onco'Zine, 2026-12-09. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "source-bio-raises-38m-to-reverse-liver-fibrosis",
@@ -12988,14 +13935,20 @@
    "points": [
     "ยีนบำบัดมีรากฐานมาจากโรคที่หายาก แต่การเริ่มต้นล่าสุดในด้านยาที่ทำเพียงครั้งเดียวกำลังมุ่งเป้าไปที่ไวรัสที่ได้รับการออกแบบทางวิศวกรรมไปที่ภาวะตับทั่วไปที่เรียกว่า MASH",
     "Source Bio เปิดตัวเมื่อวันพุธด้วย ...",
-    "ที่มา: Endpoints News, 09-12-2026 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: เซลล์และยีนบำบัด ข้อเสนอ / เงินทุน",
+    "ที่มา: Endpoints News, 09-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Gene therapy’s roots are in rare disease, but the latest startup in the field of one-and-done medicines is aiming its engineered viruses at a common liver condition known as MASH.",
     "Source Bio launched Wednesday with ...",
-    "Source: Endpoints News, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Cell & gene therapy, Deals / funding.",
+    "Source: Endpoints News, 2026-12-09. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "sanofi-gives-up-on-nurix-s-stat6-work",
@@ -13016,14 +13969,20 @@
    "points": [
     "พร้อมข่าวสารเกี่ยวกับ GSK, MBX Biosciences, Clywedog Therapeutics, Pheno Therapeutics และ Amatica Health",
     "Sanofi ยกเลิก STAT6 ของ Nurix Therapeutics: ร้านขายยาฝรั่งเศส ซึ่งปัจจุบันดำเนินการผ่านการเข้าซื้อกิจการในอุตสาหกรรมที่ใหญ่ที่สุดในรอบ 3.5 ปี",
-    "ที่มา: Endpoints News, 09-12-2026 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ข้อเสนอ / เงินทุน, วิทยาศาสตร์เพื่อชีวิต",
+    "ที่มา: Endpoints News, 09-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Plus news about GSK, MBX Biosciences, Clywedog Therapeutics, Pheno Therapeutics and Amatica Health.",
     "Sanofi ditches Nurix Therapeutics’ STAT6: The French pharma, currently working through the largest industry acquisition in 3.5 years, is",
-    "Source: Endpoints News, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Deals / funding, Life sciences.",
+    "Source: Endpoints News, 2026-12-09. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "sanofi-cuts-down-drug-pipeline-in-an-r",
@@ -13041,14 +14000,22 @@
     "lifesci"
    ],
    "points": [
-    "บริษัทกำลังตัดทอนการวิจัยทางคลินิกประมาณหนึ่งในห้า และจะไม่ดำเนินการลงทุนใหม่ในโรคทางสมองทั่วไป และวางแผนที่จะเร่งการทำข้อตกลงในจีน ผู้บริหารกล่าวกับนักวิเคราะห์วอลล์สตรีทเมื่อวันพุธ",
-    "ที่มา: BioPharma Dive, 09-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "บริษัทกำลังลดการวิจัยทางคลินิกประมาณหนึ่งในห้า และจะไม่ดำเนินการลงทุนใหม่ในโรคทางสมองทั่วไป และวางแผนที่จะเร่งการทำข้อตกลงในจีน ผู้บริหารกล่าวกับนักวิเคราะห์วอลล์สตรีทเมื่อวันพุธ",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวเรื่อง: วิทยาศาสตร์เพื่อชีวิต.",
+    "เผยแพร่โดย BioPharma Dive เมื่อวันที่ 09-12-2026",
+    "ที่มา: BioPharma Dive, 09-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
-    "Source: BioPharma Dive, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: Life sciences.",
+    "Published by BioPharma Dive on 2026-12-09.",
+    "Source: BioPharma Dive, 2026-12-09. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "sanofi-cuts-16-assets-in-major-r-d",
@@ -13069,14 +14036,20 @@
    "points": [
     "ซีอีโอคนใหม่ของ Sanofi สร้างชื่อเสียงอย่างรวดเร็วและจริงจัง",
     "ผู้ผลิตยาชาวฝรั่งเศสภายใต้ Belén Garijo กำลังปรับแต่งเครื่องมือการวิจัยและพัฒนา โดยลดสินทรัพย์ไปป์ไลน์ 16 จาก 77 รายการในปีนี้ เนื่องจากหดตัวเหลือน้อยลง ...",
-    "ที่มา: Endpoints News, 09-12-2026 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ผู้ผลิตยาชาวฝรั่งเศสภายใต้การดูแลของ Belén Garijo กำลังปรับแต่งอุปกรณ์การวิจัยและพัฒนา โดยเฉือนไป 16 จาก 77 …",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "ที่มา: Endpoints News, 09-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Sanofi's new CEO is swiftly and aggressively making her mark.",
     "The French drugmaker under Belén Garijo is fine-tuning its R&D apparatus, slashing 16 of 77 pipeline assets this year as it shrinks to fewer therapeutic ...",
-    "Source: Endpoints News, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+    "The French drug­mak­er un­der Belén Gar­i­jo is fine-tun­ing its R&D ap­pa­ra­tus, slash­ing 16 of 77 …",
+    "Type: Industry news.",
+    "Source: Endpoints News, 2026-12-09. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "roche-progentos-ms",
@@ -13131,13 +14104,27 @@
    ],
    "points": [
     "ข้อตกลงทางชีวภาพ PB019 ลงนามสำหรับสหรัฐอเมริกาและแคนาดา",
-    "ที่มา: Urban Acres, 2026-12-09 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "การรักษาที่เสนอนี้ยังคงอยู่ในระหว่างการตรวจสอบ และจะต้องได้รับการอนุมัติตามกฎระเบียบก่อนจึงจะสามารถวางตลาดได้",
+    "ภายใต้ข้อตกลงดังกล่าว ซึ่งดำเนินการผ่านบริษัทในเครือ Zydus Lifesciences Global FZE ที่ Zydus Lifesciences เป็นเจ้าของแต่เพียงผู้เดียว Polpharma Biologics จะพัฒนาและผลิต PB019",
+    "Zydus จะถือครองสิทธิ์เชิงพาณิชย์แต่เพียงผู้เดียวสำหรับตลาดอเมริกาเหนือทั้งสองแห่ง ตามเอกสารกำกับดูแลของบริษัทที่อ้างถึงโดย PTI",
+    "Guselkumab ได้รับการอนุมัติในสหรัฐอเมริกาสำหรับโรคสะเก็ดเงินจากคราบจุลินทรีย์ โรคข้ออักเสบสะเก็ดเงิน โรคลำไส้ใหญ่บวมเป็นแผล และโรคโครห์น",
+    "ข้อตกลงดังกล่าวไม่ได้กำหนดไว้เองว่า PB019 เทียบเท่าทางคลินิกหรือสามารถใช้แทนกันได้กับผลิตภัณฑ์อ้างอิง",
+    "การตัดสินใจเหล่านั้น รวมถึงการอนุมัติและเงื่อนไขการใช้งานใดๆ จะขึ้นอยู่กับการตรวจสอบตามกฎระเบียบที่เกี่ยวข้อง",
+    "ที่มา: Urban Acres, 2026-12-09 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "PB019 biosimilar deal signed for US and Canada.",
-    "Source: Urban Acres, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+    "The proposed treatment remains investigational and will require regulatory approval before it can be marketed.",
+    "Under the agreement, executed through Zydus Lifesciences’ wholly owned subsidiary Zydus Lifesciences Global FZE, Polpharma Biologics will develop and manufacture PB019.",
+    "Zydus will hold exclusive commercialisation rights for the two North American markets, according to the company’s regulatory filing cited by PTI.",
+    "Guselkumab is approved in the US for plaque psoriasis, psoriatic arthritis, ulcerative colitis and Crohn’s disease.",
+    "The agreement does not itself establish that PB019 is clinically equivalent to, or interchangeable with, the reference product.",
+    "Those determinations, along with approval and any conditions of use, will depend on the applicable regulatory review.",
+    "Source: Urban Acres, 2026-12-09. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "merck-kelun-s-adc-sac-tmt-looks-to",
@@ -13158,13 +14145,21 @@
    ],
    "points": [
     "Merck ซึ่งเป็น ADC sac-TMT ของ Kelun มีเป้าหมายที่จะท้าทาย AZ และ Gilead ในมะเร็งเต้านมที่มีผลลบสามเท่าบรรทัดแรก",
-    "ที่มา: Fierce Pharma, 09-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: mAb / biความจำเพาะ / ADC, รังสีใหม่, ยารักษามะเร็ง",
+    "เผยแพร่โดย Fierce Pharma เมื่อวันที่ 09-12-2026",
+    "ที่มา: Fierce Pharma, 09-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Merck, Kelun’s ADC sac-TMT looks to challenge AZ, Gilead in first-line triple-negative breast cancer.",
-    "Source: Fierce Pharma, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: mAb / bispecific / ADC, New modalities, Cancer drugs.",
+    "Published by Fierce Pharma on 2026-12-09.",
+    "Source: Fierce Pharma, 2026-12-09. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "exclusive-siddhartha-mukherjee-steps-down-as-manas-ceo",
@@ -13184,16 +14179,22 @@
     "ai"
    ],
    "points": [
-    "แนวคิดสำหรับ Manas AI เกิดขึ้นจากการสนทนาระหว่างรับประทานอาหารค่ำระหว่างแพทย์-นักวิทยาศาสตร์ Siddhartha Mukherjee และเศรษฐีพันล้านด้านเทคโนโลยี Reid Hoffman",
+    "แนวคิดสำหรับ Manas AI เกิดขึ้นจากการสนทนาระหว่างอาหารค่ำระหว่างแพทย์-นักวิทยาศาสตร์ Siddhartha Mukherjee และมหาเศรษฐีด้านเทคโนโลยี Reid Hoffman",
     "Mukherjee นักเขียนชีวประวัติโรคมะเร็งและผู้ประกอบการด้านเทคโนโลยีชีวภาพเจ้าของรางวัลพูลิตเซอร์ ตกลงที่จะก้าวเข้าสู่ ...",
-    "ที่มา: Endpoints News, 09-12-2026 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "แนวคิดสำหรับ Manas AI เกิดขึ้นจากการสนทนาระหว่างอาหารค่ำระหว่างแพทย์-นักวิทยาศาสตร์ Siddhartha Mukherjee และมหาเศรษฐีด้านเทคโนโลยี Reid Hoffman",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "ที่มา: Endpoints News, 09-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "The idea for Manas AI emerged out of dinner conversations between physician-scientist Siddhartha Mukherjee and tech billionaire Reid Hoffman.",
     "Mukherjee, the Pulitzer Prize-winning biographer of cancer and serial biotech entrepreneur, then agreed to step into ...",
-    "Source: Endpoints News, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+    "The idea for Man­as AI emerged out of din­ner con­ver­sa­tions be­tween physi­cian-sci­en­tist Sid­dhartha Mukher­jee and tech bil­lion­aire Reid Hoff­man.",
+    "Type: Industry news.",
+    "Source: Endpoints News, 2026-12-09. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "enara-raises-117m-via-big-pharma-backed-series",
@@ -13214,13 +14215,21 @@
    ],
    "points": [
     "Enara ระดมทุน 117 ล้านดอลลาร์ผ่านซีรีส์ C ที่ได้รับการสนับสนุนจาก Big Pharma เพื่อนำ TCE แบบเฉพาะเจาะจงเข้าสู่คลินิก",
-    "ที่มา: Fierce Biotech, 09-12-2026 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: mAb / bispecial / ADC, รูปแบบใหม่, ข้อตกลง / การจัดหาเงินทุน",
+    "เผยแพร่โดย Fierce Biotech เมื่อวันที่ 2026-12-09",
+    "ที่มา: Fierce Biotech, 09-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Enara raises $117M via Big Pharma-backed series C to take bispecific TCE into clinic.",
-    "Source: Fierce Biotech, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+    "Type: Industry news.",
+    "Topics: mAb / bispecific / ADC, New modalities, Deals / funding.",
+    "Published by Fierce Biotech on 2026-12-09.",
+    "Source: Fierce Biotech, 2026-12-09. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "enara-ena101-series-c",
@@ -13279,14 +14288,28 @@
     "patent"
    ],
    "points": [
-    "การต่อสู้ด้านสิทธิบัตรทางชีวภาพจบลงด้วยวันเปิดตัว และแอมเจนถือหนึ่งรายการสำหรับ Opdivo",
-    "ที่มา: ควอนติสโนว์, 09-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "การต่อสู้ด้านสิทธิบัตรทางชีวภาพสิ้นสุดลงด้วยวันเปิดตัว และแอมเจนถือหนึ่งรายการสำหรับ Opdivo",
+    "เป็นเวลาหลายปีที่ฉันวางไบโอซิมิลาร์ไว้ที่ด้านต้นทุนของบัญชีแยกประเภทของผู้ผลิตยา และฤดูใบไม้ร่วงนี้ แอมเจนก็ปรากฏตัวขึ้นอีกด้านหนึ่ง",
+    "คณะกรรมการของ AMGN ประกาศจ่ายเงินปันผลไตรมาสสี่ที่ 2.52 ดอลลาร์ต่อหุ้น จ่ายวันที่ 11 ธันวาคม",
+    "แอมเจนรายงานไตรมาสที่สามหลังจากปิดตลาด และ 10-Q ตามมาในเช้าวันรุ่งขึ้น",
+    "รายรับอยู่ที่ 10.4 พันล้านดอลลาร์",
+    "รายได้จากการดำเนินงานอยู่ที่ 3.7 พันล้านดอลลาร์ ซึ่งสูงที่สุดในบรรดาไตรมาสใดๆ ในรอบสองปีที่รายงานทางการเงิน",
+    "แอมเจนตกลงร่วมกับบริสตอล-ไมเยอร์ส สควิบบ์ (BMY) และโอโน่เหนือ ABP 206 ซึ่งมีความคล้ายคลึงกับ Opdivo",
+    "ที่มา: ควอนติสโนว์, 09-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Biologic patent fights now end with a launch date, and Amgen holds one for Opdivo.",
-    "Source: Quantisnow, 2026-12-09. Summary taken from the source's own text and machine translated; open the original for full details."
+    "For years I put biosimilars on the cost side of a drugmaker's ledger, and this autumn Amgen showed up on the other side.",
+    "The board of AMGN declared a fourth-quarter dividend of $2.52 a share, payable December 11.",
+    "Amgen reported its third quarter after the close, and the 10-Q followed the next morning.",
+    "Revenue was $10.4 billion.",
+    "Operating income was $3.7 billion , the highest of any quarter on the filed financials going back two years.",
+    "Amgen settled with Bristol-Myers Squibb ( BMY ) and Ono over ABP 206, its biosimilar to Opdivo.",
+    "Source: Quantisnow, 2026-12-09. Summary taken from the source's own text; open the original for full details."
    ],
-   "auto": true
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-22"
   },
   {
    "id": "a-gene-therapy-biotech-debuts-with-a-mash",

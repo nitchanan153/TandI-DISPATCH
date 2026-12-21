@@ -1,7 +1,7 @@
 {
- "run": "2026-12-21T09:43:19+07:00",
+ "run": "2026-12-22T00:53:42+07:00",
  "slot": "07:00",
- "since": "2026-12-20T09:43+07:00",
+ "since": "2026-12-20T19:00+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -10,23 +10,23 @@
   },
   "EMA": {
    "ok": true,
-   "entries": 15,
-   "kept": 0
+   "entries": 16,
+   "kept": 1
   },
   "BioPharma Dive": {
    "ok": true,
    "entries": 10,
-   "kept": 0
+   "kept": 4
   },
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 0
+   "kept": 11
   },
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 0
+   "kept": 1
   },
   "BioSpace": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 31,
-   "kept": 1
+   "entries": 44,
+   "kept": 16
   },
   "Google News: oncology": {
    "ok": true,
-   "entries": 82,
-   "kept": 6
+   "entries": 76,
+   "kept": 24
   },
   "Google News: CGT": {
    "ok": true,
@@ -49,13 +49,14 @@
    "kept": 0
   },
   "Google News: manufacturing": {
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "entries": 4,
+   "kept": 0
   },
   "Nature": {
    "ok": true,
    "entries": 75,
-   "kept": 1
+   "kept": 2
   },
   "Nature Biotechnology": {
    "ok": true,
@@ -75,7 +76,7 @@
   "Nature Cancer": {
    "ok": true,
    "entries": 8,
-   "kept": 0
+   "kept": 8
   },
   "Nature Immunology": {
    "ok": true,
@@ -85,52 +86,52 @@
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 0
+   "kept": 6
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 7,
-   "kept": 0
+   "entries": 19,
+   "kept": 12
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 5,
-   "kept": 1
+   "entries": 18,
+   "kept": 16
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 5,
-   "kept": 3
+   "entries": 4,
+   "kept": 2
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 22,
-   "kept": 15
+   "entries": 50,
+   "kept": 23
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 14
+   "kept": 59
   },
   "Google News: AI drug discovery": {
    "ok": true,
-   "entries": 10,
-   "kept": 1
+   "entries": 8,
+   "kept": 4
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 46,
-   "kept": 4
+   "entries": 50,
+   "kept": 30
   },
   "Google News: neuro": {
    "ok": true,
    "entries": 49,
-   "kept": 7
+   "kept": 37
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 76,
-   "kept": 7
+   "entries": 31,
+   "kept": 10
   },
   "Google News: Thai pharma": {
    "ok": true,
@@ -139,8 +140,8 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 18,
-   "kept": 1
+   "entries": 29,
+   "kept": 10
   },
   "PharmaTimes": {
    "ok": true,
@@ -155,22 +156,22 @@
   "MHRA": {
    "ok": true,
    "entries": 20,
-   "kept": 0
+   "kept": 4
   },
   "Google News: European Pharmaceutical Review": {
    "ok": true,
-   "entries": 8,
+   "entries": 5,
    "kept": 0
   },
   "Google News: BioCentury China": {
    "ok": true,
-   "entries": 2,
+   "entries": 1,
    "kept": 0
   },
   "Google News: PharmaShots": {
    "ok": true,
-   "entries": 12,
-   "kept": 0
+   "entries": 15,
+   "kept": 8
   },
   "Google News: Yicai Global": {
    "ok": true,
@@ -179,73 +180,73 @@
   },
   "Google News: NMPA / CDE": {
    "ok": true,
-   "entries": 3,
-   "kept": 2
+   "entries": 9,
+   "kept": 6
   },
   "Google News: Nikkei Asia": {
    "ok": true,
-   "entries": 4,
-   "kept": 0
+   "entries": 8,
+   "kept": 2
   },
   "Google News: PMDA": {
    "ok": true,
-   "entries": 8,
-   "kept": 0
+   "entries": 9,
+   "kept": 3
   },
   "Korea Biomedical Review": {
    "ok": true,
    "entries": 50,
-   "kept": 5
+   "kept": 14
   },
   "Google News: BioSpectrum Asia": {
    "ok": true,
-   "entries": 8,
-   "kept": 0
+   "entries": 11,
+   "kept": 5
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 60,
-   "kept": 10
+   "entries": 65,
+   "kept": 6
   },
   "Google News: Express Pharma": {
    "ok": true,
-   "entries": 10,
-   "kept": 0
+   "entries": 15,
+   "kept": 4
   },
   "Google News: Thai FDA": {
    "ok": true,
-   "entries": 48,
-   "kept": 5
+   "entries": 29,
+   "kept": 6
   },
   "Google News: NSTDA / BIOTEC": {
    "ok": true,
-   "entries": 5,
-   "kept": 0
+   "entries": 6,
+   "kept": 2
   },
   "Google News: Prachachat health": {
    "ok": true,
-   "entries": 72,
+   "entries": 40,
    "kept": 0
   },
   "Google News: GlobeNewswire": {
    "ok": true,
    "entries": 100,
-   "kept": 1
+   "kept": 32
   },
   "Google News: Business Wire": {
    "ok": true,
-   "entries": 24,
-   "kept": 0
+   "entries": 27,
+   "kept": 6
   },
   "medRxiv: oncology": {
    "ok": true,
    "entries": 30,
-   "kept": 5
+   "kept": 6
   },
   "bioRxiv: immunology": {
    "ok": true,
    "entries": 30,
-   "kept": 21
+   "kept": 22
   },
   "bioRxiv: cancer biology": {
    "ok": true,
@@ -254,18 +255,18 @@
   },
   "PubMed: car-t": {
    "ok": true,
-   "entries": 5,
-   "kept": 4
+   "entries": 2,
+   "kept": 2
   },
   "PubMed: dc": {
    "ok": true,
-   "entries": 1,
-   "kept": 1
+   "entries": 0,
+   "kept": 0
   },
   "PubMed: modality": {
    "ok": true,
-   "entries": 3,
-   "kept": 3
+   "entries": 1,
+   "kept": 1
   },
   "PubMed: probio": {
    "ok": true,
@@ -284,32 +285,40 @@
   }
  },
  "regions": {
-  "th": 1,
-  "cn": 1
+  "eu": 2,
+  "jpkr": 2,
+  "cn": 2,
+  "in": 2,
+  "th": 2
  },
- "backfilled": 150,
- "thin_left": 67,
+ "backfilled": 65,
+ "thin_left": 2,
  "translator": "machine",
- "candidates": 147,
+ "candidates": 430,
  "added": 16,
- "translation_failures": 6,
+ "translation_failures": 0,
  "new_ids": [
-  "the-fda-wishes-you-a-happy-new-year",
-  "top-value-biotechs-to-accumulate-in-2027",
-  "mastering-latin-america-s-supply-chains-to-unlock",
-  "fda-approves-glemway-a-new-weekly-weight-loss",
-  "jenny-mccarthy-says-she-almost-became-permanently-deaf",
-  "new-data-2026-on-renting-buying-or-financing",
-  "alzheimer-s-can-hide-behind-clear-thinking-researcher",
-  "wegovy-vs-ozempic-how-are-they-different",
-  "nurix-therapeutics-reports-83-cll-response-rate-eyes",
-  "unanswered-questions-and-emerging-directions-for-glp-1",
-  "enema-fmt-reshaped-gut-microbes-in-preterm-mice",
-  "kale-for-immune-support-how-beta-carotene-antioxidants",
-  "milk-derived-bacterium-shows-probiotic-traits-in-laboratory",
-  "a-review-sets-a-causal-ladder-for-microbiome",
-  "moving-beyond-microbial-diversity-what-s-next-for",
-  "fiber-benefits-gut-health-beyond-fermentation-microbiome-shapes"
+  "trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement",
+  "guidance-covid-19-test-validation-approved-products",
+  "mounjaro-use-for-weight-loss-poses-life-threatening",
+  "nmpa-issues-dec-21-2026-clinical-trial-approval",
+  "baiyunshan-s-wanglaoji-pharmaceutical-wins-china-nmpa-approval",
+  "united-states-drug-delivery-infusion-system-market-faces",
+  "bsv-signs-agreement-with-immunoact-to-commercialise-car",
+  "korean-biotech-aribio-signs-global-rights-deal-for",
+  "watch-3-innovations-for-dental-care-created-by",
+  "dr-reddy-s-receives-fda-complete-response-letter",
+  "ipsen-adds-corellia-to-blood-cancer-dealmaking-in",
+  "novartis-immune-drug-inherited-in-buyout-deal-stumbles",
+  "abbvie-expands-its-obesity-pipeline-with-a-150m",
+  "amgen-leans-heavily-into-sirnas-with-major-souffl",
+  "astrazeneca-ends-silence-partnership-cure-ventures-second-fund",
+  "fda-unveils-new-way-to-speed-drug-trials"
  ],
- "removed_off_topic": []
+ "removed_off_topic": [
+  "fda-approves-glemway-a-new-weekly-weight-loss",
+  "new-data-2026-on-renting-buying-or-financing",
+  "top-value-biotechs-to-accumulate-in-2027",
+  "mastering-latin-america-s-supply-chains-to-unlock"
+ ]
 }
