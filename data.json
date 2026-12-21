@@ -3,6 +3,212 @@
  "next_update": "2026-12-21",
  "items": [
   {
+   "id": "superb-young-man-chompoo-aff-lends-a-hand",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "kapook.com",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80RzRKMldwQks3RGtKNmd1ZzVGM3llTVV5Wko0ZWVIc184eEgzYVoxbXlnWHlZVEViejFlZTFXNEJFMnhBUElSWGNIaW05Yno5RjlHOHRBWWJEQQ?oc=5",
+   "title": "สุดยอด ! หนุ่ม ชมพู่ แอฟ ยื่นมือช่วย จอย ติตัส อดีตนางแบบสู้ชีวิต ถอยรถเข็นให้ขายข้าวต้ม รูปที่ 8",
+   "title_en": "superb ! Young man Chompoo Aff lends a hand to help Joy Titus, a former model, fight for her life. Backing up a cart to sell porridge, picture 8",
+   "key": "สุดยอด ! หนุ่ม ชมพู่ แอฟ ยื่นมือช่วย จอย ติตัส อดีตนางแบบสู้ชีวิต ถอยรถเข็นให้ขายข้าวต้ม รูปที่ 8",
+   "key_en": "superb ! Young man Chompoo Aff lends a hand to help Joy Titus, a former model, fight for her life. Backing up a cart to sell porridge, picture 8",
+   "tags": [
+    "asia",
+    "reg",
+    "car-t",
+    "cgt"
+   ],
+   "points": [
+    "จอยติตัส สู้ชีวิตทานอาหารเป็นแม่ค้าขายข้าวต้มรถเข็นไม่มีหลังคา หนุ่มกรรชัย ชมพู่อารยา และแอฟ ทักษอร 3 แซ่บ ​​ยื่นมือช่วยเหลือ หนุ่มกรรชัย ชมพู่อารยา และแอฟ ทักษิณ เหยี่ยวรถเข็นคันใหม่ให้ จอย ติตัส",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, กฎข้อบังคับและการอนุมัติ, การบำบัดด้วย CAR-T / เซลล์, เซลล์และยีนบำบัด",
+    "ภูมิภาค: ประเทศไทย",
+    "ที่มา: kapook.com, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "จอย ติตัส สู้ชีวิต ผันตัวเป็นแม่ค้าขายข้าวต้ม รถเข็นไม่มีหลังคา หนุ่ม กรรชัย ชมพู่ อารยา และ แอฟ ทักษอร ในรายการ 3 แซ่บ ยื่นมือช่วยเหลือ หนุ่ม กรรชัย ชมพู่ อารยา และ แอฟ ทักษอร ถอยรถเข็นคันใหม่ให้ จอย ติตัส",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Regulatory & approvals, CAR-T / cell therapy, Cell & gene therapy.",
+    "Region: Thailand.",
+    "Source: kapook.com, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-warns-not-to-be-fooled-dietary-supplements",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "www.ch7.com",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ob2RzSE4zWVpveDY4R2FQbHRWYXAzckZOUEhvQWtySFoxWTREd2ROZUdtNl9nNE5ZV2ZnZjFMRUV3OURBUHdCMldZNA?oc=5",
+   "title": "อย. เตือนอย่าหลงเชื่อ ผลิตภัณฑ์เสริมอาหาร อ้างรักษาโรคทางตา ฟื้นฟูดวงตาได้ชัด โดยไม่ต้องผ่าตัด",
+   "title_en": "FDA warns not to be fooled dietary supplements Claims to treat eye disease Clearly revitalizes the eyes without surgery",
+   "key": "อย. เตือนอย่าหลงเชื่อ ผลิตภัณฑ์เสริมอาหาร อ้างรักษาโรคทางตา ฟื้นฟูดวงตาได้ชัด โดยไม่ต้องผ่าตัด",
+   "key_en": "FDA warns not to be fooled dietary supplements Claims to treat eye disease Clearly revitalizes the eyes without surgery",
+   "tags": [
+    "asia",
+    "reg",
+    "fda"
+   ],
+   "points": [
+    "อย.เตือนอย่าหลอกอาหารเสริม อ้างรักษาโรคตา ฟื้นฟูดวงตาได้ชัดเจนโดยไม่ต้องผ่าตัด",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, กฎระเบียบและการอนุมัติ, FDA.",
+    "ภูมิภาค: ประเทศไทย",
+    "ที่มา: www.ch7.com, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "FDA warns not to be fooled dietary supplements Claims to treat eye disease Clearly revitalizes the eyes without surgery.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Regulatory & approvals, FDA.",
+    "Region: Thailand.",
+    "Source: www.ch7.com, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "men-s-and-women-s-telemed-champion-personalized",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "EIN News",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUDlucTlfOVA0MFQ4aFBNc09JTEQ2X3NVOGwwTFlReUR4YUZfZE1rc29fQVRtdEpoUVYzMzJ5cUlTNWtjRGU2OHRxV0lOUzRITXVCTGFjMUlzSkRsTGt2aW82WWp6NDZMdi1vLXYxaUFyQUtfckduU0Vhd2otYmJoMmp0WnZoT0daWm1hYThPY3ZxSG9nRlhJTUZJT3BNN1BsWUJLVklzd3UwU3YwaWU5ZHhXTlQyYnlfUzFqMXZRMG5rb3FiY25yUmdyRjJkX1FoR1pqSFpWTktQYWtDczFWcGhYeFVYUkpvOS1NTXVzaFM?oc=5",
+   "title": "Telemed Champion ชายและหญิงในการลดน้ำหนักส่วนบุคคลด้วย Semaglutide, Tirzepatide, Zepbound, Wegovy และ Foundayo",
+   "title_en": "Men’s and Women’s Telemed Champion Personalized Weight Loss With Semaglutide, Tirzepatide, Zepbound, Wegovy and Foundayo",
+   "key": "Telemed Champion ชายและหญิงในการลดน้ำหนักส่วนบุคคลด้วย Semaglutide, Tirzepatide, Zepbound, Wegovy และ Foundayo",
+   "key_en": "Men’s and Women’s Telemed Champion Personalized Weight Loss With Semaglutide, Tirzepatide, Zepbound, Wegovy and Foundayo",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "Telemed Champion ชายและหญิงในการลดน้ำหนักส่วนบุคคลด้วย Semaglutide, Tirzepatide, Zepbound, Wegovy และ Foundayo",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: GLP-1 / โรคอ้วนและเมตาบอลิซึม",
+    "เผยแพร่โดย EIN News เมื่อวันที่ 21-12-2569",
+    "ที่มา: ข่าว EIN, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Men’s and Women’s Telemed Champion Personalized Weight Loss With Semaglutide, Tirzepatide, Zepbound, Wegovy and Foundayo.",
+    "Type: Industry news.",
+    "Topics: GLP-1 / obesity & metabolic.",
+    "Published by EIN News on 2026-12-21.",
+    "Source: EIN News, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "when-someone-asks-is-a-glp-1-weight",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "New Zealand Doctor",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVjRidVNpM084NjhUdTBOcUY0LURCMHhwS0txT2xkRnFmTHpIYnExU0I3ang5d2o5ekVuMERuQk5jODMtTWt2dnFUWHRwVHU1YXR6WTlCVHZ0Y21KMmViT183X2JXSlJlRDBwWFBkbm90MnpiUWMtQmZQemdUMWtyTDQtRjd6YlBrRTF5UVFYbE9Ta3U5T2RfTm92QUZEdktXYTdOYnZR?oc=5",
+   "title": "เมื่อมีคนถามว่า 'ยาลดน้ำหนัก GLP-1 เหมาะกับฉันหรือไม่'",
+   "title_en": "When someone asks ‘Is a GLP-1 weight-loss drug right for me?’",
+   "key": "เมื่อมีคนถามว่า 'ยาลดน้ำหนัก GLP-1 เหมาะกับฉันหรือไม่'",
+   "key_en": "When someone asks ‘Is a GLP-1 weight-loss drug right for me?’",
+   "tags": [
+    "glp1",
+    "lifesci"
+   ],
+   "points": [
+    "ในแต่ละวันในฤดูร้อนนี้ เราจะเผยแพร่บทความ Educate ซ้ำตั้งแต่ปี 2026",
+    "สิ่งเหล่านี้ได้รับเลือกเนื่องจากแสดงให้เห็นจุดสูง จุดต่ำ และการพลิกผันที่ไม่คาดคิดของการปฏิบัติทั่วไป ขณะเดียวกันก็อัดแน่นไปด้วยความรู้ทางคลินิกและเคล็ดลับการปฏิบัติเพื่อการเติบโตทางอาชีพ",
+    "ผู้เชี่ยวชาญ GP Jo Scott-Jones กล่าวถึงการสั่งจ่ายยา agonists ตัวรับที่มีลักษณะคล้ายกลูคากอน-1 อย่างปลอดภัยเพื่อควบคุมน้ำหนัก",
+    "สภาการแพทย์แห่งนิวซีแลนด์, สภาพยาบาลแห่งนิวซีแลนด์, สภาเภสัชกรรม, สภาทันตแพทยศาสตร์, คณะกรรมการนักโภชนาการ, สภาผดุงครรภ์, นักตรวจวัดสายตา และคณะกรรมการช่างแว่นตาจ่ายยา",
+    "หลักปฏิบัติในการสั่งจ่ายยาที่มีคุณภาพและปลอดภัย",
+    "Mozaffarian D, Agarwal M, Aggarwal M, และคณะ",
+    "ลำดับความสำคัญทางโภชนาการเพื่อสนับสนุนการบำบัดโรคอ้วนด้วย GLP-1: การให้คำปรึกษาร่วมกันจาก American College of Lifestyle Medicine, American Society for Nutrition, Obesity Medicine Association และ The Obesity Society",
+    "ที่มา: แพทย์นิวซีแลนด์, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Each day this summer, we are republishing an Educate article from 2026.",
+    "These have been chosen because they illustrate the highs, lows and unexpected twists of general practice, while also being packed with clinical knowledge and practical tips for professional growth.",
+    "Specialist GP Jo Scott-Jones discusses the safe prescribing of glucagon-like peptide-1 receptor agonists for weight management",
+    "Medical Council of New Zealand, Nursing Council of New Zealand, Pharmacy Council, Dental Council, Dietitians Board, Midwifery Council, Optometrists and Dispensing Opticians Board.",
+    "Principles for quality and safe prescribing practice .",
+    "Mozaffarian D, Agarwal M, Aggarwal M, et al.",
+    "Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory from the American College of Lifestyle Medicine, the American Society for Nutrition, the Obesity Medicine Association, and The Obesity Society.",
+    "Source: New Zealand Doctor, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-approves-glemway-a-new-weekly-weight-loss",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "NewsNation",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tVEstNGowVDljOE92Y3F1R2ZBSy12Qm94c2NYNTBkTURYTy1nX19MSWMzTElzN2YybXVtTWtWY1U3OGdxeVRROXNFRGl3R1VXS3dGU2x1VFU3a3RLMkxqaHhpa0hBRzRXWDlhZ2NNZ0gweldOQ3Y1ZE9LMNIBgAFBVV95cUxNd1FPWHA4dXdLT2toRHdsNjF3Z0VGV3p5aG55WFVaQlZaa2dheHVrakNlUVhEanRqVHFidjJHM0t6NGRYUUZMeUM1UjFzNXV6N2ItN0U0Z2l2RXpibS1fN0JpczdFLU5EU0dEOUJEUGFHbkhxLXVWaFlDaF92ak9vRQ?oc=5",
+   "title": "FDA อนุมัติ Glemway การฉีดลดน้ำหนักรายสัปดาห์แบบใหม่",
+   "title_en": "FDA approves Glemway, a new weekly weight-loss injection",
+   "key": "FDA อนุมัติ Glemway การฉีดลดน้ำหนักรายสัปดาห์แบบใหม่",
+   "key_en": "FDA approves Glemway, a new weekly weight-loss injection",
+   "tags": [
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "FDA อนุมัติ Glemway การฉีดลดน้ำหนักรายสัปดาห์แบบใหม่",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: FDA, กฎระเบียบและการอนุมัติ",
+    "เผยแพร่โดย NewsNation เมื่อวันที่ 21-12-2569",
+    "ที่มา: NewsNation, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "FDA approves Glemway, a new weekly weight-loss injection.",
+    "Type: Industry news.",
+    "Topics: FDA, Regulatory & approvals.",
+    "Published by NewsNation on 2026-12-21.",
+    "Source: NewsNation, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "can-gene-therapy-reduce-the-need-for-insulin",
+   "kind": "trial",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "Health and Me",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNanBsSXhkNDQzM1VsRmtkOWZabGVzRktEaU1iRGgtWUhzbXJjUlBudkk1UkExN0pYbnIybGpyMnNtempTTTgwZXNNeWZIUjNNb3FjRVBvUDB0UkxPUzhlWW9BeGgwZEtCOXlXaU14RWFCYVI3bWJ0S2FIVnBReDREdVFNYlpxUnQ1aTB2X05tLW15b3Nnb3dQUG9QY2RYbzN2aWptMEFQMksxUTFDSzZQcUxyS2NHTTJWSWg0TWs3OHdWZXAyeWxHTEFSQ0drMDdrWVJNcGFHLW15eFVmV21LMWVPLXB6Smc1UkQzTDFJYw?oc=5",
+   "title": "การบำบัดด้วยยีนสามารถลดความต้องการอินซูลินในผู้ป่วยเบาหวานชนิดที่ 1 ได้หรือไม่? ผู้ป่วยรายแรกได้รับการรักษา",
+   "title_en": "Can Gene Therapy Reduce The Need For Insulin In Type 1 Diabetes? First Patient Receives Treatment",
+   "key": "การบำบัดด้วยยีนสามารถลดความต้องการอินซูลินในผู้ป่วยเบาหวานชนิดที่ 1 ได้หรือไม่? ผู้ป่วยรายแรกได้รับการรักษา",
+   "key_en": "Can Gene Therapy Reduce The Need For Insulin In Type 1 Diabetes? First Patient Receives Treatment",
+   "tags": [
+    "cgt",
+    "lifesci"
+   ],
+   "points": [
+    "เข้าสู่ระบบเพื่อรับบทความ วิดีโอ แกลเลอรีล่าสุด และอื่นๆ อีกมากมาย...",
+    "ประเภท: การทดลองทางคลินิก.",
+    "หัวข้อ: เซลล์และยีนบำบัด, วิทยาศาสตร์ชีวภาพ",
+    "เผยแพร่โดย Health and Me เมื่อวันที่ 21-12-2569",
+    "ที่มา: Health and Me, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Login to get the latest articles, videos, gallery, and a lot more…",
+    "Type: Clinical trial.",
+    "Topics: Cell & gene therapy, Life sciences.",
+    "Published by Health and Me on 2026-12-21.",
+    "Source: Health and Me, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
    "id": "fda-indicates-official-actions-at-cohance-api-plant",
    "kind": "news",
    "date": "2026-12-21",
@@ -21,15 +227,22 @@
     "mfg"
    ],
    "points": [
-    "FDA indicates official actions at Cohance API plant.",
-    "Source: ETPharma, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+    "FDA ระบุการดำเนินการอย่างเป็นทางการที่โรงงาน Cohance API",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, FDA, กฎระเบียบและการอนุมัติ, การผลิต",
+    "เผยแพร่โดย ETPharma เมื่อวันที่ 21-12-2569",
+    "ที่มา: ETPharma, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "FDA indicates official actions at Cohance API plant.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, FDA, Regulatory & approvals, Manufacturing.",
+    "Published by ETPharma on 2026-12-21.",
     "Source: ETPharma, 2026-12-21. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "us-fda-declines-to-approve-camurus-hormone-disorder",
@@ -49,15 +262,22 @@
     "reg"
    ],
    "points": [
-    "US FDA declines to approve Camurus' hormone disorder drug again.",
-    "Source: ETPharma, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+    "US FDA ปฏิเสธที่จะอนุมัติยารักษาความผิดปกติของฮอร์โมน Camurus อีกครั้ง",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, FDA, กฎระเบียบและการอนุมัติ",
+    "เผยแพร่โดย ETPharma เมื่อวันที่ 21-12-2569",
+    "ที่มา: ETPharma, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "US FDA declines to approve Camurus' hormone disorder drug again.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, FDA, Regulatory & approvals.",
+    "Published by ETPharma on 2026-12-21.",
     "Source: ETPharma, 2026-12-21. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "breast-cancer-vaccine-nanoparticles-still-face-translation-barriers",
@@ -78,15 +298,22 @@
     "onc"
    ],
    "points": [
-    "Breast Cancer Vaccine Nanoparticles Still Face Translation Barriers.",
-    "Source: Bioengineer.org, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+    "อนุภาคนาโนของวัคซีนมะเร็งเต้านมยังคงเผชิญกับอุปสรรคในการแปล",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: เซลล์เดนไดรต์ ภูมิคุ้มกันบำบัด วัคซีน ยารักษาโรคมะเร็ง",
+    "เผยแพร่โดย Bioengineer.org เมื่อวันที่ 21-12-2569",
+    "ที่มา: Bioengineer.org, 21-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Breast Cancer Vaccine Nanoparticles Still Face Translation Barriers.",
+    "Type: Industry news.",
+    "Topics: Dendritic cell, Immunotherapy, Vaccines, Cancer drugs.",
+    "Published by Bioengineer.org on 2026-12-21.",
     "Source: Bioengineer.org, 2026-12-21. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "jab-raises-hope-for-alzheimer-s-cure-after",
@@ -105,15 +332,22 @@
     "deal"
    ],
    "points": [
-    "Jab raises hope for Alzheimer’s cure after early trial results.",
-    "Source: The Times, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+    "แจ๊บเพิ่มความหวังในการรักษาอัลไซเมอร์หลังผลการทดลองขั้นต้น",
+    "ประเภท: การทดลองทางคลินิก.",
+    "หัวข้อ: ประสาทวิทยา ข้อเสนอ / เงินทุน",
+    "เผยแพร่โดย The Times เมื่อวันที่ 21-12-2569",
+    "ที่มา: เดอะไทมส์, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Jab raises hope for Alzheimer’s cure after early trial results.",
+    "Type: Clinical trial.",
+    "Topics: Neurology, Deals / funding.",
+    "Published by The Times on 2026-12-21.",
     "Source: The Times, 2026-12-21. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "could-an-anticancer-drug-serve-as-a-new",
@@ -133,15 +367,28 @@
     "research"
    ],
    "points": [
-    "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link.",
-    "Source: Medical Xpress, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+    "ยาต้านมะเร็งสามารถรักษาโรคอัลไซเมอร์ชนิดใหม่ได้หรือไม่? นักวิจัยระบุลิงก์ที่หายไป",
+    "บทความนี้ได้รับการตรวจสอบตามกระบวนการและนโยบายด้านบรรณาธิการของ Science X",
+    "บรรณาธิการได้เน้นย้ำคุณลักษณะต่อไปนี้พร้อมทั้งรับประกันความน่าเชื่อถือของเนื้อหา:",
+    "C18-เซราไมด์ช่วยทำเครื่องหมายไมโตคอนเดรียที่เสียหายเพื่อกำจัดออก และการเปลี่ยนแปลงที่เกี่ยวข้องกับโปรตีนสารตั้งต้นของอะไมลอยด์อาจขัดขวางกระบวนการนี้",
+    "เซราไมด์สังเคราะห์ที่พัฒนาขึ้นเพื่อการวิจัยโรคมะเร็งช่วยฟื้นฟูการกวาดล้างไมโตคอนเดรีย เพิ่มความจำ และลดคราบอะไมลอยด์ในสัตว์ทดลองที่เป็นโรคอัลไซเมอร์",
+    "ประสิทธิภาพในมนุษย์ยังคงไม่ได้รับการทดสอบ",
+    "เนื่องจากโรคอัลไซเมอร์ส่งผลกระทบต่อชาวเซาท์แคโรไลนาประมาณ 1 ใน 9 คนที่มีอายุ 65 ปีขึ้นไป นักวิจัยที่ MUSC กำลังจัดการกับความท้าทายนี้ด้วยการสำรวจแนวทางใหม่ในการรักษา",
+    "ที่มา: Medical Xpress, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link.",
+    "This article has been reviewed according to Science X's editorial process and policies .",
+    "Editors have highlighted the following attributes while ensuring the content's credibility:",
+    "C18-ceramide helps mark damaged mitochondria for removal, and changes involving amyloid precursor protein may disrupt this process.",
+    "A synthetic ceramide developed for cancer research restored mitochondrial clearance, improved memory, and reduced amyloid plaques in animal models of Alzheimer’s disease.",
+    "Efficacy in humans remains untested.",
+    "With Alzheimer's disease affecting roughly 1 in 9 South Carolinians age 65 and older, researchers at MUSC are tackling the challenge by exploring a new approach to treatment.",
     "Source: Medical Xpress, 2026-12-21. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "ascletis-pharma-inc-starts-u-s-phase-i",
@@ -160,15 +407,26 @@
     "research"
    ],
    "points": [
-    "Ascletis Pharma Inc. Starts U.S. Phase I Study of Oral Obesity Drug Candidate.",
-    "Source: TradingView, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+    "Ascletis Pharma Inc. เริ่มการศึกษาผู้ป่วยโรคอ้วนในช่องปากระยะที่ 1 ในสหรัฐฯ",
+    "การศึกษาระยะที่ 1 ของ ASC36_37o FDC ซึ่งเป็นการใช้ยาผสมในขนาดยาคงที่สำหรับรับประทานสัปดาห์ละครั้ง หลังจากการรับรองจาก FDA IND",
+    "การทดลองแบบสุ่มที่มีกลุ่มควบคุมด้วยยาหลอกจะประเมินความปลอดภัย ความทนทาน เภสัชจลนศาสตร์ และเภสัชพลศาสตร์",
+    "นี่เป็นเหตุการณ์สำคัญระยะเริ่มต้นภายในโครงการโรคอ้วนของ Ascletis ควบคู่ไปกับโครงการอื่นๆ ในสหรัฐฯ",
+    "ข้อมูลความปลอดภัยของมนุษย์และเภสัชวิทยาจากการศึกษาการเพิ่มขนาดยาเป็นสิ่งจำเป็นในการพิจารณาว่าผู้สมัครสามารถก้าวหน้าได้หรือไม่",
+    "อ้างอิงจากข่าวประชาสัมพันธ์ต้นฉบับจาก Ascletis Pharma Inc. จัดจำหน่ายโดย PR Newswire",
+    "ที่มา: TradingView, 21-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Ascletis Pharma Inc. Starts U.S. Phase I Study of Oral Obesity Drug Candidate.",
+    "Phase I study of ASC36_37o FDC, a once-weekly oral fixed-dose combination for obesity, following FDA IND clearance.",
+    "The randomized, placebo-controlled trial will evaluate safety, tolerability, pharmacokinetics and pharmacodynamics.",
+    "This is an early-stage pipeline milestone within Ascletis's obesity program, alongside its other U.S.",
+    "Human safety and pharmacology data from the dose-escalation study would be needed to establish whether the candidate can advance.",
+    "Based on the original press release from Ascletis Pharma Inc. distributed by PR Newswire.",
     "Source: TradingView, 2026-12-21. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "huge-dementia-breakthrough-as-new-jab-offers-hope",
@@ -186,15 +444,28 @@
     "neuro"
    ],
    "points": [
-    "Huge dementia breakthrough as new jab offers hope for cure.",
-    "Source: Daily Express, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+    "การพัฒนาภาวะสมองเสื่อมครั้งใหญ่เมื่อกระทุ้งใหม่เสนอความหวังในการรักษา",
+    "นักวิทยาศาสตร์พูดถึงการรักษาโรคอัลไซเมอร์หลังการทดลองที่มีแนวโน้มว่าจะช่วยลดโปรตีนที่เป็นอันตรายซึ่งเชื่อมโยงกับการสูญเสียความทรงจำ",
+    "ในความก้าวหน้าด้านสุขภาพครั้งใหญ่ การทดลองในช่วงต้นพบว่าการกระทุ้งลดโปรตีนเอกภาพในอาสาสมัครที่มีสุขภาพดีได้เกือบสามในสี่",
+    "ขณะนี้นักวิจัยกำลังดูว่าสิ่งนี้สามารถรักษาความทรงจำในผู้ป่วยอัลไซเมอร์ระยะเริ่มต้นได้หรือไม่ หรือแม้แต่ป้องกันโรคสมองเสื่อมหากการรักษาเริ่มต้นก่อนที่อาการจะปรากฏขึ้น",
+    "งานหลักของเทาคือการรักษาเสถียรภาพของโครงสร้างภายในเซลล์ประสาทในสมอง แต่เมื่อมีการเปลี่ยนแปลงทางเคมีในโรคเกี่ยวกับความเสื่อมของระบบประสาท โปรตีนเทาว์ที่แยกออกมาจะจับตัวกันเป็นก้อน ก่อให้เกิดการพันกันที่ขัดขวางการสื่อสารระหว่างเซลล์สมอง และสิ่งนี้เชื่อมโยงอย่างใกล้ชิดกับความจำเสื่อม",
+    "ศาสตราจารย์แคทเธอรีน มัมเมอรี จากมหาวิทยาลัยคอลเลจลอนดอน ซึ่งเป็นผู้นำการทดลองนี้ กล่าวว่าความก้าวหน้านี้อาจเป็น \"ก้าวสำคัญต่อไป\" ในการรักษาอัลไซเมอร์",
+    "เธอบอกกับเดอะเทเลกราฟว่า \"ในระยะยาว หากเราสามารถลดการผลิตโปรตีนที่ผิดปกติได้เพียงพอตั้งแต่เนิ่นๆ เราก็อาจจะสามารถป้องกันอาการต่างๆ ได้โดยสิ้นเชิง - เป็นการรักษาโรคระยะสุดท้ายได้อย่างมีประสิทธิภาพ\"",
+    "ที่มา: เดลี่เอ็กซ์เพรส, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Huge dementia breakthrough as new jab offers hope for cure.",
+    "Scientists spoke of an Alzheimer’s cure after a promising trial reduced harmful proteins linked to memory loss .",
+    "In a major health breakthrough, early trials found that a jab reduced tau proteins in healthy volunteers by almost three-quarters.",
+    "Researchers are now seeing whether this can preserve memory in people with early Alzheimer’s, or even prevent dementia if treatment begins before symptoms appear.",
+    "Tau's main job is to stabilise internal structures within nerve cells in the brain, but when it undergoes a chemical change in neurodegenerative diseases, the detached tau proteins clump together, forming tangles that block communication between brain cells and this is closely linked to declining memory.",
+    "Prof Catherine Mummery of University College London , who is leading the trial, said the breakthrough could be \"the next major step forward\" in Alzheimer’s treatments.",
+    "She told The Telegraph : \"In the longer term if we can decrease abnormal protein production sufficiently early, then we may be able to prevent symptoms altogether – effectively a cure of a terminal disease.\"",
     "Source: Daily Express, 2026-12-21. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "finding-a-cure-is-really-hard-ai-drug",
@@ -213,15 +484,28 @@
     "lifesci"
    ],
    "points": [
-    "'Finding a cure is really hard': AI drug discovery pioneer pushes back claims that chronic diseases will soon be history.",
-    "Source: Fortune, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+    "'การหาวิธีรักษาเป็นเรื่องยากมาก': ผู้บุกเบิกการค้นพบยาด้วย AI ปฏิเสธคำกล่าวอ้างที่ว่าโรคเรื้อรังจะกลายเป็นประวัติศาสตร์ในไม่ช้า",
+    "ผู้ร่วมก่อตั้งบริษัทสตาร์ทอัพด้านการค้นพบยาด้วย AI หนึ่งในไม่กี่แห่งที่มียาอยู่ในการทดลองขั้นสุดท้าย กำลังปฏิเสธคำกล่าวอ้างที่ว่า AI สามารถรักษาโรคได้ทั้งหมดภายในหนึ่งทศวรรษ",
+    "น้อยกว่า 10% ของยาประมาณ 2,000 ชนิดที่ได้รับการอนุมัติจากสหรัฐอเมริกา",
+    "สำนักงานคณะกรรมการอาหารและยารักษาโรคได้จริง Alex Aliper ผู้ร่วมก่อตั้งและประธาน Insilico Medicine กล่าวที่ Fortune Brainstorm Tech International ในมาเก๊าเมื่อวันที่ 1 ธันวาคม",
+    "Aliper ตอบสนองต่อคำกล่าวอ้างของ Dario Amodei ซีอีโอ Anthropic ซึ่งอยู่ในวิดีโอโรดโชว์ IPO ที่เผยแพร่เมื่อวันที่ 1 พฤศจิกายน",
+    "เมื่อวันที่ 10 กันยายน แย้งว่ามะเร็ง โรคอัลไซเมอร์ โรคหัวใจ และความเจ็บป่วยทางจิตจะกลายเป็น “มรดกตกทอดจากอดีต” ในเวลาไม่ถึงหนึ่งทศวรรษ",
+    "“การรักษาหมายถึงการกำจัดต้นกำเนิดและสาเหตุของโรค” Aliper กล่าว",
+    "ที่มา: ฟอร์จูน, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "'Finding a cure is really hard': AI drug discovery pioneer pushes back claims that chronic diseases will soon be history.",
+    "The cofounder of one of the few AI drug discovery startups with a drug in final-stage trials is pushing back on claims that AI could cure all diseases within a decade.",
+    "Fewer than 10% of the roughly 2,000 medicines approved by the U.S.",
+    "Food and Drug Administration actually cure a disease, Alex Aliper, cofounder and president of Insilico Medicine, said at Fortune Brainstorm Tech International in Macau on Dec.",
+    "Aliper was responding to a claim by Anthropic CEO Dario Amodei, who, in an IPO roadshow video released on Nov.",
+    "10, argued that cancer, Alzheimer’s, heart disease, and mental illness would be “relics of the past” in less than a decade.",
+    "“Cure means it removes the origin and the cause of the disease,” Aliper said.",
     "Source: Fortune, 2026-12-21. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "new-data-2026-on-renting-buying-or-financing",
@@ -239,12 +523,370 @@
     "deal"
    ],
    "points": [
-    "New Data 2026 on Renting, Buying or Financing a Water Purifier in Delhi: Over 12 Months, Rentomojo's Nirapure UV+UF at ₹299 a Month and DriftGo RO at ₹399 Carry the Filters and Servicing Owners Pay For Separately.",
-    "Source: GlobeNewswire, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+    "ข้อมูลใหม่ปี 2026 เกี่ยวกับการเช่า การซื้อ หรือการจัดหาเงินทุนเครื่องกรองน้ำในเดลี: กว่า 12 เดือน Nirapure UV+UF ของ Rentomojo ที่ ₹299 ต่อเดือน และ DriftGo RO ที่ ₹399 พกตัวกรองและเจ้าของบริการจ่ายแยกต่างหาก",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ข้อเสนอ / การระดมทุน",
+    "เผยแพร่โดย GlobeNewswire เมื่อวันที่ 21-12-2569",
+    "ที่มา: GlobeNewswire, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "New Data 2026 on Renting, Buying or Financing a Water Purifier in Delhi: Over 12 Months, Rentomojo's Nirapure UV+UF at ₹299 a Month and DriftGo RO at ₹399 Carry the Filters and Servicing Owners Pay For Separately.",
+    "Type: Industry news.",
+    "Topics: Deals / funding.",
+    "Published by GlobeNewswire on 2026-12-21.",
     "Source: GlobeNewswire, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt",
+   "detail_try": "2026-12-21"
+  },
+  {
+   "id": "scott-galloway-glp-1-sales-70b-vs-openai",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUhUUGZBYUdqampDNHlCZzFKQlF5WW9JM1h6R2ZOM3p1QXZERGRFdTFvR2ItWmpITWItOUhvVDZBaTBwZS1RMTVGU0Y3VHRUTUxzcC1oWExmVVA0X3phMDdSc3JiWVRNcWpWbC1hOUsyNndFYTJmRVQwUy0yMWdOTl9HbTA0NnlRcm1SMEtDeTVHT1RHMWc?oc=5",
+   "title": "Scott Galloway: GLP-1 มียอดขาย 70 พันล้านดอลลาร์ เทียบกับ OpenAI, Anthropic 55 พันล้านดอลลาร์",
+   "title_en": "Scott Galloway: GLP-1 Sales $70B vs OpenAI, Anthropic $55B",
+   "key": "Scott Galloway: GLP-1 มียอดขาย 70 พันล้านดอลลาร์ เทียบกับ OpenAI, Anthropic 55 พันล้านดอลลาร์",
+   "key_en": "Scott Galloway: GLP-1 Sales $70B vs OpenAI, Anthropic $55B",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "บรรทัดนี้มาจากการคาดการณ์ของเขาในปี 2570 ซึ่งตีพิมพ์ในเดือนธันวาคม และตั้งแต่นั้นมาก็แพร่กระจายไปทั่วสื่อการเงินและเทคโนโลยี",
+    "ถือเป็นการกล่าวอ้างที่ชัดเจนเป็นเวลาหนึ่งสัปดาห์เมื่อความครอบคลุมของ AI ส่วนใหญ่ไล่ตามการเปิดตัวโมเดลและรอบการระดมทุน",
+    "มันยังเป็นสิ่งที่ไม่ได้รับการยืนยันอีกด้วย",
+    "ตัวเลขดังกล่าวเป็นการเปรียบเทียบของ Galloway และแหล่งข้อมูลที่มีอยู่ไม่ได้กำหนดพื้นฐานทางบัญชีสำหรับตัวเลขใดตัวเลขหนึ่ง",
+    "เราถือว่าพาดหัวข่าวเป็นเหมือนข่าว คณิตศาสตร์เป็นเหมือนคำถาม และการโต้แย้งก็คุ้มค่าที่จะทดสอบ",
+    "สำหรับผู้อ่าน AI ส่วนที่น่าสนใจคือมาตรฐาน",
+    "ขณะนี้ Frontier Labs กำหนดราคารุ่นชั้นนำในอัตราเดียวกัน ซึ่งเป็นประเด็นที่เราเจาะลึกในการดู OpenAI เทียบกับ Anthropic และราคาที่ตรงกันที่ $8/$40",
+    "ที่มา: shattered.io, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The line comes from his 2027 predictions, published in December, and it has since spread across finance and tech media.",
+    "It is a sharp claim for a week when most AI coverage chases model launches and funding rounds.",
+    "It is also an unverified one.",
+    "The figures are Galloway’s own comparison, and the available sources do not establish the accounting basis behind either number.",
+    "We treat the headline as news, the math as a question, and the argument as worth testing.",
+    "For AI readers, the interesting part is the yardstick.",
+    "Frontier labs now price their top models at the same rates, a point we dug into in our look at OpenAI vs Anthropic and their matching $8/$40 pricing .",
+    "Source: shattered.io, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "engineered-probiotic-with-triple-agonist-peptide-curbs-weight",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS2NUMG94NE1qVmdUdVVpUGludm5HNHV1aDJucU1UWmsxWEVLUDFfS0dnQldVRnJCaE9kaFpBYWhLdDFXTTJMNjdEME11d2NvSnZveEV0TmlIaWRXZVRoblhxaXZxS2w2dks1MUtsQ1Y2Rk1JcTh0czBKTVFlN0o3Qy1iY3JIZFRsRGI5Ykk5QnowalJKaWlKV296WQ?oc=5",
+   "title": "โปรไบโอติกที่ได้รับการออกแบบทางวิศวกรรมด้วยเปปไทด์สามตัวเอกช่วยลดการเพิ่มน้ำหนักในหนู",
+   "title_en": "Engineered probiotic with triple-agonist peptide curbs weight gain in mice",
+   "key": "โปรไบโอติกที่ได้รับการออกแบบทางวิศวกรรมด้วยเปปไทด์สามตัวเอกช่วยลดการเพิ่มน้ำหนักในหนู",
+   "key_en": "Engineered probiotic with triple-agonist peptide curbs weight gain in mice",
+   "tags": [
+    "probio"
+   ],
+   "points": [
+    "โปรไบโอติกที่ได้รับการออกแบบทางวิศวกรรมด้วยเปปไทด์สามตัวเอกช่วยลดการเพิ่มน้ำหนักในหนู",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวเรื่อง: โปรไบโอติก/ไมโครไบโอม.",
+    "เผยแพร่โดย MLQ.ai เมื่อวันที่ 20-12-2569",
+    "ที่มา: MLQ.ai, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Engineered probiotic with triple-agonist peptide curbs weight gain in mice.",
+    "Type: Industry news.",
+    "Topics: Probiotic / microbiome.",
+    "Published by MLQ.ai on 2026-12-20.",
+    "Source: MLQ.ai, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "two-natural-molecules-could-rival-ozempic-with-fewer",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "Science Daily",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Lc010cld3blBOZGlCQWN3SHB6NFlGY1I3NVVITFVBc04xUWctNk5VZzVGTVBaRE9YSzJ6bjB2cmp5N0hwdE9wRDlZaUkxWWRlVnotRXVnQ0RaWFFkOUdmQkhCcVZKZG5JMG5OUTB0WQ?oc=5",
+   "title": "โมเลกุลตามธรรมชาติสองชนิดสามารถแข่งขันกับ Ozempic ได้โดยมีผลข้างเคียงน้อยกว่า",
+   "title_en": "Two natural molecules could rival Ozempic with fewer side effects",
+   "key": "โมเลกุลตามธรรมชาติสองชนิดสามารถแข่งขันกับ Ozempic ได้โดยมีผลข้างเคียงน้อยกว่า",
+   "key_en": "Two natural molecules could rival Ozempic with fewer side effects",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "นักวิจัยจาก Stanford Medicine และสถาบันที่ทำงานร่วมกันได้ระบุเปปไทด์ที่เกิดขึ้นตามธรรมชาติ 2 ชนิด ซึ่งช่วยลดความหิวและส่งเสริมการลดน้ำหนักในสัตว์โดยไม่ต้องอาศัย GLP-1 ซึ่งเป็นฮอร์โมนที่เลียนแบบโดยเซมากลูไทด์ ซึ่งเป็นสารออกฤทธิ์ใน Ozempic",
+    "ไม่มีโมเลกุลใดที่กระตุ้นให้เกิดความเกลียดชังรสชาติในหนู ซึ่งเป็นตัวบ่งชี้พฤติกรรมของอาการคลื่นไส้",
+    "เปปไทด์ชนิดแรกที่เรียกว่า BRP ได้รับการแนะนำในการศึกษาที่ตีพิมพ์ในวารสาร Nature เมื่อเดือนมีนาคม พ.ศ. 2568",
+    "ชนิดที่สองเรียกว่า BRP3 ได้รับการอธิบายไว้ในการศึกษาเรื่อง Cell ที่ตีพิมพ์เมื่อวันที่ 1 ธันวาคม",
+    "1 และดูเหมือนว่าจะกำหนดเป้าหมายไปที่เซลล์สมองที่แตกต่างจากเซมากลูไทด์",
+    "BRP ดูเหมือนจะทำให้เกิดการระงับความอยากอาหารและการลดน้ำหนักคล้ายกับที่ได้จากเซมากลูไทด์",
+    "อย่างไรก็ตาม การทดลองในสัตว์ทดลองชี้ให้เห็นว่าเปปไทด์สามารถให้ประโยชน์เหล่านี้ได้โดยไม่มีผลข้างเคียงที่ไม่พึงประสงค์จากยาหลายประการ รวมถึงอาการคลื่นไส้ ท้องผูก และการสูญเสียกล้ามเนื้ออย่างมาก",
+    "ที่มา: Science Daily, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Researchers at Stanford Medicine and collaborating institutions have identified two naturally occurring peptides that curb hunger and promote weight loss in animals without relying on GLP-1, the hormone mimicked by semaglutide, the active ingredient in Ozempic.",
+    "Neither molecule triggered taste aversion in mice, a behavioral indicator of nausea.",
+    "The first peptide, called BRP , was introduced in a study published in Nature in March 2025.",
+    "The second, known as BRP3, was described in a Cell study published Dec.",
+    "1 and appears to target different brain cells than semaglutide.",
+    "BRP appears to produce appetite suppression and weight reduction similar to those achieved with semaglutide.",
+    "However, animal experiments suggest that the peptide can deliver these benefits without several of the drug's unwanted effects, including nausea, constipation, and substantial muscle loss.",
+    "Source: Science Daily, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "pricey-parkinson-s-drug-is-a-stretch-for",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3Z5QUxCSG1MMEM1My1JUGhnbXhwTG5fRmNzOGQzS2xxUHBvNnVPOU1yVU9UN0xtYndmS0p3VXJFeUhFeUYyQXVhQnljb2JGeTdNS0RHZTE0OGVVTF96c2gxazFiZEE4ZFZvM3B2S25LNEc4dTBlTHp2bGxDQTkzQ2E2ZWhSZnhkU0hEeWVWUTE2WmRlNEhHdE5tN2hPd0U?oc=5",
+   "title": "ยาพาร์กินสันราคาแพงนั้นยืดเยื้อสำหรับผู้ป่วยบางราย",
+   "title_en": "Pricey Parkinson's drug is a stretch for some patients",
+   "key": "ยาพาร์กินสันราคาแพงนั้นยืดเยื้อสำหรับผู้ป่วยบางราย",
+   "key_en": "Pricey Parkinson's drug is a stretch for some patients",
+   "tags": [
+    "neuro",
+    "lifesci"
+   ],
+   "points": [
+    "ยาพาร์กินสันราคาแพงนั้นยืดเยื้อสำหรับผู้ป่วยบางราย",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประสาทวิทยา, วิทยาศาสตร์เพื่อชีวิต.",
+    "เผยแพร่โดย NPR เมื่อวันที่ 20-12-2026",
+    "ที่มา: NPR, 2026-12-20 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Pricey Parkinson's drug is a stretch for some patients.",
+    "Type: Industry news.",
+    "Topics: Neurology, Life sciences.",
+    "Published by NPR on 2026-12-20.",
+    "Source: NPR, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "20-ozempic-and-wegovy-side-effects-you-should",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "GoodRx",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yWm1iaEpVdm1leW93MUxITmNPZDltNy13SmxQaG85b09Td1hyTGZXQ3AtaWp5TDQ0eEcyQ0pWSGJGR3RZN3U2M3BwVVh0NXVBS0d5ZWhLcTRSUTVrMnlCQ0tkYkVaUQ?oc=5",
+   "title": "20 ผลข้างเคียงของ Ozempic และ Wegovy ที่คุณควรรู้",
+   "title_en": "20 Ozempic and Wegovy Side Effects You Should Know About",
+   "key": "20 ผลข้างเคียงของ Ozempic และ Wegovy ที่คุณควรรู้",
+   "key_en": "20 Ozempic and Wegovy Side Effects You Should Know About",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "20 ผลข้างเคียงของ Ozempic และ Wegovy ที่คุณควรรู้",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: GLP-1 / โรคอ้วนและเมตาบอลิซึม",
+    "เผยแพร่โดย GoodRx เมื่อวันที่ 20-12-2026",
+    "ที่มา: GoodRx, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "20 Ozempic and Wegovy Side Effects You Should Know About.",
+    "Type: Industry news.",
+    "Topics: GLP-1 / obesity & metabolic.",
+    "Published by GoodRx on 2026-12-20.",
+    "Source: GoodRx, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "the-microbiome-of-centenarians-how-gut-bacteria-affect",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "LIGA.net",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNlRkQnJwcTA5LUE5V0w0VDZjdnZ2Vl8xR3ZaQzJxRFdKbVlHNGhjaVFuYnk5LVhiVkxDd1hkTlE2VEtkenRKWkZRdVdYVU80bmttZm9mbk5hZ3dSemRCQmpYNXAzSlk1RTdCdExkMzNlb3dhaEVxQXpMOTcxcmRoSWxJVGwxUnM1bzVjRC04Qk1uc3VTTWhkSGRNUGsxcEs2Z0lYYjZyNXEzWnpWQ1JTMXI0U19OX2hyRWktNWFZeEV4UEVmWTV3ek5R0gHPAUFVX3lxTE83My1hN2tuZTVHYU5kaDBuRUU0amNkb3ZRX0tNOG9mMnk3MVBvXzJVRFFxLWNsQkNGcXlhWDE2eUtLY0gwb21hQXZyaThVaEtMTURRM3c3NUNSdFhoZ3ZUWVp5aTFGNmFOLXREcVJHcmV0aW5MOWlPSzFtMS14dnFPOVpBZkRLWEcxQzA4T0NqZEdCT0dSNkFYZ1o5VU4xVVdnQTZsWHBncVFoRW1qbEJueVhoLTlvei1ZWXNLdC1lWWZMTDJ0YWRaX1ZYQldhdw?oc=5",
+   "title": "ไมโครไบโอมของชาว Centenarians: แบคทีเรียในลำไส้ส่งผลต่อการสูงวัยอย่างไร และควรกินอะไรเพื่ออายุยืนยาว",
+   "title_en": "The Microbiome of Centenarians: How Gut Bacteria Affect Aging and What to Eat for Longevity",
+   "key": "ไมโครไบโอมของชาว Centenarians: แบคทีเรียในลำไส้ส่งผลต่อการสูงวัยอย่างไร และควรกินอะไรเพื่ออายุยืนยาว",
+   "key_en": "The Microbiome of Centenarians: How Gut Bacteria Affect Aging and What to Eat for Longevity",
+   "tags": [
+    "probio"
+   ],
+   "points": [
+    "ไมโครไบโอมของชาว Centenarians: แบคทีเรียในลำไส้ส่งผลต่อการสูงวัยอย่างไร และควรกินอะไรเพื่ออายุยืนยาว",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวเรื่อง: โปรไบโอติก/ไมโครไบโอม.",
+    "เผยแพร่โดย LIGA.net เมื่อวันที่ 20-12-2026",
+    "ที่มา: LIGA.net, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The Microbiome of Centenarians: How Gut Bacteria Affect Aging and What to Eat for Longevity.",
+    "Type: Industry news.",
+    "Topics: Probiotic / microbiome.",
+    "Published by LIGA.net on 2026-12-20.",
+    "Source: LIGA.net, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "brome-modern-eatery-creates-menu-for-glp-1",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "Detroit Free Press",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbXd5UndLclpkLWRzZ21faENiLWRwYm1yNThGdnhFa3lVU0R4c29MeWpyV2dVSUJCY3N0c1lKTVBpejJKWXpnUmR6bXhvODBHSVZZWlNleVVwWk50emtrWlF0eUhMX2pBbC1oWDFDVlppYWpTdGdNQkZheklleXkyRDhaRUMwTi1BMW5tS3JXZ2JLdFFzZ2lZWDdtazQ1TjRiUUhoWWRNVkYyTHhvdE5TYkpGUUthNHZ0VFY4TGc0NA?oc=5",
+   "title": "Brome Modern Eatery สร้างเมนูสำหรับผู้ใช้ GLP-1",
+   "title_en": "Brome Modern Eatery creates menu for GLP-1 users",
+   "key": "Brome Modern Eatery สร้างเมนูสำหรับผู้ใช้ GLP-1",
+   "key_en": "Brome Modern Eatery creates menu for GLP-1 users",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "Brome Modern Eatery สร้างเมนูสำหรับผู้ใช้ GLP-1",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: GLP-1 / โรคอ้วนและเมตาบอลิซึม",
+    "จัดพิมพ์โดย Detroit Free Press เมื่อวันที่ 20-12-2569",
+    "ที่มา: สำนักพิมพ์ดีทรอยต์ฟรี, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Brome Modern Eatery creates menu for GLP-1 users.",
+    "Type: Industry news.",
+    "Topics: GLP-1 / obesity & metabolic.",
+    "Published by Detroit Free Press on 2026-12-20.",
+    "Source: Detroit Free Press, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "gastric-bypass-patients-lost-about-31-of-body",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "Medical Daily",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORFA5a1VhbHFuWm96bDhXVXhWTzdmUmJDMU54ZmVEcXBNWlBUR0ZwZzBzM3ZXLUxBYUM0Uml4ejlWM09XbXotb1BLMnhzUXk3U3FnbFpCaVlKdTFJMUVaQU5yR0tTU2xHdDVwTnlhTVQycldkSFAwbHlDV0I0UElfTlpR?oc=5",
+   "title": "ผู้ป่วยที่ทำบายพาสกระเพาะอาหารลดน้ำหนักได้ประมาณ 31% ในช่วงเวลาสองปี ซึ่งมากกว่าการสูญเสีย Tirzepatide สองเท่า",
+   "title_en": "Gastric Bypass Patients Lost About 31% of Body Weight Over Two Years, Twice the Loss on Tirzepatide",
+   "key": "ผู้ป่วยที่ทำบายพาสกระเพาะอาหารลดน้ำหนักได้ประมาณ 31% ในช่วงเวลาสองปี ซึ่งมากกว่าการสูญเสีย Tirzepatide สองเท่า",
+   "key_en": "Gastric Bypass Patients Lost About 31% of Body Weight Over Two Years, Twice the Loss on Tirzepatide",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "การผ่าตัดกระเพาะอาหารแบบปลอกแขนเป็นการผ่าตัดที่พบบ่อยที่สุด ทำให้น้ำหนักลดลงประมาณ 24.9%",
+    "Semaglutide ซึ่งเป็นยาใน Wegovy และ Ozempic ผลิตได้ 7% และ liraglutide 3.2% AJMC รายงาน",
+    "การศึกษานี้ใช้บันทึกด้านสุขภาพ ดังนั้นจึงแสดงให้เห็นความสัมพันธ์ ไม่ใช่ข้อพิสูจน์ว่าการรักษาเพียงครั้งเดียวให้ผลลัพธ์ที่ดีกว่า",
+    "สำหรับผู้ใหญ่ที่กำลังตัดสินใจระหว่างการฉีดยารายสัปดาห์หรือการผ่าตัด การค้นพบนี้เพิ่มตัวเลขในชีวิตจริงให้กับตัวเลือก ซึ่งมักจะถูกกำหนดโดยค่าใช้จ่าย กฎเกณฑ์การประกัน และความกลัวการผ่าตัด",
+    "พวกเขายังแสดงให้เห็นว่าผู้คนหยุดยาบ่อยเพียงใด ซึ่งอาจมีความสำคัญพอๆ กับตัวยาเอง",
+    "นักวิจัยศึกษาผู้ใหญ่ที่มีดัชนีมวลกายอย่างน้อย 35 ที่ไม่มีโรคเบาหวาน และเริ่มการรักษาระหว่างเดือนมกราคม 2559 ถึงธันวาคม 2568",
+    "ในบรรดาผู้ใหญ่เหล่านั้น 230,467 คนได้รับการผ่าตัดลดความอ้วนและการเผาผลาญ และ 2,120,301 คนเริ่มใช้ยา GLP-1",
+    "ที่มา: เมดิคัลเดลี่, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Sleeve gastrectomy, the most common operation, produced about 24.9% weight loss.",
+    "Semaglutide, the drug in Wegovy and Ozempic , produced 7%, and liraglutide 3.2%, AJMC reported .",
+    "The study used health records, so it shows an association, not proof that one treatment caused better results.",
+    "For adults deciding between a weekly shot and an operation, the findings add real-world numbers to a choice often shaped by cost, insurance rules, and fear of surgery.",
+    "They also show how often people stop their medication, which may matter as much as the drug itself.",
+    "The researchers studied adults with a body mass index of at least 35 who did not have diabetes and who started treatment between January 2016 and December 2025.",
+    "Of those adults, 230,467 had metabolic and bariatric surgery and 2,120,301 started a GLP-1 medication.",
+    "Source: Medical Daily, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "penn-oncologist-on-2026-s-dam-burst-of",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "Inquirer.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWcyc0FUa3JPRHZydkVVSHhGNXR6V1RZWTVEb1lBRjc4dlVmYVJMb3NuMnRqYUFRQ2xMc09uZUlDbTN2UmRtMTFlZHZSdWFtUnRqUjBMdDVHRHMyZnBhX0twMDQwRWhWUHA3amh5dWJocjhXUWxBMTJLdk95ODVkc2dVM0ljUjhqcnZoRjJZV2xIUmdDSjBHbGhZbmJhQVJT?oc=5",
+   "title": "ผู้เชี่ยวชาญด้านเนื้องอกวิทยาของเพนน์เรื่อง 'เขื่อนระเบิด' ของความก้าวหน้าของมะเร็งในปี 2569 และสิ่งที่อาจเกิดขึ้นต่อไป",
+   "title_en": "Penn oncologist on 2026’s ‘dam burst’ of cancer advances — and what could come next",
+   "key": "ผู้เชี่ยวชาญด้านเนื้องอกวิทยาของเพนน์เรื่อง 'เขื่อนระเบิด' ของความก้าวหน้าของมะเร็งในปี 2569 และสิ่งที่อาจเกิดขึ้นต่อไป",
+   "key_en": "Penn oncologist on 2026’s ‘dam burst’ of cancer advances — and what could come next",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "การบำบัดแบบกำหนดเป้าหมายใหม่ถือเป็นความก้าวหน้าที่รอคอยมานานในการรักษามะเร็งตับอ่อน ซึ่งเป็นโรคร้ายแรงที่มีทางเลือกในการรักษาน้อย",
+    "วัคซีน mRNA สำหรับมะเร็งผิวหนังช่วยลดการเกิดซ้ำในการทดลองระยะสุดท้ายที่ประสบความสำเร็จเป็นครั้งแรกในลักษณะเดียวกัน",
+    "และยารักษามะเร็งชนิดใหม่หลายชนิด ตั้งแต่คอนจูเกตแอนติบอดี-ยา ไปจนถึงการบำบัดด้วยภูมิคุ้มกัน ได้รับการอนุมัติจาก FDA",
+    "ความก้าวหน้าในปีที่ผ่านมาสะท้อนให้เห็นถึงการวิจัยโรคมะเร็งที่ประสบผลสำเร็จมาหลายทศวรรษ Robert Vonderheide ผู้เชี่ยวชาญด้านเนื้องอกวิทยาของ Penn Medicine ผู้นำคนใหม่ขององค์กรวิจัยโรคมะเร็งที่ใหญ่ที่สุดในโลกกล่าว",
+    "“นี่เป็นการบ่อนทำลายโอกาสสำหรับผู้ป่วยและครอบครัวของพวกเขาที่ต้องเผชิญกับผลลัพธ์ที่ย่ำแย่และมีทางเลือกเพียงเล็กน้อย” วอนเดอร์ไฮด์ ประธานที่ได้รับเลือกของสมาคมวิจัยโรคมะเร็งอเมริกันซึ่งมีฐานอยู่ในฟิลาเดลเฟีย กล่าว",
+    "การพัฒนาอื่นๆ ที่อาจกำหนดทิศทางการดูแลรักษาโรคมะเร็งในอีกไม่กี่ปีข้างหน้า ได้แก่ ความพยายามในการใช้ปัญญาประดิษฐ์เพื่อทำให้การรักษาด้วยรังสีแม่นยำยิ่งขึ้น และเสนอการทดลองทางคลินิกใกล้บ้านมากขึ้น",
+    "“ความท้าทายที่เราเผชิญอยู่ในขณะนี้คือเราจะทำการทดลองทางคลินิกทั้งหมดให้สำเร็จได้อย่างไร เพื่อค้นหายาที่ดีที่สุดและส่วนผสมที่ดีที่สุดโดยมีผลข้างเคียงน้อยที่สุดโดยเร็วที่สุด” วอนเดอร์ไฮด์กล่าว",
+    "ที่มา: Inquirer.com, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "A new targeted therapy marked a long-awaited advance in treating pancreatic cancer , a devastating disease with few treatment options.",
+    "An mRNA vaccine for melanoma reduced recurrence in the first successful late-stage trial of its kind.",
+    "And several novel cancer drugs, ranging from an antibody-drug conjugate to immunotherapies, received FDA approval.",
+    "The past year’s advances reflect decades of cancer research paying off, said Penn Medicine oncologist Robert Vonderheide, the incoming leader of the world’s largest cancer research organization .",
+    "“It’s really a dam burst of opportunities for patients and their families who faced really dire outcomes and minimal options,” said Vonderheide, president-elect of the Philadelphia-based American Association for Cancer Research.",
+    "Other developments that could shape cancer care in the coming years included efforts to use artificial intelligence to make radiation therapy more precise and offer clinical trials closer to home.",
+    "“The challenge we now face is how can we accomplish all the clinical trials to find out the best drugs and the best combinations with the least side effects as fast as possible,” Vonderheide said.",
+    "Source: Inquirer.com, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "alzheimer-s-can-hide-behind-clear-thinking-researcher",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "JournalArta",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORklMbjNoaTlneHd1dU1VUm91MTdzS0Z3bTE4dnBNWWVPMXZESl9YSDZlRm5ZXzhSdmZmd3hwWWVuRWlma2Z1VUlmUEFXeldoWlY5R0VWVUswa1Q1TldYOGZmVmNqUVpqbTFJVkw4T29tQU9ISkxfdFZOWU1HRjNiQm5JNFktWjd1VjZjVVZn?oc=5",
+   "title": "นักวิจัยกล่าวว่าโรคอัลไซเมอร์ซ่อนอยู่เบื้องหลังการคิดที่ชัดเจน",
+   "title_en": "Alzheimer’s Can Hide Behind Clear Thinking, Researcher Says",
+   "key": "นักวิจัยกล่าวว่าโรคอัลไซเมอร์ซ่อนอยู่เบื้องหลังการคิดที่ชัดเจน",
+   "key_en": "Alzheimer’s Can Hide Behind Clear Thinking, Researcher Says",
+   "tags": [
+    "neuro"
+   ],
+   "points": [
+    "ผู้คนสามารถคิดได้อย่างชัดเจนในขณะที่โรคอัลไซเมอร์ทำลายสมองของพวกเขา ซึ่งอาจทำให้การวินิจฉัยและการรักษาล่าช้า Eleftheria Kodosaki นักวิจัยด้านประสาทวิทยาของ UCL กล่าว",
+    "เธอชี้ให้เห็นถึงความแตกต่างในด้านความจำและความยืดหยุ่นทางการรับรู้ที่อาจทำให้มองเห็นอาการได้ยากขึ้นและทำให้การทดลองยาซับซ้อนขึ้น",
+    "ความล่าช้าดังกล่าวอาจส่งผลต่อการเข้าถึงการสนับสนุนและการรักษา",
+    "โคโดซากิกล่าวว่ายาที่ได้รับอนุมัติให้ชะลอการลุกลามของโรคอัลไซเมอร์จะต้องดำเนินการตั้งแต่เนิ่นๆ จึงอาจมีผลกระทบ",
+    "โคโดซากิกล่าวว่าประมาณหนึ่งในสามของผู้ที่ไม่แสดงอาการของภาวะสมองเสื่อมในช่วงชีวิตมีตัวบ่งชี้สำคัญของโรคอัลไซเมอร์ในสมองหลังความตาย",
+    "นักประสาทวิทยาอธิบายว่าผู้ที่รับมือกับผลกระทบของโรคได้ว่าสามารถฟื้นตัวได้",
+    "การวิเคราะห์ที่เกี่ยวข้อง: สมาร์ทโฟนเครื่องเก่าที่ไม่มีแผนยังสามารถทำงานได้ 8 งาน ประหยัดเงินได้ 100 ดอลลาร์",
+    "ที่มา: JournalArta, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "People can think clearly while Alzheimer’s disease damages their brains, potentially delaying diagnosis and treatment, says UCL neuroimmunology research fellow Eleftheria Kodosaki.",
+    "She points to differences in memory and cognitive resilience that could make symptoms harder to spot and complicate drug trials.",
+    "That delay can affect access to support and treatment.",
+    "Kodosaki said drugs approved to slow Alzheimer’s progression must be taken early to potentially have an effect.",
+    "Around a third of people who showed no signs of dementia during life had key indicators of Alzheimer’s in their brains after death, Kodosaki said.",
+    "Neuroscientists describe people who cope with the disease’s effects as resilient.",
+    "Related analysis: Old Smartphone Without a Plan Can Still Do 8 Jobs, Saving $100",
+    "Source: JournalArta, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -268,15 +910,22 @@
     "autoimmune"
    ],
    "points": [
-    "Microgel-coated probiotics delivering PD-L1-bearing vesicles for inflammatory bowel disease.",
-    "Source: BioCentury, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+    "โปรไบโอติกเคลือบไมโครเจลส่งถุงที่มี PD-L1 สำหรับโรคลำไส้อักเสบ",
+    "สถาบันวิทยาศาสตร์การแพทย์จีน และวิทยาลัยการแพทย์ปักกิ่งยูเนี่ยน",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย ภูมิคุ้มกันบำบัด โปรไบโอติก/ไมโครไบโอม โรคภูมิต้านตนเอง",
+    "ที่มา: BioCentury, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Microgel-coated probiotics delivering PD-L1-bearing vesicles for inflammatory bowel disease.",
+    "Chinese Academy of Medical Sciences and Peking Union Medical College",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Immunotherapy, Probiotic / microbiome, Autoimmune disease.",
     "Source: BioCentury, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "how-oncologists-sequence-t-dxd-and-trop2-adcs",
@@ -294,15 +943,22 @@
     "onc"
    ],
    "points": [
-    "How Oncologists Sequence T-DXd and TROP2 ADCs in HER2-Low Breast Cancer.",
-    "Source: CancerNetwork, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+    "ผู้เชี่ยวชาญด้านเนื้องอกวิทยาจัดลำดับ T-DXd และ TROP2 ADCs ในมะเร็งเต้านม HER2-Low ได้อย่างไร",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวเรื่อง: ยารักษามะเร็ง.",
+    "เผยแพร่โดย CancerNetwork เมื่อวันที่ 20-12-2569",
+    "ที่มา: CancerNetwork, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "How Oncologists Sequence T-DXd and TROP2 ADCs in HER2-Low Breast Cancer.",
+    "Type: Industry news.",
+    "Topics: Cancer drugs.",
+    "Published by CancerNetwork on 2026-12-20.",
     "Source: CancerNetwork, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "mastering-latin-america-s-supply-chains-to-unlock",
@@ -320,15 +976,22 @@
     "mfg"
    ],
    "points": [
-    "\"Mastering Latin America's Supply Chains to Unlock a Clinical Trials Hotspot\".",
-    "Source: Fierce Pharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+    "\"การเรียนรู้ห่วงโซ่อุปทานของละตินอเมริกาเพื่อปลดล็อกจุดเชื่อมต่อการทดลองทางคลินิก\"",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวเรื่อง: การผลิต.",
+    "เผยแพร่โดย Fierce Pharma เมื่อวันที่ 20-12-2569",
+    "ที่มา: Fierce Pharma, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "\"Mastering Latin America's Supply Chains to Unlock a Clinical Trials Hotspot\".",
+    "Type: Industry news.",
+    "Topics: Manufacturing.",
+    "Published by Fierce Pharma on 2026-12-20.",
     "Source: Fierce Pharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "fda-orders-new-warning-on-ozempic-wegovy-other",
@@ -348,15 +1011,28 @@
     "reg"
    ],
    "points": [
-    "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition - ABC News.",
-    "Source: ABC News - Breaking News, Latest News and Videos, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+    "FDA สั่งคำเตือนใหม่เกี่ยวกับ Ozempic, Wegovy และยา GLP-1 อื่น ๆ เกี่ยวกับอาการตาที่หายาก - ABC News",
+    "ภาวะนี้เรียกว่า nonarteritic anterior ischemic optic neuropathy หรือ NAION เกิดขึ้นเมื่อเลือดไหลเวียนไปยังเส้นประสาทตาลดลง ส่งผลให้สูญเสียการมองเห็นอย่างกะทันหันและไม่เจ็บปวด โดยทั่วไปจะเกิดในตาข้างเดียว",
+    "ปัจจุบันยังไม่มีวิธีการรักษาที่สามารถช่วยฟื้นฟูการสูญเสียการมองเห็นได้",
+    "มีความเสี่ยงเพิ่มขึ้นต่อภาวะเส้นประสาทตาในผู้ป่วยเบาหวานและโรคอ้วน ซึ่งเป็นภาวะที่ยากำหนดให้รักษา",
+    "ในการประกาศเมื่อวันจันทร์ FDA ระบุว่ายา GLP-1 ทั้งหมด รวมถึง Ozempic และ Wegovy ของ Novo Nordisk, Mounjaro และ Zepbound ของ Eli Lilly และ Soliqua ของ Sanofi จะต้องมีข้อมูลเกี่ยวกับความเสี่ยงที่อาจเกิดขึ้นในป้ายคำเตือน",
+    "ในแถลงการณ์ที่ส่งถึง ABC News Novo Nordisk กล่าวว่าการวิจัยที่มีอยู่ไม่ได้ระบุว่ายา GLP-1 ทำให้เกิด NAION",
+    "“Novo ยังคงเชื่อว่าข้อมูลไม่ได้สร้างความสัมพันธ์ระหว่างเหตุและผล และเรายังคงมั่นใจในโปรไฟล์ความเสี่ยงและผลประโยชน์ของยา GLP-1 ของเรา” Liz Skrbkova ซึ่งเป็นผู้นำด้านสื่อของสหรัฐฯ และผู้มีส่วนได้ส่วนเสียสัมพันธ์ของ Novo Nordisk กล่าว",
+    "ที่มา: ข่าวเอบีซี - ข่าวด่วน ข่าวและวิดีโอล่าสุด 2026-12-20 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition - ABC News.",
+    "The condition, called nonarteritic anterior ischemic optic neuropathy, or NAION, occurs when blood flow to the optic nerve is reduced, causing sudden, painless vision loss, typically in one eye.",
+    "There is currently no known treatment to reverse the vision loss.",
+    "There is already an increased risk of the optic nerve condition for people with diabetes and obesity, conditions the medications are prescribed to treat.",
+    "In its announcement Monday, the FDA said all GLP-1 medications, including Novo Nordisk's Ozempic and Wegovy, Eli Lilly's Mounjaro and Zepbound, and Sanofi's Soliqua, must include information about the potential risk in their warning labels.",
+    "In a statement to ABC News, Novo Nordisk said the available research does not establish that GLP-1 medications cause NAION.",
+    "\"Novo continues to believe the data do not establish a cause-and-effect relationship and we remain confident in the benefit-risk profile of our GLP-1 medicines,\" said Liz Skrbkova, who leads U.S. media and stakeholder relations for Novo Nordisk.",
     "Source: ABC News - Breaking News, Latest News and Videos, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "when-spike-protein-won-t-go-away-long",
@@ -376,15 +1052,22 @@
     "deal"
    ],
    "points": [
-    "When Spike Protein Won’t Go Away: Long COVID Study Exposes Vascular Damage and Raises Unanswered mRNA Vaccine Questions.",
-    "Source: TrialSite News, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+    "เมื่อโปรตีนสไปค์ไม่หายไป: การศึกษาเกี่ยวกับโควิดที่ยาวนานเผยให้เห็นความเสียหายของหลอดเลือดและทำให้เกิดคำถามเกี่ยวกับวัคซีน mRNA ที่ไม่ได้รับคำตอบ",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: วัคซีน ข้อเสนอ / เงินทุน",
+    "เผยแพร่โดย TrialSite News เมื่อวันที่ 20-12-2569",
+    "ที่มา: ข่าว TrialSite, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "When Spike Protein Won’t Go Away: Long COVID Study Exposes Vascular Damage and Raises Unanswered mRNA Vaccine Questions.",
+    "Type: Industry news.",
+    "Topics: Vaccines, Deals / funding.",
+    "Published by TrialSite News on 2026-12-20.",
     "Source: TrialSite News, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "cheap-ai-audits-expose-reused-images-and-copied",
@@ -403,15 +1086,28 @@
     "neuro"
    ],
    "points": [
-    "Cheap AI Audits Expose Reused Images and Copied Numbers in Alzheimer’s Research.",
-    "Source: Howl.link, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+    "การตรวจสอบ AI ราคาถูกเปิดเผยรูปภาพที่ใช้ซ้ำและตัวเลขที่คัดลอกมาในการวิจัยโรคอัลไซเมอร์",
+    "เป็นเวลาหลายทศวรรษแล้วที่สถาบันทางวิทยาศาสตร์แห่งนี้ขอให้สาธารณชนไว้วางใจการทบทวนโดยผู้ทรงคุณวุฒิ วารสารอันทรงเกียรติ และห้องปฏิบัติการที่มีชื่อเสียง",
+    "ขณะนี้คนนอกที่ติดอาวุธปัญญาประดิษฐ์ราคาถูกกำลังตรวจสอบงานนี้ด้วยตัวเอง และสิ่งที่พวกเขาค้นพบน่าจะเตือนผู้เสียภาษีทุกคนที่ให้ทุนสนับสนุน",
+    "เมื่อวันที่ 17 กันยายน ผู้ใช้ X @IterIntellectus สรุปสัปดาห์ที่ผ่านมาว่าเป็น \"การสังหารหมู่โดยสมบูรณ์\" สำหรับแวดวงวิชาการ",
+    "บันทึกนี้สำรองค่าใช้จ่ายนั้นไว้มาก",
+    "เมื่อวันที่ 10 กันยายน นักฟิสิกส์ Casey Handmer ได้ตีพิมพ์ผลการตรวจสอบงานวิจัยของโรคอัลไซเมอร์โดยอัตโนมัติ",
+    "เขาคัดกรองรูปภาพประมาณ 86,000 ภาพจากเอกสารที่เข้าถึงได้ประมาณ 14,700 ฉบับโดยกลุ่มวิจัยโรคอัลไซเมอร์ที่มีการอ้างอิงมากที่สุด 200 กลุ่ม",
+    "ที่มา: Howl.link, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Cheap AI Audits Expose Reused Images and Copied Numbers in Alzheimer’s Research.",
+    "For decades, the scientific establishment asked the public to trust peer review, prestigious journals and famous labs.",
+    "Now outsiders armed with cheap artificial intelligence are checking the work themselves, and what they are finding should alarm every taxpayer who funds it.",
+    "17, X user @IterIntellectus summed up the past week as \"an absolute massacre\" for academia.",
+    "The record backs up much of that charge.",
+    "10, physicist Casey Handmer published an automated audit of Alzheimer's research.",
+    "He screened about 86,000 figure images from roughly 14,700 open-access papers by the 200 most-cited Alzheimer's research groups.",
     "Source: Howl.link, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "joyce-tk-oh-lucky-to-still-be-here",
@@ -432,14 +1128,21 @@
    ],
    "points": [
     "JOYCE TK โอ้...โชคดีที่ยังอยู่ที่นี่หรือโชคร้าย? ได้วัคซีนชุดหนึ่งมีปัญหา เริ่มสับสน ทั้งข่าวจริงข่าวเท็จ ภาพที่ 7",
+    "จอยซ์ TK เป็นเหมือนโอดเบาไม่รู้เรียกว่ายังไม่ตายหรือซวยหลังจอยซ์ TK รู้ข่าวการฉีดวัคซีนซิโนแวคล็อตเดียวกับที่มีปัญหาในการเริ่มต้นใหม่อันไหนข่าวจริงหรือข่าวปลอม",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, กฎระเบียบและการอนุมัติ, วัคซีน.",
     "ที่มา: kapook.com, 2026-12-20. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "JOYCE TK Oh...lucky to still be here or unlucky? Got a batch of vaccines that had problems Starting to get confused about real and false news. Picture 7.",
+    "จอยซ์ TK โพสต์โอดเบา ๆ ไม่รู้เรียกว่าโชคดีที่ยังไม่ตายหรือซวย หลัง จอยซ์ TK รู้ข่าวฉีด วัคซีน ซิโนแวค ล็อตเดียวกับที่มีปัญหา เริ่มสับสนอันไหนข่าวจริงหรือข่าวปลอม",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Regulatory & approvals, Vaccines.",
     "Source: kapook.com, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "top-value-biotechs-to-accumulate-in-2027",
@@ -459,14 +1162,21 @@
    ],
    "points": [
     "เทคโนโลยีชีวภาพมูลค่าสูงสุดที่จะสะสมในปี 2570",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย ข้อเสนอ / เงินทุน",
+    "เผยแพร่โดย Seeking Alpha เมื่อวันที่ 20-12-2026",
     "ที่มา: Seeking Alpha, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Top Value Biotechs To Accumulate In 2027.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Deals / funding.",
+    "Published by Seeking Alpha on 2026-12-20.",
     "Source: Seeking Alpha, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "proposed-us-law-could-trim-costs-speed-up",
@@ -486,14 +1196,21 @@
    ],
    "points": [
     "กฎหมายที่เสนอของสหรัฐฯ สามารถลดต้นทุน และเร่งการเปิดตัวยาชีววัตถุคล้ายคลึงของอินเดีย - ET Pharma - Indiatimes",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, ไบโอซิมิลาร์.",
+    "เผยแพร่โดย ETPharma เมื่อวันที่ 20-12-2569",
     "ที่มา: ETPharma, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Proposed US law could trim costs, speed up Indian biosimilar launches - ET Pharma - Indiatimes.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Biosimilars.",
+    "Published by ETPharma on 2026-12-20.",
     "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "generics-api-to-remain-tariff-exempted-under-indo",
@@ -513,14 +1230,21 @@
    ],
    "points": [
     "Generics, API ยังคงได้รับการยกเว้นภาษีภายใต้ข้อตกลงการค้าอินโด - สหรัฐฯ - ET Pharma - Indiatimes",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, การผลิต.",
+    "เผยแพร่โดย ETPharma เมื่อวันที่ 20-12-2569",
     "ที่มา: ETPharma, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Generics, API to remain tariff exempted under Indo-US trade pact - ET Pharma - Indiatimes.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Manufacturing.",
+    "Published by ETPharma on 2026-12-20.",
     "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "fda-sends-happy-new-year-2027-gift-of",
@@ -541,14 +1265,27 @@
    ],
    "points": [
     "อย.ส่งของขวัญสวัสดีปีใหม่ 2570 “ของขวัญแห่งการดูแล” มอบ 4 ของขวัญแห่งการดูแล ให้คนไทยมีสุขภาพที่ดี เศรษฐกิจสุขภาพเดินหน้า",
+    "อย. ส่งสุขปีใหม่ 2570 ภายใต้แนวคิด “Gift of Care – มอบความสุขด้วยความห่วงใย” มอบ 4 สถาบันเพื่อประชาชนและผู้ประกอบการเปิดบริการ “ร้านยาใกล้ฉัน” การเชื่อมโยงร้านยากว่า 16,000 นี้ทั่วประเทศกับ AI Chatbot “น้องอย” คำถามได้ 24 ชั่วโมง ชวนให้กระเช้าของขวัญ “ทางเลือกด้านสุขภาพ” พร้อมเปิดบริการศูนย์ HEX และคลินิกอินฟลูเอนเซอร์เซอร์ ชี้ทางเชื่อมโอกาส ชูโภชนาการผู้ประกอบการไทยมุ่งสร้างสุขภาพที่ดีให้ประชาชนคู่การขับเคลื่อนเศรษฐกิจสุขภาพเป็นครั้งแรก",
+    "ช่องที่ 1 “ร้านยาใกล้ฉัน” ค้นหาง่ายสะดวก อุ่นใกล้ใจบ้านเปิดบริการระบบค้นหาร้านยาใกล้ฉัน (FDA Pharmacy บนมือถือ) ช่องแผงร้านขายยาแผนปัจจุบันที่มีมากกว่า 16,000 นี้ทั่วประเทศให้ประชาชนสามารถค้นหาร้านยาใกล้ตำแหน่งที่อยู่สแกนเนอร์ตำแหน่งเวลาทำการช่องทางติดต่อหาข้อมูลเภสัชกรประจำร้านซอฟต์แวร์ได้อย่างรวดเร็วและสนับสนุนบริการเภสัชกรรมทางไกล (Telepharmacy) ผ่านแพลตฟอร์มของพื้นที่ส่วนบุคคลทั่วไป ช่วยอำนวยความสะดวกให้ผู้ประกอบการร้านยาสามารถยื่นขอต่ออายุได้ทันทีที่ขายยาแผนปัจจุบัน (ข.ย.1) ผ่านระบบต่างๆ ได้หลายส่วน แนบเอกสารและภาพถ่ายด้านหน้าข้อมูลข้อมูลแรงดึงและพารามิเตอร์ในการติดต่อเจ้าหน้าที่ โดยสามารถเข้าใช้งานได้ที่ https://fdaon-pharmap.fda.moph.go.th/store",
+    "กล่องที่ 2 AI Chatbot “น้องอย” รู้ได้เช็กได้อย่างละเอียดตัวตลอด 24 ชั่วโมงสำหรับ AI Chatbot “น้องอย” ผู้ช่วยอัจฉริยะด้านผลิตภัณฑ์สุขภาพที่ประชาชนเข้าถึงข้อมูลของอย. ด้วยการประกอบไปด้วยองค์ความรู้จากเว็บไซต์อย่างเป็นทางการของอย. กว่า 52 เว็บไซต์สามารถพิมพ์คำถามด้วยภาษาไทยที่สามารถแสดงข้อมูลอ้างอิงที่ตรวจสอบได้ผ่าน 3 เมนูหลัก “ถามเด็กแรกเกิด” สำหรับสอบถามข้อสงสัยเกี่ยวกับผลิตภัณฑ์สุขภาพ “ เช็กซื้อ” สำหรับการตรวจสอบข้อมูลข่าวสารก่อนผลิตภัณฑ์ผ่านระบบของอย. และ “เรียนรู้ไปด้วยกัน” สำหรับอ่านบทความความรู้ที่อย. คัดเลือกประชาชนรู้เท่าทันทัน มีข้อมูลประกอบและซื้อผลิตภัณฑ์และสุขภาพได้อย่างเหมาะสม",
+    "กล่องที่ 3 กระเช้า “ตัวเลือกสุขภาพ” ส่งความสุขส่งต่อสุขภาพดี ประชาชนให้ความห่วงใยแก่ครอบครัวและผู้ที่รักด้วยการเลือกผลิตภัณฑ์อาหารที่มีการควบคุมโภชนาการ “ทางเลือกสุขภาพ” (Healthier Choice) ซึ่งปัจจุบันมีจำนวน 4,031 รายการจากกว่า 600 บริษัท ให้ความสำคัญในการควบคุมของขวัญปีใหม่โดย อย. ได้ศูนย์อาหาร มหาวิทยาลัยมหิดล และเครือข่ายห้างค้าปลีกชั้นนำได้แก่ ซีพีแอ็กซ์ตร้า เดอะมอลล์ กรุ๊ป เซ็นทรัล ฟู้ด รีเทล และบิ๊กซี ซูเปอร์เซ็นเตอร์ เพื่อเพิ่มความสามารถในการเข้าถึงผลิตภัณฑ์ ออริจินส์ที่ดีต่อสุขภาพ ส่งเสริมสุขภาพแบบลดหวาน มันmana ระบบควบคุมและตรวจสอบโภชนาการและตามปกติตามปกตินี้ อย. เรียกร้องให้เลือกกระเช้าผลไม้สดเพื่อความห่วงใยอีกทางเลือกหนึ่งโดยสนับสนุนการแสดงข้อมูลสารอาหารตามหลักวิชาการบนฉลากกระเช้าหรือบรรจุภัณฑ์ผลไม้สดเพื่อให้ประชาชนมีข้อมูลการเลือกซื้อให้เหมาะสม",
+    "กล่องที่ 4 ศูนย์ HEX และคลินิกอินฟลูเอนเซอร์ เปิดประตูธุรกิจสร้างโอกาสเศรษฐกิจไทยให้นักวิจัยเริ่มสนใจธุรกิจเข้ามาปรึกษาได้ตั้งแต่ไอเดียผ่าน 3 ธุรกิจหลักๆ “ชี้ทางที่ใช่” คำแนะนำและคำแนะนำด้านการปฏิบัติตามกฎระเบียบ “เชื่อมสิ่งที่ขาด” ประสานเครือข่ายพันธมิตรด้านการวิจัย การทดสอบการผลิตและแหล่งทุนและ “ชูต่อเนื่อง” พัฒนาและส่งเสริมตลาด... (Influencer Clinic) เสริมความรู้และที่ปรึกษาด้านรูปลักษณ์ผลิตภัณฑ์สุขภาพอย่างสร้างสรรค์และถูกต้องตามกฎหมาย เพื่อสร้างความเชื่อมั่นให้กับผู้บริโภค ควบคู่ไปกับธุรกิจอย่างยั่งยืน",
+    "ห่วงใยที่อย. กรรมการในปีใหม่นี้เป็นจุดเด่นที่ประชาชนสามารถดูแลสุขภาพและคนที่รักได้มีข้อมูลที่เข้าถึงได้สะดวกทางเลือกที่ดีต่อสุขภาพในขณะที่เดียวกันอย. พร้อมด้วยเพื่อนคู่คิดให้กับผู้ประกอบการไทยช่วยเปลี่ยนความคิดและนวัตกรรมให้เป็นโอกาสทางธุรกิจที่ช่วยให้เรามีผลิตภัณฑ์ที่มีคุณภาพดีและมีประสิทธิภาพช่วยให้คนไทยมีสุขภาพอนามัยที่สามารถตรวจสอบได้จากการควบคุมดูแล อย. องค์ประกอบที่ตั้งใจให้ทั้ง 4 กล่องนี้ถือเป็นจุดเริ่มต้นของความสุขและโอกาสที่จะส่งต่อถึงประชาชนและผู้ประกอบการตลอดปี 2570 และต่อเนื่องศูนย์กลางองค์กร อย. สายรัดท้าย",
     "ที่มา: thailandplus, 2026-12-20. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "FDA sends Happy New Year 2027 \"Gift of Care\" giving 4 gifts of care For Thai people to have good health Health economy moves forward.",
+    "อย. ส่งสุขปีใหม่ 2570 ภายใต้แนวคิด “Gift of Care – ส่งมอบความสุขด้วยความห่วงใย” มอบ 4 ของขวัญเพื่อประชาชนและผู้ประกอบการ เปิดบริการ “ร้านยาใกล้ฉัน” เชื่อมโยงร้านยากว่า 16,000 แห่งทั่วประเทศ เปิดตัว AI Chatbot “น้อง อย.” ถามได้ เช็กได้ 24 ชั่วโมง ชวนมอบกระเช้าของขวัญ “ทางเลือกสุขภาพ” พร้อมเปิดบริการเต็มรูปแบบศูนย์ HEX และคลินิกอินฟลูเอนเซอร์ ชี้ทาง เชื่อมโอกาส ชูศักยภาพผู้ประกอบการไทย มุ่งสร้างสุขภาพที่ดีให้ประชาชน ควบคู่การขับเคลื่อนเศรษฐกิจสุขภาพของประเทศ",
+    "กล่องที่ 1 “ร้านยาใกล้ฉัน” ค้นหาง่าย เข้าถึงสะดวก อุ่นใจใกล้บ้าน เปิดบริการระบบค้นหาร้านยาใกล้ฉัน (FDA Pharmacy on Mobile) เชื่อมโยงฐานข้อมูลร้านขายยาแผนปัจจุบันที่ได้รับอนุญาตกว่า 16,000 แห่งทั่วประเทศ ให้ประชาชนสามารถค้นหาร้านยาใกล้ตำแหน่งที่อยู่ ตรวจสอบที่ตั้ง เวลาทำการ ช่องทางติดต่อ และข้อมูลเภสัชกรประจำร้านได้อย่างสะดวก รวดเร็ว รวมถึงรองรับการเข้าถึงบริการเภสัชกรรมทางไกล (Telepharmacy) ผ่านแพลตฟอร์มของผู้ให้บริการตามเงื่อนไขที่กำหนด นอกจากนี้ ยังช่วยอำนวยความสะดวกให้ผู้ประกอบการร้านยาสามารถยื่นคำขอต่ออายุใบอนุญาตขายยาแผนปัจจุบัน (ข.ย.1) ผ่านโทรศัพท์มือถือได้ ตั้งแต่การกรอกข้อมูล แนบเอกสารและภาพถ่ายหน้าร้าน ตรวจสอบข้อมูล ไปจนถึงการชำระเงิน ช่วยลดขั้นตอนและภาระในการติดต่อราชการ โดยสามารถเข้าใช้งานได้ที่ https://fdaon-pharmap.fda.moph.go.th/store",
+    "กล่องที่ 2 AI Chatbot “น้อง อย.” ถามได้ เช็กได้ ใกล้ตัวตลอด 24 ชั่วโมง เปิดตัว AI Chatbot “น้อง อย.” ผู้ช่วยอัจฉริยะด้านผลิตภัณฑ์สุขภาพ ที่จะทำให้ประชาชนเข้าถึงข้อมูลของ อย. ได้ง่ายขึ้น ด้วยการรวบรวมองค์ความรู้จากเว็บไซต์ทางการของ อย. กว่า 52 เว็บไซต์ สามารถพิมพ์คำถามด้วยภาษาไทยที่ใช้ในชีวิตประจำวัน พร้อมแสดงแหล่งข้อมูลอ้างอิงที่ตรวจสอบได้ ผ่าน 3 เมนูหลัก ได้แก่ “ถาม น้อง อย.” สำหรับสอบถามข้อสงสัยเกี่ยวกับผลิตภัณฑ์สุขภาพ “เช็กก่อนซื้อ” สำหรับตรวจสอบข้อมูลการอนุญาตผลิตภัณฑ์ผ่านระบบของ อย. และ “เรียนรู้ไปด้วยกัน” สำหรับอ่านบทความความรู้ที่ อย. คัดสรร เพื่อให้ประชาชนรู้เท่าทัน มีข้อมูลประกอบการตัดสินใจ และสามารถเลือกซื้อและใช้ผลิตภัณฑ์สุขภาพได้อย่างเหมาะสมและปลอดภัย",
+    "กล่องที่ 3 กระเช้า “ทางเลือกสุขภาพ” ส่งความสุข ส่งต่อสุขภาพดี เชิญชวนประชาชนส่งมอบความห่วงใยให้แก่ครอบครัวและคนที่รัก ด้วยการเลือกผลิตภัณฑ์อาหารที่มีสัญลักษณ์โภชนาการ “ทางเลือกสุขภาพ” (Healthier Choice) ซึ่งปัจจุบันมีจำนวน 4,031 รายการ จากกว่า 600 บริษัท เป็นทางเลือกในการจัดกระเช้าของขวัญปีใหม่ โดย อย. ได้ร่วมมือกับสถาบันโภชนาการ มหาวิทยาลัยมหิดล และเครือข่ายห้างค้าปลีกชั้นนำ ได้แก่ ซีพี แอ็กซ์ตร้า เดอะมอลล์ กรุ๊ป เซ็นทรัล ฟู้ด รีเทล และบิ๊กซี ซูเปอร์เซ็นเตอร์ เพื่อเพิ่มโอกาสในการเข้าถึงผลิตภัณฑ์อาหารที่เป็นทางเลือกที่ดีต่อสุขภาพ ส่งเสริมพฤติกรรมการบริโภคแบบลดหวาน มัน เค็ม ควบคู่กับการอ่านฉลากโภชนาการและการบริโภคในปริมาณที่เหมาะสม พร้อมกันนี้ อย. ยังเชิญชวนให้เลือกกระเช้าผลไม้สดเป็นของขวัญแห่งความห่วงใยอีกทางเลือกหนึ่ง โดยสนับสนุนการแสดงข้อมูลสารอาหารตามหลักวิชาการบนฉลากกระเช้าหรือบรรจุภัณฑ์ผลไม้สด เพื่อให้ประชาชนมีข้อมูลประกอบการเลือกซื้อให้เหมาะสมกับผู้รับ",
+    "กล่องที่ 4 ศูนย์ HEX และคลินิกอินฟลูเอนเซอร์ เปิดประตูธุรกิจ สร้างโอกาสเศรษฐกิจสุขภาพไทย ให้ผู้ประกอบการ นักวิจัย และผู้สนใจเริ่มต้นธุรกิจเข้ามาปรึกษาได้ตั้งแต่ยังเป็นไอเดีย ผ่าน 3 ภารกิจหลัก ได้แก่ “ชี้ทางที่ใช่” ให้ข้อมูลและคำแนะนำด้านกฎระเบียบ มาตรฐาน และการเตรียมความพร้อมทางธุรกิจ “เชื่อมสิ่งที่ขาด” ประสานเครือข่ายพันธมิตรด้านการวิจัย การทดสอบ การผลิต และแหล่งทุน และ “ชูศักยภาพ” พัฒนาทักษะและส่งเสริมโอกาสในการเข้าถึงตลาด ช่วยลดระยะเวลาและต้นทุนในการพัฒนาผลิตภัณฑ์ เพิ่มขีดความสามารถในการแข่งขันทั้งในและต่างประเทศ พร้อมเปิดบริการคลินิกอินฟลูเอนเซอร์ (Influencer Clinic) เสริมความรู้และให้คำปรึกษาด้านการโฆษณาผลิตภัณฑ์สุขภาพอย่างสร้างสรรค์และถูกต้องตามกฎหมาย เพื่อสร้างความเชื่อมั่นให้แก่ผู้บริโภค ควบคู่กับการเติบโตของธุรกิจอย่างยั่งยืน",
+    "ความห่วงใยที่ อย. ต้องการส่งมอบในปีใหม่นี้ คือการทำให้ประชาชนสามารถดูแลสุขภาพของตนเองและคนที่รักได้ง่ายขึ้น มีข้อมูลที่เชื่อถือได้ มีบริการที่เข้าถึงได้สะดวก และมีทางเลือกที่ดีต่อสุขภาพ ขณะเดียวกัน อย. พร้อมเป็นเพื่อนคู่คิดให้กับผู้ประกอบการไทย ช่วยเปลี่ยนไอเดียและนวัตกรรมให้เป็นโอกาสทางธุรกิจ เพราะเราเชื่อว่าการมีผลิตภัณฑ์สุขภาพที่ดี มีคุณภาพ และปลอดภัย ไม่เพียงช่วยให้คนไทยมีสุขภาพที่ดีขึ้น แต่ยังเป็นรากฐานสำคัญของการเติบโตทางเศรษฐกิจ อย. จึงตั้งใจให้ของขวัญทั้ง 4 กล่องนี้ เป็นจุดเริ่มต้นของความสุขและโอกาสที่จะส่งต่อถึงประชาชนและผู้ประกอบการตลอดปี 2570 และต่อเนื่องในระยะยาว เลขาธิการฯ อย. กล่าวในตอนท้าย",
     "Source: thailandplus, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "drug-facilities-may-be-allowed-to-manufacture-nutraceuticals",
@@ -568,14 +1305,21 @@
    ],
    "points": [
     "โรงงานผลิตยาอาจได้รับอนุญาตให้ผลิตโภชนเภสัชได้ด้วย - ET Pharma - Indiatimes",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, การผลิต.",
+    "เผยแพร่โดย ETPharma เมื่อวันที่ 20-12-2569",
     "ที่มา: ETPharma, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Drug Facilities May be Allowed to Manufacture Nutraceuticals, Too - ET Pharma - Indiatimes.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Manufacturing.",
+    "Published by ETPharma on 2026-12-20.",
     "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "venetoclax-duration-in-aml-dr-borate-on-ctdna",
@@ -594,14 +1338,21 @@
    ],
    "points": [
     "ระยะเวลา Venetoclax ใน AML: Dr Borate ในการค้นพบ ctDNA จาก OPTI-AML",
-    "ที่มา: Targeted Onc, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวเรื่อง: ยารักษามะเร็ง.",
+    "เผยแพร่โดย Targeted Onc เมื่อวันที่ 20-12-2026",
+    "ที่มา: Targeted Onc, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Venetoclax Duration in AML: Dr Borate on ctDNA Findings From OPTI-AML.",
+    "Type: Industry news.",
+    "Topics: Cancer drugs.",
+    "Published by Targeted Onc on 2026-12-20.",
     "Source: Targeted Onc, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "toxicity-durability-and-biomarker-selection-guide-treatment-intensification",
@@ -620,14 +1371,27 @@
    ],
    "points": [
     "ความเป็นพิษ ความคงทน และแนวทางการเลือกตัวบ่งชี้ทางชีวภาพ การเพิ่มความเข้มข้นของการรักษาในมะเร็งต่อมลูกหมากระยะลุกลาม",
+    "คณะต่างๆ จัดขึ้นที่การแลกเปลี่ยนทางวิทยาศาสตร์และการประชุมเชิงปฏิบัติการของ OncLive เพื่อหารือเกี่ยวกับการเพิ่มความเข้มข้นของการรักษาในการปรับวิถีแอนโดรเจนที่มีความเสี่ยงสูงเฉพาะที่และระยะลุกลาม ไม่ว่าจะเป็นมะเร็งต่อมลูกหมากแบบไร้เดียงสาหรือแบบไวต่อการตอบสนอง",
+    "1 “สิ่งที่เราจะพูดถึงมากมายในวันนี้คือคำถามเกี่ยวกับความล่าช้าของความก้าวหน้าจริงๆ",
+    "มันมีความหมายเหรอ?” นพ. Wassim Abida, MD, PhD จากศูนย์มะเร็ง Memorial Sloan Kettering ในนิวยอร์ก รัฐนิวยอร์ก กล่าวระหว่างการประชุมเชิงปฏิบัติการและการแลกเปลี่ยนทางวิทยาศาสตร์ของ OncLive ® เมื่อเร็วๆ นี้",
+    "Abida เป็นผู้ดูแลการสนทนากับ Natan Davoudzadeh, MD, จาก Mount Sinai South Nassau; Teja Ganta, MD, Bobby Liaw, MD และ Eric Miller, MD, จาก Icahn School of Medicine ที่ Mount Sinai; วินัย เค.",
+    "Jain, MD, MPH, Michela Mosso, FNP-BC, MSN, BSN, RN และ Amie Patel, MS, AGPCNP-BC, AGNP-C, CCRC จาก Weill Cornell Medicine; Peter Gregos, MD, MS, จากโรงพยาบาล NewYork-Presbyterian Brooklyn Methodist; Samuel Ruder, MD, จากโรงพยาบาล NewYork-Presbyterian Lower Manhattan; และ นพ.เวอร์นอน วู จากผู้เชี่ยวชาญด้านมะเร็งและเลือดแห่งนิวยอร์ก",
+    "ในการทดลอง PROTEUS ระยะที่ 3 (NCT03767244; n = 2109) การเพิ่มอะพาลูตาไมด์ (Erleada) เข้ากับการบำบัดด้วยการกีดกันแอนโดรเจนในระหว่างการผ่าตัด (ADT) ทำให้การตอบสนองทางพยาธิวิทยาสมบูรณ์/อัตราโรคตกค้างน้อยที่สุดจาก 1.0% เป็น 8.9% และปรับปรุงอัตราการรอดชีวิตโดยปราศจากการแพร่กระจาย (MFS; HR, 0.80; 95% CI, 0.67-0.96)",
     "ที่มา: OncLive, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Toxicity, Durability, and Biomarker Selection Guide Treatment Intensification in Advanced Prostate Cancer.",
+    "Faculty convened at an OncLive Scientific Interchange and Workshop to discuss treatment intensification in high-risk localized and metastatic androgen pathway modulation–naive or –sensitive prostate cancer.",
+    "1 “A lot of what we're going to be talking about today is really that question of the delay of progression.",
+    "Is that meaningful?” Wassim Abida, MD, PhD, of Memorial Sloan Kettering Cancer Center in New York, New York, said during a recent OncLive ® Scientific Interchange and Workshop.",
+    "Abida moderated a discussion with Natan Davoudzadeh, MD, of Mount Sinai South Nassau; Teja Ganta, MD, Bobby Liaw, MD, and Eric Miller, MD, of the Icahn School of Medicine at Mount Sinai; Vinay K.",
+    "Jain, MD, MPH, Michela Mosso, FNP-BC, MSN, BSN, RN, and Amie Patel, MS, AGPCNP-BC, AGNP-C, CCRC, of Weill Cornell Medicine; Peter Gregos, MD, MS, of NewYork-Presbyterian Brooklyn Methodist Hospital; Samuel Ruder, MD, of NewYork-Presbyterian Lower Manhattan Hospital; and Vernon Wu, MD, of New York Cancer & Blood Specialists.",
+    "In the phase 3 PROTEUS trial (NCT03767244; n = 2109), adding apalutamide (Erleada) to perioperative androgen deprivation therapy (ADT) raised the pathologic complete response/minimal residual disease rate from 1.0% to 8.9% and improved metastasis-free survival (MFS; HR, 0.80; 95% CI, 0.67-0.96).",
     "Source: OncLive, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "wockhard-launches-zaynich-in-india-us-rollout-lined",
@@ -647,14 +1411,21 @@
    ],
    "points": [
     "Wockhard เปิดตัว Zaynich ในอินเดีย การเปิดตัวในสหรัฐฯ เริ่มขึ้นในเดือนเมษายน 2027 - ET Pharma - Indiatimes",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, วิทยาศาสตร์ชีวภาพ.",
+    "เผยแพร่โดย ETPharma เมื่อวันที่ 20-12-2569",
     "ที่มา: ETPharma, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Wockhard launches Zaynich in India; US rollout lined up in April 2027 - ET Pharma - Indiatimes.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Life sciences.",
+    "Published by ETPharma on 2026-12-20.",
     "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "moderna-stock-surges-over-40-after-a-breakthrough",
@@ -676,14 +1447,21 @@
    ],
    "points": [
     "หุ้น Moderna พุ่งขึ้นกว่า 40% หลังจากมีความก้าวหน้าครั้งสำคัญของวัคซีนป้องกันมะเร็ง",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: การบำบัดด้วยภูมิคุ้มกัน วัคซีน ยารักษาโรคมะเร็ง ข้อเสนอ / เงินทุน",
+    "เผยแพร่โดย BeInCrypto เมื่อวันที่ 20-12-2569",
     "ที่มา: BeInCrypto, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Moderna Stock Surges Over 40% After a Breakthrough Cancer Vaccine Milestone.",
+    "Type: Industry news.",
+    "Topics: Immunotherapy, Vaccines, Cancer drugs, Deals / funding.",
+    "Published by BeInCrypto on 2026-12-20.",
     "Source: BeInCrypto, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "breaking-news-us-fda-approves-obinutuzumab-in-sle",
@@ -705,14 +1483,21 @@
    ],
    "points": [
     "ข่าวด่วน: US FDA อนุมัติ Obinutuzumab ใน SLE",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: โรคภูมิต้านตนเอง, mAb / สองความจำเพาะ / ADC, FDA, กฎระเบียบและการอนุมัติ",
+    "เผยแพร่โดย The Dermatology Digest เมื่อวันที่ 20-12-2569",
     "ที่มา: The Dermatology Digest, 2026-12-20 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Breaking News: US FDA Approves Obinutuzumab in SLE.",
+    "Type: Industry news.",
+    "Topics: Autoimmune disease, mAb / bispecific / ADC, FDA, Regulatory & approvals.",
+    "Published by The Dermatology Digest on 2026-12-20.",
     "Source: The Dermatology Digest, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "beyond-biosimilars-india-s-next-biotech-leadership-test",
@@ -732,14 +1517,21 @@
    ],
    "points": [
     "Beyond Biosimilars: การทดสอบความเป็นผู้นำด้านเทคโนโลยีชีวภาพครั้งต่อไปของอินเดีย",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, ไบโอซิมิลาร์.",
+    "เผยแพร่โดย ETPharma เมื่อวันที่ 20-12-2569",
     "ที่มา: ETPharma, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Beyond Biosimilars: India’s Next Biotech Leadership Test.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Biosimilars.",
+    "Published by ETPharma on 2026-12-20.",
     "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "cdsco-targets-faster-approvals-with-digital-transformation-and",
@@ -759,14 +1551,21 @@
    ],
    "points": [
     "CDSCO ตั้งเป้าการอนุมัติที่รวดเร็วยิ่งขึ้นด้วยการเปลี่ยนแปลงทางดิจิทัลและการขยายบุคลากร: DCGI",
+    "เราจะไม่ขายหรือแบ่งปันข้อมูลส่วนบุคคลของคุณเพื่อแจ้งโฆษณาที่คุณเห็น",
+    "รับข้อมูลเชิงลึกและการวิเคราะห์อุตสาหกรรมในเชิงลึกผ่านเนื้อหา \"พิเศษ\" ของเรา ซึ่งนำเสนอให้คุณโดยคณะนักเขียนที่นับถือของเรา ฟรี",
+    "ความพยายามของ India Inc. ในการเสริมความแข็งแกร่งให้กับตำแหน่งของตนในแวดวงเทคโนโลยีชีวภาพระดับโลก คือการให้ความสำคัญกับความสามารถในการกำกับดูแล ลำดับเวลาการอนุมัติ และการกำกับดูแลคุณภาพ",
     "ที่มา: ETPharma, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "CDSCO targets faster approvals with digital transformation and workforce expansion: DCGI.",
+    "We won't sell or share your personal information to inform the ads you see.",
+    "Get in-depth Industry Insights and Analysis through our “Exclusive” content, presented to you by our esteemed panel of writers, for free",
+    "India Inc. efforts to strengthen its position in the global biotech landscape is putting the spotlight on regulatory capacity, approval timelines and quality oversight.",
     "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "is-india-s-regulatory-system-agile-enough-for",
@@ -786,14 +1585,21 @@
    ],
    "points": [
     "ระบบการกำกับดูแลของอินเดียมีความคล่องตัวเพียงพอสำหรับคลื่นลูกใหม่ของนวัตกรรมเทคโนโลยีชีวภาพหรือไม่",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, วิทยาศาสตร์ชีวภาพ.",
+    "เผยแพร่โดย ETPharma เมื่อวันที่ 20-12-2569",
     "ที่มา: ETPharma, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Is India’s Regulatory System Agile Enough for the Next Wave of Biotech Innovation.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Life sciences.",
+    "Published by ETPharma on 2026-12-20.",
     "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "uk-sets-world-s-first-approval-standards-for",
@@ -815,14 +1621,21 @@
    ],
    "points": [
     "สหราชอาณาจักรกำหนดมาตรฐานการอนุมัติวัคซีนป้องกันมะเร็งเฉพาะบุคคลรายแรกของโลก",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: การบำบัดด้วยภูมิคุ้มกัน วัคซีน กฎข้อบังคับและการอนุมัติ ยารักษาโรคมะเร็ง",
+    "เผยแพร่โดย 조선일보 เมื่อ 2026-12-20.",
     "ที่มา: 조선일보, 2026-12-20. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "UK Sets World's First Approval Standards for Personalized Cancer Vaccines.",
+    "Type: Industry news.",
+    "Topics: Immunotherapy, Vaccines, Regulatory & approvals, Cancer drugs.",
+    "Published by 조선일보 on 2026-12-20.",
     "Source: 조선일보, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "the-big-four-vaccines-rare-diseases-amr-cancer",
@@ -843,14 +1656,23 @@
    ],
    "points": [
     "วัคซีนสำคัญสี่ชนิด โรคหายาก โรค AMR และมะเร็ง: อินเดียพร้อมหรือยังที่จะเป็นผู้นำ",
+    "เราจะไม่ขายหรือแบ่งปันข้อมูลส่วนบุคคลของคุณเพื่อแจ้งโฆษณาที่คุณเห็น",
+    "รับข้อมูลเชิงลึกและการวิเคราะห์อุตสาหกรรมในเชิงลึกผ่านเนื้อหา \"พิเศษ\" ของเรา ซึ่งนำเสนอให้คุณโดยคณะนักเขียนที่นับถือของเรา ฟรี",
+    "การเปลี่ยนการค้นพบทางวิทยาศาสตร์ให้เป็นผลิตภัณฑ์เทคโนโลยีชีวภาพที่พร้อมออกสู่ตลาดยังคงเป็นหนึ่งในความท้าทายที่สำคัญสำหรับอุตสาหกรรมยาของอินเดีย",
+    "ที่งาน ETPharma Biotech Leadership Symposium 2026 ผู้บริหารจาก Bharat Biotech, Wockhardt Pharma, PopVax และ Takeda ได้พูดคุยกันถึงสิ่งที่จะต้องดำเนินการเพื่อแปลจุดแข็งทางวิทยาศาสตร์ของประเทศให้เป็นผลิตภัณฑ์ที่สามารถแข่งขันได้ทั่วโลก โดยชี้ไปที่การปฏิรูปกฎระเบียบ ความสามารถในการผลิต และเงินทุนเฉพาะทางเป็นข้อกำหนดหลัก",
     "ที่มา: ETPharma, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "The Big Four Vaccines, Rare Diseases, AMR & Cancer: Is India Ready to Lead.",
+    "We won't sell or share your personal information to inform the ads you see.",
+    "Get in-depth Industry Insights and Analysis through our “Exclusive” content, presented to you by our esteemed panel of writers, for free",
+    "Turning scientific discoveries into market-ready biotech products remains one of the key challenges for India's pharmaceutical industry.",
+    "At the ETPharma Biotech Leadership Symposium 2026, executives from Bharat Biotech, Wockhardt Pharma, PopVax and Takeda discussed what it would take to translate the country's scientific strengths into globally competitive products, pointing to regulatory reforms, manufacturing capabilities and specialised funding as key requirements.",
     "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "ai-and-digitalisation-transforming-the-biotech-industry-across",
@@ -870,14 +1692,21 @@
    ],
    "points": [
     "AI และการแปลงเป็นดิจิทัล: พลิกโฉมอุตสาหกรรมเทคโนโลยีชีวภาพผ่านห่วงโซ่คุณค่าแบบครบวงจร",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย การค้นพบยาด้วย AI",
+    "เผยแพร่โดย ETPharma เมื่อวันที่ 20-12-2569",
     "ที่มา: ETPharma, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "AI and Digitalisation: Transforming the Biotech Industry Across the End-to-End Value Chain.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, AI drug discovery.",
+    "Published by ETPharma on 2026-12-20.",
     "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "us-biosimilars-law-could-boost-indian-drugmakers-but",
@@ -897,14 +1726,27 @@
    ],
    "points": [
     "กฎหมายชีววัตถุคล้ายคลึงของสหรัฐฯ อาจส่งเสริมผู้ผลิตยาชาวอินเดียได้ แต่การเข้าถึงยังคงเป็นเรื่องท้าทาย",
+    "ร่างกฎหมายที่วุฒิสภาสหรัฐฯ ผ่านซึ่งจะถือว่าไบโอซิมิลาร์ทั้งหมดที่ได้รับอนุญาตจากสำนักงานคณะกรรมการอาหารและยาสามารถใช้แทนกันได้กับผลิตภัณฑ์อ้างอิงของตน คาดว่าจะช่วยให้ผู้ผลิตยาอินเดียมีความได้เปรียบในการพยายามเข้าสู่ตลาดนี้",
+    "อย่างไรก็ตาม ผู้เชี่ยวชาญกล่าวว่าการบุกตลาดไบโอซิมิลาร์จะยังคงเป็นกุญแจสู่ความสำเร็จ",
+    "พระราชบัญญัติการกำจัดเทปสีแดงที่มีลักษณะคล้ายยาชีวภาพ ซึ่งผ่านการอนุมัติเมื่อวันที่ 11 ธันวาคม และกำลังรอการอนุมัติจากสภาผู้แทนราษฎร มีเป้าหมายเพื่อลดความซับซ้อนของกระบวนการอนุมัติสำหรับยาชีววัตถุคล้ายคลึง โดยไม่จำเป็นต้องมีการศึกษาเพิ่มเติมเพื่อสร้างสถานะที่สามารถใช้แทนกันได้",
+    "กลุ่มผู้สนับสนุนหลายกลุ่มในสหรัฐฯ ได้ผลักดันให้ออกกฎหมายนี้ โดยอ้างว่าจะเพิ่มการเข้าถึงยาชีววัตถุคล้ายคลึง และลดค่าใช้จ่ายด้านการรักษาพยาบาลโดยรวมจากยาชีวภาพที่มีตราสินค้า",
+    "“สหรัฐฯ อาจกำลังขจัดอุปสรรคด้านกฎระเบียบที่สำคัญต่อการยอมรับทางชีวภาพคล้ายคลึงกัน” Suresh Subramanian หุ้นส่วนและผู้นำด้านวิทยาศาสตร์ชีวภาพระดับชาติที่ EY-Parthenon India กล่าวกับ Mint",
+    "\"นี่อาจสร้างโอกาสที่สำคัญสำหรับบริษัทยาในอินเดียที่จะมีคุณสมบัติ แต่อุปสรรคในการเข้าสู่เส้นทางการกำกับดูแลที่ต่ำกว่าเพียงอย่างเดียวไม่สามารถรับประกันการเข้าถึงและความสำเร็จเชิงพาณิชย์ได้",
     "ที่มา: Livemint, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "US biosimilars law could boost Indian drugmakers, but access remains a challenge.",
+    "A US Senate-passed bill that would deem all biosimilars licensed by the Food and Drug Administration interchangeable with their reference products is expected to give a leg-up to Indian drugmakers trying to enter this market.",
+    "However, cracking the biosimilars market will still be key to any success, said experts.",
+    "The Biosimilar Red Tape Elimination Act, passed on 11 December and awaiting House approval, aims to simplify the approval process for biosimilars by removing the need for additional studies to establish their interchangeable status.",
+    "Several advocacy groups in the US have pushed for this legislation, arguing that it would increase access to biosimilar drugs and reduce overall healthcare costs from branded biologics.",
+    "“The US is potentially removing an important regulatory barrier to biosimilar adoption,\" Suresh Subramanian, partner and national life sciences leader at EY-Parthenon India, told Mint .",
+    "\"This could create a significant opportunity for Indian pharmaceutical companies to qualify, but lower entry barriers on the regulatory pathway alone will not guarantee access and commercial success.",
     "Source: Livemint, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "high-fiber-low-fat-diet-before-colorectal-cancer",
@@ -925,14 +1767,27 @@
    ],
    "points": [
     "การศึกษานำร่องพบว่าอาหารที่มีเส้นใยสูงและไขมันต่ำก่อนการผ่าตัดมะเร็งลำไส้ใหญ่อาจช่วยให้ผลลัพธ์ดีขึ้น",
+    "อย่างไรก็ตาม นักวิจัยเตือนว่าการค้นพบนี้เป็นเพียงข้อมูลเบื้องต้นเท่านั้น และไม่ได้แสดงให้เห็นว่าการรับประทานอาหารช่วยเพิ่มผลการผ่าตัดได้",
+    "การทดลองนี้นำโดยมหาวิทยาลัยชิคาโกแพทยศาสตร์ เกี่ยวข้องกับผู้ป่วยมะเร็งลำไส้ใหญ่ 15 รายที่กำลังเตรียมตัวสำหรับการผ่าตัด",
+    "ในช่วงสามสัปดาห์ก่อนการผ่าตัด ผู้เข้าร่วมจะได้รับอาหารเช้า อาหารกลางวัน และอาหารเย็นที่จัดส่งถึงบ้านซึ่งออกแบบโดย Shawanna Kennedy หัวหน้าพ่อครัวด้านเวชศาสตร์การทำอาหารของศูนย์การแพทย์",
+    "อาหารประกอบด้วยอาหารต่างๆ เช่น แกงกะทิกุ้ง ไก่ทอดในเตาอบ และข้าวโอ๊ต",
+    "เพื่อเพิ่มเส้นใย Kennedy ใช้ส่วนผสม เช่น พาสต้าโฮลวีต แทนพาสต้าที่อุดมด้วยสารอาหาร และใช้โปรตีนจากพืชแทนตัวเลือกที่มาจากสัตว์บางชนิด",
+    "ผู้เข้าร่วมสามารถรับประทานอาหารได้โดยไม่มีปัญหาใดๆ และรับประทานอาหารโดยเฉลี่ยประมาณ 71% จากข้อมูลของมหาวิทยาลัย",
     "ที่มา: SSBCrack, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "High-Fiber, Low-Fat Diet Before Colorectal Cancer Surgery May Improve Outcomes, Pilot Study Finds.",
+    "Researchers caution, however, that the findings are preliminary and do not show that the diet improves surgical results.",
+    "The trial, led by University of Chicago Medicine, involved 15 people with colorectal cancer who were preparing for surgery.",
+    "For the three weeks before their operations, participants received home-delivered breakfasts, lunches and dinners tailored by Shawanna Kennedy, the medical center’s lead chef for Culinary Medicine.",
+    "The meals included dishes such as coconut curry shrimp, oven-fried chicken and oatmeal.",
+    "To increase fiber, Kennedy used ingredients such as whole-wheat pasta in place of enriched pasta and incorporated plant-based proteins in place of some animal-based options.",
+    "Participants tolerated the meals without reported problems and ate an average of about 71% of the food provided, according to the university.",
     "Source: SSBCrack, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "autologous-hsct-refusal-in-multiple-myeloma-predictors-trends",
@@ -951,14 +1806,21 @@
    ],
    "points": [
     "การปฏิเสธ HSCT แบบอัตโนมัติใน Multiple Myeloma: ตัวทำนาย แนวโน้ม และผลกระทบต่อการเอาชีวิตรอดจากฐานข้อมูลมะเร็งแห่งชาติ",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวเรื่อง: ยารักษามะเร็ง.",
+    "เผยแพร่โดย CancerNetwork เมื่อวันที่ 12-12-2569",
     "ที่มา: CancerNetwork, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Autologous HSCT Refusal in Multiple Myeloma: Predictors, Trends, and Survival Impact From the National Cancer Database.",
+    "Type: Industry news.",
+    "Topics: Cancer drugs.",
+    "Published by CancerNetwork on 2026-12-19.",
     "Source: CancerNetwork, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "sandoz-stock-launches-first-insulin-biosimilar-in-europe",
@@ -977,14 +1839,27 @@
    ],
    "points": [
     "หุ้น Sandoz เปิดตัวอินซูลินชีววัตถุคล้ายคลึงตัวแรกในยุโรป",
+    "บริษัทกล่าวว่าผลิตภัณฑ์อินซูลินกลาร์จินมีจุดมุ่งหมายเพื่อให้ทางเลือกการรักษาที่เหมาะสมแก่ผู้ป่วยโรคเบาหวาน",
+    "ตามข้อมูลของ Sandoz Ondibta เป็นสารละลายสำหรับการฉีดขนาด 100 ยูนิต/มิลลิลิตร ซึ่งบรรจุอยู่ในปากกาที่เติมไว้ล่วงหน้า",
+    "คณะกรรมาธิการยุโรปอนุมัติในเดือนมกราคม 2569 สำหรับผู้ใหญ่ วัยรุ่น และเด็กอายุตั้งแต่ 2 ปีขึ้นไป โดยมีข้อบ่งชี้เช่นเดียวกับ Lantus ของ Sanofi",
+    "การเปิดตัวครั้งนี้ถือเป็นการเข้าสู่ผลิตภัณฑ์ชีววัตถุคล้ายคลึงอินซูลินครั้งแรกของ Sandoz",
+    "Bysumlog ซึ่งเป็นอินซูลิน lispro biosimilar และ Dazparda ซึ่งเป็นอินซูลิน aspart biosimilar คาดว่าจะตามมาในปี 2570",
+    "Sandoz เชื่อมโยงการเปิดตัวกับความทะเยอทะยานของ Bio100 ที่จะมีไบโอซิมิลาร์มากกว่า 100 รายการในพอร์ตโฟลิโอของตนภายในปี 2583",
     "ที่มา: AD HOC NEWS, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Sandoz stock launches first insulin biosimilar in Europe.",
+    "The company said the insulin glargine product is intended to provide an affordable treatment option for people with diabetes.",
+    "According to Sandoz , Ondibta is a 100 units/ml solution for injection supplied in a pre-filled pen.",
+    "The European Commission approved it in January 2026 for adults, adolescents and children aged two years and above, with the same indication as Sanofi's Lantus.",
+    "The launch marks Sandoz's first entry into insulin biosimilars.",
+    "Bysumlog, an insulin lispro biosimilar, and Dazparda, an insulin aspart biosimilar, are expected to follow in 2027.",
+    "Sandoz linked the launch to its Bio100 ambition of having more than 100 biosimilars in its portfolio by 2040.",
     "Source: AD HOC NEWS, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "her2-mutant-nsclc-oral-tki-access-and-financial",
@@ -1003,14 +1878,27 @@
    ],
    "points": [
     "HER2-Mutant NSCLC: การเข้าถึง TKI ทางปากและอุปสรรคทางการเงิน",
+    "ในส่วนนี้ของ OncLive Peer Exchange® ดร.",
+    "Narjust Florez หารือเกี่ยวกับอุปสรรคในทางปฏิบัติในการเข้าถึงสารยับยั้งไทโรซีนไคเนส (TKI) ของ HER2 แบบรับประทาน รวมถึงความคุ้มครองประกันภัย การอนุญาตล่วงหน้า และการจ่ายเงินร่วมของผู้ป่วย",
+    "Levy ตั้งข้อสังเกตว่าข้อควรพิจารณาทางการเงินสามารถมีอิทธิพลต่อการเลือกการรักษาได้เมื่อมีการรักษาแบบเจาะจงเป้าหมายและวิธีการรักษาอื่น ๆ",
+    "Rotow อธิบายถึงการสนับสนุนที่มีให้ที่ Dana-Farber Cancer Institute เพื่อช่วยให้ผู้ป่วยนำทางการเข้าถึงยา รวมถึงการให้ความช่วยเหลือในการขออนุมัติและการอุทธรณ์การประกัน ขณะเดียวกันก็รับทราบว่าการชำระเงินร่วมยังคงเป็นเรื่องที่ท้าทาย",
+    "คณะผู้อภิปรายจะอภิปรายว่าความล่าช้าในการแก้ไขปัญหาความคุ้มครองสามารถเลื่อนการเริ่มต้นการรักษาได้อย่างไร และส่งผลกระทบต่อผู้ป่วยที่มีข้อจำกัดหรือไม่มีประกันอย่างไม่เป็นสัดส่วน",
+    "Florez เน้นย้ำถึงแหล่งข้อมูลที่เป็นไปได้ รวมถึงโครงการช่วยเหลือผู้ผลิตและมูลนิธิการกุศล ที่อาจช่วยให้ผู้ป่วยได้รับการรักษาเบื้องต้นในขณะที่มีการจัดการความคุ้มครองระยะยาว",
     "ที่มา: OncLive, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "HER2-Mutant NSCLC: Oral TKI Access and Financial Barriers.",
+    "In this segment of the OncLive Peer Exchange®, Dr.",
+    "Narjust Florez discuss practical barriers to accessing oral HER2 tyrosine kinase inhibitors (TKIs), including insurance coverage, prior authorization, and patient copayments.",
+    "Levy notes that financial considerations can influence treatment selection when oral targeted therapies and other treatment approaches are available.",
+    "Rotow describes the support available at Dana-Farber Cancer Institute to help patients navigate drug access, including authorization assistance and insurance appeals, while acknowledging that copayments remain a challenge.",
+    "The panel discusses how delays in resolving coverage issues can postpone treatment initiation and disproportionately affect patients with limited or no insurance.",
+    "Florez highlights potential resources, including manufacturer assistance programs and charitable foundations, that may help patients obtain initial treatment while longer-term coverage is arranged.",
     "Source: OncLive, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "tumor-informed-ctdna-assay-performance-in-head-and",
@@ -1029,14 +1917,25 @@
    ],
    "points": [
     "ประสิทธิภาพการทดสอบ ctDNA จากเนื้องอกในมะเร็งศีรษะและคอ",
+    "Juloori ทบทวนการศึกษาย้อนหลังที่เผยแพร่เมื่อเร็วๆ นี้ ของผู้ป่วย 168 รายที่ได้รับการรักษาด้วยความตั้งใจในการรักษา ประมาณ 40% เป็นโรคที่เป็นผลบวกต่อไวรัส papillomavirus (HPV) ในมนุษย์ และ 60% เป็นโรคที่เป็นผลลบของ HPV โดยทดสอบด้วยการตรวจวิเคราะห์โดยอาศัยข้อมูลจากเนื้องอก",
+    "เขาตั้งข้อสังเกตว่าผู้ป่วย 5% ไม่มีเนื้อเยื่อเพียงพอที่จะส่ง และสามารถทำการทดสอบพื้นฐานได้สำหรับ 92% ของผู้ที่ส่งเนื้อเยื่อไปแล้ว",
+    "ในระหว่างการติดตามผล การทดสอบแสดงความจำเพาะที่สูงมากและค่าการทำนายเชิงบวก โดยมีความไว 95% และค่าการทำนายเชิงลบ 99.4%",
+    "ผลลัพธ์ที่เป็นบวกคือค่ามัธยฐาน 51 วันก่อนการกลับเป็นซ้ำปรากฏขึ้นในการถ่ายภาพ ทั้งการกลับเป็นซ้ำเฉพาะที่และระยะไกล",
+    "Juloori กล่าวว่านี่ตรงกับแนวทางปฏิบัติของเขาเอง",
     "ที่มา: OncLive, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Tumor-Informed ctDNA Assay Performance in Head and Neck Cancer.",
+    "Juloori reviews a recently published retrospective study of 168 patients treated with curative intent, about 40% with human papillomavirus (HPV)-positive disease and 60% with HPV-negative disease, tested with a tumor-informed assay.",
+    "He notes that 5% of patients did not have enough tissue to send, and that a baseline test could be built for 92% of those whose tissue was sent.",
+    "During follow-up, the assay showed very high specificity and positive predictive value, with 95% sensitivity and a negative predictive value of 99.4%.",
+    "A positive result came a median of 51 days before recurrence appeared on imaging, for both local and distant recurrence.",
+    "Juloori says this matches his own practice.",
     "Source: OncLive, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "choosing-tumor-informed-vs-hpv-directed-ctdna-assays",
@@ -1055,14 +1954,25 @@
    ],
    "points": [
     "การเลือกการตรวจ ctDNA ที่อิงจากเนื้องอกเทียบกับการตรวจ ctDNA ที่ควบคุมโดย HPV",
+    "Juloori กล่าวว่าการปฏิบัติของเขาอาศัยการทดสอบ HPV มากขึ้นเมื่อไม่กี่ปีที่ผ่านมา เนื่องจากไม่จำเป็นต้องใช้เนื้อเยื่อ",
+    "Blanc กล่าวว่าเขาย้ายไปที่การทดสอบโดยอาศัยข้อมูลจากเนื้องอก หลังจากการศึกษาในอนาคตที่ใช้การทดสอบ HPV เพื่อเป็นแนวทางในการงดการฉายรังสี แต่เนิ่นๆ เนื่องจากการกลับเป็นซ้ำ",
+    "เขาให้เหตุผลว่าการทดสอบโดยใช้ HPV อาจพลาดเซลล์มะเร็งที่ไม่ได้ขับเคลื่อนโดย HPV",
+    "เขาสั่งการทดสอบก่อนการรักษาและทำซ้ำทุกๆ 3 เดือนหลังจากนั้น",
+    "เขาบอกผู้ป่วยว่าผลลบอาจผิดพลาดได้ แต่ผลบวกหมายความว่ามะเร็งคาดว่าจะกลับมาอีก",
     "ที่มา: OncLive, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Choosing Tumor-Informed vs HPV-Directed ctDNA Assays.",
+    "Juloori says his practice relied more on HPV-based tests a few years ago because they do not require tissue.",
+    "Blanc says he moved to tumor-informed testing after a prospective study that used an HPV-based test to guide leaving out radiation was stopped early because of recurrences.",
+    "He reasons that an HPV-based test can miss cancer cells that are not driven by HPV.",
+    "He orders the test before treatment and repeats it every 3 months afterward.",
+    "He tells patients that a negative result can be wrong but a positive result means the cancer is expected to return.",
     "Source: OncLive, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "medical-minute-car-t-therapy-shows-promise-for",
@@ -1083,14 +1993,21 @@
    ],
    "points": [
     "นาทีทางการแพทย์: การบำบัดด้วย CAR-T แสดงให้เห็นถึงคำมั่นสัญญาสำหรับผู้ป่วยโรคลูปัสในการทดลองทางคลินิกระยะแรก",
+    "ประเภท: การทดลองทางคลินิก.",
+    "หัวข้อ: CAR-T / การบำบัดด้วยเซลล์, การบำบัดด้วยเซลล์และยีน, โรคภูมิต้านตนเอง",
+    "เผยแพร่โดย ข่าววันที่ 6 เมื่อวันที่ 12-12-2569",
     "ที่มา : ข่าววันที่ 6 กันยายน 2569-12-62 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Medical Minute: CAR-T therapy shows promise for lupus patients in early clinical trial.",
+    "Type: Clinical trial.",
+    "Topics: CAR-T / cell therapy, Cell & gene therapy, Autoimmune disease.",
+    "Published by News On 6 on 2026-12-19.",
     "Source: News On 6, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "cd19-car-t-therapy-shows-promise-in-achieving",
@@ -1111,14 +2028,27 @@
    ],
    "points": [
     "การบำบัดด้วย CD19 CAR-T แสดงให้เห็นถึงความหวังในการบรรเทาอาการโรคภูมิต้านตนเองที่ดื้อต่อการรักษาได้สามเท่า",
+    "แพทย์มักจะถึงทางตันเมื่อพวกเขาจัดการกับโรคภูมิต้านตนเองที่ขับเคลื่อนด้วยเซลล์บี (AID)",
+    "การรักษาแบบมาตรฐาน เช่น สเตียรอยด์และริตูซิแมบ มักไม่สามารถบรรเทาอาการของผู้ป่วยเหล่านี้ได้อย่างยั่งยืน",
+    "การรักษาแบบดั้งเดิมเหล่านี้ส่งผลให้เกิดการตอบสนองที่ไม่สมบูรณ์",
+    "เนื่องจากไม่สามารถรีเซ็ตระบบภูมิคุ้มกันได้ทั้งหมด ผู้ป่วยจึงกลับเป็นซ้ำในที่สุด",
+    "อย่างไรก็ตาม ความก้าวหน้าล่าสุดในด้านวิศวกรรมเซลล์ได้แนะนำการบำบัดด้วยเซลล์ CD19 CAR-T",
+    "นี่เป็นการแทรกแซงที่มีศักยภาพสำหรับกรณีวัสดุทนไฟ",
     "ที่มา: openPR.com, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "CD19 CAR-T Therapy Shows Promise in Achieving Triple Remission for Refractory Autoimmune Diseases.",
+    "Doctors often reach a stalemate when they manage B cell-driven autoimmune diseases (AIDs).",
+    "Standard therapies like steroids and rituximab frequently fail to provide durable relief for these patients.",
+    "These traditional treatments result in incomplete responses.",
+    "Because they do not achieve a total reset of the immune system, the patient eventually relapses.",
+    "However, recent progress in cellular engineering has introduced CD19 CAR-T cell therapy.",
+    "This is a potent intervention for refractory cases.",
     "Source: openPR.com, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "routine-antibody-combination-identifies-higher-risk-lupus-subgroup",
@@ -1139,14 +2069,27 @@
    ],
    "points": [
     "การรวมกันของแอนติบอดีเป็นประจำระบุกลุ่มย่อยโรคลูปัสที่มีความเสี่ยงสูงในการศึกษา",
+    "การค้นพบนี้สามารถช่วยพัฒนาการติดตามผลเฉพาะบุคคลมากขึ้น แม้ว่าจะจำเป็นต้องมีการตรวจสอบเพิ่มเติมก่อนที่จะแนะนำทางเลือกการรักษาของแต่ละบุคคล",
+    "การวิเคราะห์รวมผู้ป่วย 525 รายจากห้ากลุ่มในสหราชอาณาจักรและต่างประเทศ",
+    "สามกลุ่มมาจากการทดลองทางคลินิก และอีกสองกลุ่มมาจากการศึกษาเชิงสังเกต",
+    "ผู้ป่วยที่ให้ผลบวกต่อทั้งแอนติบอดี anti-RNP และ anti-Sm ถูกเปรียบเทียบกับผลบวกเพียงชนิดเดียวหรือไม่มีเลย",
+    "การรวมกันนี้สัมพันธ์กับอาการกำเริบบ่อยขึ้น การมีส่วนร่วมของอวัยวะมากขึ้น และมีโอกาสสูงที่จะต้องได้รับการรักษาที่เข้มข้นขึ้น",
+    "นอกจากนี้ยังชี้ให้เห็นถึงความแตกต่างในการทำงานของภูมิคุ้มกัน โดยเสนอคำอธิบายที่เป็นไปได้ว่าเหตุใดผู้ป่วยที่มีการวินิจฉัยแบบกว้างๆ จึงสามารถดำเนินโรคที่แตกต่างกันได้",
     "ที่มา: ลอนดอนเดลินิวส์, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Routine antibody combination identifies higher-risk lupus subgroup in study.",
+    "The finding could help develop more personalised monitoring, although further validation is needed before it guides individual treatment choices.",
+    "The analysis included 525 patients across five UK and international groups.",
+    "Three groups came from clinical trials and two from observational studies.",
+    "Patients positive for both anti-RNP and anti-Sm antibodies were compared with those positive for only one or neither.",
+    "The combination was associated with more frequent flare-ups, greater organ involvement and a higher likelihood of needing stronger treatment.",
+    "It also pointed to differences in underlying immune activity, offering a possible explanation for why patients with the same broad diagnosis can have different disease courses.",
     "Source: London Daily News, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "code-to-cure-how-gene-editing-and-ai",
@@ -1168,14 +2111,21 @@
    ],
    "points": [
     "รหัสที่ต้องรักษา: การแก้ไขยีนและ AI กำลังเขียนอนาคตของวัคซีน, AMR และโรคหายากได้อย่างไร",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย เซลล์และยีนบำบัด การค้นคว้ายาด้วย AI วัคซีน",
+    "เผยแพร่โดย ETPharma เมื่อวันที่ 12-12-2569",
     "ที่มา: ETPharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Code to Cure: How Gene Editing and AI Are Rewriting the Future of Vaccines, AMR and Rare Diseases?.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Cell & gene therapy, AI drug discovery, Vaccines.",
+    "Published by ETPharma on 2026-12-19.",
     "Source: ETPharma, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "washington-risks-squandering-a-2-trillion-biotech-opportunity",
@@ -1195,14 +2145,21 @@
    ],
    "points": [
     "วอชิงตันเสี่ยงที่จะสุรุ่ยสุร่ายโอกาสด้านเทคโนโลยีชีวภาพมูลค่า 2 ล้านล้านดอลลาร์",
+    "ในเดือนตุลาคม กรมธนารักษ์เสนอข้อจำกัดใหม่เกี่ยวกับการลงทุนของอเมริกาในบริษัทเทคโนโลยีชีวภาพของจีน",
+    "สภาคองเกรสให้ดุลยพินิจแก่ฝ่ายบริหารในการจำกัดการลงทุนในเทคโนโลยีที่มีความละเอียดอ่อนภายใต้พระราชบัญญัติความมั่นคงแห่งชาติด้านการลงทุนขาออกที่ครอบคลุม หรือพระราชบัญญัติเหรียญ",
+    "กระทรวงการคลังได้เสนอให้ขยายข้อจำกัดเหล่านั้นไปยังเทคโนโลยีชีวภาพ ซึ่งเป็นภาคส่วนที่ไม่ได้ระบุชื่อโดยเฉพาะในกฎหมาย",
     "ที่มา: Washington Examiner, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Washington risks squandering a $2 trillion biotech opportunity.",
+    "In October, the Treasury Department proposed new restrictions on American investment in Chinese biotechnology companies.",
+    "Congress gave the administration considerable discretion to restrict investments in sensitive technologies under the Comprehensive Outbound Investment National Security Act, or COINS Act .",
+    "Treasury has proposed extending those restrictions to biotechnology, a sector not specifically named in the law.",
     "Source: Washington Examiner, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "the-ncpo-joins-forces-with-the-fda-to",
@@ -1223,14 +2180,23 @@
    ],
    "points": [
     "คสช. ผนึก อย. ทำลายโกดังที่ได้รับทุนจีน รื้อถอนคอนแทคเลนส์และเครื่องสำอางเถื่อน มูลค่ากว่า 4.7 ล้านบาท",
+    "พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผ้าช.ก. สั่งการให้ พล.ต.ต.คงกฤช เลอสิทธิกุล ผบก.ปคบ. จับ พ.ต.อ.วีพงษ์ระ เหมือนทอง ผกก.4 บก.ปคบ. พ.ต.ท. หญิง อนุสรา บัวแดง สว.กก.4 แถลงข่าว.ปคบ.สนธิกำลังร่วมกับเจ้าหน้าที่เฝ้าระวังยา (อย.) นำกำลังพร้อมเครื่องหมายศาลสมุทรปราการเข้าบุกค้นโกดังเก็บสินค้าในพื้นที่ ต.บางปลา อ.บางพลี จ.สมุทรปราการ หลังสืบค้นสืบสวนซุกและจำหน่ายคอนแทคเลนส์-นักกีฬาเถื่อนออนไลน์",
+    "สอบสวนนายฉิน (สงวนนามสกุล) ผู้ดูแลสถานที่รับสารภาพว่าผลิตภัณฑ์ทั้งหมดสามารถนำมาใช้โดยตรงเพื่อรอแพ็คส่งต่อให้ผู้สั่งซื้อในโรงงานที่ผลิตมากขึ้น 3 ปีมียอดขายวันละครั้ง 3,000 ชิ้นเบื้องต้นเจ้าหน้าที่แจ้งรายละเอียด , ขายยาโดยเฮลิคอปเตอร์, ขายยาที่ขึ้นทะเบียนทะเบียนตำรับยา, ขายเครื่องสำอางที่สืบสวนสอบสวนและขายเครื่องสำอางไม่มีฉลากภาษาไทย” และควบคุมตัวผู้ดูแลพร้อมยึดของกลางทั้งหมดส่งพนักงาน กก.4 แพร่.ปคบ. ดำเนินคดีต่อไป",
+    "พอล.ต.ท.ณัฐศักดิ์เป็นประจำที่ประชาชนใช้ในการดูแลรักษาในการซื้อผลิตภัณฑ์สุขภาพที่แพทย์มักจะเลือกซื้อจากร้านขายยาหรืออุปกรณ์การแพทย์หรือร้านค้าต่างๆ ก่อนซื้อสำหรับคอนแทคเลนส์ซึ่งนำมาใช้กับดวงตาโดยตรง หากไม่ทราบแหล่งที่มาของการผลิตและแหล่งที่มาของจับเก็บในที่นี้อาจทำให้เกิดความเสียหายต่อดวงตาได้ และขอเตือนผู้ที่ลักลอบขายผลิตภัณฑ์เครื่องมือแพทย์ที่ไม่ถือว่าเป็นการกล่าวอย่างเป็นทางการทันที หากตรวจพบจะดำเนินคดีถึงที่สุดหากประชาชนพบเห็นผู้รับผิดชอบสามารถแจ้งได้ที่สายด่วน ปคบ.",
+    "1135 หรือเพจ ปคบ. เตือนภัยผู้บริโภค",
     "ที่มา: นิตยสาร COP'S, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "The NCPO joins forces with the FDA to destroy a Chinese-funded warehouse. Dismantled hiding place for contraband contact lenses and cosmetics worth more than 4.7 million baht.",
+    "พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผบช.ก. สั่งการให้ พล.ต.ต.คงกฤช เลิศสิทธิกุล ผบก.ปคบ. พร้อมด้วย พ.ต.อ.วีระพงษ์ คล้ายทอง ผกก.4 บก.ปคบ. พ.ต.ท.หญิง อนุสรา บัวแดง สว.กก.4 บก.ปคบ.สนธิกำลังร่วมกับ เจ้าหน้าที่คณะกรรมการอาหารและยา (อย.) นำกำลังพร้อมหมายศาลแขวงสมุทรปราการ เข้าบุกค้นโกดังเก็บสินค้าแห่งหนึ่ง ในพื้นที่ ต.บางปลา อ.บางพลี จ.สมุทรปราการ หลังสืบทราบว่าเป็นแหล่งซุกซ่อนและจำหน่ายคอนแทคเลนส์-เครื่องสำอางเถื่อน ผ่านแพลตฟอร์มออนไลน์",
+    "สอบสวน นายฉิน (สงวนนามสกุล) สัญชาติจีน ผู้ดูแลสถานที่ รับสารภาพว่า สินค้าทั้งหมดนำมาจากประเทศจีนเพื่อรอแพ็คส่งต่อให้ผู้สั่งซื้อทางออนไลน์ในประเทศไทย ทำมานานกว่า 3 ปี มียอดขายวันละประมาณ 3,000 ชิ้น เบื้องต้นเจ้าหน้าที่แจ้งข้อหา “ขายเครื่องมือแพทย์ไม่ได้รับใบรับแจ้งรายการละเอียด ,ขายยาโดยไม่ได้รับอนุญาต, ขายยาที่มิได้ขึ้นทะเบียนตำรับยา, ขายเครื่องสำอางที่มิได้จดแจ้งและขายเครื่องสำอางที่ไม่มีฉลากภาษาไทย” ก่อนควบคุมตัวผู้ดูแล พร้อมยึดของกลางทั้งหมดส่งพนักงานสอบสวน กก.4 บก.ปคบ. ดำเนินคดีต่อไป",
+    "พล.ต.ท.ณัฐศักดิ์ กล่าวว่า ขอให้ประชาชนใช้ความระมัดระวังในการเลือกซื้อผลิตภัณฑ์สุขภาพ โดยเฉพาะเครื่องมือแพทย์ ควรเลือกซื้อจากร้านขายยา หรือร้านขายอุปกรณ์ทางการแพทย์ หรือร้านค้าที่เชื่อถือได้ และตรวจสอบการได้รับอนุญาตกับเว็บไซต์ อย. ก่อนซื้อ โดยเฉพาะคอนแทคเลนส์ซึ่งนำมาใช้กับดวงตาโดยตรง หากไม่ทราบแหล่งที่มา มาตรฐานการผลิต และกระบวนการจับเก็บ เมื่อนำมาใช้อาจเกิดอาการแพ้ ติดเชื้อ ส่งผลกระทบต่อดวงตาได้ และขอเตือนผู้ที่ลักลอบขายผลิตภัณฑ์เครื่องมือแพทย์ที่ไม่ได้รับอนุญาตให้หยุดการกระทำดังกล่าวทันที หากตรวจพบจะดำเนินคดีถึงที่สุด ทั้งนี้หากประชาชนพบเห็นการกระทำความผิด สามารถแจ้งได้ที่ สายด่วน ปคบ.",
+    "1135 หรือเพจ ปคบ. เตือนภัยผู้บริโภค",
     "Source: COP'S Magazine, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "launching-line-man-health-consult-with-doctors-and",
@@ -1250,14 +2216,21 @@
    ],
    "points": [
     "เปิดตัว LINE MAN Health ปรึกษาแพทย์และเภสัชกรออนไลน์ ตั้งเป้าจัดส่งยาถึงบ้านทั้ง 77 จังหวัด",
+    "เวลานี้ท้องถัดไปของแพลตฟอร์มเดลิเวอรีไม่ได้หยุดอยู่แค่เรื่องปากอีกต่อไปใน LINE MAN Wongnai ประกาศเปิดตัวตลาดสุขภาพดิจิทัล (Digital Health) ตามความเห็นของคุณเข้าซื้อหุ้น 100% ใน Health at Work สุขภาพการแพทย์ทางไกล (Telemedicine) ภายใต้เครือ Health at Home พร้อมดึงทีมที่เข้ามาร่วมใหญ่เต็มตัวเพื่อปูทางสู่บริการใหม่ “LINE MAN Health”",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย กฎระเบียบและการอนุมัติ",
     "ที่มา: springnews, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Launching LINE MAN Health, consult with doctors and pharmacists online. Aiming to deliver medicine to homes in all 77 provinces.",
+    "ช่วงเวลานี้การแข่งขันถัดไปของแพลตฟอร์มเดลิเวอรีไม่ได้หยุดอยู่แค่เรื่องปากท้องอีกต่อไป เมื่อ LINE MAN Wongnai ประกาศเข้าสู่ตลาด สุขภาพดิจิทัล (Digital Health) อย่างเต็มรูปแบบ ด้วยการเข้าซื้อหุ้น 100% ใน Health at Work ธุรกิจการแพทย์ทางไกล (Telemedicine) ภายใต้เครือ Health at Home พร้อมดึงทีมผู้ร่วมก่อตั้งเข้ามาร่วมทัพเต็มตัว เพื่อปูทางสู่การเปิดตัวบริการใหม่ “LINE MAN Health”",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Regulatory & approvals.",
     "Source: springnews, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "fda-grants-first-authorizations-for-xylazine-detection-tests",
@@ -1277,14 +2250,27 @@
    ],
    "points": [
     "FDA อนุมัติครั้งแรกสำหรับการทดสอบการตรวจจับ Xylazine สำหรับการใช้งานของมนุษย์",
+    "การอนุญาตได้รับอนุญาตสำหรับการทดสอบสองครั้ง ได้แก่ ARK Xylazine Assay และ Instanosis Xylazine Rapid Test (ปัสสาวะ)",
+    "การอนุญาตเหล่านี้ถือเป็นหลักชัยสำคัญด้านกฎระเบียบในการตอบสนองของประเทศต่อภัยคุกคามที่เพิ่มขึ้นและเป็นอันตรายในการจัดหายาผิดกฎหมาย",
+    "\"การดำเนินการในวันนี้ช่วยให้มีการทดสอบใหม่ที่สำคัญสำหรับแพทย์และผู้เผชิญเหตุเบื้องต้น เพื่อช่วยแจ้งการรักษาและการตอบสนองต่อการใช้ยาเกินขนาด\" นพ. มิเชลล์ ทาร์เวอร์ ผู้อำนวยการศูนย์อุปกรณ์และสุขภาพรังสีวิทยาของ FDA กล่าว",
+    "\"การมีทางเลือกทั้งในห้องแล็บ ทางเลือกที่ไม่ต้องสั่งโดยแพทย์ และจุดดูแลผู้ป่วย หมายความว่าการทดสอบเหล่านี้สามารถใช้ได้กับผู้คนในพื้นที่ต่างๆ ตั้งแต่แผนกฉุกเฉินไปจนถึงหน่วยเผชิญเหตุเบื้องต้น และผู้คนในบ้านของตนเอง",
+    "ตัวเลือกการทดสอบเหล่านี้สามารถช่วยให้แพทย์ตัดสินใจได้รวดเร็วขึ้นและมีข้อมูลมากขึ้นเกี่ยวกับการดูแลผู้ป่วยแต่ละราย และมีส่วนช่วยในความพยายามด้านสาธารณสุขในวงกว้างขึ้นเพื่อแก้ไขวิกฤตการใช้ยาเกินขนาดที่กำลังดำเนินอยู่”",
+    "ไซลาซีนเป็นยาระงับประสาทสำหรับสัตวแพทย์ ไม่ได้รับการอนุมัติให้ใช้กับมนุษย์ ซึ่งพบมากขึ้นเรื่อยๆ ผสมอยู่ในแหล่งจ่ายยาผิดกฎหมาย",
     "ที่มา: อย., 2026-12-19. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use.",
+    "Authorizations were granted for two tests, the ARK Xylazine Assay and the Instanosis Xylazine Rapid Test (Urine).",
+    "These authorizations mark a significant regulatory milestone in the nation's response to a growing and dangerous threat in the illicit drug supply.",
+    "\"Today's actions authorize important new tests for clinicians and first responders to help inform overdose treatment and response,\" said Michelle Tarver, M.D., Ph.D., director of the FDA's Center for Devices and Radiological Health .",
+    "\"Having both a laboratory-based option and an over-the-counter and point-of-care option means these tests can be available to people in a range of settings, from emergency departments to first responders and people in their own homes.",
+    "These testing options can help clinicians make faster, more informed decisions about individual patient care and contribute to broader public health efforts to address the ongoing overdose crisis.”",
+    "Xylazine is a veterinary sedative, not approved for human use, that has increasingly been found mixed into the illicit drug supply.",
     "Source: FDA, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "dr-frigault-on-sequencing-car-t-cells-and",
@@ -1306,15 +2292,22 @@
     "modality"
    ],
    "points": [
-    "ดร. Frigault เกี่ยวกับการจัดลำดับทีเซลล์ของ CAR และ Bispecials ใน Multiple Myeloma",
+    "ดร. Frigault เกี่ยวกับการจัดลำดับทีเซลล์ของ CAR และความจำเพาะแบบคู่ในมัลติเพิลมัยอีโลมา",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ยารักษาโรคมะเร็ง, การบำบัดด้วย CAR-T / เซลล์, การบำบัดด้วยเซลล์และยีน, mAb / ความจำเพาะแบบคู่ / ADC, รูปแบบใหม่",
+    "เผยแพร่โดย OncLive เมื่อวันที่ 12-12-2569",
     "ที่มา: OncLive, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Dr Frigault on Sequencing CAR T Cells and Bispecifics in Multiple Myeloma.",
+    "Type: Industry news.",
+    "Topics: Cancer drugs, CAR-T / cell therapy, Cell & gene therapy, mAb / bispecific / ADC, New modalities.",
+    "Published by OncLive on 2026-12-19.",
     "Source: OncLive, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "high-risk-features-that-prompt-early-car-t",
@@ -1335,14 +2328,27 @@
    ],
    "points": [
     "คุณสมบัติที่มีความเสี่ยงสูงที่กระตุ้นให้มีการอ้างอิง T-Cell ของรถยนต์ตั้งแต่เนิ่นๆ ใน Follicular Lymphoma",
+    "Shah, MD, MSHP จากวิทยาลัยการแพทย์แห่งวิสคอนซิน อธิบายว่าผู้ป่วยที่เป็นมะเร็งต่อมน้ำเหลืองฟอลลิคูลาร์รายใดที่เขาจัดลำดับความสำคัญสำหรับการบำบัดด้วยทีเซลล์ไคเมอริกแอนติเจนรีเซพเตอร์ (CAR)",
+    "ผู้ป่วยบางรายตอบสนองต่อยา rituximab เพียงอย่างเดียวเป็นเวลาหลายปีและอาจไม่จำเป็นต้องใช้เลย ในขณะที่ผู้ป่วยที่โรคดำเนินไปภายใน 24 เดือนของการรักษาแนวหน้าจะได้รับประโยชน์สูงสุดจากทางเลือกใหม่ๆ",
+    "เขาพิจารณาการบำบัดด้วย CAR T-cell ตั้งแต่เนิ่นๆ โดยไม่คำนึงถึงอายุ และให้การรักษาผู้ป่วยจนถึงอายุ 85 ปี",
+    "นพ. Jacobson, MD, MMSc แห่ง Dana-Farber Cancer Institute กล่าวถึงสัญญาณเตือนอื่นๆ โดย Shah แสดงรายการภาระของเนื้องอกที่สูง การมีส่วนร่วมของอวัยวะที่ผิดปกติ เช่น ตับ แลคเตตดีไฮโดรจีเนสสูง และการดูดซึมที่สูงมากในการตรวจเอกซเรย์ปล่อยโพซิตรอน ซึ่งสามารถส่งสัญญาณการเปลี่ยนแปลงที่ซ่อนอยู่",
+    "เขาบรรยายถึงคนไข้ที่กลับเป็นซ้ำด้วยผลลบของ CD20 ซึ่งทำให้แอนติบอดีที่มีความจำเพาะแบบคู่ที่ควบคุมด้วย CD20 มีความเหมาะสมไม่ดี",
+    "ทั้งสองคนชอบหลีกเลี่ยง Bendamustine ใกล้กับการรวบรวมเซลล์เพื่อปกป้องสมรรถภาพของ T-cell และ Shah เรียกร้องให้มีการอ้างอิงตั้งแต่เนิ่นๆ",
     "ที่มา: OncLive, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "High-Risk Features That Prompt Early CAR T-Cell Referral in Follicular Lymphoma.",
+    "Shah, MD, MSHP, of the Medical College of Wisconsin, explains which patients with follicular lymphoma he prioritizes for chimeric antigen receptor (CAR) T-cell therapy.",
+    "Some patients respond to rituximab alone for years and may never need it, whereas those whose disease progresses within 24 months of frontline treatment benefit most from newer options.",
+    "He considers CAR T-cell therapy early regardless of age and has treated patients up to age 85.",
+    "Jacobson, MD, MMSc, of Dana-Farber Cancer Institute, about other warning signs, Shah lists high tumor burden, unusual organ involvement such as the liver, high lactate dehydrogenase, and very high uptake on positron emission tomography, which can signal hidden transformation.",
+    "He describes a patient whose relapse was CD20 negative, making CD20-directed bispecific antibodies a poor fit.",
+    "Both favor avoiding bendamustine close to cell collection to protect T-cell fitness, and Shah urges early referral.",
     "Source: OncLive, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "ai-ecg-model-predicts-early-mortality-risk-in",
@@ -1361,15 +2367,22 @@
     "ai"
    ],
    "points": [
-    "แบบจำลอง AI-ECG คาดการณ์ความเสี่ยงต่อการเสียชีวิตก่อนกำหนดในมะเร็งเม็ดเลือดขาวชนิดเฉียบพลันแบบไมอีลอยด์",
+    "แบบจำลอง AI-ECG คาดการณ์ความเสี่ยงการเสียชีวิตก่อนกำหนดในมะเร็งเม็ดเลือดขาวชนิดเฉียบพลันแบบไมอีลอยด์",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ยารักษามะเร็ง การค้นพบยาด้วย AI",
+    "เผยแพร่โดย Targeted Onc เมื่อวันที่ 12-12-2569",
     "ที่มา: Targeted Onc, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "AI-ECG Model Predicts Early Mortality Risk in Acute Myeloid Leukemia.",
+    "Type: Industry news.",
+    "Topics: Cancer drugs, AI drug discovery.",
+    "Published by Targeted Onc on 2026-12-19.",
     "Source: Targeted Onc, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "zaynich-fda-approval-archives",
@@ -1390,14 +2403,21 @@
    ],
    "points": [
     "เอกสารสำคัญการอนุมัติของ Zaynich FDA",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, FDA, กฎระเบียบและการอนุมัติ",
+    "เผยแพร่โดย Express Pharma เมื่อวันที่ 12-12-2569",
     "ที่มา: Express Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Zaynich FDA approval Archives.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, FDA, Regulatory & approvals.",
+    "Published by Express Pharma on 2026-12-19.",
     "Source: Express Pharma, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "amneal-pharmaceuticals-stock-settles-xolair-biosimilar-patent-suit",
@@ -1417,14 +2437,27 @@
    ],
    "points": [
     "หุ้น Amneal Pharmaceuticals ยุติคดีฟ้องร้องเกี่ยวกับสิทธิบัตร Xolair",
+    "ข้อยุติดังกล่าวได้รับการเปิดเผยต่อศาลแขวงสหรัฐฯ ประจำเขตเดลาแวร์แล้วเมื่อวันพุธที่ 16 ธันวาคม 2026",
+    "ตามกฎหมายของ Bloomberg บริษัท Genentech และ Novartis Pharmaceuticals บอกกับศาลว่าคดีนี้ถูกยกเลิกเนื่องจากข้อตกลงดังกล่าว",
+    "ข้อตกลงดังกล่าวช่วยแก้ไขการฟ้องร้องระหว่าง Genentech, Novartis, Amneal และ Kashiv BioSciences ซึ่งเป็นบริษัทในเครือของ Amneal",
+    "คดีดังกล่าวเกิดขึ้นหลังจาก Kashiv ยื่นคำร้องเพื่อขออนุมัติจากสำนักงานคณะกรรมการอาหารและยาแห่งสหรัฐอเมริกาเกี่ยวกับ Xolair biosimilar",
+    "ข้อกำหนดทางการเงินและการค้าไม่ได้เปิดเผยต่อสาธารณะ",
+    "คู่สัญญาทั้งสองฝ่ายเห็นพ้องกันว่าแต่ละฝ่ายจะชำระค่าธรรมเนียมและค่าใช้จ่ายทนายความของตนเอง ตามกฎหมายของบลูมเบิร์ก",
     "ที่มา: AD HOC NEWS, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Amneal Pharmaceuticals stock settles Xolair biosimilar patent suit.",
+    "The settlement was disclosed to the US District Court for the District of Delaware on Wednesday, December 16, 2026.",
+    "According to Bloomberg Law , Genentech and Novartis Pharmaceuticals told the court that the case was being dropped in light of the deal.",
+    "The agreement resolves the litigation between Genentech, Novartis, Amneal and Amneal subsidiary Kashiv BioSciences.",
+    "The lawsuit followed Kashiv's application for US Food and Drug Administration approval of its Xolair biosimilar.",
+    "The financial and commercial terms were not made public.",
+    "The parties agreed that each would pay its own attorneys' fees and costs, according to Bloomberg Law.",
     "Source: AD HOC NEWS, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "car-t-2-0-is-the-best-yet",
@@ -1445,14 +2478,23 @@
    ],
    "points": [
     "CAR-T 2.0: สิ่งที่ดีที่สุดยังมาไม่ถึง?.",
+    "เราจะไม่ขายหรือแบ่งปันข้อมูลส่วนบุคคลของคุณเพื่อแจ้งโฆษณาที่คุณเห็น",
+    "รับข้อมูลเชิงลึกและการวิเคราะห์อุตสาหกรรมในเชิงลึกผ่านเนื้อหา \"พิเศษ\" ของเรา ซึ่งนำเสนอให้คุณโดยคณะนักเขียนที่นับถือของเรา ฟรี",
+    "การบำบัดด้วยเซลล์ CAR-T ในอินเดียกำลังเข้าสู่ระยะต่อไปของการพัฒนา โดยบริษัทต่างๆ มุ่งเน้นไปที่การพัฒนาแพลตฟอร์มการรักษา ปรับปรุงประสิทธิภาพการผลิต และสร้างหลักฐานทางคลินิกที่แข็งแกร่งขึ้น เพื่อสนับสนุนการยอมรับในวงกว้าง",
+    "ในการประชุม ETPharma Biotech Leadership Symposium ประจำปี 2026 ครั้งที่ 2 ผู้นำในอุตสาหกรรมจาก Immuneel Therapeutics, VeGen Bio และ Laurus Labs ได้สำรวจเส้นทางข้างหน้าในการทำให้การรักษามะเร็งขั้นสูงนี้เข้าถึงได้มากขึ้น และขยายการเข้าถึงผู้ป่วย",
     "ที่มา: ETPharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "CAR-T 2.0: Is the Best Yet to Come?.",
+    "We won't sell or share your personal information to inform the ads you see.",
+    "Get in-depth Industry Insights and Analysis through our “Exclusive” content, presented to you by our esteemed panel of writers, for free",
+    "CAR-T cell therapy in India is entering its next phase of development, with companies focusing on advancing treatment platforms, improving manufacturing efficiencies and building stronger clinical evidence to support wider adoption.",
+    "At the second edition of the ETPharma Biotech Leadership Symposium 2026, industry leaders from Immuneel Therapeutics, VeGen Bio and Laurus Labs explored the road ahead for making this advanced cancer treatment more accessible and expanding its reach to patients.",
     "Source: ETPharma, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "adagene-doses-first-patients-in-p-i-trial",
@@ -1473,14 +2515,21 @@
    ],
    "points": [
     "Adagene ให้ยาผู้ป่วยรายแรกในการทดลอง P-I ของ Muzastotug (ADG126) + Ivonescimab สำหรับมะเร็งลำไส้ใหญ่และทวารหนักที่มีความเสถียรระดับไมโครแซทเทลไลท์ (MSS CRC)",
+    "ประเภท: การทดลองทางคลินิก.",
+    "หัวข้อ: ภูมิคุ้มกันบำบัด, mAb / biSpecific / ADC, ยารักษาโรคมะเร็ง",
+    "เผยแพร่โดย PharmaShots เมื่อวันที่ 12-12-2569",
     "ที่มา: PharmaShots, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Adagene Doses First Patients in P-I Trial of Muzastotug (ADG126) + Ivonescimab for Microsatellite Stable Colorectal Cancer (MSS CRC).",
+    "Type: Clinical trial.",
+    "Topics: Immunotherapy, mAb / bispecific / ADC, Cancer drugs.",
+    "Published by PharmaShots on 2026-12-19.",
     "Source: PharmaShots, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "becton-dickinson-and-wuxi-biologics-deepen-strategic-partnership",
@@ -1500,14 +2549,27 @@
    ],
    "points": [
     "Becton Dickinson และ WuXi Biologics กระชับความร่วมมือเชิงกลยุทธ์เพื่อเร่งการพัฒนาผลิตภัณฑ์เชิงนวัตกรรมและขยายความร่วมมือระดับโลก",
+    "19 ธันวาคม 2569 /พีอาร์นิวส์ไวร์/ — 16 ธันวาคม 2569 Becton Dickinso n (BD) และ WuXi Biologics (HKEX: 2269.HK) ลงนามข้อตกลงความร่วมมือเชิงกลยุทธ์ในเมืองซูโจว เพื่อสร้างความร่วมมือเชิงกลยุทธ์ระยะยาวจากความร่วมมือทางการค้าและทางเทคนิคที่มีอยู่",
+    "ภายใต้ข้อตกลงดังกล่าว WuXi Biologics จะกลายเป็นพันธมิตร CRDMO (องค์การวิจัย การพัฒนา และการผลิตตามสัญญา) ที่แนะนำโดย Becton Dickinson",
+    "ข้อตกลงดังกล่าวถือเป็นก้าวสำคัญในการพัฒนาความเป็นหุ้นส่วน โดยขยายขอบเขตจากการจัดหาผลิตภัณฑ์และการสนับสนุนทางเทคนิคสำหรับแต่ละโครงการ ไปสู่ความร่วมมือเชิงกลยุทธ์ระยะยาวตลอดวงจรชีวิตผลิตภัณฑ์ทั้งหมด",
+    "ในอนาคต ทั้งสองฝ่ายจะมุ่งเน้นไปที่การพัฒนาผลิตภัณฑ์ใหม่ ระบบการนำส่งยาแบบใหม่ และโซลูชันที่ปรับแต่งตามความต้องการ",
+    "ด้วยการใช้ประโยชน์จากความเชี่ยวชาญทางเทคนิคและทรัพยากรระดับโลกที่รวมกัน ทั้งสองฝ่ายตั้งเป้าที่จะเร่งการแปลนวัตกรรมให้เป็นโซลูชั่นที่พร้อมสำหรับตลาด และสนับสนุนลูกค้าในการพัฒนาผลิตภัณฑ์และการวางตลาดเชิงพาณิชย์อย่างมีประสิทธิภาพมากขึ้น",
+    "ข้อตกลงดังกล่าวลงนามโดย Wei Jiang รองประธานฝ่าย Bio-Pharmaceutical Systems ของ BD China , Nadine Brun รองประธานฝ่าย Bio-Pharmaceutical Systems ของ BD Greater Asia และ Jeremy Guo รองประธานอาวุโสและหัวหน้าฝ่ายปฏิบัติการผลิตภัณฑ์ยาระดับโลกของ WuXi Biologics ในนามขององค์กรที่เกี่ยวข้อง",
     "ที่มา: ข่าวธุรกิจประเทศไทย, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Becton Dickinson and WuXi Biologics Deepen Strategic Partnership to Accelerate Innovative Product Development and Expand Global Collaboration.",
+    "19, 2026 /PRNewswire/ — December 16, 2026 , Becton Dickinso n ( BD) and WuXi Biologics (HKEX: 2269.HK) signed a strategic collaboration agreement in Suzhou, to establish a long-term strategic partnership building on existing commercial and technical collaboration.",
+    "Under the agreement, WuXi Biologics will become a preferred CRDMO (Contract Research, Development and Manufacturing Organization) partner recommended by Becton Dickinson.",
+    "The agreement marks a significant step in the evolution of the partnership, expanding its scope from product supply and technical support for individual projects into long-term strategic collaboration across the entire product lifecycle.",
+    "In the future, the two parties will focus on new product development, novel drug delivery systems and customized solutions.",
+    "By leveraging the combined global technical expertise and resources, both sides aim to accelerate the translation of innovation into market-ready solutions and support clients in advancing product development and commercialization more efficiently.",
+    "The agreement was signed by Wei Jiang, Bio-Pharmaceutical Systems VP, BD China , Nadine Brun, Bio-Pharmaceutical Systems VP, BD Greater Asia, and Jeremy Guo, SVP and Head of Global Drug Product Operations, WuXi Biologics , on behalf of their respective organizations.",
     "Source: Thailand Business News, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "reduced-il-2-intensity-is-associated-with-improved",
@@ -1608,14 +2670,21 @@
    ],
    "points": [
     "บริษัทยาคัดค้านการรีเซ็ตกฎสิทธิบัตร",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, สิทธิบัตร.",
+    "เผยแพร่โดย ETPharma เมื่อวันที่ 12-12-2569",
     "ที่มา: ETPharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Pharma companies Oppose Patent Rule reset.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Patents.",
+    "Published by ETPharma on 2026-12-19.",
     "Source: ETPharma, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "dr-reddy-s-proposed-arthritis-drug-fails-to",
@@ -1635,14 +2704,27 @@
    ],
    "points": [
     "ยารักษาโรคข้ออักเสบที่เสนอโดยดร.เรดดี้ไม่ผ่านการอนุมัติจาก USFDA",
+    "บริษัทกล่าวว่าจดหมายฉบับนี้ออกเมื่อวันที่ 18 ธันวาคมเพื่อตอบสนองต่อการสมัครขอใบอนุญาตทางชีวภาพ (BLA) ซึ่งต้องการอนุมัติให้ทำการตลาดยาดังกล่าวในรูปแบบการฉีดเข้าเส้นเลือดดำในสหรัฐอเมริกา ตามการยื่นตามกฎระเบียบเมื่อวันเสาร์ที่ 19 ธันวาคม",
+    "ใบสมัครขอใบอนุญาต Biologics (BLA) เป็นใบสมัครอย่างเป็นทางการที่ส่งไปยัง USFDA เพื่อขออนุมัติให้ทำการตลาดผลิตภัณฑ์ชีวภาพในสหรัฐอเมริกา",
+    "Abatacept เป็นยาทางชีววิทยาที่ใช้รักษาโรคข้ออักเสบรูมาตอยด์ โรคข้ออักเสบสะเก็ดเงิน และโรคข้ออักเสบไม่ทราบสาเหตุในเด็กและเยาวชน",
+    "ออกฤทธิ์โดยการยับยั้งการกระตุ้นการทำงานของทีเซลล์ ซึ่งมีบทบาทในการตอบสนองทางภูมิคุ้มกันของร่างกาย",
+    "บริษัทกล่าวว่าจดหมายดังกล่าวจะไม่มีผลกระทบต่อการพัฒนาหรือการผลิตผลิตภัณฑ์ใดๆ ที่ได้รับการอนุมัติในเชิงพาณิชย์หรือไปป์ไลน์ในปัจจุบัน",
+    "โดยระบุว่าจะทำงานอย่างใกล้ชิดกับ USFDA เพื่อจัดการและแก้ไขข้อกังวลที่เกิดขึ้นในจดหมาย",
     "ที่มา: CNBC TV18, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Dr Reddy's proposed arthritis drug fails to secure USFDA approval.",
+    "The company said the letter was issued on December 18 in response to its Biologics License Application (BLA), which seeks approval to market the drug as an intravenous infusion in the US, according to a regulatory filing on Saturday, December 19.",
+    "A Biologics License Application (BLA) is a formal application submitted to the USFDA seeking approval to market a biological product in the US.",
+    "Abatacept is a biologic medicine used to treat rheumatoid arthritis, psoriatic arthritis and juvenile idiopathic arthritis.",
+    "It works by suppressing the activation of T-cells, which play a role in the body's immune response.",
+    "The company said that the letter would have no impact on the development or manufacturing of any current current commercially approved or pipeline products.",
+    "It noted that it would work closely with the USFDA to address and resolve the concerns raised in the letter.",
     "Source: CNBC TV18, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "praxis-stopped-a-trial-early-for-efficacy-the",
@@ -1662,14 +2744,21 @@
    ],
    "points": [
     "FDA ระบุในจดหมายที่เผยแพร่เมื่อวันศุกร์ว่า กลุ่มผู้สังเกตการณ์ที่แนะนำให้หยุดการทดลองใช้ยาของ Praxis Precision Medicines เนื่องจากได้ผลดีมาก ส่วนใหญ่เป็นพนักงานของบริษัท",
-    "ที่มา: ข่าว Endpoints, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ประเภท: การทดลองทางคลินิก.",
+    "หัวข้อ: FDA, กฎระเบียบและการอนุมัติ",
+    "เผยแพร่โดย Endpoints News เมื่อวันที่ 12-12-2569",
+    "ที่มา: Endpoints News, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "A group of observers who recommended stopping a trial of Praxis Precision Medicines' drug because it worked so well was made up mostly of company employees, the FDA said in a letter released Friday.",
+    "Type: Clinical trial.",
+    "Topics: FDA, Regulatory & approvals.",
+    "Published by Endpoints News on 2026-12-19.",
     "Source: Endpoints News, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "fda-proposes-streamlined-clinical-trials-paperwork-new-quality",
@@ -1689,14 +2778,21 @@
    ],
    "points": [
     "การยกเครื่องกฎระเบียบการทดลองทางคลินิกครั้งใหญ่จะเป็น ...",
-    "ที่มา: ข่าว Endpoints, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "FDA ต้องการยกเลิกข้อกำหนดด้านเอกสารบางส่วน และเพิ่มกฎการจัดการคุณภาพใหม่สำหรับผู้สนับสนุนการทดลองทางคลินิก ตามการเปลี่ยนแปลงนโยบายที่เสนอที่เผยแพร่ ...",
+    "ประเภท: การทดลองทางคลินิก.",
+    "หัวข้อ: FDA, กฎระเบียบและการอนุมัติ",
+    "ที่มา: Endpoints News, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "The major overhaul of clinical trial regulations would be ...",
+    "The FDA wants to scrap some pa­per­work re­quire­ments and add new qual­i­ty man­age­ment rules for clin­i­cal tri­al spon­sors, ac­cord­ing to a pro­posed pol­i­cy change re­leased …",
+    "Type: Clinical trial.",
+    "Topics: FDA, Regulatory & approvals.",
     "Source: Endpoints News, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "specific-oral-bacteria-may-influence-hpv-related-cancer",
@@ -1715,15 +2811,22 @@
     "onc"
    ],
    "points": [
-    "Specific oral bacteria may influence HPV-related cancer risk - News-Medical.",
-    "Source: News-Medical, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+    "แบคทีเรียในช่องปากบางชนิดอาจส่งผลต่อความเสี่ยงมะเร็งที่เกิดจากเชื้อ HPV - ข่าว-การแพทย์",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: โปรไบโอติก/ไมโครไบโอม, ยารักษาโรคมะเร็ง.",
+    "เผยแพร่โดย News-Medical เมื่อวันที่ 12-12-2569",
+    "ที่มา: ข่าว-การแพทย์, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Specific oral bacteria may influence HPV-related cancer risk - News-Medical.",
+    "Type: Industry news.",
+    "Topics: Probiotic / microbiome, Cancer drugs.",
+    "Published by News-Medical on 2026-12-18.",
     "Source: News-Medical, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "diet-and-gut-microbiome-interventions-versus-placebo-usual",
@@ -1743,14 +2846,21 @@
    ],
    "points": [
     "การแทรกแซงของอาหารและจุลินทรีย์ในลำไส้เทียบกับยาหลอก การดูแลตามปกติ หรือตัวเปรียบเทียบที่ใช้งานอยู่สำหรับผลลัพธ์ของลำไส้และระบบประสาทในโรคพาร์กินสันและอัลไซเมอร์: การทบทวนเชิงบรรยาย",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: โปรไบโอติก / ไมโครไบโอม, ประสาทวิทยา.",
+    "เผยแพร่โดย Cureus เมื่อวันที่ 12-12-2569",
     "ที่มา: Cureus, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Diet and Gut Microbiome Interventions Versus Placebo, Usual Care, or Active Comparators for Bowel and Neurological Outcomes in Parkinson and Alzheimer Disease: A Narrative Review.",
+    "Type: Industry news.",
+    "Topics: Probiotic / microbiome, Neurology.",
+    "Published by Cureus on 2026-12-18.",
     "Source: Cureus, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "safety-and-efficacy-of-silevimig-gr1801-combined-with",
@@ -1773,14 +2883,21 @@
    ],
    "points": [
     "การศึกษาระยะที่ 3 ใหม่ NCT08002345 ลงทะเบียนบน ClinicalTrials.gov โดย Genrix (Shanghai) Biopharmaceutical Co., Ltd. ในหัวข้อการสัมผัสโรคพิษสุนัขบ้า",
+    "ประเภท: การทดลองทางคลินิก.",
+    "หัวข้อ: รังสีชนิดใหม่, mAb / ความจำเพาะแบบคู่ / ADC, ยารักษาโรคมะเร็ง, วัคซีน",
+    "เผยแพร่โดย ClinicalTrials.gov เมื่อวันที่ 18-12-2569",
     "ที่มา: ClinicalTrials.gov, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "New Phase 3 study NCT08002345 registered on ClinicalTrials.gov by Genrix (Shanghai) Biopharmaceutical Co., Ltd. in Rabies Exposure.",
+    "Type: Clinical trial.",
+    "Topics: New modalities, mAb / bispecific / ADC, Cancer drugs, Vaccines.",
+    "Published by ClinicalTrials.gov on 2026-12-18.",
     "Source: ClinicalTrials.gov, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "ponatinib-maintenance-dosing-after-cd19-car-t-cell",
@@ -1843,16 +2960,19 @@
     "การศึกษาระยะที่ 1 ใหม่ NCT08004009 ลงทะเบียนบน ClinicalTrials.gov โดยมหาวิทยาลัยสแตนฟอร์ดในซาร์โคมา เนื้องอกชนิดแข็ง",
     "การศึกษานี้จะรับสมัครวัยรุ่นและผู้ใหญ่ที่มีเนื้องอกแข็งที่ดื้อต่อการรักษาขั้นสูงซึ่งแสดงออกถึง B7-H3 ที่ได้รับการยืนยันโดยการทดสอบอิมมูโนฮิสโตเคมี (IHC) ที่ดำเนินการในการศึกษาแบบคัดกรองล่วงหน้าที่แยกกัน",
     "ผู้เข้าร่วมจะได้รับการลงทะเบียนในกลุ่มที่มีการเพิ่มขนาดยาอิสระสองกลุ่ม ขึ้นอยู่กับอายุและการวินิจฉัย * กลุ่มที่ 1 รวมถึงวัยรุ่นและผู้ใหญ่วัยหนุ่มสาว (AYA) ที่มีอายุ ≥ 12 ถึง \\< 26 ปีที่มีน้ำหนักอย่างน้อย 30 กก. และผู้ที่มีมะเร็งซาร์โคมาเกรดสูงที่กลับเป็นซ้ำหรือดื้อต่อการรักษา * กลุ่มที่ 2 รวมถึงผู้ใหญ่อายุ ≥ 18 ปีที่เป็นมะเร็งรังไข่กลับเป็นซ้ำหรือดื้อต่อการรักษา, NSCLC หรือมะเร็งผิวหนังชนิด uveal และผู้ใหญ่อายุ ≥ 26 ปีที่มีมะเร็งซาร์โคมาระดับสูง",
+    "ผู้จัดการบันทึกการศึกษา: โปรดดูคำจำกัดความองค์ประกอบข้อมูล หากส่งข้อมูลการลงทะเบียนหรือผลลัพธ์",
     "ที่มา: ClinicalTrials.gov, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "New Phase 1 study NCT08004009 registered on ClinicalTrials.gov by Stanford University in Sarcoma, Solid Tumor.",
     "This study will enroll adolescents and adults with advanced treatment refractory solid tumors expressing B7-H3 confirmed by immunohistochemistry (IHC) testing performed on separate prescreening study.",
     "Participants will be enrolled in two independent dose-escalation cohorts depending on age and diagnosis. * Cohort 1 includes adolescents and young adults (AYA) aged ≥ 12 to \\< 26 years old who weigh at least 30 kg and who have relapsed or refractory high-grade sarcoma. * Cohort 2 includes adults aged ≥ 18 years old who have relapsed or refractory ovarian cancer, NSCLC or uveal melanoma, and adults aged ≥ 26 years old who have high-grade sarcoma.",
+    "Study record managers: refer to the Data Element Definitions if submitting registration or results information.",
     "Source: ClinicalTrials.gov, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "genetically-engineered-cells-egfr-il13r-2-pooled-car",
@@ -1911,14 +3031,23 @@
    ],
    "points": [
     "การปิดกั้น PI5P4Kγ ในเซลล์ Dendritic ทำให้การเติบโตของเนื้องอกในหนูช้าลง",
+    "นักวิจัยจากมหาวิทยาลัยบาเซิลและผู้ร่วมงานระหว่างประเทศได้ระบุเอนไซม์ที่ทำหน้าที่เป็นตัวยับยั้งเซลล์ลูกเสือภูมิคุ้มกันที่เรียกว่าเซลล์เดนไดรติก",
+    "จากการศึกษาที่ตีพิมพ์ในวารสาร Nature พบว่าการนำเนื้องอกออกในหนูจะช่วยเพิ่มการโจมตีของระบบภูมิคุ้มกันต่อเนื้องอกและชะลอการเจริญเติบโตของเนื้องอกได้",
+    "เอนไซม์ที่เรียกว่า PI5P4Kγ เป็นไขมันไคเนสที่ยังไม่มีการสำรวจบทบาทในการสร้างภูมิคุ้มกันมากนัก",
+    "ทีมงานสกัดกั้นมันได้สองวิธี คือ การลบยีนของมันออกจากเซลล์เดนไดรต์ และใช้สารประกอบที่จะสลายโปรตีนภายในเซลล์",
     "ที่มา: inkl, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Blocking PI5P4Kγ in Dendritic Cells Slowed Tumor Growth in Mice.",
+    "Researchers at the University of Basel and international collaborators have identified an enzyme that acts as a brake on immune scout cells called dendritic cells.",
+    "Removing it in mice strengthened the immune attack on tumors and slowed their growth, according to a study published in Nature .",
+    "The enzyme, called PI5P4Kγ, is a lipid kinase whose role in immunity had been largely unexplored.",
+    "The team blocked it in two ways, by deleting its gene from dendritic cells and by using a compound that breaks the protein down inside cells.",
     "Source: inkl, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "review-traces-engineered-vesicles-potential-to-rewire-tumor",
@@ -1938,14 +3067,21 @@
    ],
    "points": [
     "ตรวจสอบศักยภาพของถุงเก็บร่องรอยที่ออกแบบทางวิศวกรรมเพื่อสร้างภูมิคุ้มกันของเนื้องอกใหม่",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวเรื่อง: เซลล์เดนไดรติก, ยารักษามะเร็ง.",
+    "เผยแพร่โดย Bioengineer.org เมื่อวันที่ 12-12-2569",
     "ที่มา: Bioengineer.org, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Review Traces Engineered Vesicles’ Potential to Rewire Tumor Immunity.",
+    "Type: Industry news.",
+    "Topics: Dendritic cell, Cancer drugs.",
+    "Published by Bioengineer.org on 2026-12-18.",
     "Source: Bioengineer.org, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "new-approval-for-sanofi-and-regeneron-s-dupixent",
@@ -1965,14 +3101,21 @@
    ],
    "points": [
     "การอนุมัติใหม่สำหรับ Dupixent ของ Sanofi และ Regeneron ในญี่ปุ่น",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย กฎระเบียบและการอนุมัติ",
+    "จัดพิมพ์โดย The Pharma Letter เมื่อวันที่ 18-12-2569",
     "ที่มา: The Pharma Letter, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "New approval for Sanofi and Regeneron’s Dupixent in Japan.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Regulatory & approvals.",
+    "Published by The Pharma Letter on 2026-12-18.",
     "Source: The Pharma Letter, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "basilea-pharmaceutica-and-oxford-drug-design-enter-into",
@@ -1992,14 +3135,25 @@
    ],
    "points": [
     "Basilea Pharmaceutica และ Oxford Drug Design ลงนามข้อตกลงใบอนุญาตมูลค่า 115 ล้านดอลลาร์สำหรับโครงการยาปฏิชีวนะในวงกว้าง",
+    "อ้างอิง: Basilea Pharmaceutica (GlobeNewswire) | ภาพ: Basilea Pharmaceutica และการออกแบบยา Oxford | ข่าวประชาสัมพันธ์",
+    "PharmaShots แพลตฟอร์มสื่อที่เข้าถึงได้ของคุณสำหรับข่าวสารที่กำหนดเองซึ่งมีข้อบ่งชี้หลายประการ",
+    "สำหรับข้อมูลเพิ่มเติม เชื่อมต่อกับเราได้ที่ Connect@pharmashots.com",
+    "Shivam เป็นบรรณาธิการข่าวของ PharmaShots ซึ่งครอบคลุมการพัฒนาในอุตสาหกรรมยา เทคโนโลยีชีวภาพ และการดูแลสุขภาพ",
+    "เขาหลงใหลในการติดตามแนวโน้มที่เกิดขึ้นใหม่ การอนุมัติยา การทดลองทางคลินิก และการปรับปรุงด้านกฎระเบียบเพื่อทำความเข้าใจภูมิทัศน์ชีวเภสัชภัณฑ์ที่กำลังพัฒนา และแจ้งให้ผู้เชี่ยวชาญในอุตสาหกรรมทราบ",
     "ที่มา: PharmaShots, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Basilea Pharmaceutica and Oxford Drug Design Enter into a ~$115M License Agreement for a Novel Broad-Spectrum Antibiotic Program.",
+    "Ref: Basilea Pharmaceutica (GlobeNewswire) | Image: Basilea Pharmaceutica & Oxford Drug Design | Press Release",
+    "PharmaShots, your go-to media platform for customized news ranging across multiple indications.",
+    "For more information, connect with us at connect@pharmashots.com",
+    "Shivam is the News Editor at PharmaShots, covering developments across the pharmaceutical, biotechnology, and healthcare industries.",
+    "He is passionate about tracking emerging trends, drug approvals, clinical trials, and regulatory updates to understand the evolving biopharma landscape and keep industry professionals informed.",
     "Source: PharmaShots, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "fierce-pharma-asia-takeda-s-refocus-eisai-s",
@@ -2020,14 +3174,21 @@
    ],
    "points": [
     "Fierce Pharma Asia—การมุ่งเน้นของ Takeda; ซีอีโอคนใหม่ของ Eisai; ข้อตกลง siRNA มูลค่า 1 พันล้านดอลลาร์ของไบเออร์",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: รูปแบบใหม่, ประเทศไทยและเอเชีย, ข้อเสนอ / เงินทุน",
+    "เผยแพร่โดย Fierce Pharma เมื่อวันที่ 18-12-2569",
     "ที่มา: Fierce Pharma, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Fierce Pharma Asia—Takeda’s refocus; Eisai’s new CEO; Bayer’s $1B siRNA deal.",
+    "Type: Industry news.",
+    "Topics: New modalities, Thailand & Asia, Deals / funding.",
+    "Published by Fierce Pharma on 2026-12-18.",
     "Source: Fierce Pharma, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "dupilumab-dupixent-approved-in-japan-for-young-children",
@@ -2048,14 +3209,21 @@
    ],
    "points": [
     "Dupilumab (Dupixent) ได้รับการอนุมัติในญี่ปุ่นสำหรับเด็กเล็กที่มี CSU",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, กฎระเบียบและการอนุมัติ, mAb / biSpecific / ADC",
+    "เผยแพร่โดย BioPharm International เมื่อวันที่ 12-12-2569",
     "ที่มา: BioPharm International, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Dupilumab (Dupixent) Approved in Japan for Young Children With CSU.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Regulatory & approvals, mAb / bispecific / ADC.",
+    "Published by BioPharm International on 2026-12-18.",
     "Source: BioPharm International, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "esmo-immuno-oncology-2026-the-readouts-and-innovations",
@@ -2074,14 +3242,27 @@
    ],
    "points": [
     "ESMO Immuno-Oncology 2026: ข้อมูลและนวัตกรรมที่ควรรู้",
+    "การประชุมนำเสนอการผสมผสานระหว่างข้อมูลอัปเดตทางคลินิกและการวิจัยในระยะก่อนหน้านี้ โดยมีการนำเสนอหลายรายการที่โดดเด่นสำหรับเรา",
+    "ในบทความนี้ เราจะมาดูการพัฒนาเทคโนโลยีชีวภาพที่สำคัญบางส่วนที่ดึงดูดความสนใจของเราที่ ESMO IO 2026",
+    "การบำบัดด้วย In vivo สามารถเร่งการเปลี่ยนแปลงไปสู่วิธีใหม่ในการผลิต การปรับขนาด และการส่งมอบยาจีโนม",
+    "Immutep เทคโนโลยีชีวภาพของออสเตรเลียกำลังพัฒนาแนวทางที่แตกต่างออกไปในการรักษาโรคมะเร็งด้วย eftilagimod alfa (efti) ซึ่งเป็นโปรตีน LAG-3 ที่ละลายน้ำได้ ซึ่งทำหน้าที่เป็นตัวเอก MHC Class II และได้รับการออกแบบมาเพื่อกระตุ้นระบบภูมิคุ้มกัน แทนที่จะปล่อยเบรกจากการตอบสนองต่อการต่อต้านเนื้องอกที่มีอยู่",
+    "การรวมเอฟติเข้ากับเพมโบรลิซูแมบซึ่งขัดขวางจุดตรวจภูมิคุ้มกันของ PD-1 สามารถช่วยสร้างการตอบสนองต่อการต่อต้านเนื้องอกที่แข็งแกร่งขึ้นได้",
+    "การรวมกันนี้กำลังได้รับการตรวจสอบว่าเป็นการรักษาทางเลือกแรกโดยไม่ต้องใช้เคมีบำบัดสำหรับมะเร็งเซลล์สความัสศีรษะและคอ โดยผลลัพธ์ล่าสุดมุ่งเน้นไปที่ผู้ป่วยที่มีเนื้องอกมีคะแนนบวกรวม (CPS) ของ PD-L1 ต่ำกว่า 1",
     "ที่มา: Labiotech.eu, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "ESMO Immuno-Oncology 2026: The readouts and innovations to know about.",
+    "The meeting featured a mix of clinical updates and earlier-stage research, with several presentations standing out to us.",
+    "In this article, we look at some of the key biotech developments that caught our attention at ESMO IO 2026.",
+    "In vivo therapies could accelerate a shift towards new ways of manufacturing, scaling, and delivering genomic medicines.",
+    "Australian biotech Immutep is developing a different approach to cancer immunotherapy with eftilagimod alfa (efti), a soluble LAG-3 protein that acts as an MHC Class II agonist and is designed to activate the immune system rather than simply release the brakes on existing anti-tumor responses.",
+    "Combining efti with pembrolizumab, which blocks the PD-1 immune checkpoint, could help generate a stronger anti-tumor response.",
+    "The combination is being investigated as a chemotherapy-free first-line treatment for head and neck squamous cell carcinoma, with the latest results focusing on patients whose tumors had a PD-L1 combined positive score (CPS) below 1.",
     "Source: Labiotech.eu, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "lek-consulting-s-sean-dyson-30-us-biotech",
@@ -2103,14 +3284,21 @@
    ],
    "points": [
     "Sean Dyson จาก LEK Consulting: การเสนอขายหุ้น IPO เทคโนโลยีชีวภาพของสหรัฐฯ 30 รายการ, การจดสิทธิบัตรมูลค่า 400 พันล้านดอลลาร์ และเหตุใดจีนจึงเป็นผู้จัดหายาชั้นนำอันดับหนึ่งในสาม",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, ข้อตกลง/เงินทุน, สิทธิบัตร, ไบโอซิมิลาร์",
+    "เผยแพร่โดย BigGo Finance เมื่อวันที่ 12-12-2569",
     "ที่มา: BigGo Finance, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "LEK Consulting's Sean Dyson: 30 US Biotech IPOs, a $400 Billion Patent Cliff, and Why China Now Supplies a Third of First-in-Class Drugs.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Deals / funding, Patents, Biosimilars.",
+    "Published by BigGo Finance on 2026-12-18.",
     "Source: BigGo Finance, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "line-man-wongnai-acquires-health-at-work-to",
@@ -2130,15 +3318,22 @@
     "deal"
    ],
    "points": [
-    "LINE MAN Wongnai เข้าซื้อกิจการ Health at Work เปิดตัว LINE MAN Health เจาะตลาดสุขภาพดิจิทัลใน 77 จังหวัด..",
+    "LINE MAN Wongnai เข้าซื้อกิจการ Health at Work เปิดตัว LINE MAN Health รุกตลาดสุขภาพดิจิทัลใน 77 จังหวัด..",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, กฎข้อบังคับและการอนุมัติ, ข้อตกลง / การจัดหาเงินทุน",
+    "เผยแพร่โดย BiztalkNEWS เมื่อวันที่ 12-12-2569",
     "ที่มา: BiztalkNEWS, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "LINE MAN Wongnai acquires Health at Work to launch LINE MAN Health, penetrating the digital health market in 77 provinces..",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Regulatory & approvals, Deals / funding.",
+    "Published by BiztalkNEWS on 2026-12-18.",
     "Source: BiztalkNEWS, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "everest-medicines-receives-the-us-fda-s-ind",
@@ -2160,14 +3355,25 @@
    ],
    "points": [
     "Everest Medicines ได้รับการรับรอง IND จาก FDA ของสหรัฐอเมริกาสำหรับ EVM16 ซึ่งเป็นการบำบัดด้วยภูมิคุ้มกันแบบนีโอแอนติเจนส่วนบุคคลที่ใช้ mRNA สำหรับเนื้องอกที่เป็นของแข็ง",
+    "อ้างอิง: Everest Medicines (พีอาร์นิวส์ไวร์) | ภาพ: ยา Everest | เว็บไซต์บริษัท",
+    "PharmaShots แพลตฟอร์มสื่อที่เข้าถึงได้ของคุณสำหรับข่าวสารที่กำหนดเองซึ่งมีข้อบ่งชี้หลายประการ",
+    "สำหรับข้อมูลเพิ่มเติม เชื่อมต่อกับเราได้ที่ Connect@pharmashots.com",
+    "Shivam เป็นบรรณาธิการข่าวของ PharmaShots ซึ่งครอบคลุมการพัฒนาในอุตสาหกรรมยา เทคโนโลยีชีวภาพ และการดูแลสุขภาพ",
+    "เขาหลงใหลในการติดตามแนวโน้มที่เกิดขึ้นใหม่ การอนุมัติยา การทดลองทางคลินิก และการปรับปรุงด้านกฎระเบียบเพื่อทำความเข้าใจภูมิทัศน์ชีวเภสัชภัณฑ์ที่กำลังพัฒนา และแจ้งให้ผู้เชี่ยวชาญในอุตสาหกรรมทราบ",
     "ที่มา: PharmaShots, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Everest Medicines Receives the US FDA’s IND Clearance for EVM16, an mRNA-Based Personalized Neoantigen Immunotherapy for Solid Tumors.",
+    "Ref: Everest Medicines (PR Newswire) | Image: Everest Medicines | Company Website",
+    "PharmaShots, your go-to media platform for customized news ranging across multiple indications.",
+    "For more information, connect with us at connect@pharmashots.com",
+    "Shivam is the News Editor at PharmaShots, covering developments across the pharmaceutical, biotechnology, and healthcare industries.",
+    "He is passionate about tracking emerging trends, drug approvals, clinical trials, and regulatory updates to understand the evolving biopharma landscape and keep industry professionals informed.",
     "Source: PharmaShots, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "us-worldmeds-and-tanner-pharma-ink-oncology-deal",
@@ -2188,14 +3394,21 @@
    ],
    "points": [
     "WorldMeds ของสหรัฐอเมริกาและ Tanner Pharma ลงนามข้อตกลงด้านเนื้องอกวิทยาเพื่อจัดหา IFINWIL® (eflornithine) ในออสเตรเลีย นิวซีแลนด์ และสวิตเซอร์แลนด์",
+    "ภายใต้ข้อตกลงดังกล่าว USWM ได้มอบใบอนุญาตแต่เพียงผู้เดียวให้กับ Tanner ในการจดทะเบียน นำเข้า จัดจำหน่าย และจำหน่าย IFINWIL ในสามประเทศนี้",
+    "นิวโรบลาสโตมาที่มีความเสี่ยงสูงเป็นมะเร็งในวัยเด็กที่หายากและรุนแรง",
+    "IFINWIL ® (eflornithine) หรือที่รู้จักกันในชื่อ DFMO เป็นตัวยับยั้ง ornithine decarboxylase (ODC) แบบรับประทาน ในรูปแบบเม็ดยาขนาด 192 มก. และจำหน่ายในสหรัฐอเมริกาในชื่อ IWILFIN ®",
     "ที่มา: BioSpectrum Asia, 2026-12-18 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "US WorldMeds and Tanner Pharma ink oncology deal to supply IFINWIL® (eflornithine) in Australia, New Zealand and Switzerland.",
+    "Under the agreement, USWM has granted Tanner an exclusive license to register, import, distribute and commercialise IFINWIL in these three countries.",
+    "High-risk neuroblastoma is a rare and aggressive childhood cancer.",
+    "IFINWIL ® (eflornithine), also known as DFMO, is an oral ornithine decarboxylase (ODC) inhibitor supplied as 192 mg tablets and is marketed in the United States as IWILFIN ®.",
     "Source: BioSpectrum Asia, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "us-fda-approves-novo-nordisk-s-glemway-for",
@@ -2216,14 +3429,27 @@
    ],
    "points": [
     "FDA ของสหรัฐอเมริกาอนุมัติ Glemway ของ Novo Nordisk สำหรับการควบคุมน้ำหนักในระยะยาว",
+    "Glemway เป็นวิธีการรักษาเดียวที่ได้รับการอนุมัติสำหรับการควบคุมน้ำหนัก โดยผสมผสาน GLP-1 และอะมิลินอะนาล็อก",
+    "ประกอบด้วยเซมากลูไทด์ GLP-1 จาก Ozempic และ Wegovy รวมกับอะไมลิน คากริลินไทด์ของ Novo Nordisk",
+    "เปปไทด์เหล่านี้มีบทบาทในการควบคุมความอยากอาหารและสุขภาพหัวใจและหลอดเลือด",
+    "Glemway ได้นำแนวทางทางชีวภาพทั้งสองนี้มารวมกันในการรักษาโรคอ้วน",
+    "การอนุมัตินี้ได้รับการสนับสนุนจากโปรแกรมทางคลินิก REDEFIN",
+    "ใน REDEFINE 1 การให้ CagriSema ใต้ผิวหนังสัปดาห์ละครั้ง ในขนาดสูงถึง 2.4 มก./2.4 มก. แสดงให้เห็นว่าน้ำหนักลดลงเฉลี่ยร้อยละ 22.7 หลังจากผ่านไป 68 สัปดาห์ในผู้ใหญ่ที่เป็นโรคอ้วนหรือมีน้ำหนักเกิน และมีโรคร่วมที่เกี่ยวข้องกับน้ำหนักอย่างน้อยหนึ่งรายการ",
     "ที่มา: Express Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "US FDA approves Novo Nordisk’s Glemway for long-term weight management.",
+    "Glemway is the only approved therapy for weight management to combine a GLP-1 and an amylin analogue.",
+    "It contains semaglutide, the GLP-1 from Ozempic and Wegovy, combined with Novo Nordisk’s amylin cagrilintide.",
+    "These peptides have roles in regulating appetite and cardiometabolic health.",
+    "Glemway brings together these two biological pathways for the treatment of obesity.",
+    "The approval is supported by the REDEFINE clinical programme.",
+    "In REDEFINE 1, once-weekly subcutaneous CagriSema, at doses of up to 2.4 mg/2.4 mg, demonstrated 22.7 per cent mean weight loss after 68 weeks in adults with obesity or overweight and at least one weight-related comorbidity.",
     "Source: Express Pharma, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "fda-proposes-first-major-clinical-trial-regulatory-overhaul",
@@ -2242,15 +3468,28 @@
     "reg"
    ],
    "points": [
-    "สำนักงานคณะกรรมการอาหารและยาได้ดำเนินการที่สำคัญ 2 ประการเพื่อพัฒนาโครงการ Operation TrialBlazer ของรัฐบาลทรัมป์ ซึ่งเป็นโครงการริเริ่มที่ประกาศเมื่อ 6 เดือนก่อน เพื่อช่วยเร่งและปรับปรุงการทดลองทางคลินิกของสหรัฐฯ ให้ทันสมัย ​​ตั้งแต่การศึกษาในมนุษย์ครั้งแรกในช่วงแรกไปจนถึงการพัฒนาระยะสุดท้าย",
+    "สำนักงานคณะกรรมการอาหารและยาดำเนินการสำคัญ 2 ประการเพื่อพัฒนาโครงการ Operation TrialBlazer ของรัฐบาลทรัมป์ ซึ่งเป็นโครงการริเริ่มที่ประกาศเมื่อ 6 เดือนก่อน เพื่อช่วยเร่งและปรับปรุงการทดลองทางคลินิกของสหรัฐฯ ให้ทันสมัย ​​ตั้งแต่การศึกษาในมนุษย์ครั้งแรกในช่วงแรกไปจนถึงการพัฒนาระยะสุดท้าย",
+    "“ผู้ป่วยที่รอการรักษาแบบใหม่ไม่สามารถปล่อยให้เกิดความล่าช้าโดยไม่จำเป็นได้” โรเบิร์ต เอฟ. รัฐมนตรีกระทรวง HHS กล่าว",
+    "“อเมริกาเป็นผู้นำของโลกในด้านการค้นพบทางวิทยาศาสตร์ และเราต้องเปลี่ยนการค้นพบเหล่านั้นให้เป็นการบำบัดที่ช่วยปรับปรุงชีวิตของชาวอเมริกัน",
+    "ด้วย Operation TrialBlazer เรากำลังให้ความสำคัญกับผู้ป่วยเป็นอันดับแรก และเสริมสร้างความเป็นผู้นำของอเมริกาในด้านการวิจัยทางคลินิก โดยไม่กระทบต่อความปลอดภัยหรือความสมบูรณ์ทางวิทยาศาสตร์”",
+    "Chris Klomp หัวหน้าที่ปรึกษาของ HHS กล่าวว่า \"การรักษาที่น่าหวังควรก้าวหน้าด้วยความแข็งแกร่งของวิทยาศาสตร์ ไม่ถูกชะลอด้วยอุปสรรคด้านการบริหารที่ไม่จำเป็น\"",
+    "เป้าหมายของเราคือเส้นทางที่มีประสิทธิภาพมากขึ้นและคาดเดาได้ตั้งแต่การค้นพบไปจนถึงการวิจัยทางคลินิก พร้อมด้วยหลักฐานที่เข้มงวดและการคุ้มครองผู้ป่วยที่ชาวอเมริกันคาดหวัง”",
+    "“กฎระเบียบของ FDA เกี่ยวกับการทดลองทางคลินิกไม่ได้รับการปรับปรุงอย่างมีนัยสำคัญตั้งแต่ปี 1987 และไม่ได้สะท้อนถึงระบบนิเวศสมัยใหม่” รักษาการผู้บัญชาการฝ่ายอาหารและยาของ FDA, M.D. Sara Brenner, M.P.H.",
     "ที่มา: อย., 2026-12-18. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen",
+    "“Patients waiting for new treatments cannot afford unnecessary delays,” said HHS Secretary Robert F.",
+    "“America leads the world in scientific discovery, and we must turn those discoveries into treatments that improve Americans’ lives.",
+    "Through Operation TrialBlazer, we are putting patients first and strengthening America’s leadership in clinical research—without compromising safety or scientific integrity.”",
+    "“Promising treatments should advance on the strength of the science, not be slowed by unnecessary administrative barriers,” said HHS Chief Counselor Chris Klomp .",
+    "Our goal is a more efficient, predictable path from discovery to clinical research—with the rigorous evidence and patient protections Americans expect.”",
+    "“The FDA regulations governing clinical trials have not been significantly revised since 1987 and do not reflect the modern-day ecosystem,” said Acting FDA Commissioner of Food and Drugs, Sara Brenner M.D., M.P.H.",
     "Source: FDA, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "fda-finalizes-guidances-aimed-at-reducing-risk-of",

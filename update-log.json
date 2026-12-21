@@ -1,11 +1,12 @@
 {
- "run": "2026-12-21T08:41:05+07:00",
+ "run": "2026-12-21T08:51:02+07:00",
  "slot": "07:00",
- "since": "2026-12-20T04:00+07:00",
+ "since": "2026-12-20T08:51+07:00",
  "feeds": {
   "FDA": {
-   "ok": false,
-   "error": "HTTP Error 401: Unauthorized"
+   "ok": true,
+   "entries": 20,
+   "kept": 0
   },
   "EMA": {
    "ok": true,
@@ -55,7 +56,7 @@
   "Nature": {
    "ok": true,
    "entries": 75,
-   "kept": 5
+   "kept": 1
   },
   "Nature Biotechnology": {
    "ok": true,
@@ -75,7 +76,7 @@
   "Nature Cancer": {
    "ok": true,
    "entries": 8,
-   "kept": 2
+   "kept": 0
   },
   "Nature Immunology": {
    "ok": true,
@@ -110,7 +111,7 @@
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 13
+   "kept": 14
   },
   "Google News: AI drug discovery": {
    "ok": true,
@@ -125,12 +126,12 @@
   "Google News: neuro": {
    "ok": true,
    "entries": 49,
-   "kept": 9
+   "kept": 8
   },
   "Google News: vaccines": {
    "ok": true,
    "entries": 79,
-   "kept": 8
+   "kept": 7
   },
   "Google News: Thai pharma": {
    "ok": true,
@@ -140,7 +141,7 @@
   "Google News: biosimilar": {
    "ok": true,
    "entries": 17,
-   "kept": 2
+   "kept": 1
   },
   "PharmaTimes": {
    "ok": true,
@@ -164,8 +165,8 @@
   },
   "Google News: BioCentury China": {
    "ok": true,
-   "entries": 3,
-   "kept": 1
+   "entries": 2,
+   "kept": 0
   },
   "Google News: PharmaShots": {
    "ok": true,
@@ -195,7 +196,7 @@
   "Korea Biomedical Review": {
    "ok": true,
    "entries": 50,
-   "kept": 1
+   "kept": 2
   },
   "Google News: BioSpectrum Asia": {
    "ok": true,
@@ -214,8 +215,8 @@
   },
   "Google News: Thai FDA": {
    "ok": true,
-   "entries": 50,
-   "kept": 0
+   "entries": 49,
+   "kept": 5
   },
   "Google News: NSTDA / BIOTEC": {
    "ok": true,
@@ -224,7 +225,7 @@
   },
   "Google News: Prachachat health": {
    "ok": true,
-   "entries": 76,
+   "entries": 75,
    "kept": 0
   },
   "Google News: GlobeNewswire": {
@@ -238,22 +239,23 @@
    "kept": 0
   },
   "medRxiv: oncology": {
-   "ok": false,
-   "error": "The read operation timed out"
+   "ok": true,
+   "entries": 30,
+   "kept": 5
   },
   "bioRxiv: immunology": {
    "ok": true,
    "entries": 30,
-   "kept": 23
+   "kept": 19
   },
   "bioRxiv: cancer biology": {
-   "ok": false,
-   "error": "The read operation timed out"
+   "ok": true,
+   "entries": 30,
+   "kept": 28
   },
   "PubMed: car-t": {
-   "ok": true,
-   "entries": 5,
-   "kept": 4
+   "ok": false,
+   "error": "HTTP Error 400: Bad Request"
   },
   "PubMed: dc": {
    "ok": true,
@@ -282,46 +284,31 @@
   }
  },
  "regions": {
-  "cn": 1,
-  "in": 2
+  "th": 2
  },
+ "backfilled": 76,
+ "thin_left": 233,
  "translator": "machine",
- "candidates": 127,
+ "candidates": 147,
  "added": 16,
- "translation_failures": 6,
+ "translation_failures": 0,
  "new_ids": [
-  "microgel-coated-probiotics-delivering-pd-l1-bearing-vesicles",
-  "fda-indicates-official-actions-at-cohance-api-plant",
-  "us-fda-declines-to-approve-camurus-hormone-disorder",
-  "breast-cancer-vaccine-nanoparticles-still-face-translation-barriers",
-  "how-oncologists-sequence-t-dxd-and-trop2-adcs",
-  "mastering-latin-america-s-supply-chains-to-unlock",
-  "jab-raises-hope-for-alzheimer-s-cure-after",
-  "could-an-anticancer-drug-serve-as-a-new",
-  "fda-orders-new-warning-on-ozempic-wegovy-other",
-  "when-spike-protein-won-t-go-away-long",
-  "cheap-ai-audits-expose-reused-images-and-copied",
-  "specific-oral-bacteria-may-influence-hpv-related-cancer",
-  "ascletis-pharma-inc-starts-u-s-phase-i",
-  "huge-dementia-breakthrough-as-new-jab-offers-hope",
-  "finding-a-cure-is-really-hard-ai-drug",
-  "new-data-2026-on-renting-buying-or-financing"
+  "superb-young-man-chompoo-aff-lends-a-hand",
+  "fda-warns-not-to-be-fooled-dietary-supplements",
+  "men-s-and-women-s-telemed-champion-personalized",
+  "when-someone-asks-is-a-glp-1-weight",
+  "fda-approves-glemway-a-new-weekly-weight-loss",
+  "can-gene-therapy-reduce-the-need-for-insulin",
+  "scott-galloway-glp-1-sales-70b-vs-openai",
+  "engineered-probiotic-with-triple-agonist-peptide-curbs-weight",
+  "two-natural-molecules-could-rival-ozempic-with-fewer",
+  "pricey-parkinson-s-drug-is-a-stretch-for",
+  "20-ozempic-and-wegovy-side-effects-you-should",
+  "the-microbiome-of-centenarians-how-gut-bacteria-affect",
+  "brome-modern-eatery-creates-menu-for-glp-1",
+  "gastric-bypass-patients-lost-about-31-of-body",
+  "penn-oncologist-on-2026-s-dam-burst-of",
+  "alzheimer-s-can-hide-behind-clear-thinking-researcher"
  ],
- "removed_off_topic": [
-  "us-attacks-ship-suspected-of-carrying-drugs-from",
-  "four-more-dead-in-latest-us-airstrikes-shipbuilder",
-  "ta-boy-scout-is-shocked-that-pookie-was",
-  "japanese-companies-issue-record-160bn-in-foreign-currency",
-  "oil-wipada-former-reporter-for-a-famous-channel",
-  "nikkei-asia-business-politics-economy-and-tech-news",
-  "defeat-the-crazy-man-drug-haunting-rampage-in",
-  "chasing-down-a-drug-trafficking-gang-that-shoots",
-  "japan-s-ruling-coalition-seeks-extra-funding-for",
-  "running-trials-across-china-and-europe-a-biocentury",
-  "sakonthee-urges-the-government-to-expedite-disbursement-of",
-  "thailand-monitors-pj-2-1-covid-variant-as",
-  "thai-traditional-medicine-dept-urges-local-herbs-to",
-  "the-gummy-factories-what-asia-s-contract-makers",
-  "k-wellness-wave-latest-export-updates-from-kolmar"
- ]
+ "removed_off_topic": []
 }
