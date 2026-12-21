@@ -246,13 +246,17 @@
     "amsoki-cel (OBX-115) รวมข้อมูล 2 การศึกษาระยะแรกในผู้ป่วยเมลาโนมาที่ลุกลามหลังใช้ checkpoint inhibitor",
     "ที่ขนาดยาแนะนำ ORR 66.7% มี complete response 2 ราย",
     "ผู้ป่วย 37 รายไม่มี dose-limiting toxicity ไม่มีการเสียชีวิตจากยา และไม่ต้องเข้า ICU",
-    "อีกงานคือ SOT201 (PD-1 ร่วมกระตุ้นภูมิ) ควบคุมโรคได้ 63.6% ใน 22 รายที่ผ่านการรักษามาแล้วเฉลี่ย 3 สูตร"
+    "อีกงานคือ SOT201 (PD-1 ร่วมกระตุ้นภูมิ) ควบคุมโรคได้ 63.6% ใน 22 รายที่ผ่านการรักษามาแล้วเฉลี่ย 3 สูตร",
+    "ข้อมูล amsoki-cel นำเสนอโดย Rodabe Amaria และตีพิมพ์ใน Nature Medicine",
+    "SOT201 (ระยะ 1 นำเสนอโดย Aung Naing) ทำให้ก้อนเนื้องอกยุบใน 2 ราย คือมะเร็งหลอดอาหารและมะเร็งปากมดลูก"
    ],
    "points_en": [
     "amsoki-cel (OBX-115): pooled data from two early trials in melanoma progressing after checkpoint inhibitors",
     "ORR 66.7% at the recommended Phase 2 dose, with 2 complete responses",
     "Across 37 patients, no dose-limiting toxicities, treatment-related deaths or ICU admissions",
-    "Also: SOT201 (PD-1 plus immune stimulation) achieved 63.6% disease control in 22 heavily pretreated patients"
+    "Also: SOT201 (PD-1 plus immune stimulation) achieved 63.6% disease control in 22 heavily pretreated patients",
+    "Amsoki-cel data presented by Rodabe Amaria and published in Nature Medicine",
+    "SOT201 (Phase 1, presented by Aung Naing) shrank tumors in 2 patients, with esophageal and cervical cancer"
    ],
    "added": "2026-12-08"
   },
@@ -766,13 +770,17 @@
     "RCT double-blind 24 สัปดาห์ จากกลุ่ม GARD ประเทศเกาหลีใต้ สุ่ม 100 ราย วิเคราะห์ 87 ราย",
     "KL-P301: B. animalis, L. fermentum, L. brevis",
     "pTau181 ในเลือดลดลงและคะแนน Clinical Dementia Rating ดีกว่ายาหลอกอย่างมีนัยสำคัญ IL-1β ลดลงมากกว่า",
-    "บทความไม่ได้ให้ตัวเลข effect size ตีพิมพ์ใน Journal of Alzheimer’s Disease"
+    "บทความไม่ได้ให้ตัวเลข effect size ตีพิมพ์ใน Journal of Alzheimer’s Disease",
+    "จบการศึกษาในกลุ่มโพรไบโอติก 40 ราย และยาหลอก 47 ราย กลุ่มโพรไบโอติกทำแบบทดสอบมิติสัมพันธ์ได้ดีขึ้นด้วย",
+    "นำโดยแพทย์ประสาทวิทยา Kang-Ho Choi และ Kun Ho Lee บทความไม่ระบุขนาดที่ให้ต่อวันและอายุผู้เข้าร่วม"
    ],
    "points_en": [
     "24-week double-blind RCT from Korea’s GARD cohort; 100 randomized, 87 analysed",
     "KL-P301: B. animalis, L. fermentum, L. brevis",
     "Plasma pTau181 fell and CDR scores improved significantly vs placebo; IL-1β declined more",
-    "Published in Journal of Alzheimer’s Disease; effect sizes not reported in the article"
+    "Published in Journal of Alzheimer’s Disease; effect sizes not reported in the article",
+    "40 finished the probiotic arm and 47 the placebo arm; probiotic group also did better on visuospatial tasks",
+    "Led by neurologists Kang-Ho Choi and Kun Ho Lee; daily dose and participant ages not stated in the article"
    ],
    "added": "2026-12-08"
   },
@@ -875,13 +883,17 @@
     "คำขอ PCT WO 2026/178627 เผยแพร่ 3 ก.ย. 2026 วันยื่น 19 ก.พ. 2026 สิทธิ์ก่อนวันที่ 28 ก.พ. 2025",
     "คุ้มครองวิธี การใช้ และองค์ประกอบ S. salivarius SALI-10 คู่กับ sorbitol เป็น synbiotic",
     "รายงานตรวจค้นจากสำนักสิทธิบัตรแคนาดาชี้ว่ามีขั้นการประดิษฐ์ที่สูงขึ้นในบางข้อถือสิทธิ แต่ไม่ใช่ทุกข้อ และยังไม่ใช่สิทธิบัตรที่ได้รับจดทะเบียน",
-    "เป็นตระกูลสิทธิบัตรที่ 2 ต่อจาก WO 2023/150887 ที่คุ้มครองสายพันธุ์และเปปไทด์"
+    "เป็นตระกูลสิทธิบัตรที่ 2 ต่อจาก WO 2023/150887 ที่คุ้มครองสายพันธุ์และเปปไทด์",
+    "SALI-10 มี sor operon ใช้ sorbitol ได้ งานใน npj Biofilms and Microbiomes ปี 2026 พบว่า sorbitol เพิ่มการสร้าง lantibiotic ชนิด phosphorylated",
+    "ในการศึกษาแรกในคน (NCT06819761, 8 ราย อมวันละเม็ด 1 สัปดาห์) neutrophil ในช่องปากลดลง 46% ยังไม่มีผลิตภัณฑ์วางขาย"
    ],
    "points_en": [
     "PCT WO 2026/178627 published Sept 3, 2026; filed Feb 19, 2026; priority Feb 28, 2025",
     "Covers methods, uses and compositions pairing S. salivarius SALI-10 with sorbitol as a synbiotic",
     "Canadian search report found inventive step for some claims, not all; not yet a granted patent",
-    "Second family after WO 2023/150887, which covers the strain and peptides"
+    "Second family after WO 2023/150887, which covers the strain and peptides",
+    "SALI-10 carries the sor operon to use sorbitol; a 2026 npj Biofilms and Microbiomes paper found sorbitol raises its phosphorylated lantibiotic output",
+    "In a first-in-human study (NCT06819761, 8 adults, 1 lozenge daily for a week), oral neutrophils fell 46%; no product is on sale yet"
    ],
    "added": "2026-12-08"
   },
@@ -1017,13 +1029,17 @@
     "รีวิวจาก West China Hospital ครอบคลุมวัคซีน DC 3 แบบ: tumor lysate, neoantigen และ DC-derived vesicles",
     "DCVax-L ใน glioblastoma รายใหม่: OS มัธยฐาน 19.3 vs 16.5 เดือน, รอดชีวิต 5 ปี 13.0% vs 5.7%",
     "FDC101 ใน AML (n=20): รอดชีวิต 5 ปี 75%; KSD-101 ในโรคจาก EBV: CR ทั้ง 9 ราย",
-    "ข้อจำกัดคือความหลากหลายของ DC สภาพกดภูมิในเนื้องอก และต้นทุนการผลิตสูง จึงเสนอใช้ร่วมกับเคมีบำบัด รังสี หรือ checkpoint inhibitor"
+    "ข้อจำกัดคือความหลากหลายของ DC สภาพกดภูมิในเนื้องอก และต้นทุนการผลิตสูง จึงเสนอใช้ร่วมกับเคมีบำบัด รังสี หรือ checkpoint inhibitor",
+    "การทดลองระยะ 2 NCT06675201 ทดสอบ Neo-DCVac เฉพาะบุคคลร่วมกับ camrelizumab ในมะเร็งหลอดอาหารชนิด squamous ระยะลุกลามเฉพาะที่ หลังเคมีบำบัดร่วมรังสี",
+    "อุปสรรคเชิงปฏิบัติ: การผลิต moDC ตามมาตรฐาน GMP ใช้เวลา 9–11 วัน และยังไม่มี biomarker มาตรฐานวัดการตอบสนอง"
    ],
    "points_en": [
     "West China Hospital review of three DC platforms: tumor lysate, neoantigen and DC-derived vesicles",
     "DCVax-L in newly diagnosed GBM: median OS 19.3 vs 16.5 months; 5-year survival 13.0% vs 5.7%",
     "FDC101 in AML (n=20): 75% 5-year OS; KSD-101 in EBV disease: all 9 patients achieved CR",
-    "Limits include DC heterogeneity, tumor immunosuppression and high manufacturing cost; combinations proposed"
+    "Limits include DC heterogeneity, tumor immunosuppression and high manufacturing cost; combinations proposed",
+    "Ongoing Phase 2 NCT06675201 tests personalized Neo-DCVac plus camrelizumab in locally advanced esophageal squamous cell carcinoma after chemoradiotherapy",
+    "Practical barriers: 9–11 days of GMP manufacturing for monocyte-derived DCs and no standard response biomarkers"
    ],
    "added": "2026-12-08"
   }
