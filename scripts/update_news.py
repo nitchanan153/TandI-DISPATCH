@@ -368,7 +368,8 @@ BOILER_RX = re.compile(r"cookie|subscribe|sign up|sign in|log in|newsletter|copy
                        r"click here|read more|follow us|share this|related (articles|stories|content)|javascript|"
                        r"terms of (use|service)|privacy policy|this article (was|is) (originally|reproduced)|"
                        r"forward-looking statements?|safe harbor|e-?mail:|tel\.?:|^photo|^image|getty images|"
-                       r"please (enable|disable)|your browser|free trial|paywall|premium content", re.I)
+                       r"please (enable|disable)|your browser|free trial|paywall|premium content|editorial process|"
+                       r"editors have highlighted|reviewed according to|fact-checked|proofread", re.I)
 
 
 def article_paragraphs(url):
@@ -399,7 +400,7 @@ def more_sentences(url, title, have):
     add = []
     for para in article_paragraphs(url):
         for s in sentences(para):
-            if len(s.split()) > 70 or similar(s, title) or any(similar(s, h) or s in h or h in s for h in have + add):
+            if len(s.split()) > 70 or BOILER_RX.search(s) or similar(s, title) or any(similar(s, h) or s in h or h in s for h in have + add):
                 continue
             add.append(s)
             if len(have) + len(add) >= MAX_CONTENT:
@@ -960,6 +961,18 @@ def main():
             new.append(build_item(c, today, slot, used_ids))
         except Exception as e:
             log.setdefault("errors", []).append(f"{c['url']}: {e}"[:200])
+
+    # Drop page boilerplate that slipped into earlier bullets (Thai bullets share the same positions).
+    for i in items:
+        pe, pt = i.get("points_en") or [], i.get("points") or []
+        if not i.get("auto") or len(pe) != len(pt):
+            continue
+        keep = [k for k, p in enumerate(pe) if p.startswith(("Source: ", "Type: ", "Topics: ", "Region: ", "Published by "))
+                or p == PREPRINT_NOTE or not BOILER_RX.search(p)]
+        if len(keep) < len(pe):
+            i["points_en"], i["points"] = [pe[k] for k in keep], [pt[k] for k in keep]
+            if len(keep) < MIN_POINTS:
+                i.pop("detail_try", None)
 
     # Give earlier items with too few detail bullets more detail (publisher page, then context), newest first.
     thin = [i for i in items if i.get("auto") and len(i.get("points_en") or []) < MIN_POINTS and not i.get("detail_try")]
