@@ -72,13 +72,45 @@
    "tr": "mt"
   },
   {
+   "id": "what-glp-1-users-eat-could-matter-more",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "News-Medical",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdlhSRnNHUW10TXB2aWROZDY0RVN4N3FkQWZTQlpnZzU0ZlM4NGF1aFhwU0ptSUVVRXBWRkFnTmt3dnJmNmhEWEQ4U2VTblVVZHg5Z21BZmI5ZUVIMDlSSVlxZGdzakVoZUJsYTJBcFVSRHc3LV80c1kxQU1nQjNvQTM0ajFWRGNfZFhYYzQ4X3VpOE92RVluWnhoeHdraVFCVGNleXpRWG00ZWNPSnd1OG1xazZzV0s4M0h0Z3dtY0Uwc2M?oc=5",
+   "title": "สิ่งที่ผู้ใช้ GLP-1 กินอาจมีความสำคัญต่อสภาพอากาศมากกว่าปริมาณที่พวกเขารับประทาน - ข่าว-การแพทย์",
+   "title_en": "What GLP-1 users eat could matter more for the climate than how much they eat - News-Medical",
+   "key": "สิ่งที่ผู้ใช้ GLP-1 กินอาจมีความสำคัญต่อสภาพอากาศมากกว่าปริมาณที่พวกเขารับประทาน - ข่าว-การแพทย์",
+   "key_en": "What GLP-1 users eat could matter more for the climate than how much they eat - News-Medical",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "สิ่งที่ผู้ใช้ GLP-1 กินอาจมีความสำคัญต่อสภาพอากาศมากกว่าปริมาณที่พวกเขารับประทาน - ข่าว-การแพทย์",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: GLP-1 / โรคอ้วนและเมตาบอลิซึม",
+    "เผยแพร่โดย News-Medical เมื่อวันที่ 21-12-2569",
+    "ที่มา: ข่าว-การแพทย์, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "What GLP-1 users eat could matter more for the climate than how much they eat - News-Medical.",
+    "Type: Industry news.",
+    "Topics: GLP-1 / obesity & metabolic.",
+    "Published by News-Medical on 2026-12-21.",
+    "Source: News-Medical, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
    "id": "men-s-and-women-s-telemed-champion-personalized",
    "kind": "news",
    "date": "2026-12-21",
    "added": "2026-12-21",
    "added_time": "07:00",
-   "source": "EIN News",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUDlucTlfOVA0MFQ4aFBNc09JTEQ2X3NVOGwwTFlReUR4YUZfZE1rc29fQVRtdEpoUVYzMzJ5cUlTNWtjRGU2OHRxV0lOUzRITXVCTGFjMUlzSkRsTGt2aW82WWp6NDZMdi1vLXYxaUFyQUtfckduU0Vhd2otYmJoMmp0WnZoT0daWm1hYThPY3ZxSG9nRlhJTUZJT3BNN1BsWUJLVklzd3UwU3YwaWU5ZHhXTlQyYnlfUzFqMXZRMG5rb3FiY25yUmdyRjJkX1FoR1pqSFpWTktQYWtDczFWcGhYeFVYUkpvOS1NTXVzaFM?oc=5",
+   "source": "EIN Presswire",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdkgyeXRmekJkRmNaQXBqTGoxWTBUSUIyUEVGUEptaDNlNUNqR2VfaXN3LVdycG54c2Fhc1lYb083SlV1YUdjWVBRTDN5ejU1Wk5ZemthbjRCVFJiVW1DYlY3QjI2clp4cWlrTEt5X3I2ZjFxZ0tIcGRjNkI0NHozLUtVbkp6STluNmxjTkNVTHF1Zi1fYWs4NHBYcWdBX3pFYTlLa2dDTW5NUm04QnVxUnBYcU1iUEVmSTFreXBIWnd3YnlYS2JHUkVqUERLZU1pQzVyZDVDU0pvaEJ3c3RyYVgxTWZVa0pWYkxQWkd5UWhreV9ZUWNN?oc=5",
    "title": "Telemed Champion ชายและหญิงในการลดน้ำหนักส่วนบุคคลด้วย Semaglutide, Tirzepatide, Zepbound, Wegovy และ Foundayo",
    "title_en": "Men’s and Women’s Telemed Champion Personalized Weight Loss With Semaglutide, Tirzepatide, Zepbound, Wegovy and Foundayo",
    "key": "Telemed Champion ชายและหญิงในการลดน้ำหนักส่วนบุคคลด้วย Semaglutide, Tirzepatide, Zepbound, Wegovy และ Foundayo",
@@ -87,18 +119,24 @@
     "glp1"
    ],
    "points": [
-    "Telemed Champion ชายและหญิงในการลดน้ำหนักส่วนบุคคลด้วย Semaglutide, Tirzepatide, Zepbound, Wegovy และ Foundayo",
-    "ประเภท: ข่าวอุตสาหกรรม.",
-    "หัวข้อ: GLP-1 / โรคอ้วนและเมตาบอลิซึม",
-    "เผยแพร่โดย EIN News เมื่อวันที่ 21-12-2569",
-    "ที่มา: ข่าว EIN, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "มีการโพสต์ข่าวประชาสัมพันธ์ 305 รายการใน 24 ชั่วโมงที่ผ่านมา และ 509,048 รายการในช่วง 365 วันที่ผ่านมา",
+    "Steven Lockhart การตลาดด้านการดูแลสุขภาพ เยี่ยมชมเราบนโซเชียลมีเดีย: LinkedIn Instagram Facebook อื่น ๆ",
+    "ลำดับความสำคัญของ EIN Presswire คือความโปร่งใสของผู้เขียน",
+    "เราพยายามอย่างเต็มที่เพื่อกำจัดเนื้อหาที่เป็นเท็จและทำให้เข้าใจผิดออกไป",
+    "เนื้อหาข้างต้นถือเป็นความรับผิดชอบของผู้เขียนผู้เผยแพร่เนื้อหาดังกล่าวแต่เพียงผู้เดียว",
+    "หากคุณมีข้อร้องเรียนใด ๆ โปรดติดต่อผู้เขียนด้านบน",
+    "การใช้ไซต์นี้ต่อไปแสดงว่าคุณยอมรับข้อกำหนดและเงื่อนไขของเรา อัปเดตล่าสุดเมื่อวันที่ 30 กันยายน 2025",
+    "ที่มา: EIN Presswire, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
-    "Men’s and Women’s Telemed Champion Personalized Weight Loss With Semaglutide, Tirzepatide, Zepbound, Wegovy and Foundayo.",
-    "Type: Industry news.",
-    "Topics: GLP-1 / obesity & metabolic.",
-    "Published by EIN News on 2026-12-21.",
-    "Source: EIN News, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+    "There were 305 press releases posted in the last 24 hours and 509,048 in the last 365 days.",
+    "Steven Lockhart Healthcare Marketing Visit us on social media: LinkedIn Instagram Facebook Other",
+    "EIN Presswire's priority is author transparency.",
+    "We do our best to weed out false and misleading content.",
+    "The content above is the sole responsibility of the author who makes it available.",
+    "If you have any complaints, kindly contact the author above.",
+    "By continuing to use this site, you agree to our Terms & Conditions , last updated on September 30, 2025.",
+    "Source: EIN Presswire, 2026-12-21. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -445,22 +483,16 @@
    ],
    "points": [
     "การพัฒนาภาวะสมองเสื่อมครั้งใหญ่เมื่อกระทุ้งใหม่เสนอความหวังในการรักษา",
-    "นักวิทยาศาสตร์พูดถึงการรักษาโรคอัลไซเมอร์หลังการทดลองที่มีแนวโน้มว่าจะช่วยลดโปรตีนที่เป็นอันตรายซึ่งเชื่อมโยงกับการสูญเสียความทรงจำ",
-    "ในความก้าวหน้าด้านสุขภาพครั้งใหญ่ การทดลองในช่วงต้นพบว่าการกระทุ้งลดโปรตีนเอกภาพในอาสาสมัครที่มีสุขภาพดีได้เกือบสามในสี่",
-    "ขณะนี้นักวิจัยกำลังดูว่าสิ่งนี้สามารถรักษาความทรงจำในผู้ป่วยอัลไซเมอร์ระยะเริ่มต้นได้หรือไม่ หรือแม้แต่ป้องกันโรคสมองเสื่อมหากการรักษาเริ่มต้นก่อนที่อาการจะปรากฏขึ้น",
-    "งานหลักของเทาคือการรักษาเสถียรภาพของโครงสร้างภายในเซลล์ประสาทในสมอง แต่เมื่อมีการเปลี่ยนแปลงทางเคมีในโรคเกี่ยวกับความเสื่อมของระบบประสาท โปรตีนเทาว์ที่แยกออกมาจะจับตัวกันเป็นก้อน ก่อให้เกิดการพันกันที่ขัดขวางการสื่อสารระหว่างเซลล์สมอง และสิ่งนี้เชื่อมโยงอย่างใกล้ชิดกับความจำเสื่อม",
-    "ศาสตราจารย์แคทเธอรีน มัมเมอรี จากมหาวิทยาลัยคอลเลจลอนดอน ซึ่งเป็นผู้นำการทดลองนี้ กล่าวว่าความก้าวหน้านี้อาจเป็น \"ก้าวสำคัญต่อไป\" ในการรักษาอัลไซเมอร์",
-    "เธอบอกกับเดอะเทเลกราฟว่า \"ในระยะยาว หากเราสามารถลดการผลิตโปรตีนที่ผิดปกติได้เพียงพอตั้งแต่เนิ่นๆ เราก็อาจจะสามารถป้องกันอาการต่างๆ ได้โดยสิ้นเชิง - เป็นการรักษาโรคระยะสุดท้ายได้อย่างมีประสิทธิภาพ\"",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวเรื่อง: ประสาทวิทยา.",
+    "เผยแพร่โดย Daily Express เมื่อวันที่ 21-12-2569",
     "ที่มา: เดลี่เอ็กซ์เพรส, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Huge dementia breakthrough as new jab offers hope for cure.",
-    "Scientists spoke of an Alzheimer’s cure after a promising trial reduced harmful proteins linked to memory loss .",
-    "In a major health breakthrough, early trials found that a jab reduced tau proteins in healthy volunteers by almost three-quarters.",
-    "Researchers are now seeing whether this can preserve memory in people with early Alzheimer’s, or even prevent dementia if treatment begins before symptoms appear.",
-    "Tau's main job is to stabilise internal structures within nerve cells in the brain, but when it undergoes a chemical change in neurodegenerative diseases, the detached tau proteins clump together, forming tangles that block communication between brain cells and this is closely linked to declining memory.",
-    "Prof Catherine Mummery of University College London , who is leading the trial, said the breakthrough could be \"the next major step forward\" in Alzheimer’s treatments.",
-    "She told The Telegraph : \"In the longer term if we can decrease abnormal protein production sufficiently early, then we may be able to prevent symptoms altogether – effectively a cure of a terminal disease.\"",
+    "Type: Industry news.",
+    "Topics: Neurology.",
+    "Published by Daily Express on 2026-12-21.",
     "Source: Daily Express, 2026-12-21. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
@@ -849,44 +881,6 @@
     "Other developments that could shape cancer care in the coming years included efforts to use artificial intelligence to make radiation therapy more precise and offer clinical trials closer to home.",
     "“The challenge we now face is how can we accomplish all the clinical trials to find out the best drugs and the best combinations with the least side effects as fast as possible,” Vonderheide said.",
     "Source: Inquirer.com, 2026-12-20. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "alzheimer-s-can-hide-behind-clear-thinking-researcher",
-   "kind": "news",
-   "date": "2026-12-20",
-   "added": "2026-12-21",
-   "added_time": "07:00",
-   "source": "JournalArta",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORklMbjNoaTlneHd1dU1VUm91MTdzS0Z3bTE4dnBNWWVPMXZESl9YSDZlRm5ZXzhSdmZmd3hwWWVuRWlma2Z1VUlmUEFXeldoWlY5R0VWVUswa1Q1TldYOGZmVmNqUVpqbTFJVkw4T29tQU9ISkxfdFZOWU1HRjNiQm5JNFktWjd1VjZjVVZn?oc=5",
-   "title": "นักวิจัยกล่าวว่าโรคอัลไซเมอร์ซ่อนอยู่เบื้องหลังการคิดที่ชัดเจน",
-   "title_en": "Alzheimer’s Can Hide Behind Clear Thinking, Researcher Says",
-   "key": "นักวิจัยกล่าวว่าโรคอัลไซเมอร์ซ่อนอยู่เบื้องหลังการคิดที่ชัดเจน",
-   "key_en": "Alzheimer’s Can Hide Behind Clear Thinking, Researcher Says",
-   "tags": [
-    "neuro"
-   ],
-   "points": [
-    "ผู้คนสามารถคิดได้อย่างชัดเจนในขณะที่โรคอัลไซเมอร์ทำลายสมองของพวกเขา ซึ่งอาจทำให้การวินิจฉัยและการรักษาล่าช้า Eleftheria Kodosaki นักวิจัยด้านประสาทวิทยาของ UCL กล่าว",
-    "เธอชี้ให้เห็นถึงความแตกต่างในด้านความจำและความยืดหยุ่นทางการรับรู้ที่อาจทำให้มองเห็นอาการได้ยากขึ้นและทำให้การทดลองยาซับซ้อนขึ้น",
-    "ความล่าช้าดังกล่าวอาจส่งผลต่อการเข้าถึงการสนับสนุนและการรักษา",
-    "โคโดซากิกล่าวว่ายาที่ได้รับอนุมัติให้ชะลอการลุกลามของโรคอัลไซเมอร์จะต้องดำเนินการตั้งแต่เนิ่นๆ จึงอาจมีผลกระทบ",
-    "โคโดซากิกล่าวว่าประมาณหนึ่งในสามของผู้ที่ไม่แสดงอาการของภาวะสมองเสื่อมในช่วงชีวิตมีตัวบ่งชี้สำคัญของโรคอัลไซเมอร์ในสมองหลังความตาย",
-    "นักประสาทวิทยาอธิบายว่าผู้ที่รับมือกับผลกระทบของโรคได้ว่าสามารถฟื้นตัวได้",
-    "การวิเคราะห์ที่เกี่ยวข้อง: สมาร์ทโฟนเครื่องเก่าที่ไม่มีแผนยังสามารถทำงานได้ 8 งาน ประหยัดเงินได้ 100 ดอลลาร์",
-    "ที่มา: JournalArta, 20-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "People can think clearly while Alzheimer’s disease damages their brains, potentially delaying diagnosis and treatment, says UCL neuroimmunology research fellow Eleftheria Kodosaki.",
-    "She points to differences in memory and cognitive resilience that could make symptoms harder to spot and complicate drug trials.",
-    "That delay can affect access to support and treatment.",
-    "Kodosaki said drugs approved to slow Alzheimer’s progression must be taken early to potentially have an effect.",
-    "Around a third of people who showed no signs of dementia during life had key indicators of Alzheimer’s in their brains after death, Kodosaki said.",
-    "Neuroscientists describe people who cope with the disease’s effects as resilient.",
-    "Related analysis: Old Smartphone Without a Plan Can Still Do 8 Jobs, Saving $100",
-    "Source: JournalArta, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -2028,22 +2022,16 @@
    ],
    "points": [
     "การบำบัดด้วย CD19 CAR-T แสดงให้เห็นถึงความหวังในการบรรเทาอาการโรคภูมิต้านตนเองที่ดื้อต่อการรักษาได้สามเท่า",
-    "แพทย์มักจะถึงทางตันเมื่อพวกเขาจัดการกับโรคภูมิต้านตนเองที่ขับเคลื่อนด้วยเซลล์บี (AID)",
-    "การรักษาแบบมาตรฐาน เช่น สเตียรอยด์และริตูซิแมบ มักไม่สามารถบรรเทาอาการของผู้ป่วยเหล่านี้ได้อย่างยั่งยืน",
-    "การรักษาแบบดั้งเดิมเหล่านี้ส่งผลให้เกิดการตอบสนองที่ไม่สมบูรณ์",
-    "เนื่องจากไม่สามารถรีเซ็ตระบบภูมิคุ้มกันได้ทั้งหมด ผู้ป่วยจึงกลับเป็นซ้ำในที่สุด",
-    "อย่างไรก็ตาม ความก้าวหน้าล่าสุดในด้านวิศวกรรมเซลล์ได้แนะนำการบำบัดด้วยเซลล์ CD19 CAR-T",
-    "นี่เป็นการแทรกแซงที่มีศักยภาพสำหรับกรณีวัสดุทนไฟ",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: CAR-T / การบำบัดด้วยเซลล์, การบำบัดด้วยเซลล์และยีน, โรคภูมิต้านตนเอง",
+    "เผยแพร่โดย openPR.com เมื่อวันที่ 12-12-2569",
     "ที่มา: openPR.com, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "CD19 CAR-T Therapy Shows Promise in Achieving Triple Remission for Refractory Autoimmune Diseases.",
-    "Doctors often reach a stalemate when they manage B cell-driven autoimmune diseases (AIDs).",
-    "Standard therapies like steroids and rituximab frequently fail to provide durable relief for these patients.",
-    "These traditional treatments result in incomplete responses.",
-    "Because they do not achieve a total reset of the immune system, the patient eventually relapses.",
-    "However, recent progress in cellular engineering has introduced CD19 CAR-T cell therapy.",
-    "This is a potent intervention for refractory cases.",
+    "Type: Industry news.",
+    "Topics: CAR-T / cell therapy, Cell & gene therapy, Autoimmune disease.",
+    "Published by openPR.com on 2026-12-19.",
     "Source: openPR.com, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
@@ -3321,7 +3309,7 @@
     "LINE MAN Wongnai เข้าซื้อกิจการ Health at Work เปิดตัว LINE MAN Health รุกตลาดสุขภาพดิจิทัลใน 77 จังหวัด..",
     "ประเภท: ข่าวอุตสาหกรรม.",
     "หัวข้อ: ประเทศไทยและเอเชีย, กฎข้อบังคับและการอนุมัติ, ข้อตกลง / การจัดหาเงินทุน",
-    "เผยแพร่โดย BiztalkNEWS เมื่อวันที่ 12-12-2569",
+    "เผยแพร่โดย BiztalkNEWS เมื่อวันที่ 18 ธันวาคม 2026",
     "ที่มา: BiztalkNEWS, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
@@ -3395,9 +3383,9 @@
    "points": [
     "WorldMeds ของสหรัฐอเมริกาและ Tanner Pharma ลงนามข้อตกลงด้านเนื้องอกวิทยาเพื่อจัดหา IFINWIL® (eflornithine) ในออสเตรเลีย นิวซีแลนด์ และสวิตเซอร์แลนด์",
     "ภายใต้ข้อตกลงดังกล่าว USWM ได้มอบใบอนุญาตแต่เพียงผู้เดียวให้กับ Tanner ในการจดทะเบียน นำเข้า จัดจำหน่าย และจำหน่าย IFINWIL ในสามประเทศนี้",
-    "นิวโรบลาสโตมาที่มีความเสี่ยงสูงเป็นมะเร็งในวัยเด็กที่หายากและรุนแรง",
-    "IFINWIL ® (eflornithine) หรือที่รู้จักกันในชื่อ DFMO เป็นตัวยับยั้ง ornithine decarboxylase (ODC) แบบรับประทาน ในรูปแบบเม็ดยาขนาด 192 มก. และจำหน่ายในสหรัฐอเมริกาในชื่อ IWILFIN ®",
-    "ที่มา: BioSpectrum Asia, 2026-12-18 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "โรคมะเร็งต่อมประสาทชนิดที่มีความเสี่ยงสูงเป็นโรคมะเร็งในวัยเด็กที่พบได้ยากและรุนแรง",
+    "IFINWIL ® (เอฟลอร์นิทีน) หรือที่รู้จักกันในชื่อ DFMO เป็นยาต้านออร์นิทีนดีคาร์บอกซิเลส (ODC) ชนิดรับประทานในรูปแบบยาเม็ดขนาด 192 มก. และมีการจำหน่ายในสหรัฐอเมริกาในชื่อ IWILFIN ®",
+    "แหล่งที่มา: BioSpectrum Asia, 18-12-2026 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "US WorldMeds and Tanner Pharma ink oncology deal to supply IFINWIL® (eflornithine) in Australia, New Zealand and Switzerland.",
@@ -3428,14 +3416,14 @@
     "reg"
    ],
    "points": [
-    "FDA ของสหรัฐอเมริกาอนุมัติ Glemway ของ Novo Nordisk สำหรับการควบคุมน้ำหนักในระยะยาว",
-    "Glemway เป็นวิธีการรักษาเดียวที่ได้รับการอนุมัติสำหรับการควบคุมน้ำหนัก โดยผสมผสาน GLP-1 และอะมิลินอะนาล็อก",
-    "ประกอบด้วยเซมากลูไทด์ GLP-1 จาก Ozempic และ Wegovy รวมกับอะไมลิน คากริลินไทด์ของ Novo Nordisk",
-    "เปปไทด์เหล่านี้มีบทบาทในการควบคุมความอยากอาหารและสุขภาพหัวใจและหลอดเลือด",
-    "Glemway ได้นำแนวทางทางชีวภาพทั้งสองนี้มารวมกันในการรักษาโรคอ้วน",
-    "การอนุมัตินี้ได้รับการสนับสนุนจากโปรแกรมทางคลินิก REDEFIN",
-    "ใน REDEFINE 1 การให้ CagriSema ใต้ผิวหนังสัปดาห์ละครั้ง ในขนาดสูงถึง 2.4 มก./2.4 มก. แสดงให้เห็นว่าน้ำหนักลดลงเฉลี่ยร้อยละ 22.7 หลังจากผ่านไป 68 สัปดาห์ในผู้ใหญ่ที่เป็นโรคอ้วนหรือมีน้ำหนักเกิน และมีโรคร่วมที่เกี่ยวข้องกับน้ำหนักอย่างน้อยหนึ่งรายการ",
-    "ที่มา: Express Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "องค์การอาหารและยาแห่งสหรัฐอเมริกา (FDA) อนุมัติยา Glemway ของโนโว นอร์ดิสก์สำหรับการควบคุมน้ำหนักในระยะยาว",
+    "Glemway เป็นการรักษาเพียงอย่างเดียวที่ได้รับการอนุมัติสำหรับการควบคุมน้ำหนัก ซึ่งเป็นการผสมผสานระหว่าง GLP-1 และอะนาล็อกอะไมลิน",
+    "ซึ่งมีส่วนผสมของเซมากลูไทด์ที่เป็น GLP-1 จากยาออเซมปิกและเวโกวี่ ผสานกับคากริลินไทด์ที่เป็นอะไมลินของโนโว นอร์ดิสก์",
+    "เปปไทด์เหล่านี้มีบทบาทในการควบคุมความอยากอาหารและสุขภาพหัวใจและเมแทบอลิซึม",
+    "Glemway นำวิถีทางชีวภาพทั้งสองนี้มารวมกันเพื่อการรักษาโรคอ้วน",
+    "การอนุมัตินี้ได้รับการสนับสนุนจากโครงการทางคลินิก REDEFINE",
+    "ในการศึกษา REDEFINE 1 การฉีด CagriSema ใต้ผิวหนังสัปดาห์ละครั้งในปริมาณสูงสุด 2.4 มก./2.4 มก. แสดงให้เห็นถึงการลดน้ำหนักเฉลี่ย 22.7 เปอร์เซ็นต์หลังผ่านไป 68 สัปดาห์ในผู้ใหญ่ที่มีภาวะอ้วนหรือน้ำหนักเกิน และมีโรคที่เกิดร่วมกันอย่างน้อย 1 โรคที่เกี่ยวข้องกับน้ำหนัก",
+    "แหล่งที่มา: Express Pharma, 18 ธันวาคม 2026 บทสรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "US FDA approves Novo Nordisk’s Glemway for long-term weight management.",
@@ -3468,14 +3456,14 @@
     "reg"
    ],
    "points": [
-    "สำนักงานคณะกรรมการอาหารและยาดำเนินการสำคัญ 2 ประการเพื่อพัฒนาโครงการ Operation TrialBlazer ของรัฐบาลทรัมป์ ซึ่งเป็นโครงการริเริ่มที่ประกาศเมื่อ 6 เดือนก่อน เพื่อช่วยเร่งและปรับปรุงการทดลองทางคลินิกของสหรัฐฯ ให้ทันสมัย ​​ตั้งแต่การศึกษาในมนุษย์ครั้งแรกในช่วงแรกไปจนถึงการพัฒนาระยะสุดท้าย",
-    "“ผู้ป่วยที่รอการรักษาแบบใหม่ไม่สามารถปล่อยให้เกิดความล่าช้าโดยไม่จำเป็นได้” โรเบิร์ต เอฟ. รัฐมนตรีกระทรวง HHS กล่าว",
-    "“อเมริกาเป็นผู้นำของโลกในด้านการค้นพบทางวิทยาศาสตร์ และเราต้องเปลี่ยนการค้นพบเหล่านั้นให้เป็นการบำบัดที่ช่วยปรับปรุงชีวิตของชาวอเมริกัน",
-    "ด้วย Operation TrialBlazer เรากำลังให้ความสำคัญกับผู้ป่วยเป็นอันดับแรก และเสริมสร้างความเป็นผู้นำของอเมริกาในด้านการวิจัยทางคลินิก โดยไม่กระทบต่อความปลอดภัยหรือความสมบูรณ์ทางวิทยาศาสตร์”",
-    "Chris Klomp หัวหน้าที่ปรึกษาของ HHS กล่าวว่า \"การรักษาที่น่าหวังควรก้าวหน้าด้วยความแข็งแกร่งของวิทยาศาสตร์ ไม่ถูกชะลอด้วยอุปสรรคด้านการบริหารที่ไม่จำเป็น\"",
-    "เป้าหมายของเราคือเส้นทางที่มีประสิทธิภาพมากขึ้นและคาดเดาได้ตั้งแต่การค้นพบไปจนถึงการวิจัยทางคลินิก พร้อมด้วยหลักฐานที่เข้มงวดและการคุ้มครองผู้ป่วยที่ชาวอเมริกันคาดหวัง”",
-    "“กฎระเบียบของ FDA เกี่ยวกับการทดลองทางคลินิกไม่ได้รับการปรับปรุงอย่างมีนัยสำคัญตั้งแต่ปี 1987 และไม่ได้สะท้อนถึงระบบนิเวศสมัยใหม่” รักษาการผู้บัญชาการฝ่ายอาหารและยาของ FDA, M.D. Sara Brenner, M.P.H.",
-    "ที่มา: อย., 2026-12-18. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "องค์การอาหารและยาได้ดำเนินการ 2 อย่างที่สำคัญเพื่อขับเคลื่อนโครงการ TrialBlazer ของรัฐบาลทรัมป์ ซึ่งเป็นโครงการริเริ่มที่ประกาศเมื่อ 6 เดือนก่อน เพื่อช่วยเร่งรัดและปรับปรุงการทดลองทางคลินิกในสหรัฐอเมริกาให้ทันสมัย ตั้งแต่การศึกษาในมนุษย์ครั้งแรกในระยะต้น จนถึงการพัฒนาในระยะท้าย",
+    "“ผู้ป่วยที่รอการรักษาแบบใหม่ไม่สามารถยอมรับความล่าช้าที่ไม่จำเป็นได้” โรเบิร์ต เอฟ.",
+    "“อเมริกาเป็นผู้นำโลกในการค้นพบทางวิทยาศาสตร์ และเราต้องเปลี่ยนการค้นพบเหล่านั้นให้กลายเป็นวิธีการรักษาที่ช่วยปรับปรุงคุณภาพชีวิตของชาวอเมริกัน",
+    "ผ่านโครงการ Operation TrialBlazer เราให้ความสำคัญกับผู้ป่วยเป็นอันดับแรกและเสริมสร้างความเป็นผู้นำของอเมริกาในการวิจัยทางคลินิก โดยไม่กระทบต่อความปลอดภัยหรือความถูกต้องทางวิทยาศาสตร์”",
+    "“การรักษาที่มีแนวโน้มดีควรได้รับการพัฒนาโดยอาศัยความแข็งแกร่งทางวิทยาศาสตร์ ไม่ใช่ถูกชะลอด้วยอุปสรรคทางธุรการที่ไม่จำเป็น” คริส คลอมป์ ที่ปรึกษาหัวหน้าของ HHS กล่าว",
+    "เป้าหมายของเราคือเส้นทางที่มีประสิทธิภาพและคาดการณ์ได้มากขึ้นตั้งแต่การค้นพบไปจนถึงการวิจัยทางคลินิก โดยมีหลักฐานที่ชัดเจนและการคุ้มครองผู้ป่วยตามที่ชาวอเมริกันคาดหวัง”",
+    "“กฎระเบียบของ FDA ที่ควบคุมการทดลองทางคลินิกไม่ได้มีการแก้ไขอย่างมีนัยสำคัญตั้งแต่ปี 1987 และไม่สอดคล้องกับระบบนิเวศในยุคปัจจุบัน” ซารา เบรนเนอร์ แพทย์ผู้เชี่ยวชาญด้านสาธารณสุข รักษาการในตำแหน่งคณะกรรมการอาหารและยาของ FDA กล่าว",
+    "แหล่งที่มา: FDA, 18-12-2026 บทสรุปนำมาจากข้อความของแหล่งที่มาเอง เปิดดูต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen",
@@ -3508,15 +3496,28 @@
     "reg"
    ],
    "points": [
-    "สำนักงานคณะกรรมการอาหารและยาประกาศว่าได้สรุปเอกสารคำแนะนำสองฉบับเพื่อช่วยให้ธนาคารเนื้อเยื่อและองค์กรอื่นๆ คัดกรองผู้บริจาคและปกป้องผู้ป่วยจากการติดเชื้อร้ายแรงได้ดีขึ้น",
-    "ที่มา: อย., 2026-12-18. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "องค์การอาหารและยาประกาศในวันนี้ว่าได้จัดทำเอกสารคำแนะนำ 2 ฉบับเสร็จสมบูรณ์แล้ว เพื่อช่วยให้ธนาคารเนื้อเยื่อและองค์กรอื่นๆ คัดกรองผู้บริจาคได้ดียิ่งขึ้น และปกป้องผู้ป่วยจากการติดเชื้อร้ายแรง",
+    "ตัวอย่างของ HCT/P ได้แก่ กระดูก ผิวหนัง ลิ้นหัวใจ และกระจกตา ซึ่งนำมาใช้ในการปลูกถ่ายอวัยวะและขั้นตอนการผ่าตัดทั่วสหรัฐอเมริกา",
+    "FDA ออกคำแนะนำฉบับสมบูรณ์เหล่านี้เป็นครั้งแรกในเดือนมกราคม 2025 จากนั้นจึงเพิกถอนในเดือนพฤษภาคม 2025 เพื่อเปิดรับความคิดเห็นจากสาธารณะ และออกคำแนะนำฉบับร่างใหม่อีกครั้ง",
+    "คำแนะนำฉบับสุดท้ายในวันนี้ประกอบด้วยข้อเสนอแนะที่ได้รับจากร่างดังกล่าว รวมถึงข้อมูลจากสถาบันเนื้อเยื่อและองค์กรวิชาชีพเกี่ยวกับความชัดเจน ความเป็นไปได้ และความพร้อมใช้งานของเนื้อเยื่อ",
+    "\"การระบาดของวัณโรคที่เกี่ยวข้องกับผลิตภัณฑ์กระดูกที่บริจาคก่อให้เกิดอันตรายอย่างแท้จริง ผู้ป่วยเสียชีวิต และบุคลากรทางการแพทย์ที่ดูแลผู้ป่วยก็ตกอยู่ในความเสี่ยง",
+    "สถานการณ์นี้เรียกร้องให้มีการตอบสนองที่ชัดเจนและเด็ดขาด” คาริม มิคาอิล (Karim Mikhail) ผู้จัดการทั่วไป",
+    "เภสัชศาสตรบัณฑิต, ปริญญาโท, ผู้อำนวยการศูนย์ประเมินผลและวิจัยผลิตภัณฑ์ชีวภาพ",
+    "แหล่งที่มา: FDA, 18-12-2026 บทสรุปนำมาจากข้อความของแหล่งที่มาเอง เปิดดูต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.",
+    "Examples of HCT/Ps include bone, skin, heart valves and corneas that are used in transplants and surgical procedures across the United States.",
+    "The FDA first issued final versions of these guidances in January 2025, withdrew them in May 2025 to allow for public comment, and reissued them as drafts.",
+    "Today’s final guidances incorporate feedback received on those drafts, including input from tissue establishments and professional organizations on clarity, feasibility, and tissue availability.",
+    "\"The outbreaks of tuberculosis linked to donated bone products caused real harm — patients lost their lives, and the healthcare workers who cared for them were put at risk.",
+    "This demands a clear, decisive response,” said Karim Mikhail, B.",
+    "Pharm., M.S., Director of the Center for Biologics Evaluation and Research .",
     "Source: FDA, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "behind-the-china-sweden-sirna-biotech-that-landed",
@@ -3535,15 +3536,22 @@
     "asia"
    ],
    "points": [
-    "เบื้องหลังเทคโนโลยีชีวภาพ siRNA จีน-สวีเดน ที่ทำเงิน biobucks ได้ 8.7 พันล้านดอลลาร์ภายในหกวัน",
-    "ที่มา: Endpoints News, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "เบื้องหลังบริษัทไบโอเทค siRNA ของจีน-สวีเดนที่ระดมทุนได้ 8.7 พันล้านดอลลาร์ในวงการไบโอเทคภายใน 6 วัน",
+    "บริษัทเทคโนโลยีชีวภาพขนาดค่อนข้างเล็กจากจีนและสวีเดนประสบความสำเร็จอย่างน่าประทับใจภายในระยะเวลา 6 วันในเดือนนี้ นั่นคือ การลงนามข้อตกลงความร่วมมือกับบริษัทยายักษ์ใหญ่ 2 แห่ง ซึ่งอาจ…",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: รูปแบบใหม่ ประเทศไทยและเอเชีย",
+    "แหล่งที่มา: Endpoints News, 18/12/2026 บทสรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days.",
+    "A rel­a­tive­ly small Chi­na-Swe­den biotech pulled off an im­pres­sive feat in the span of six days this month: sign­ing two sprawl­ing phar­ma al­liances that could …",
+    "Type: Industry news.",
+    "Topics: New modalities, Thailand & Asia.",
     "Source: Endpoints News, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "tenaya-to-offload-gene-therapy-work-eyepoint-cuts",
@@ -3562,15 +3570,22 @@
     "vaccine"
    ],
    "points": [
-    "ในส่วนอื่นๆ เมอร์คได้ส่งเสริมกรณีนี้สำหรับยาเม็ดคอเลสเตอรอล และไฟเซอร์ก็ใช้เทคโนโลยีวัคซีนจาก Novavax อีกครั้ง",
-    "ที่มา: BioPharma Dive, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ในด้านอื่น ๆ เมอร์คได้ส่งเสริมการใช้ยาเม็ดลดคอเลสเตอรอลของบริษัท และไฟเซอร์ก็ใช้เทคโนโลยีวัคซีนจากโนวาแว็กซ์อีกครั้ง",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: การรักษาด้วยเซลล์และยีน วัคซีน",
+    "เผยแพร่โดย BioPharma Dive เมื่อวันที่ 18 ธันวาคม 2026",
+    "แหล่งที่มา: BioPharma Dive, 18-12-2026 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดอ่านต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "Elsewhere, Merck boosted the case for its cholesterol pill and Pfizer again tapped a vaccine technology from Novavax.",
+    "Type: Industry news.",
+    "Topics: Cell & gene therapy, Vaccines.",
+    "Published by BioPharma Dive on 2026-12-18.",
     "Source: BioPharma Dive, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "stat-claude-conjectures-some-very-weird-biology",
@@ -3624,14 +3639,21 @@
    ],
    "points": [
     "เวลาทำการของ EMA ในช่วงวันหยุด",
-    "ที่มา: EMA, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "สำนักงานของ EMA จะปิดตั้งแต่เวลา 18:00 น. ของวันจันทร์ที่ 21 ธันวาคม 2026 ถึงเวลา 08:30 น. ของวันจันทร์ที่ 4 มกราคม 2027",
+    "นอกเวลาทำการและในวันหยุดนักขัตฤกษ์ คุณสามารถโทรหาฝ่ายช่วยเหลือฉุกเฉินเกี่ยวกับผลิตภัณฑ์ของเราได้ที่ +31(0)88 781 7600",
+    "โปรดทราบว่านี่คือหมายเลขฉุกเฉิน และควรใช้เฉพาะในกรณีที่มีปัญหาร้ายแรงที่อาจเกิดขึ้นกับยาที่ได้รับอนุญาตจากส่วนกลางเท่านั้น",
+    "แหล่งที่มา: EMA, 2026-12-18 บทสรุปนำมาจากข้อความของแหล่งข้อมูลเอง เปิดดูต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "EMA business hours over holiday period.",
+    "EMA's office is closed from 18:00 on Monday 21 December 2026 to 08:30 on Monday 4 January 2027.",
+    "Outside of working hours and on public holidays, it is possible to call our product emergency hotline on +31(0)88 781 7600.",
+    "Please note that this is an emergency number and should only be used in the event of a potentially serious problem with a centrally authorised medicine.",
     "Source: EMA, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "tr": "mt"
+   "tr": "mt",
+   "detail_try": "2026-12-21"
   },
   {
    "id": "national-patient-safety-alert-class-1-medicines-recall",

@@ -1,7 +1,7 @@
 {
- "run": "2026-12-21T08:51:02+07:00",
+ "run": "2026-12-21T09:04:36+07:00",
  "slot": "07:00",
- "since": "2026-12-20T08:51+07:00",
+ "since": "2026-12-20T09:04+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -50,7 +50,7 @@
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 10,
+   "entries": 11,
    "kept": 0
   },
   "Nature": {
@@ -196,7 +196,7 @@
   "Korea Biomedical Review": {
    "ok": true,
    "entries": 50,
-   "kept": 2
+   "kept": 3
   },
   "Google News: BioSpectrum Asia": {
    "ok": true,
@@ -205,8 +205,8 @@
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 63,
-   "kept": 16
+   "entries": 62,
+   "kept": 10
   },
   "Google News: Express Pharma": {
    "ok": true,
@@ -225,7 +225,7 @@
   },
   "Google News: Prachachat health": {
    "ok": true,
-   "entries": 75,
+   "entries": 74,
    "kept": 0
   },
   "Google News: GlobeNewswire": {
@@ -235,7 +235,7 @@
   },
   "Google News: Business Wire": {
    "ok": true,
-   "entries": 21,
+   "entries": 24,
    "kept": 0
   },
   "medRxiv: oncology": {
@@ -286,15 +286,16 @@
  "regions": {
   "th": 2
  },
- "backfilled": 76,
- "thin_left": 233,
+ "backfilled": 80,
+ "thin_left": 229,
  "translator": "machine",
- "candidates": 147,
+ "candidates": 146,
  "added": 16,
  "translation_failures": 0,
  "new_ids": [
   "superb-young-man-chompoo-aff-lends-a-hand",
   "fda-warns-not-to-be-fooled-dietary-supplements",
+  "what-glp-1-users-eat-could-matter-more",
   "men-s-and-women-s-telemed-champion-personalized",
   "when-someone-asks-is-a-glp-1-weight",
   "fda-approves-glemway-a-new-weekly-weight-loss",
@@ -307,8 +308,7 @@
   "the-microbiome-of-centenarians-how-gut-bacteria-affect",
   "brome-modern-eatery-creates-menu-for-glp-1",
   "gastric-bypass-patients-lost-about-31-of-body",
-  "penn-oncologist-on-2026-s-dam-burst-of",
-  "alzheimer-s-can-hide-behind-clear-thinking-researcher"
+  "penn-oncologist-on-2026-s-dam-burst-of"
  ],
  "removed_off_topic": []
 }
