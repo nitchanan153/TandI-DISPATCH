@@ -173,6 +173,18 @@ REMOVE_IDS = {
     "datam-intelligence-launches-mesenchymal-stem-cells-market-report", "siam-terra-promotes-human-capital-turning-thailand-into",
     "scivision-biotech-secures-china-nmpa-approval-for-lidocaine", "washington-risks-squandering-a-2-trillion-biotech-opportunity",
     "endpoints-at-jpm-how-we-re-defining-the", "japanese-pickle-waste-has-probiotic-effects-on-broiler",
+    # Other off-topic or duplicate items (2026-12-21): admin notices, devices, health IT, sponsored pieces
+    "new-data-2026-on-renting-buying-or-financing",
+    "ema-business-hours-over-holiday-period",
+    "call-for-expressions-of-interest-for-representatives-of",
+    "guidance-medical-devices-list-of-uk-approved-bodies",
+    "merit-medical-s-750m-acquisition-leads-as-j",
+    "stat-epic-s-lobbying-over-ai-laws-in",
+    "arul-health-raises-2m-to-build-a-personal",
+    "fda-grants-first-authorizations-for-xylazine-detection-tests",
+    "mastering-latin-america-s-supply-chains-to-unlock",
+    "fda-approves-glemway-a-new-weekly-weight-loss",
+    "us-fda-approves-novo-nordisk-s-glemway-for",
 }
 # Sources never used (entertainment / general Thai news portals), matched on the source name and the link.
 BLOCKED_SOURCES_RX = re.compile(r"kapook|\bch7\.com|ช่อง ?7|\bCh(annel)? ?7\b", re.I)
