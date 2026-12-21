@@ -1,7 +1,7 @@
 {
- "run": "2026-12-21T09:04:36+07:00",
+ "run": "2026-12-21T09:43:19+07:00",
  "slot": "07:00",
- "since": "2026-12-20T09:04+07:00",
+ "since": "2026-12-20T09:43+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -49,9 +49,8 @@
    "kept": 0
   },
   "Google News: manufacturing": {
-   "ok": true,
-   "entries": 11,
-   "kept": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Nature": {
    "ok": true,
@@ -106,7 +105,7 @@
   "Google News: probiotics": {
    "ok": true,
    "entries": 22,
-   "kept": 16
+   "kept": 15
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
@@ -120,17 +119,17 @@
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 45,
-   "kept": 3
+   "entries": 46,
+   "kept": 4
   },
   "Google News: neuro": {
    "ok": true,
    "entries": 49,
-   "kept": 8
+   "kept": 7
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 79,
+   "entries": 76,
    "kept": 7
   },
   "Google News: Thai pharma": {
@@ -140,7 +139,7 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 17,
+   "entries": 18,
    "kept": 1
   },
   "PharmaTimes": {
@@ -160,7 +159,7 @@
   },
   "Google News: European Pharmaceutical Review": {
    "ok": true,
-   "entries": 9,
+   "entries": 8,
    "kept": 0
   },
   "Google News: BioCentury China": {
@@ -185,7 +184,7 @@
   },
   "Google News: Nikkei Asia": {
    "ok": true,
-   "entries": 5,
+   "entries": 4,
    "kept": 0
   },
   "Google News: PMDA": {
@@ -196,7 +195,7 @@
   "Korea Biomedical Review": {
    "ok": true,
    "entries": 50,
-   "kept": 3
+   "kept": 5
   },
   "Google News: BioSpectrum Asia": {
    "ok": true,
@@ -205,7 +204,7 @@
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 62,
+   "entries": 60,
    "kept": 10
   },
   "Google News: Express Pharma": {
@@ -215,7 +214,7 @@
   },
   "Google News: Thai FDA": {
    "ok": true,
-   "entries": 49,
+   "entries": 48,
    "kept": 5
   },
   "Google News: NSTDA / BIOTEC": {
@@ -225,7 +224,7 @@
   },
   "Google News: Prachachat health": {
    "ok": true,
-   "entries": 74,
+   "entries": 72,
    "kept": 0
   },
   "Google News: GlobeNewswire": {
@@ -246,7 +245,7 @@
   "bioRxiv: immunology": {
    "ok": true,
    "entries": 30,
-   "kept": 19
+   "kept": 21
   },
   "bioRxiv: cancer biology": {
    "ok": true,
@@ -254,8 +253,9 @@
    "kept": 28
   },
   "PubMed: car-t": {
-   "ok": false,
-   "error": "HTTP Error 400: Bad Request"
+   "ok": true,
+   "entries": 5,
+   "kept": 4
   },
   "PubMed: dc": {
    "ok": true,
@@ -284,31 +284,32 @@
   }
  },
  "regions": {
-  "th": 2
+  "th": 1,
+  "cn": 1
  },
- "backfilled": 80,
- "thin_left": 229,
+ "backfilled": 150,
+ "thin_left": 67,
  "translator": "machine",
- "candidates": 146,
+ "candidates": 147,
  "added": 16,
- "translation_failures": 0,
+ "translation_failures": 6,
  "new_ids": [
-  "superb-young-man-chompoo-aff-lends-a-hand",
-  "fda-warns-not-to-be-fooled-dietary-supplements",
-  "what-glp-1-users-eat-could-matter-more",
-  "men-s-and-women-s-telemed-champion-personalized",
-  "when-someone-asks-is-a-glp-1-weight",
+  "the-fda-wishes-you-a-happy-new-year",
+  "top-value-biotechs-to-accumulate-in-2027",
+  "mastering-latin-america-s-supply-chains-to-unlock",
   "fda-approves-glemway-a-new-weekly-weight-loss",
-  "can-gene-therapy-reduce-the-need-for-insulin",
-  "scott-galloway-glp-1-sales-70b-vs-openai",
-  "engineered-probiotic-with-triple-agonist-peptide-curbs-weight",
-  "two-natural-molecules-could-rival-ozempic-with-fewer",
-  "pricey-parkinson-s-drug-is-a-stretch-for",
-  "20-ozempic-and-wegovy-side-effects-you-should",
-  "the-microbiome-of-centenarians-how-gut-bacteria-affect",
-  "brome-modern-eatery-creates-menu-for-glp-1",
-  "gastric-bypass-patients-lost-about-31-of-body",
-  "penn-oncologist-on-2026-s-dam-burst-of"
+  "jenny-mccarthy-says-she-almost-became-permanently-deaf",
+  "new-data-2026-on-renting-buying-or-financing",
+  "alzheimer-s-can-hide-behind-clear-thinking-researcher",
+  "wegovy-vs-ozempic-how-are-they-different",
+  "nurix-therapeutics-reports-83-cll-response-rate-eyes",
+  "unanswered-questions-and-emerging-directions-for-glp-1",
+  "enema-fmt-reshaped-gut-microbes-in-preterm-mice",
+  "kale-for-immune-support-how-beta-carotene-antioxidants",
+  "milk-derived-bacterium-shows-probiotic-traits-in-laboratory",
+  "a-review-sets-a-causal-ladder-for-microbiome",
+  "moving-beyond-microbial-diversity-what-s-next-for",
+  "fiber-benefits-gut-health-beyond-fermentation-microbiome-shapes"
  ],
  "removed_off_topic": []
 }
