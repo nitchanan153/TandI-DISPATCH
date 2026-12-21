@@ -164,7 +164,18 @@ REMOVE_IDS = {
     "neglected-carbon-leakage-across-global-metal-recycling-supply",
     "medqu-mica-acquisition-by-biolab-farma-gen-ricos", "150-million-injection-devices-annual-capacity",
     "shaily-engineering-abu-dhabi-plant",
+    # Thailand & Asia clean-up 2026-12-21: stock tips, PR fluff, market-report ads, apps, animal health, devices
+    "top-value-biotechs-to-accumulate-in-2027", "fda-sends-happy-new-year-2027-gift-of",
+    "the-ncpo-joins-forces-with-the-fda-to", "launching-line-man-health-consult-with-doctors-and",
+    "line-man-wongnai-acquires-health-at-work-to", "zaynich-fda-approval-archives",
+    "stat-from-two-investors-a-look-at-the", "hong-kong-stock-market-update-genscript-biotech-01548",
+    "celltrion-rises-27-as-south-korea-s-kospi", "japan-cell-therapy-market-global-market-to-reach",
+    "datam-intelligence-launches-mesenchymal-stem-cells-market-report", "siam-terra-promotes-human-capital-turning-thailand-into",
+    "scivision-biotech-secures-china-nmpa-approval-for-lidocaine", "washington-risks-squandering-a-2-trillion-biotech-opportunity",
+    "endpoints-at-jpm-how-we-re-defining-the", "japanese-pickle-waste-has-probiotic-effects-on-broiler",
 }
+# Sources never used (entertainment / general Thai news portals), matched on the source name and the link.
+BLOCKED_SOURCES_RX = re.compile(r"kapook|\bch7\.com|ช่อง ?7|\bCh(annel)? ?7\b", re.I)
 
 
 # Thailand & Asia items are kept only when their own text matches one of the dashboard's topics
@@ -187,7 +198,7 @@ def asia_off_topic(tags, text):
 
 def off_topic(item):
     """True for published items that should not be on the site (sport, crime, URL-slug headlines, listed ids, Asia items with no topic)."""
-    if item.get("id") in REMOVE_IDS:
+    if item.get("id") in REMOVE_IDS or BLOCKED_SOURCES_RX.search(item.get("source", "") + " " + item.get("url", "")):
         return True
     t_en, t_th = item.get("title_en", ""), item.get("title", "")
     if asia_off_topic(item.get("tags", []), " ".join([t_en, item.get("key_en", "")] + item.get("points_en", []))):
@@ -245,6 +256,7 @@ TOPIC_TAGS = {"car-t", "dc", "cgt", "io", "probio", "glp1", "ai", "autoimmune", 
 TRIAL_RX = re.compile(r"phase (1|2|3|i{1,3})\b|phase [123]/[123]|topline|\btrial\b|first patient|dosed|readout|primary endpoint|enrol|clinical hold|\bdata (at|from)\b", re.I)
 PAPER_RX = re.compile(r"published in|\bNEJM\b|New England Journal|\bLancet\b|Nature Medicine|\bin Nature\b|\bCell\b|J(ournal of)? Clin(ical)? Oncol|\bBlood\b", re.I)
 MFG_RX = re.compile(TAG_RULES["mfg"], re.I)
+ASIA_RX = re.compile(TAG_RULES["asia"], re.I)
 LONG_LIFE = {"dc", "probio", "patent"}
 
 
@@ -921,7 +933,13 @@ def main():
     log = {"run": now.isoformat(timespec="seconds"), "slot": slot, "since": since.isoformat(timespec="minutes"), "feeds": {}}
     cands = collect_feeds(log, since) + collect_pubmed(log) + collect_ctgov(log, since)
     cands = [c for c in cands if not asia_off_topic(c["tags"], c["title"] + " " + c["desc"])
-             and not CRIME_RX.search(c["title"] + " " + c.get("title_th", ""))]
+             and not CRIME_RX.search(c["title"] + " " + c.get("title_th", ""))
+             and not BLOCKED_SOURCES_RX.search(c["source"] + " " + c["url"])]
+    # Outside the Asian feeds, "Thailand & Asia" needs the place in the headline, not just a passing mention
+    # of China in the summary (US policy and pipeline stories otherwise land in the Asia tab).
+    for c in cands:
+        if "asia" in c["tags"] and c["feed"] not in REGION and not ASIA_RX.search(c["title"]):
+            c["tags"] = [t for t in c["tags"] if t != "asia"]
 
     seen_urls = {norm_url(i.get("url", "")) for i in items}
     titles = [i.get("title_en") or i.get("title", "") for i in items]

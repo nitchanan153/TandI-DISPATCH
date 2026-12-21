@@ -3,75 +3,6 @@
  "next_update": "2026-12-21",
  "items": [
   {
-   "id": "superb-young-man-chompoo-aff-lends-a-hand",
-   "kind": "news",
-   "date": "2026-12-21",
-   "added": "2026-12-21",
-   "added_time": "07:00",
-   "source": "kapook.com",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80RzRKMldwQks3RGtKNmd1ZzVGM3llTVV5Wko0ZWVIc184eEgzYVoxbXlnWHlZVEViejFlZTFXNEJFMnhBUElSWGNIaW05Yno5RjlHOHRBWWJEQQ?oc=5",
-   "title": "สุดยอด ! หนุ่ม ชมพู่ แอฟ ยื่นมือช่วย จอย ติตัส อดีตนางแบบสู้ชีวิต ถอยรถเข็นให้ขายข้าวต้ม รูปที่ 8",
-   "title_en": "superb ! Young man Chompoo Aff lends a hand to help Joy Titus, a former model, fight for her life. Backing up a cart to sell porridge, picture 8",
-   "key": "สุดยอด ! หนุ่ม ชมพู่ แอฟ ยื่นมือช่วย จอย ติตัส อดีตนางแบบสู้ชีวิต ถอยรถเข็นให้ขายข้าวต้ม รูปที่ 8",
-   "key_en": "superb ! Young man Chompoo Aff lends a hand to help Joy Titus, a former model, fight for her life. Backing up a cart to sell porridge, picture 8",
-   "tags": [
-    "asia",
-    "reg",
-    "car-t",
-    "cgt"
-   ],
-   "points": [
-    "จอยติตัส สู้ชีวิตทานอาหารเป็นแม่ค้าขายข้าวต้มรถเข็นไม่มีหลังคา หนุ่มกรรชัย ชมพู่อารยา และแอฟ ทักษอร 3 แซ่บ ​​ยื่นมือช่วยเหลือ หนุ่มกรรชัย ชมพู่อารยา และแอฟ ทักษิณ เหยี่ยวรถเข็นคันใหม่ให้ จอย ติตัส",
-    "ประเภท: ข่าวอุตสาหกรรม.",
-    "หัวข้อ: ประเทศไทยและเอเชีย, กฎข้อบังคับและการอนุมัติ, การบำบัดด้วย CAR-T / เซลล์, เซลล์และยีนบำบัด",
-    "ภูมิภาค: ประเทศไทย",
-    "ที่มา: kapook.com, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "จอย ติตัส สู้ชีวิต ผันตัวเป็นแม่ค้าขายข้าวต้ม รถเข็นไม่มีหลังคา หนุ่ม กรรชัย ชมพู่ อารยา และ แอฟ ทักษอร ในรายการ 3 แซ่บ ยื่นมือช่วยเหลือ หนุ่ม กรรชัย ชมพู่ อารยา และ แอฟ ทักษอร ถอยรถเข็นคันใหม่ให้ จอย ติตัส",
-    "Type: Industry news.",
-    "Topics: Thailand & Asia, Regulatory & approvals, CAR-T / cell therapy, Cell & gene therapy.",
-    "Region: Thailand.",
-    "Source: kapook.com, 2026-12-21. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "fda-warns-not-to-be-fooled-dietary-supplements",
-   "kind": "news",
-   "date": "2026-12-21",
-   "added": "2026-12-21",
-   "added_time": "07:00",
-   "source": "www.ch7.com",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ob2RzSE4zWVpveDY4R2FQbHRWYXAzckZOUEhvQWtySFoxWTREd2ROZUdtNl9nNE5ZV2ZnZjFMRUV3OURBUHdCMldZNA?oc=5",
-   "title": "อย. เตือนอย่าหลงเชื่อ ผลิตภัณฑ์เสริมอาหาร อ้างรักษาโรคทางตา ฟื้นฟูดวงตาได้ชัด โดยไม่ต้องผ่าตัด",
-   "title_en": "FDA warns not to be fooled dietary supplements Claims to treat eye disease Clearly revitalizes the eyes without surgery",
-   "key": "อย. เตือนอย่าหลงเชื่อ ผลิตภัณฑ์เสริมอาหาร อ้างรักษาโรคทางตา ฟื้นฟูดวงตาได้ชัด โดยไม่ต้องผ่าตัด",
-   "key_en": "FDA warns not to be fooled dietary supplements Claims to treat eye disease Clearly revitalizes the eyes without surgery",
-   "tags": [
-    "asia",
-    "reg",
-    "fda"
-   ],
-   "points": [
-    "อย.เตือนอย่าหลอกอาหารเสริม อ้างรักษาโรคตา ฟื้นฟูดวงตาได้ชัดเจนโดยไม่ต้องผ่าตัด",
-    "ประเภท: ข่าวอุตสาหกรรม.",
-    "หัวข้อ: ประเทศไทยและเอเชีย, กฎระเบียบและการอนุมัติ, FDA.",
-    "ภูมิภาค: ประเทศไทย",
-    "ที่มา: www.ch7.com, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "FDA warns not to be fooled dietary supplements Claims to treat eye disease Clearly revitalizes the eyes without surgery.",
-    "Type: Industry news.",
-    "Topics: Thailand & Asia, Regulatory & approvals, FDA.",
-    "Region: Thailand.",
-    "Source: www.ch7.com, 2026-12-21. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
    "id": "what-glp-1-users-eat-could-matter-more",
    "kind": "news",
    "date": "2026-12-21",
@@ -295,7 +226,6 @@
    "key": "US FDA declines to approve Camurus' hormone disorder drug again",
    "key_en": "US FDA declines to approve Camurus' hormone disorder drug again",
    "tags": [
-    "asia",
     "fda",
     "reg"
    ],
@@ -1104,75 +1034,6 @@
    "detail_try": "2026-12-21"
   },
   {
-   "id": "joyce-tk-oh-lucky-to-still-be-here",
-   "kind": "news",
-   "date": "2026-12-20",
-   "added": "2026-12-20",
-   "added_time": "16:00",
-   "source": "kapook.com",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tWGFhcGdoSjFrZ1A0WXdsd3dITlFfSGlOdkhzUGtIbjlKcVVDSjZRODExNGFsYzJLVEhWOURvbi11VVlBcGFiSHNiMTZkX0tSemRqMWtyRzZNUQ?oc=5",
-   "title": "จอยซ์ TK โอด...โชคดีที่ยังอยู่หรือซวย ได้วัคซีนล็อตที่มีปัญหา เริ่มสับสนข่าวจริง-เท็จ รูปที่ 7",
-   "title_en": "JOYCE TK Oh...lucky to still be here or unlucky? Got a batch of vaccines that had problems Starting to get confused about real and false news. Picture 7",
-   "key": "จอยซ์ TK โอด...โชคดีที่ยังอยู่หรือซวย ได้วัคซีนล็อตที่มีปัญหา เริ่มสับสนข่าวจริง-เท็จ รูปที่ 7",
-   "key_en": "JOYCE TK Oh...lucky to still be here or unlucky? Got a batch of vaccines that had problems Starting to get confused about real and false news. Picture 7",
-   "tags": [
-    "asia",
-    "reg",
-    "vaccine"
-   ],
-   "points": [
-    "JOYCE TK โอ้...โชคดีที่ยังอยู่ที่นี่หรือโชคร้าย? ได้วัคซีนชุดหนึ่งมีปัญหา เริ่มสับสน ทั้งข่าวจริงข่าวเท็จ ภาพที่ 7",
-    "จอยซ์ TK เป็นเหมือนโอดเบาไม่รู้เรียกว่ายังไม่ตายหรือซวยหลังจอยซ์ TK รู้ข่าวการฉีดวัคซีนซิโนแวคล็อตเดียวกับที่มีปัญหาในการเริ่มต้นใหม่อันไหนข่าวจริงหรือข่าวปลอม",
-    "ประเภท: ข่าวอุตสาหกรรม.",
-    "หัวข้อ: ประเทศไทยและเอเชีย, กฎระเบียบและการอนุมัติ, วัคซีน.",
-    "ที่มา: kapook.com, 2026-12-20. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "JOYCE TK Oh...lucky to still be here or unlucky? Got a batch of vaccines that had problems Starting to get confused about real and false news. Picture 7.",
-    "จอยซ์ TK โพสต์โอดเบา ๆ ไม่รู้เรียกว่าโชคดีที่ยังไม่ตายหรือซวย หลัง จอยซ์ TK รู้ข่าวฉีด วัคซีน ซิโนแวค ล็อตเดียวกับที่มีปัญหา เริ่มสับสนอันไหนข่าวจริงหรือข่าวปลอม",
-    "Type: Industry news.",
-    "Topics: Thailand & Asia, Regulatory & approvals, Vaccines.",
-    "Source: kapook.com, 2026-12-20. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-21"
-  },
-  {
-   "id": "top-value-biotechs-to-accumulate-in-2027",
-   "kind": "news",
-   "date": "2026-12-20",
-   "added": "2026-12-20",
-   "added_time": "16:00",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQTIwUTVsSXZ2WXBHUmY0c19Ja1QwTEFxOVBFcUIwVjlfM084NVhMbDBRSjZBTHo2VTN4UjRBX0NENVRvTjk5ZnFBTGdOX3RHY3ZtclhBY0tMZk5BSmdlNk5CX2xobDNmWGkxNEJvd0xsT1JlTzRsMWlLR2lVVHZvU2FDMExyb255MEdKOGp1WkpLVjA0S09PdG5sSFJYVnZrbHc?oc=5",
-   "title": "เทคโนโลยีชีวภาพมูลค่าสูงสุดที่จะสะสมในปี 2570",
-   "title_en": "Top Value Biotechs To Accumulate In 2027",
-   "key": "เทคโนโลยีชีวภาพมูลค่าสูงสุดที่จะสะสมในปี 2570",
-   "key_en": "Top Value Biotechs To Accumulate In 2027",
-   "tags": [
-    "asia",
-    "deal"
-   ],
-   "points": [
-    "เทคโนโลยีชีวภาพมูลค่าสูงสุดที่จะสะสมในปี 2570",
-    "ประเภท: ข่าวอุตสาหกรรม.",
-    "หัวข้อ: ประเทศไทยและเอเชีย ข้อเสนอ / เงินทุน",
-    "เผยแพร่โดย Seeking Alpha เมื่อวันที่ 20-12-2026",
-    "ที่มา: Seeking Alpha, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Top Value Biotechs To Accumulate In 2027.",
-    "Type: Industry news.",
-    "Topics: Thailand & Asia, Deals / funding.",
-    "Published by Seeking Alpha on 2026-12-20.",
-    "Source: Seeking Alpha, 2026-12-20. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-21"
-  },
-  {
    "id": "proposed-us-law-could-trim-costs-speed-up",
    "kind": "news",
    "date": "2026-12-20",
@@ -1235,47 +1096,6 @@
     "Topics: Thailand & Asia, Manufacturing.",
     "Published by ETPharma on 2026-12-20.",
     "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-21"
-  },
-  {
-   "id": "fda-sends-happy-new-year-2027-gift-of",
-   "kind": "news",
-   "date": "2026-12-20",
-   "added": "2026-12-20",
-   "added_time": "16:00",
-   "source": "thailandplus",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lQmUwc19rb1FPeTlJeEV1NHJwNVp4MTJNWXlWTEtRS1VscWtwZnRqQVB5NFk4YVJyS1JYTlRTbWJVZWd5TjJIY1ZfMmlFTGxOOU5VTmo0RQ?oc=5",
-   "title": "อย. ส่งสุขปีใหม่ 2570 “Gift of Care \" มอบ 4 ของขวัญแห่งความห่วงใย เพื่อคนไทยสุขภาพดี เศรษฐกิจสุขภาพก้าวไกล",
-   "title_en": "FDA sends Happy New Year 2027 \"Gift of Care\" giving 4 gifts of care For Thai people to have good health Health economy moves forward",
-   "key": "อย. ส่งสุขปีใหม่ 2570 “Gift of Care \" มอบ 4 ของขวัญแห่งความห่วงใย เพื่อคนไทยสุขภาพดี เศรษฐกิจสุขภาพก้าวไกล",
-   "key_en": "FDA sends Happy New Year 2027 \"Gift of Care\" giving 4 gifts of care For Thai people to have good health Health economy moves forward",
-   "tags": [
-    "asia",
-    "reg",
-    "fda"
-   ],
-   "points": [
-    "อย.ส่งของขวัญสวัสดีปีใหม่ 2570 “ของขวัญแห่งการดูแล” มอบ 4 ของขวัญแห่งการดูแล ให้คนไทยมีสุขภาพที่ดี เศรษฐกิจสุขภาพเดินหน้า",
-    "อย. ส่งสุขปีใหม่ 2570 ภายใต้แนวคิด “Gift of Care – มอบความสุขด้วยความห่วงใย” มอบ 4 สถาบันเพื่อประชาชนและผู้ประกอบการเปิดบริการ “ร้านยาใกล้ฉัน” การเชื่อมโยงร้านยากว่า 16,000 นี้ทั่วประเทศกับ AI Chatbot “น้องอย” คำถามได้ 24 ชั่วโมง ชวนให้กระเช้าของขวัญ “ทางเลือกด้านสุขภาพ” พร้อมเปิดบริการศูนย์ HEX และคลินิกอินฟลูเอนเซอร์เซอร์ ชี้ทางเชื่อมโอกาส ชูโภชนาการผู้ประกอบการไทยมุ่งสร้างสุขภาพที่ดีให้ประชาชนคู่การขับเคลื่อนเศรษฐกิจสุขภาพเป็นครั้งแรก",
-    "ช่องที่ 1 “ร้านยาใกล้ฉัน” ค้นหาง่ายสะดวก อุ่นใกล้ใจบ้านเปิดบริการระบบค้นหาร้านยาใกล้ฉัน (FDA Pharmacy บนมือถือ) ช่องแผงร้านขายยาแผนปัจจุบันที่มีมากกว่า 16,000 นี้ทั่วประเทศให้ประชาชนสามารถค้นหาร้านยาใกล้ตำแหน่งที่อยู่สแกนเนอร์ตำแหน่งเวลาทำการช่องทางติดต่อหาข้อมูลเภสัชกรประจำร้านซอฟต์แวร์ได้อย่างรวดเร็วและสนับสนุนบริการเภสัชกรรมทางไกล (Telepharmacy) ผ่านแพลตฟอร์มของพื้นที่ส่วนบุคคลทั่วไป ช่วยอำนวยความสะดวกให้ผู้ประกอบการร้านยาสามารถยื่นขอต่ออายุได้ทันทีที่ขายยาแผนปัจจุบัน (ข.ย.1) ผ่านระบบต่างๆ ได้หลายส่วน แนบเอกสารและภาพถ่ายด้านหน้าข้อมูลข้อมูลแรงดึงและพารามิเตอร์ในการติดต่อเจ้าหน้าที่ โดยสามารถเข้าใช้งานได้ที่ https://fdaon-pharmap.fda.moph.go.th/store",
-    "กล่องที่ 2 AI Chatbot “น้องอย” รู้ได้เช็กได้อย่างละเอียดตัวตลอด 24 ชั่วโมงสำหรับ AI Chatbot “น้องอย” ผู้ช่วยอัจฉริยะด้านผลิตภัณฑ์สุขภาพที่ประชาชนเข้าถึงข้อมูลของอย. ด้วยการประกอบไปด้วยองค์ความรู้จากเว็บไซต์อย่างเป็นทางการของอย. กว่า 52 เว็บไซต์สามารถพิมพ์คำถามด้วยภาษาไทยที่สามารถแสดงข้อมูลอ้างอิงที่ตรวจสอบได้ผ่าน 3 เมนูหลัก “ถามเด็กแรกเกิด” สำหรับสอบถามข้อสงสัยเกี่ยวกับผลิตภัณฑ์สุขภาพ “ เช็กซื้อ” สำหรับการตรวจสอบข้อมูลข่าวสารก่อนผลิตภัณฑ์ผ่านระบบของอย. และ “เรียนรู้ไปด้วยกัน” สำหรับอ่านบทความความรู้ที่อย. คัดเลือกประชาชนรู้เท่าทันทัน มีข้อมูลประกอบและซื้อผลิตภัณฑ์และสุขภาพได้อย่างเหมาะสม",
-    "กล่องที่ 3 กระเช้า “ตัวเลือกสุขภาพ” ส่งความสุขส่งต่อสุขภาพดี ประชาชนให้ความห่วงใยแก่ครอบครัวและผู้ที่รักด้วยการเลือกผลิตภัณฑ์อาหารที่มีการควบคุมโภชนาการ “ทางเลือกสุขภาพ” (Healthier Choice) ซึ่งปัจจุบันมีจำนวน 4,031 รายการจากกว่า 600 บริษัท ให้ความสำคัญในการควบคุมของขวัญปีใหม่โดย อย. ได้ศูนย์อาหาร มหาวิทยาลัยมหิดล และเครือข่ายห้างค้าปลีกชั้นนำได้แก่ ซีพีแอ็กซ์ตร้า เดอะมอลล์ กรุ๊ป เซ็นทรัล ฟู้ด รีเทล และบิ๊กซี ซูเปอร์เซ็นเตอร์ เพื่อเพิ่มความสามารถในการเข้าถึงผลิตภัณฑ์ ออริจินส์ที่ดีต่อสุขภาพ ส่งเสริมสุขภาพแบบลดหวาน มันmana ระบบควบคุมและตรวจสอบโภชนาการและตามปกติตามปกตินี้ อย. เรียกร้องให้เลือกกระเช้าผลไม้สดเพื่อความห่วงใยอีกทางเลือกหนึ่งโดยสนับสนุนการแสดงข้อมูลสารอาหารตามหลักวิชาการบนฉลากกระเช้าหรือบรรจุภัณฑ์ผลไม้สดเพื่อให้ประชาชนมีข้อมูลการเลือกซื้อให้เหมาะสม",
-    "กล่องที่ 4 ศูนย์ HEX และคลินิกอินฟลูเอนเซอร์ เปิดประตูธุรกิจสร้างโอกาสเศรษฐกิจไทยให้นักวิจัยเริ่มสนใจธุรกิจเข้ามาปรึกษาได้ตั้งแต่ไอเดียผ่าน 3 ธุรกิจหลักๆ “ชี้ทางที่ใช่” คำแนะนำและคำแนะนำด้านการปฏิบัติตามกฎระเบียบ “เชื่อมสิ่งที่ขาด” ประสานเครือข่ายพันธมิตรด้านการวิจัย การทดสอบการผลิตและแหล่งทุนและ “ชูต่อเนื่อง” พัฒนาและส่งเสริมตลาด... (Influencer Clinic) เสริมความรู้และที่ปรึกษาด้านรูปลักษณ์ผลิตภัณฑ์สุขภาพอย่างสร้างสรรค์และถูกต้องตามกฎหมาย เพื่อสร้างความเชื่อมั่นให้กับผู้บริโภค ควบคู่ไปกับธุรกิจอย่างยั่งยืน",
-    "ห่วงใยที่อย. กรรมการในปีใหม่นี้เป็นจุดเด่นที่ประชาชนสามารถดูแลสุขภาพและคนที่รักได้มีข้อมูลที่เข้าถึงได้สะดวกทางเลือกที่ดีต่อสุขภาพในขณะที่เดียวกันอย. พร้อมด้วยเพื่อนคู่คิดให้กับผู้ประกอบการไทยช่วยเปลี่ยนความคิดและนวัตกรรมให้เป็นโอกาสทางธุรกิจที่ช่วยให้เรามีผลิตภัณฑ์ที่มีคุณภาพดีและมีประสิทธิภาพช่วยให้คนไทยมีสุขภาพอนามัยที่สามารถตรวจสอบได้จากการควบคุมดูแล อย. องค์ประกอบที่ตั้งใจให้ทั้ง 4 กล่องนี้ถือเป็นจุดเริ่มต้นของความสุขและโอกาสที่จะส่งต่อถึงประชาชนและผู้ประกอบการตลอดปี 2570 และต่อเนื่องศูนย์กลางองค์กร อย. สายรัดท้าย",
-    "ที่มา: thailandplus, 2026-12-20. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "FDA sends Happy New Year 2027 \"Gift of Care\" giving 4 gifts of care For Thai people to have good health Health economy moves forward.",
-    "อย. ส่งสุขปีใหม่ 2570 ภายใต้แนวคิด “Gift of Care – ส่งมอบความสุขด้วยความห่วงใย” มอบ 4 ของขวัญเพื่อประชาชนและผู้ประกอบการ เปิดบริการ “ร้านยาใกล้ฉัน” เชื่อมโยงร้านยากว่า 16,000 แห่งทั่วประเทศ เปิดตัว AI Chatbot “น้อง อย.” ถามได้ เช็กได้ 24 ชั่วโมง ชวนมอบกระเช้าของขวัญ “ทางเลือกสุขภาพ” พร้อมเปิดบริการเต็มรูปแบบศูนย์ HEX และคลินิกอินฟลูเอนเซอร์ ชี้ทาง เชื่อมโอกาส ชูศักยภาพผู้ประกอบการไทย มุ่งสร้างสุขภาพที่ดีให้ประชาชน ควบคู่การขับเคลื่อนเศรษฐกิจสุขภาพของประเทศ",
-    "กล่องที่ 1 “ร้านยาใกล้ฉัน” ค้นหาง่าย เข้าถึงสะดวก อุ่นใจใกล้บ้าน เปิดบริการระบบค้นหาร้านยาใกล้ฉัน (FDA Pharmacy on Mobile) เชื่อมโยงฐานข้อมูลร้านขายยาแผนปัจจุบันที่ได้รับอนุญาตกว่า 16,000 แห่งทั่วประเทศ ให้ประชาชนสามารถค้นหาร้านยาใกล้ตำแหน่งที่อยู่ ตรวจสอบที่ตั้ง เวลาทำการ ช่องทางติดต่อ และข้อมูลเภสัชกรประจำร้านได้อย่างสะดวก รวดเร็ว รวมถึงรองรับการเข้าถึงบริการเภสัชกรรมทางไกล (Telepharmacy) ผ่านแพลตฟอร์มของผู้ให้บริการตามเงื่อนไขที่กำหนด นอกจากนี้ ยังช่วยอำนวยความสะดวกให้ผู้ประกอบการร้านยาสามารถยื่นคำขอต่ออายุใบอนุญาตขายยาแผนปัจจุบัน (ข.ย.1) ผ่านโทรศัพท์มือถือได้ ตั้งแต่การกรอกข้อมูล แนบเอกสารและภาพถ่ายหน้าร้าน ตรวจสอบข้อมูล ไปจนถึงการชำระเงิน ช่วยลดขั้นตอนและภาระในการติดต่อราชการ โดยสามารถเข้าใช้งานได้ที่ https://fdaon-pharmap.fda.moph.go.th/store",
-    "กล่องที่ 2 AI Chatbot “น้อง อย.” ถามได้ เช็กได้ ใกล้ตัวตลอด 24 ชั่วโมง เปิดตัว AI Chatbot “น้อง อย.” ผู้ช่วยอัจฉริยะด้านผลิตภัณฑ์สุขภาพ ที่จะทำให้ประชาชนเข้าถึงข้อมูลของ อย. ได้ง่ายขึ้น ด้วยการรวบรวมองค์ความรู้จากเว็บไซต์ทางการของ อย. กว่า 52 เว็บไซต์ สามารถพิมพ์คำถามด้วยภาษาไทยที่ใช้ในชีวิตประจำวัน พร้อมแสดงแหล่งข้อมูลอ้างอิงที่ตรวจสอบได้ ผ่าน 3 เมนูหลัก ได้แก่ “ถาม น้อง อย.” สำหรับสอบถามข้อสงสัยเกี่ยวกับผลิตภัณฑ์สุขภาพ “เช็กก่อนซื้อ” สำหรับตรวจสอบข้อมูลการอนุญาตผลิตภัณฑ์ผ่านระบบของ อย. และ “เรียนรู้ไปด้วยกัน” สำหรับอ่านบทความความรู้ที่ อย. คัดสรร เพื่อให้ประชาชนรู้เท่าทัน มีข้อมูลประกอบการตัดสินใจ และสามารถเลือกซื้อและใช้ผลิตภัณฑ์สุขภาพได้อย่างเหมาะสมและปลอดภัย",
-    "กล่องที่ 3 กระเช้า “ทางเลือกสุขภาพ” ส่งความสุข ส่งต่อสุขภาพดี เชิญชวนประชาชนส่งมอบความห่วงใยให้แก่ครอบครัวและคนที่รัก ด้วยการเลือกผลิตภัณฑ์อาหารที่มีสัญลักษณ์โภชนาการ “ทางเลือกสุขภาพ” (Healthier Choice) ซึ่งปัจจุบันมีจำนวน 4,031 รายการ จากกว่า 600 บริษัท เป็นทางเลือกในการจัดกระเช้าของขวัญปีใหม่ โดย อย. ได้ร่วมมือกับสถาบันโภชนาการ มหาวิทยาลัยมหิดล และเครือข่ายห้างค้าปลีกชั้นนำ ได้แก่ ซีพี แอ็กซ์ตร้า เดอะมอลล์ กรุ๊ป เซ็นทรัล ฟู้ด รีเทล และบิ๊กซี ซูเปอร์เซ็นเตอร์ เพื่อเพิ่มโอกาสในการเข้าถึงผลิตภัณฑ์อาหารที่เป็นทางเลือกที่ดีต่อสุขภาพ ส่งเสริมพฤติกรรมการบริโภคแบบลดหวาน มัน เค็ม ควบคู่กับการอ่านฉลากโภชนาการและการบริโภคในปริมาณที่เหมาะสม พร้อมกันนี้ อย. ยังเชิญชวนให้เลือกกระเช้าผลไม้สดเป็นของขวัญแห่งความห่วงใยอีกทางเลือกหนึ่ง โดยสนับสนุนการแสดงข้อมูลสารอาหารตามหลักวิชาการบนฉลากกระเช้าหรือบรรจุภัณฑ์ผลไม้สด เพื่อให้ประชาชนมีข้อมูลประกอบการเลือกซื้อให้เหมาะสมกับผู้รับ",
-    "กล่องที่ 4 ศูนย์ HEX และคลินิกอินฟลูเอนเซอร์ เปิดประตูธุรกิจ สร้างโอกาสเศรษฐกิจสุขภาพไทย ให้ผู้ประกอบการ นักวิจัย และผู้สนใจเริ่มต้นธุรกิจเข้ามาปรึกษาได้ตั้งแต่ยังเป็นไอเดีย ผ่าน 3 ภารกิจหลัก ได้แก่ “ชี้ทางที่ใช่” ให้ข้อมูลและคำแนะนำด้านกฎระเบียบ มาตรฐาน และการเตรียมความพร้อมทางธุรกิจ “เชื่อมสิ่งที่ขาด” ประสานเครือข่ายพันธมิตรด้านการวิจัย การทดสอบ การผลิต และแหล่งทุน และ “ชูศักยภาพ” พัฒนาทักษะและส่งเสริมโอกาสในการเข้าถึงตลาด ช่วยลดระยะเวลาและต้นทุนในการพัฒนาผลิตภัณฑ์ เพิ่มขีดความสามารถในการแข่งขันทั้งในและต่างประเทศ พร้อมเปิดบริการคลินิกอินฟลูเอนเซอร์ (Influencer Clinic) เสริมความรู้และให้คำปรึกษาด้านการโฆษณาผลิตภัณฑ์สุขภาพอย่างสร้างสรรค์และถูกต้องตามกฎหมาย เพื่อสร้างความเชื่อมั่นให้แก่ผู้บริโภค ควบคู่กับการเติบโตของธุรกิจอย่างยั่งยืน",
-    "ความห่วงใยที่ อย. ต้องการส่งมอบในปีใหม่นี้ คือการทำให้ประชาชนสามารถดูแลสุขภาพของตนเองและคนที่รักได้ง่ายขึ้น มีข้อมูลที่เชื่อถือได้ มีบริการที่เข้าถึงได้สะดวก และมีทางเลือกที่ดีต่อสุขภาพ ขณะเดียวกัน อย. พร้อมเป็นเพื่อนคู่คิดให้กับผู้ประกอบการไทย ช่วยเปลี่ยนไอเดียและนวัตกรรมให้เป็นโอกาสทางธุรกิจ เพราะเราเชื่อว่าการมีผลิตภัณฑ์สุขภาพที่ดี มีคุณภาพ และปลอดภัย ไม่เพียงช่วยให้คนไทยมีสุขภาพที่ดีขึ้น แต่ยังเป็นรากฐานสำคัญของการเติบโตทางเศรษฐกิจ อย. จึงตั้งใจให้ของขวัญทั้ง 4 กล่องนี้ เป็นจุดเริ่มต้นของความสุขและโอกาสที่จะส่งต่อถึงประชาชนและผู้ประกอบการตลอดปี 2570 และต่อเนื่องในระยะยาว เลขาธิการฯ อย. กล่าวในตอนท้าย",
-    "Source: thailandplus, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt",
@@ -2116,111 +1936,6 @@
    "detail_try": "2026-12-21"
   },
   {
-   "id": "washington-risks-squandering-a-2-trillion-biotech-opportunity",
-   "kind": "news",
-   "date": "2026-12-19",
-   "added": "2026-12-20",
-   "added_time": "07:00",
-   "source": "Washington Examiner",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM0dsUm5iN2U0WllCMkV4VmE3aXpGeWI1WHItMXRIc0QtWlJsUzFlQkdGRGpKWnhKYkd6anFPeVFQVHZfUjBmS2pPVE1kQXRvYlE1ZDBCbGoyeTh5em5ablBJdWJ0Wi1TQWlOYzRfelhpSUtBVkFQanVIMVRlcTZBcDgwM0Iwc05SZVJIU3VkZWtySEhaQncxdk1GWF9YSVZvcWdfNHlPOFhIVnhQNFFHenFCcUo1dnhGQXlDRU1WTkV6cWFCUDRRRk40SjhZdlJYV0p3a0V3RG9HRWs1WVc1MUp6Zw?oc=5",
-   "title": "วอชิงตันเสี่ยงที่จะสุรุ่ยสุร่ายโอกาสด้านเทคโนโลยีชีวภาพมูลค่า 2 ล้านล้านดอลลาร์",
-   "title_en": "Washington risks squandering a $2 trillion biotech opportunity",
-   "key": "วอชิงตันเสี่ยงที่จะสุรุ่ยสุร่ายโอกาสด้านเทคโนโลยีชีวภาพมูลค่า 2 ล้านล้านดอลลาร์",
-   "key_en": "Washington risks squandering a $2 trillion biotech opportunity",
-   "tags": [
-    "asia",
-    "deal"
-   ],
-   "points": [
-    "วอชิงตันเสี่ยงที่จะสุรุ่ยสุร่ายโอกาสด้านเทคโนโลยีชีวภาพมูลค่า 2 ล้านล้านดอลลาร์",
-    "ในเดือนตุลาคม กรมธนารักษ์เสนอข้อจำกัดใหม่เกี่ยวกับการลงทุนของอเมริกาในบริษัทเทคโนโลยีชีวภาพของจีน",
-    "สภาคองเกรสให้ดุลยพินิจแก่ฝ่ายบริหารในการจำกัดการลงทุนในเทคโนโลยีที่มีความละเอียดอ่อนภายใต้พระราชบัญญัติความมั่นคงแห่งชาติด้านการลงทุนขาออกที่ครอบคลุม หรือพระราชบัญญัติเหรียญ",
-    "กระทรวงการคลังได้เสนอให้ขยายข้อจำกัดเหล่านั้นไปยังเทคโนโลยีชีวภาพ ซึ่งเป็นภาคส่วนที่ไม่ได้ระบุชื่อโดยเฉพาะในกฎหมาย",
-    "ที่มา: Washington Examiner, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Washington risks squandering a $2 trillion biotech opportunity.",
-    "In October, the Treasury Department proposed new restrictions on American investment in Chinese biotechnology companies.",
-    "Congress gave the administration considerable discretion to restrict investments in sensitive technologies under the Comprehensive Outbound Investment National Security Act, or COINS Act .",
-    "Treasury has proposed extending those restrictions to biotechnology, a sector not specifically named in the law.",
-    "Source: Washington Examiner, 2026-12-19. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-21"
-  },
-  {
-   "id": "the-ncpo-joins-forces-with-the-fda-to",
-   "kind": "news",
-   "date": "2026-12-19",
-   "added": "2026-12-20",
-   "added_time": "07:00",
-   "source": "COP'S Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WWkdKRGMxZDRZU1ZzTjFLZ1FxWE1LODVtclhmWXBXN0JwQVdjTVJLYm0xeXZxRzdyY3JRbzNaZm4xQkxKQUVkYnFLYkNpOXVRZ056U1BR?oc=5",
-   "title": "ปคบ.สนธิกำลัง อย. ทลายโกดังทุนจีน ทลายแหล่งซุกซ่อนคอนแทคเลนส์-เครื่องสำอางเถื่อน มูลค่ากว่า 4.7 ล้านบาท",
-   "title_en": "The NCPO joins forces with the FDA to destroy a Chinese-funded warehouse. Dismantled hiding place for contraband contact lenses and cosmetics worth more than 4.7 million baht",
-   "key": "ปคบ.สนธิกำลัง อย. ทลายโกดังทุนจีน ทลายแหล่งซุกซ่อนคอนแทคเลนส์-เครื่องสำอางเถื่อน มูลค่ากว่า 4.7 ล้านบาท",
-   "key_en": "The NCPO joins forces with the FDA to destroy a Chinese-funded warehouse. Dismantled hiding place for contraband contact lenses and cosmetics worth more than 4.7 million baht",
-   "tags": [
-    "asia",
-    "reg",
-    "fda"
-   ],
-   "points": [
-    "คสช. ผนึก อย. ทำลายโกดังที่ได้รับทุนจีน รื้อถอนคอนแทคเลนส์และเครื่องสำอางเถื่อน มูลค่ากว่า 4.7 ล้านบาท",
-    "พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผ้าช.ก. สั่งการให้ พล.ต.ต.คงกฤช เลอสิทธิกุล ผบก.ปคบ. จับ พ.ต.อ.วีพงษ์ระ เหมือนทอง ผกก.4 บก.ปคบ. พ.ต.ท. หญิง อนุสรา บัวแดง สว.กก.4 แถลงข่าว.ปคบ.สนธิกำลังร่วมกับเจ้าหน้าที่เฝ้าระวังยา (อย.) นำกำลังพร้อมเครื่องหมายศาลสมุทรปราการเข้าบุกค้นโกดังเก็บสินค้าในพื้นที่ ต.บางปลา อ.บางพลี จ.สมุทรปราการ หลังสืบค้นสืบสวนซุกและจำหน่ายคอนแทคเลนส์-นักกีฬาเถื่อนออนไลน์",
-    "สอบสวนนายฉิน (สงวนนามสกุล) ผู้ดูแลสถานที่รับสารภาพว่าผลิตภัณฑ์ทั้งหมดสามารถนำมาใช้โดยตรงเพื่อรอแพ็คส่งต่อให้ผู้สั่งซื้อในโรงงานที่ผลิตมากขึ้น 3 ปีมียอดขายวันละครั้ง 3,000 ชิ้นเบื้องต้นเจ้าหน้าที่แจ้งรายละเอียด , ขายยาโดยเฮลิคอปเตอร์, ขายยาที่ขึ้นทะเบียนทะเบียนตำรับยา, ขายเครื่องสำอางที่สืบสวนสอบสวนและขายเครื่องสำอางไม่มีฉลากภาษาไทย” และควบคุมตัวผู้ดูแลพร้อมยึดของกลางทั้งหมดส่งพนักงาน กก.4 แพร่.ปคบ. ดำเนินคดีต่อไป",
-    "พอล.ต.ท.ณัฐศักดิ์เป็นประจำที่ประชาชนใช้ในการดูแลรักษาในการซื้อผลิตภัณฑ์สุขภาพที่แพทย์มักจะเลือกซื้อจากร้านขายยาหรืออุปกรณ์การแพทย์หรือร้านค้าต่างๆ ก่อนซื้อสำหรับคอนแทคเลนส์ซึ่งนำมาใช้กับดวงตาโดยตรง หากไม่ทราบแหล่งที่มาของการผลิตและแหล่งที่มาของจับเก็บในที่นี้อาจทำให้เกิดความเสียหายต่อดวงตาได้ และขอเตือนผู้ที่ลักลอบขายผลิตภัณฑ์เครื่องมือแพทย์ที่ไม่ถือว่าเป็นการกล่าวอย่างเป็นทางการทันที หากตรวจพบจะดำเนินคดีถึงที่สุดหากประชาชนพบเห็นผู้รับผิดชอบสามารถแจ้งได้ที่สายด่วน ปคบ.",
-    "1135 หรือเพจ ปคบ. เตือนภัยผู้บริโภค",
-    "ที่มา: นิตยสาร COP'S, 19-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "The NCPO joins forces with the FDA to destroy a Chinese-funded warehouse. Dismantled hiding place for contraband contact lenses and cosmetics worth more than 4.7 million baht.",
-    "พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผบช.ก. สั่งการให้ พล.ต.ต.คงกฤช เลิศสิทธิกุล ผบก.ปคบ. พร้อมด้วย พ.ต.อ.วีระพงษ์ คล้ายทอง ผกก.4 บก.ปคบ. พ.ต.ท.หญิง อนุสรา บัวแดง สว.กก.4 บก.ปคบ.สนธิกำลังร่วมกับ เจ้าหน้าที่คณะกรรมการอาหารและยา (อย.) นำกำลังพร้อมหมายศาลแขวงสมุทรปราการ เข้าบุกค้นโกดังเก็บสินค้าแห่งหนึ่ง ในพื้นที่ ต.บางปลา อ.บางพลี จ.สมุทรปราการ หลังสืบทราบว่าเป็นแหล่งซุกซ่อนและจำหน่ายคอนแทคเลนส์-เครื่องสำอางเถื่อน ผ่านแพลตฟอร์มออนไลน์",
-    "สอบสวน นายฉิน (สงวนนามสกุล) สัญชาติจีน ผู้ดูแลสถานที่ รับสารภาพว่า สินค้าทั้งหมดนำมาจากประเทศจีนเพื่อรอแพ็คส่งต่อให้ผู้สั่งซื้อทางออนไลน์ในประเทศไทย ทำมานานกว่า 3 ปี มียอดขายวันละประมาณ 3,000 ชิ้น เบื้องต้นเจ้าหน้าที่แจ้งข้อหา “ขายเครื่องมือแพทย์ไม่ได้รับใบรับแจ้งรายการละเอียด ,ขายยาโดยไม่ได้รับอนุญาต, ขายยาที่มิได้ขึ้นทะเบียนตำรับยา, ขายเครื่องสำอางที่มิได้จดแจ้งและขายเครื่องสำอางที่ไม่มีฉลากภาษาไทย” ก่อนควบคุมตัวผู้ดูแล พร้อมยึดของกลางทั้งหมดส่งพนักงานสอบสวน กก.4 บก.ปคบ. ดำเนินคดีต่อไป",
-    "พล.ต.ท.ณัฐศักดิ์ กล่าวว่า ขอให้ประชาชนใช้ความระมัดระวังในการเลือกซื้อผลิตภัณฑ์สุขภาพ โดยเฉพาะเครื่องมือแพทย์ ควรเลือกซื้อจากร้านขายยา หรือร้านขายอุปกรณ์ทางการแพทย์ หรือร้านค้าที่เชื่อถือได้ และตรวจสอบการได้รับอนุญาตกับเว็บไซต์ อย. ก่อนซื้อ โดยเฉพาะคอนแทคเลนส์ซึ่งนำมาใช้กับดวงตาโดยตรง หากไม่ทราบแหล่งที่มา มาตรฐานการผลิต และกระบวนการจับเก็บ เมื่อนำมาใช้อาจเกิดอาการแพ้ ติดเชื้อ ส่งผลกระทบต่อดวงตาได้ และขอเตือนผู้ที่ลักลอบขายผลิตภัณฑ์เครื่องมือแพทย์ที่ไม่ได้รับอนุญาตให้หยุดการกระทำดังกล่าวทันที หากตรวจพบจะดำเนินคดีถึงที่สุด ทั้งนี้หากประชาชนพบเห็นการกระทำความผิด สามารถแจ้งได้ที่ สายด่วน ปคบ.",
-    "1135 หรือเพจ ปคบ. เตือนภัยผู้บริโภค",
-    "Source: COP'S Magazine, 2026-12-19. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-21"
-  },
-  {
-   "id": "launching-line-man-health-consult-with-doctors-and",
-   "kind": "news",
-   "date": "2026-12-19",
-   "added": "2026-12-20",
-   "added_time": "07:00",
-   "source": "springnews",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGRDYxVTB4MkhwaXpnaWRnQ0pOMGtGRldhbm9oTGszNW9mZWJBZ0pDLXhDRGlucEQ1LXZQYkxtQ04teEdnc004cnBVUzNHd01IZFZXYTYxdHNBQ3ZRdm5aSVFSbUJlU0YwODBj?oc=5",
-   "title": "เปิดตัว LINE MAN Health ปรึกษาแพทย์-เภสัชฯออนไลน์ ตั้งเป้าส่งยาถึงบ้านครบ 77 จังหวัด",
-   "title_en": "Launching LINE MAN Health, consult with doctors and pharmacists online. Aiming to deliver medicine to homes in all 77 provinces",
-   "key": "เปิดตัว LINE MAN Health ปรึกษาแพทย์-เภสัชฯออนไลน์ ตั้งเป้าส่งยาถึงบ้านครบ 77 จังหวัด",
-   "key_en": "Launching LINE MAN Health, consult with doctors and pharmacists online. Aiming to deliver medicine to homes in all 77 provinces",
-   "tags": [
-    "asia",
-    "reg"
-   ],
-   "points": [
-    "เปิดตัว LINE MAN Health ปรึกษาแพทย์และเภสัชกรออนไลน์ ตั้งเป้าจัดส่งยาถึงบ้านทั้ง 77 จังหวัด",
-    "เวลานี้ท้องถัดไปของแพลตฟอร์มเดลิเวอรีไม่ได้หยุดอยู่แค่เรื่องปากอีกต่อไปใน LINE MAN Wongnai ประกาศเปิดตัวตลาดสุขภาพดิจิทัล (Digital Health) ตามความเห็นของคุณเข้าซื้อหุ้น 100% ใน Health at Work สุขภาพการแพทย์ทางไกล (Telemedicine) ภายใต้เครือ Health at Home พร้อมดึงทีมที่เข้ามาร่วมใหญ่เต็มตัวเพื่อปูทางสู่บริการใหม่ “LINE MAN Health”",
-    "ประเภท: ข่าวอุตสาหกรรม.",
-    "หัวข้อ: ประเทศไทยและเอเชีย กฎระเบียบและการอนุมัติ",
-    "ที่มา: springnews, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Launching LINE MAN Health, consult with doctors and pharmacists online. Aiming to deliver medicine to homes in all 77 provinces.",
-    "ช่วงเวลานี้การแข่งขันถัดไปของแพลตฟอร์มเดลิเวอรีไม่ได้หยุดอยู่แค่เรื่องปากท้องอีกต่อไป เมื่อ LINE MAN Wongnai ประกาศเข้าสู่ตลาด สุขภาพดิจิทัล (Digital Health) อย่างเต็มรูปแบบ ด้วยการเข้าซื้อหุ้น 100% ใน Health at Work ธุรกิจการแพทย์ทางไกล (Telemedicine) ภายใต้เครือ Health at Home พร้อมดึงทีมผู้ร่วมก่อตั้งเข้ามาร่วมทัพเต็มตัว เพื่อปูทางสู่การเปิดตัวบริการใหม่ “LINE MAN Health”",
-    "Type: Industry news.",
-    "Topics: Thailand & Asia, Regulatory & approvals.",
-    "Source: springnews, 2026-12-19. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-21"
-  },
-  {
    "id": "fda-grants-first-authorizations-for-xylazine-detection-tests",
    "kind": "news",
    "date": "2026-12-19",
@@ -2367,41 +2082,6 @@
     "Topics: Cancer drugs, AI drug discovery.",
     "Published by Targeted Onc on 2026-12-19.",
     "Source: Targeted Onc, 2026-12-19. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-21"
-  },
-  {
-   "id": "zaynich-fda-approval-archives",
-   "kind": "news",
-   "date": "2026-12-19",
-   "added": "2026-12-20",
-   "added_time": "07:00",
-   "source": "Express Pharma",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6RWZOd2V2ZzdGUGZVajJ1d2NJTEpwaVctcUhhbFVWRXVQZjI0MUpuSTdTdi02cWc1Uzh2RWdPZ1VJdWpoMFFsalJ4elAwaFdLTjhyOTl3bDVNNW1sdTJjX1N1bjU?oc=5",
-   "title": "เอกสารสำคัญการอนุมัติของ Zaynich FDA",
-   "title_en": "Zaynich FDA approval Archives",
-   "key": "เอกสารสำคัญการอนุมัติของ Zaynich FDA",
-   "key_en": "Zaynich FDA approval Archives",
-   "tags": [
-    "asia",
-    "fda",
-    "reg"
-   ],
-   "points": [
-    "เอกสารสำคัญการอนุมัติของ Zaynich FDA",
-    "ประเภท: ข่าวอุตสาหกรรม.",
-    "หัวข้อ: ประเทศไทยและเอเชีย, FDA, กฎระเบียบและการอนุมัติ",
-    "เผยแพร่โดย Express Pharma เมื่อวันที่ 12-12-2569",
-    "ที่มา: Express Pharma, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Zaynich FDA approval Archives.",
-    "Type: Industry news.",
-    "Topics: Thailand & Asia, FDA, Regulatory & approvals.",
-    "Published by Express Pharma on 2026-12-19.",
-    "Source: Express Pharma, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt",
@@ -3289,41 +2969,6 @@
    "detail_try": "2026-12-21"
   },
   {
-   "id": "line-man-wongnai-acquires-health-at-work-to",
-   "kind": "news",
-   "date": "2026-12-18",
-   "added": "2026-12-19",
-   "added_time": "07:00",
-   "source": "BiztalkNEWS",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOWZUTXFFTWtRRGJnbGVDLWZLU185d2g0VThIdkpfLTJIYjA0MTlMWGxjbWt5R1JOck9oanFYdXZCaGFXRlV3SUN2dGVPUU5iX1hnRmFTdDlaeTJJWnlxbDV2RUJla2cwZS0wUzF3cnlseE1acEd0UzdHZHctbjFyVXpwV1MycG1rZTBZ?oc=5",
-   "title": "LINE MAN Wongnai ซื้อกิจการ Health at Work ลุยเปิดตัว LINE MAN Health รุกตลาดสุขภาพดิจิทัล 77 จังหวัด",
-   "title_en": "LINE MAN Wongnai acquires Health at Work to launch LINE MAN Health, penetrating the digital health market in 77 provinces.",
-   "key": "LINE MAN Wongnai ซื้อกิจการ Health at Work ลุยเปิดตัว LINE MAN Health รุกตลาดสุขภาพดิจิทัล 77 จังหวัด",
-   "key_en": "LINE MAN Wongnai acquires Health at Work to launch LINE MAN Health, penetrating the digital health market in 77 provinces.",
-   "tags": [
-    "asia",
-    "reg",
-    "deal"
-   ],
-   "points": [
-    "LINE MAN Wongnai เข้าซื้อกิจการ Health at Work เปิดตัว LINE MAN Health รุกตลาดสุขภาพดิจิทัลใน 77 จังหวัด..",
-    "ประเภท: ข่าวอุตสาหกรรม.",
-    "หัวข้อ: ประเทศไทยและเอเชีย, กฎข้อบังคับและการอนุมัติ, ข้อตกลง / การจัดหาเงินทุน",
-    "เผยแพร่โดย BiztalkNEWS เมื่อวันที่ 18 ธันวาคม 2026",
-    "ที่มา: BiztalkNEWS, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "LINE MAN Wongnai acquires Health at Work to launch LINE MAN Health, penetrating the digital health market in 77 provinces..",
-    "Type: Industry news.",
-    "Topics: Thailand & Asia, Regulatory & approvals, Deals / funding.",
-    "Published by BiztalkNEWS on 2026-12-18.",
-    "Source: BiztalkNEWS, 2026-12-18. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-21"
-  },
-  {
    "id": "everest-medicines-receives-the-us-fda-s-ind",
    "kind": "news",
    "date": "2026-12-18",
@@ -3411,7 +3056,6 @@
    "key": "FDA ของสหรัฐอเมริกาอนุมัติ Glemway ของ Novo Nordisk สำหรับการควบคุมน้ำหนักในระยะยาว",
    "key_en": "US FDA approves Novo Nordisk’s Glemway for long-term weight management",
    "tags": [
-    "asia",
     "fda",
     "reg"
    ],
@@ -3835,7 +3479,6 @@
    "key": "Novo ได้รับการอนุมัติจากสหรัฐอเมริกาสำหรับยาลดความอ้วน Glemway รุ่นต่อไป",
    "key_en": "Novo gets US approval for next-gen obesity drug Glemway",
    "tags": [
-    "asia",
     "glp1",
     "reg"
    ],
@@ -3846,33 +3489,6 @@
    "points_en": [
     "Novo gets US approval for next-gen obesity drug Glemway.",
     "Source: ETPharma, 2026-12-18. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "siam-terra-promotes-human-capital-turning-thailand-into",
-   "kind": "news",
-   "date": "2026-12-18",
-   "added": "2026-12-18",
-   "added_time": "16:00",
-   "source": "posttoday",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wNjhMODhnQkJTME9EUzItZkVDZExjNE9td1VQRzR3MENaMVJISG02US1MVEJKMjFmV0dERDdJQjdQdG4xc1B4MFR0d2x2dFZlZ01R?oc=5",
-   "title": "SIAM TERRA ชูทุนมนุษย์ ปั้นไทยเป็นฐานผลิตวัคซีนสัตว์อาเซียน",
-   "title_en": "SIAM TERRA promotes human capital, turning Thailand into an ASEAN animal vaccine production base.",
-   "key": "SIAM TERRA ชูทุนมนุษย์ ปั้นไทยเป็นฐานผลิตวัคซีนสัตว์อาเซียน",
-   "key_en": "SIAM TERRA promotes human capital, turning Thailand into an ASEAN animal vaccine production base.",
-   "tags": [
-    "asia",
-    "vaccine"
-   ],
-   "points": [
-    "SIAM TERRA ส่งเสริมทุนมนุษย์ เปลี่ยนไทยเป็นฐานการผลิตวัคซีนสัตว์ในอาเซียน..",
-    "ที่มา: โพสต์ทูเดย์, 2026-12-18. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "SIAM TERRA promotes human capital, turning Thailand into an ASEAN animal vaccine production base..",
-    "Source: posttoday, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -3901,43 +3517,6 @@
    ],
    "points_en": [
     "A biotech is doing something rare in the secretive world of drug development: admitting it used artificial intelligence to help write a key part of the FDA regulatory submission required to launch a clinical trial. ...",
-    "Source: Endpoints News, 2026-12-18. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "endpoints-at-jpm-how-we-re-defining-the",
-   "kind": "news",
-   "date": "2026-12-18",
-   "added": "2026-12-18",
-   "added_time": "16:00",
-   "source": "Endpoints News",
-   "url": "https://endpoints.news/endpoints-at-jpm-how-were-defining-the-biopharma-agenda-for-2027/",
-   "title": "จุดสิ้นสุดที่ JPM: เราจะกำหนดวาระด้านชีวเภสัชภัณฑ์สำหรับปี 2027 อย่างไร",
-   "title_en": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
-   "key": "หัวข้อหลักของงาน Endpoints News JPMorgan ในปีนี้ คือ ความสมดุลทางพลังงานที่เปลี่ยนแปลงไปของไบโอฟาร์มา",
-   "key_en": "This year’s theme for the Endpoints News JPMorgan event is biopharma’s changing balance of power.",
-   "tags": [
-    "ai",
-    "asia"
-   ],
-   "points": [
-    "หัวข้อหลักของงาน Endpoints News JPMorgan ในปีนี้ คือ ความสมดุลทางพลังงานที่เปลี่ยนแปลงไปของไบโอฟาร์มา",
-    "เรากำลังอยู่ในช่วงเวลาที่ศูนย์ดั้งเดิมของอุตสาหกรรมบางแห่ง ซึ่งรวมถึงบริษัทเก่าแก่ขนาดใหญ่และศูนย์กลางเทคโนโลยีชีวภาพระดับโลก อยู่ในภาวะซบเซาและถดถอย",
-    "บางคนกำลังเดิมพันครั้งใหญ่และพยายามพัฒนา",
-    "คนอื่นๆ กำลังจัดการตัวเองให้อยู่ในที่ที่เล็กที่สุดในโลก",
-    "มหาอำนาจอื่นๆ เช่น เทคโนโลยีชีวภาพในเซี่ยงไฮ้, ยักษ์ใหญ่ด้าน AI, กลุ่มผู้บริหารระดับกลางที่มีความทะเยอทะยานระดับใหม่ - ล้วนแต่มีอำนาจเหนือกว่า",
-    "หนึ่งในนั้นอาจกลายเป็นบริษัทข้ามชาติรายใหญ่รายถัดไป",
-    "ที่มา: Endpoints News, 18-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "This year’s theme for the Endpoints News JPMorgan event is biopharma’s changing balance of power.",
-    "We’re at a moment when some of the industry’s traditional centers — including large legacy companies as well as global biotech hubs — are in stagnation and decline.",
-    "Some are making big bets and trying to evolve.",
-    "Others are managing themselves to a lesser place in the world.",
-    "Other powers — Shanghai biotechs, the AI giants, a new class of ambitious midcaps — are ascendant.",
-    "One of them might become the next major multinational company.",
     "Source: Endpoints News, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
@@ -4113,7 +3692,6 @@
    "key": "Fairmount Biotech SPAC เสนอขายหุ้น IPO มูลค่า 75 ล้านดอลลาร์ โดยไม่มีผู้สนับสนุนสนับสนุน",
    "key_en": "Fairmount Biotech SPAC Prices $75 Million IPO With No Sponsor Promote",
    "tags": [
-    "asia",
     "deal"
    ],
    "points": [
@@ -4140,7 +3718,6 @@
    "key": "Made Scientific ทุ่มเงินประมาณ 24 ล้านดอลลาร์ให้กับวิทยาเขต Princeton Cell Therapy",
    "key_en": "Made Scientific Commits About $24 Million to Princeton Cell Therapy Campus",
    "tags": [
-    "asia",
     "cgt"
    ],
    "points": [
@@ -4313,33 +3890,6 @@
    "points_en": [
     "Guidance: Medical devices: list of UK approved bodies.",
     "Source: MHRA, 2026-12-17. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "scivision-biotech-secures-china-nmpa-approval-for-lidocaine",
-   "kind": "news",
-   "date": "2026-12-17",
-   "added": "2026-12-18",
-   "added_time": "07:00",
-   "source": "全球醫療採購網",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMHZiQVRSZUF2aW1FZGtwNEZXeGxrNG04enJ3NlJNZEl2TVlaeGlhcm0tUXJJNFhLa1RUd1h2SmVpWGRjbUZTM3NleFM4RTdnTGdzVkZ1YmdpRk5PNGV1Z0tVYVpjb2ZJaE9fOFNzOHFPQ1JKRGl1OHFpLURWTGZsX0pCbXQza0pTa0tjTTdibGZMX3lBQXVOZ202X0o2LWdodTk5MXdHNFdtZ3NVOEpRZTNBY1RZSGZW?oc=5",
-   "title": "SciVision Biotech ได้รับการอนุมัติ NMPA ของจีนสำหรับฟิลเลอร์ผิวหนังที่มีกรดไฮยาลูโรนิกที่มีส่วนผสมของ Lidocaine",
-   "title_en": "SciVision Biotech Secures China NMPA Approval for Lidocaine-Containing Hyaluronic Acid Dermal Filler",
-   "key": "SciVision Biotech ได้รับการอนุมัติ NMPA ของจีนสำหรับฟิลเลอร์ผิวหนังที่มีกรดไฮยาลูโรนิกที่มีส่วนผสมของ Lidocaine",
-   "key_en": "SciVision Biotech Secures China NMPA Approval for Lidocaine-Containing Hyaluronic Acid Dermal Filler",
-   "tags": [
-    "asia",
-    "reg"
-   ],
-   "points": [
-    "SciVision Biotech ได้รับการอนุมัติ NMPA ของจีนสำหรับฟิลเลอร์ผิวหนังที่มีกรดไฮยาลูโรนิกที่มีส่วนผสมของ Lidocaine",
-    "ที่มา: 全球醫療採購網, 17-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "SciVision Biotech Secures China NMPA Approval for Lidocaine-Containing Hyaluronic Acid Dermal Filler.",
-    "Source: 全球醫療採購網, 2026-12-17. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -4907,7 +4457,6 @@
    "key": "ครั้งแรกในสหรัฐฯ! FDA อนุมัติ Galleri คัดกรองมะเร็งพร้อมกันหลายสิบชนิด แม้ตรวจพบเพียง 1 ใน 3",
    "key_en": "First time in the US! FDA approves Galleri to screen dozens of cancer types simultaneously Even though only 1 in 3 was detected",
    "tags": [
-    "asia",
     "reg",
     "fda",
     "onc"
@@ -5459,7 +5008,6 @@
    "key": "ยา Kondaya ของ Novartis ได้รับการอนุมัติจาก FDA เพื่อรักษาSjögrenในผู้ใหญ่",
    "key_en": "Novartis' Khondaya drug gets FDA approval to treat Sjögren's in adults",
    "tags": [
-    "asia",
     "autoimmune",
     "fda",
     "reg"
@@ -5499,34 +5047,6 @@
    "points_en": [
     "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India.",
     "Source: Express Pharma, 2026-12-16. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "japan-cell-therapy-market-global-market-to-reach",
-   "kind": "news",
-   "date": "2026-12-16",
-   "added": "2026-12-17",
-   "added_time": "16:00",
-   "source": "openPR.com",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV3BTZlFuaW9oQjNZZnhGUl9RT3V2cF9TTmNVMW5fam51NjhwWjFFRFl6dC1IQXY3SXVicy1GcDBJVHFWZUVDd0NZa2NDaVk2NHp2UWVNcnJzTEdOLWpZUlQ4LTVBQnhEQzI2d1dVdE5BaE1HMnRqclFhRDc3VWJZbVREaFJlcWhodERudHR3djdGZ25hSTRtQVZB?oc=5",
-   "title": "ตลาดเซลล์บำบัดในญี่ปุ่น | ตลาดโลกจะแตะ 48.98 เหรียญสหรัฐ",
-   "title_en": "Japan Cell Therapy Market | Global Market to Reach USD 48.98",
-   "key": "ตลาดเซลล์บำบัดในญี่ปุ่น | ตลาดโลกจะแตะ 48.98 เหรียญสหรัฐ",
-   "key_en": "Japan Cell Therapy Market | Global Market to Reach USD 48.98",
-   "tags": [
-    "asia",
-    "reg",
-    "cgt"
-   ],
-   "points": [
-    "ตลาดเซลล์บำบัดในญี่ปุ่น | ตลาดโลกจะแตะ 48.98 เหรียญสหรัฐ",
-    "ที่มา: openPR.com, 16-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Japan Cell Therapy Market | Global Market to Reach USD 48.98.",
-    "Source: openPR.com, 2026-12-16. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -7578,34 +7098,6 @@
    "tr": "mt"
   },
   {
-   "id": "datam-intelligence-launches-mesenchymal-stem-cells-market-report",
-   "kind": "news",
-   "date": "2026-12-14",
-   "added": "2026-12-15",
-   "added_time": "16:00",
-   "source": "Thailand Business News",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQb0ZfRGlUTGYtZ2xFU05GUlZTVjRzcnZfMVVuSUtNQjdoMFZOd2lzZjVhUjFtMHV5b3pNUnZIc3Z1R0puYkYxcjNZRlJfM20yeDVmeTg0Um5fbWltR3B3UjJRSmZmLWdvOG1CS05aY0VHRGltdm5oYncyUlFqUzNoeEdPYTJvSkhMUHdZSlVOWm8zXzJqbm10TFhMR1JlRDVxaXJVcEVSbUJIMDdhcFQtUTJ2UnlQMm9XVURTaGVjME5PTWplVnlvSVYzMzNCQlJ6ajVQdDFmM0hqUEg1X2FaV3JFWGl5VmhWczVybzU3R3phWkJnRU1nQTRFUVJKRXhqUkRJUkpzbzZlaUNKRVNCbFMtelViby1FclVFZ204YmlSaGc?oc=5",
-   "title": "DataM Intelligence เปิดตัวรายงานตลาดเซลล์ต้นกำเนิดมีเซนไคมัล ที่มุ่งเน้นการค้า การผลิต และแพลตฟอร์มการบำบัดด้วยเซลล์เจเนอเรชันใหม่",
-   "title_en": "DataM Intelligence Launches Mesenchymal Stem Cells Market Report Focused on Commercialization, Manufacturing and Next-Generation Cell Therapy Platforms",
-   "key": "DataM Intelligence เปิดตัวรายงานตลาดเซลล์ต้นกำเนิดมีเซนไคมัล ที่มุ่งเน้นการค้า การผลิต และแพลตฟอร์มการบำบัดด้วยเซลล์เจเนอเรชันใหม่",
-   "key_en": "DataM Intelligence Launches Mesenchymal Stem Cells Market Report Focused on Commercialization, Manufacturing and Next-Generation Cell Therapy Platforms",
-   "tags": [
-    "asia",
-    "cgt",
-    "mfg"
-   ],
-   "points": [
-    "DataM Intelligence เปิดตัวรายงานตลาดเซลล์ต้นกำเนิดมีเซนไคมัล ที่มุ่งเน้นการค้า การผลิต และแพลตฟอร์มการบำบัดด้วยเซลล์เจเนอเรชั่นถัดไป",
-    "ที่มา: ข่าวธุรกิจประเทศไทย, 2569-12-57 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "DataM Intelligence Launches Mesenchymal Stem Cells Market Report Focused on Commercialization, Manufacturing and Next-Generation Cell Therapy Platforms.",
-    "Source: Thailand Business News, 2026-12-14. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
    "id": "from-first-patients-to-commercial-scale-a-car",
    "kind": "trial",
    "date": "2026-12-14",
@@ -7713,44 +7205,6 @@
    "points_en": [
     "The deal comes with $20 million to start, and Chugai will ...",
     "Source: Endpoints News, 2026-12-14. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "stat-from-two-investors-a-look-at-the",
-   "kind": "news",
-   "date": "2026-12-14",
-   "added": "2026-12-15",
-   "added_time": "07:00",
-   "source": "STAT",
-   "url": "https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/?utm_campaign=rss",
-   "title": "STAT+: จากนักลงทุน 2 ราย มองอนาคตของข้อมูลทางการแพทย์",
-   "title_en": "STAT+: From two investors, a look at the future of medical data",
-   "key": "“จากมุมมองของเรา นี่คือช่วงเวลา” Amy Abernethy กล่าว",
-   "key_en": "“From our perspective, this is the moment,” Amy Abernethy says.",
-   "tags": [
-    "fda",
-    "reg",
-    "asia"
-   ],
-   "points": [
-    "“จากมุมมองของเรา นี่คือช่วงเวลา” Amy Abernethy กล่าว",
-    "Abernethy พูดคุยกันมานานหลายทศวรรษว่าอุปสรรคที่ใหญ่ที่สุดสำหรับนวัตกรรมทางการแพทย์คือการสร้างหลักฐานว่าอะไรได้ผลและอะไรไม่ได้ผล",
-    "เธอเป็นผู้ร่วมก่อตั้ง Highlander Health ซึ่งเป็นสถาบันและบริษัทการลงทุนที่มีจุดมุ่งหมายเพื่อสร้างระบบหลักฐานทางการแพทย์แห่งอนาคต",
-    "ก่อนหน้านี้เธอเป็นผู้บริหารระดับสูงของ Verily เจ้าหน้าที่ของ FDA และเป็นผู้บริหารของ Flatiron Health",
-    "มีหลายสิ่งที่กำลังเปลี่ยนแปลงวิธีที่อุตสาหกรรมพิจารณาหลักฐานทางการแพทย์",
-    "การหาวิธีดำเนินการทดลองทางคลินิกให้ดีขึ้น เร็วขึ้น และถูกลง ถือเป็นประเด็นสำคัญประการหนึ่งสำหรับทุกคนที่พยายามทำให้การพัฒนายาของสหรัฐฯ สามารถแข่งขันกับจีนได้",
-    "ที่มา: สถิติ, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "“From our perspective, this is the moment,” Amy Abernethy says.",
-    "Abernethy has been talking for decades about how the biggest hurdle for medical innovation is generating evidence about what works and what doesn’t.",
-    "She is the co-founder of Highlander Health, an institute and investment firm that aims to build the medical data evidence systems of the future.",
-    "Previously she was a top executive at Verily, an official at the FDA, and an executive at Flatiron Health.",
-    "A lot is happening that is changing the way the industry is looking at medical evidence.",
-    "Figuring out how to run better, faster, and cheaper clinical trials is suddenly one of the top issues for anyone trying to keep U.S. drug development competitive with China.",
-    "Source: STAT, 2026-12-14. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -7968,32 +7422,6 @@
     "\"lupus\" ในข่าวนี้น่าจะหมายถึง systemic lupus erythematosus (SLE) หรือ lupus nephritis ต้นฉบับไม่ได้ระบุชนิด"
    ],
    "tr": "claude"
-  },
-  {
-   "id": "hong-kong-stock-market-update-genscript-biotech-01548",
-   "kind": "news",
-   "date": "2026-12-14",
-   "added": "2026-12-14",
-   "added_time": "16:00",
-   "source": "Moomoo",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZnVObzBUc2RsQ0NDVmh5d2M0Qlg1UnpaRlVaaVNmQnFldGFsQ3YwR2Y3a2VwMm4xTnpSUk8yWE1neEhaNk14M1RqNXhmUEU3d0JmNmd0ZS1Ld1dTRTkwOUVnYXQ1UXZnWnBCVy13SzhpbnRQVFhkYVJ3WUtwcDdrQ0w4NlRzZlVuVUlhUVgtRkkzTW1KM3NnaEZVWFdkTzFjNTVhMHBXVzB5ajJ5?oc=5",
-   "title": "อัพเดทตลาดหุ้นฮ่องกง | GenScript Biotech (01548) เพิ่มขึ้นมากกว่า 7% ขณะที่การค้นพบยาด้วย AI เร่งตัวขึ้น; บริษัทยังคงเสริมสร้างการทำงานร่วมกันในการทดลองที่ขับเคลื่อนด้วย AI อย่างต่อเนื่อง",
-   "title_en": "Hong Kong Stock Market Update | GenScript Biotech (01548) rises over 7% as AI drug discovery accelerates; company continues to strengthen AI-driven experimental synergy",
-   "key": "อัพเดทตลาดหุ้นฮ่องกง | GenScript Biotech (01548) เพิ่มขึ้นมากกว่า 7% ขณะที่การค้นพบยาด้วย AI เร่งตัวขึ้น; บริษัทยังคงเสริมสร้างการทำงานร่วมกันในการทดลองที่ขับเคลื่อนด้วย AI อย่างต่อเนื่อง",
-   "key_en": "Hong Kong Stock Market Update | GenScript Biotech (01548) rises over 7% as AI drug discovery accelerates; company continues to strengthen AI-driven experimental synergy",
-   "tags": [
-    "ai",
-    "asia"
-   ],
-   "points": [
-    "อัพเดทตลาดหุ้นฮ่องกง | GenScript Biotech (01548) เพิ่มขึ้นมากกว่า 7% ขณะที่การค้นพบยาด้วย AI เร่งตัวขึ้น; บริษัทยังคงเสริมสร้างการทำงานร่วมกันในการทดลองที่ขับเคลื่อนด้วย AI ต่อไป",
-    "ที่มา: มูมู, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Hong Kong Stock Market Update | GenScript Biotech (01548) rises over 7% as AI drug discovery accelerates; company continues to strengthen AI-driven experimental synergy.",
-    "Source: Moomoo, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
   },
   {
    "id": "sam-chun-dang-pharm-pushes-global-patents-for",
@@ -8619,33 +8047,6 @@
    "points_en": [
     "The T Cells Responded. Why Did the mRNA Cancer Vaccine Trial Fail?.",
     "Source: Howl.Link, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "celltrion-rises-27-as-south-korea-s-kospi",
-   "kind": "news",
-   "date": "2026-12-14",
-   "added": "2026-12-14",
-   "added_time": "16:00",
-   "source": "매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qR1ZvaWo4VGllS3hycU1MRjZuVmJRSXo0Y0JwQmhsb3NINGZqOFBLMWZmMkI4VTRsN1JpN1NYUWNVR1J5VzhWMy1lQ1E1M2M?oc=5",
-   "title": "Celltrion เพิ่มขึ้น 27% ขณะที่ KOSPI ของเกาหลีใต้ร่วงลง 37% สัดส่วนการถือหุ้นจากต่างประเทศพุ่งสูงหลังการควบรวมกิจการ",
-   "title_en": "Celltrion Rises 27% as South Korea's KOSPI Falls 37%, Foreign Stake Hits Post-Merger High",
-   "key": "Celltrion เพิ่มขึ้น 27% ขณะที่ KOSPI ของเกาหลีใต้ร่วงลง 37% สัดส่วนการถือหุ้นจากต่างประเทศพุ่งสูงหลังการควบรวมกิจการ",
-   "key_en": "Celltrion Rises 27% as South Korea's KOSPI Falls 37%, Foreign Stake Hits Post-Merger High",
-   "tags": [
-    "biosim",
-    "asia",
-    "deal"
-   ],
-   "points": [
-    "Celltrion เพิ่มขึ้น 27% ในขณะที่ KOSPI ของเกาหลีใต้ร่วงลง 37% สัดส่วนการถือหุ้นจากต่างประเทศพุ่งสูงหลังการควบรวมกิจการ",
-    "ที่มา: 매일경제, 2026-12-14. สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Celltrion Rises 27% as South Korea's KOSPI Falls 37%, Foreign Stake Hits Post-Merger High.",
-    "Source: 매일경제, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
@@ -10686,32 +10087,6 @@
    "auto": true
   },
   {
-   "id": "japanese-pickle-waste-has-probiotic-effects-on-broiler",
-   "kind": "news",
-   "date": "2026-12-11",
-   "added": "2026-12-14",
-   "added_time": "16:00",
-   "source": "Phys.org",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ0g2bFRJa21zc01Qc0lBdUcwTkdrUGNXY041WWswTDdKVmlOS0dibWlIbzVaVkRWMml3eW1nbDVRNERHZnBtSE9VZTFiQ1E0ZDVEUldxbFZOdE1jYXMzcUtkcEl4d1ZSU3FNZnpHODZVMVREWE51SG9JLVRBOVdGZU93?oc=5",
-   "title": "ของเสียของดองจากญี่ปุ่นมีผลโปรไบโอติกต่อลูกไก่เนื้อ",
-   "title_en": "Japanese pickle waste has probiotic effects on broiler chicks",
-   "key": "ของเสียของดองจากญี่ปุ่นมีผลโปรไบโอติกต่อลูกไก่เนื้อ",
-   "key_en": "Japanese pickle waste has probiotic effects on broiler chicks",
-   "tags": [
-    "probio",
-    "asia"
-   ],
-   "points": [
-    "ของเสียของดองจากญี่ปุ่นมีผลโปรไบโอติกต่อลูกไก่เนื้อ",
-    "ที่มา: Phys.org, 11-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Japanese pickle waste has probiotic effects on broiler chicks.",
-    "Source: Phys.org, 2026-12-11. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
    "id": "can-an-oral-btk-inhibitor-control-lymphoma-in",
    "kind": "news",
    "date": "2026-12-11",
@@ -11846,7 +11221,6 @@
    "key": "การถกเถียงที่สร้างความแตกแยกตลอดทั้งปีว่าสหรัฐฯ ควรจำกัดข้อตกลงกับบริษัทเทคโนโลยีชีวภาพของจีนหรือไม่ จบลงด้วยกระแสการต่อต้านจากบริษัทยา กลุ่มการค้า และนักลงทุนต่อแผนของฝ่ายบริหารของทรัมป์",
    "key_en": "A divisive, yearlong debate over whether the US should restrict deals with Chinese biotech companies culminated in a wave of public pushback from pharmaceutical companies, trade groups and investors to the Trump administration's plans.",
    "tags": [
-    "asia",
     "lifesci"
    ],
    "points": [
@@ -12073,7 +11447,6 @@
    "key": "บริษัทกำลังตัดทอนการวิจัยทางคลินิกประมาณหนึ่งในห้า และจะไม่ดำเนินการลงทุนใหม่ในโรคทางสมองทั่วไป และวางแผนที่จะเร่งการทำข้อตกลงในจีน ผู้บริหารกล่าวกับนักวิเคราะห์วอลล์สตรีทเมื่อวันพุธ",
    "key_en": "The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
    "tags": [
-    "asia",
     "lifesci"
    ],
    "points": [
