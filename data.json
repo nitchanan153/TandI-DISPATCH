@@ -11398,13 +11398,17 @@
     "ทีม UT Southwestern (Amyn Habib) ตีพิมพ์ใน Neuro-Oncology",
     "glioblastoma ราวครึ่งหนึ่งมียีน EGFR เกินจำนวน เมื่อกระตุ้น EGFR จะเปิดการทำงานของ STAT1 และดึง T cell เข้าเนื้องอก",
     "ให้ checkpoint inhibitor ร่วมกับ ligand ที่จับ EGFR ทำให้หนูรอดชีวิตนานขึ้นชัดเจน ในโมเดลที่ดื้อต่อการรักษาแต่ละแบบเดี่ยว ๆ",
-    "กลไกเดียวกันพบในเซลล์มะเร็งปอด เต้านม และกระเพาะปัสสาวะ แต่ยังไม่ได้ทดสอบในผู้ป่วย"
+    "กลไกเดียวกันพบในเซลล์มะเร็งปอด เต้านม และกระเพาะปัสสาวะ แต่ยังไม่ได้ทดสอบในผู้ป่วย",
+    "สวิตช์ STAT1 ทำงานเฉพาะในเซลล์ที่มี EGFR สูง ในหนูทำให้ T cell เข้าเนื้องอกมากขึ้น เนื้องอกโตช้าลง และรอดชีวิตนานขึ้น",
+    "เมื่อปิดยีน STAT1 ประโยชน์ด้านการรอดชีวิตของการรักษาร่วมหายไป ชี้ว่า STAT1 เป็นตัวเชื่อมสำคัญ"
    ],
    "points_en": [
     "UT Southwestern team (Amyn Habib), published in Neuro-Oncology",
     "About half of glioblastomas carry extra EGFR copies; activating EGFR switches on STAT1 and draws T cells into tumors",
     "Checkpoint inhibitor plus an EGFR-binding ligand clearly improved survival in a model resistant to either alone",
-    "The same pathway appeared in lung, breast and bladder cancer cells; not yet tested in patients"
+    "The same pathway appeared in lung, breast and bladder cancer cells; not yet tested in patients",
+    "The STAT1 switch only happened in cells with high EGFR; in mice it brought more T cells into tumors, slowed growth and extended survival",
+    "Knocking out STAT1 erased the survival gain from the combination, pointing to STAT1 as the key link"
    ],
    "added": "2026-12-08"
   },
@@ -11578,13 +11582,17 @@
     "RCSI ไอร์แลนด์ ร่วมกับ Queen’s University Belfast ตีพิมพ์ใน Molecular Therapy Oncology",
     "ใช้ peptide nanoparticle ที่ประกอบตัวเองห่อ mRNA ของโปรตีน Glypican 2 (GPC2) บนผิวเซลล์มะเร็ง",
     "ชะลอการเกิดเนื้องอก 10–11 วัน และลดขนาดเนื้องอก 70% ในหนู",
-    "เป็นงานพรีคลินิก ยังต้องพัฒนาต่อก่อนทดสอบในเด็ก"
+    "เป็นงานพรีคลินิก ยังต้องพัฒนาต่อก่อนทดสอบในเด็ก",
+    "นำโดย Olga Piskareva (RCSI) ทุนจาก Irish Research Council, HEA, Health Research Board และมูลนิธิ Conor Foley",
+    "neuroblastoma เป็นสาเหตุราว 15% ของการเสียชีวิตจากมะเร็งในเด็ก ไอร์แลนด์พบผู้ป่วยใหม่ 5–10 รายต่อปี"
    ],
    "points_en": [
     "RCSI with Queen’s University Belfast, in Molecular Therapy Oncology",
     "Self-assembling peptide nanoparticles carry mRNA for Glypican 2 (GPC2), a tumor surface protein",
     "Delayed tumor onset by 10–11 days and cut tumor size by 70% in mice",
-    "Preclinical only; human testing has not started"
+    "Preclinical only; human testing has not started",
+    "Led by Olga Piskareva (RCSI); funded by the Irish Research Council, HEA, Health Research Board and the Conor Foley foundation",
+    "Neuroblastoma causes about 15% of childhood cancer deaths; Ireland sees 5–10 new cases a year"
    ],
    "added": "2026-12-08"
   },
@@ -11650,13 +11658,17 @@
     "intismeran autogene เป็นวัคซีน mRNA เฉพาะบุคคลห่อใน lipid nanoparticle (LNP) พัฒนาร่วมกับ MSD",
     "CBER ร่วมกับ NIAID ตรวจสอบและเทียบวิธีวิเคราะห์ผลิตภัณฑ์ mRNA-LNP เพื่อหาวิธีที่ใช้อ้างอิงทางกฎระเบียบได้",
     "FDA ทบทวนกรอบความปลอดภัยและมาตรฐานควบคุมคุณภาพ และดูว่าแนวทางเดิมยังเหมาะกับ mRNA-LNP หรือไม่",
-    "ประเด็น CMC ของ mRNA จะมีผลโดยตรงต่อการพิจารณาวัคซีนมะเร็งตัวแรกของกลุ่มนี้"
+    "ประเด็น CMC ของ mRNA จะมีผลโดยตรงต่อการพิจารณาวัคซีนมะเร็งตัวแรกของกลุ่มนี้",
+    "Moderna และ MSD วางแผนยื่น intismeran ต่อ FDA ภายในสิ้นเดือน ธ.ค. 2026",
+    "FDA ระบุว่า mRNA รักษามะเร็งแบบเจาะจงต่างจากวัคซีนที่ฉีดให้คนสุขภาพดีหลายล้านคน ขณะที่ RFK Jr. รัฐมนตรี HHS ถอยจาก mRNA สำหรับโรคทางเดินหายใจ"
    ],
    "points_en": [
     "Intismeran autogene is a personalized LNP-encapsulated mRNA vaccine co-developed with MSD",
     "CBER and NIAID will independently validate and compare analytical methods for mRNA-LNP products",
     "FDA is reviewing safety frameworks and quality standards, and whether existing guidance fits mRNA-LNP products",
-    "mRNA CMC expectations will shape review of the first cancer vaccine in this class"
+    "mRNA CMC expectations will shape review of the first cancer vaccine in this class",
+    "Moderna and MSD plan to submit intismeran to FDA by the end of December 2026",
+    "FDA says a targeted mRNA cancer immunotherapy differs from a vaccine given to millions of healthy people; HHS head RFK Jr. has pulled back from respiratory mRNA"
    ],
    "added": "2026-12-08"
   },
@@ -11718,13 +11730,19 @@
     "ทีม Jiang Changtao มหาวิทยาลัยปักกิ่ง ตีพิมพ์คู่ใน Cell",
     "ทำแผนที่เส้นทางเมแทบอลิซึมของจุลินทรีย์ลำไส้ที่ป้องกัน MASH แล้วใช้เอนไซม์จากแบคทีเรียที่เพิ่งเพาะเลี้ยงได้ใหม่",
     "โพรไบโอติกเกาะตัวในลำไส้ ให้ครั้งเดียวลดไขมัน การอักเสบ และพังผืดในตับ",
-    "ยังเป็นงานในหนูเท่านั้น"
+    "ยังเป็นงานในหนูเท่านั้น",
+    "โมเลกุลสำคัญคือ stercobilinogen ที่แบคทีเรียลำไส้สร้างจาก bilirubin พบต่ำในผู้ป่วย MASLD/MASH และช่วยให้ Parabacteroides distasonis เติบโต",
+    "สายพันธุ์ MEc30-SBG คือ E. coli ที่ใส่เส้นทางเอนไซม์ 4 ขั้นเปลี่ยน bilirubin เป็น stercobilinogen ได้ผลในหนู MASH 2 โมเดล",
+    "บริบท: semaglutide และ resmetirom ได้รับอนุมัติในสหรัฐฯ แต่ตอบสนองเพียงราวหนึ่งในสามของผู้ป่วย"
    ],
    "points_en": [
     "Jiang Changtao’s team at Peking University, twin Cell studies",
     "Mapped a protective gut microbial pathway and used an enzyme from a newly cultured bacterium",
     "Gut-colonising strain; one dose reduced liver fat, inflammation and fibrosis",
-    "Mouse data only so far"
+    "Mouse data only so far",
+    "Key molecule: stercobilinogen, made by gut bacteria from bilirubin, is low in MASLD/MASH patients and feeds Parabacteroides distasonis",
+    "The strain, MEc30-SBG, is E. coli carrying a 4-step bilirubin-to-stercobilinogen pathway; worked in two mouse MASH models",
+    "Context: semaglutide and resmetirom are approved in the US but only about a third of patients respond"
    ],
    "added": "2026-12-08"
   },
@@ -11894,13 +11912,17 @@
     "VNX-101 ใช้ AAV ทางกระแสเลือดให้ร่างกายผลิต GP101 ซึ่งเป็น bispecific T-cell engager จับ CD19 และ CD3",
     "เป้าหมายคือมะเร็งเม็ดเลือด CD19+ ที่กลับเป็นซ้ำหรือดื้อยา เริ่มจาก ALL",
     "บริษัทระบุว่าเห็นโรคสงบลึกแบบ MRD-negative อย่างรวดเร็ว แต่ยังไม่เปิดตัวเลข",
-    "นำเสนอปากเปล่าที่ ASH วันที่ 12 ธ.ค. 2026 โดย Nicholas Short จาก MD Anderson"
+    "นำเสนอปากเปล่าที่ ASH วันที่ 12 ธ.ค. 2026 โดย Nicholas Short จาก MD Anderson",
+    "การทดลอง SENTRY-CD19 (NCT06533579) ระยะ 1/2 แบบเปิด เพิ่มขนาดยา บทคัดย่อ ASH หมายเลข 373",
+    "ได้สถานะ Fast Track, Orphan Drug และ Rare Pediatric Disease จาก FDA บริษัท Vironexis ตั้งอยู่ที่ San Diego"
    ],
    "points_en": [
     "VNX-101 uses systemic AAV to make the body produce GP101, a CD19×CD3 T-cell engager",
     "Targets relapsed/refractory CD19+ blood cancers, starting with ALL",
     "Company reports rapid, deep MRD-negative remissions but has not released numbers",
-    "Oral presentation at ASH on Dec 12, 2026, by Nicholas Short of MD Anderson"
+    "Oral presentation at ASH on Dec 12, 2026, by Nicholas Short of MD Anderson",
+    "Trial: SENTRY-CD19 (NCT06533579), Phase 1/2 open-label dose escalation; ASH publication number 373",
+    "Holds FDA Fast Track, Orphan Drug and Rare Pediatric Disease designations; Vironexis is based in San Diego"
    ],
    "added": "2026-12-08"
   },
@@ -11924,13 +11946,17 @@
     "RCT double-blind 3 ศูนย์ 102 ราย ผู้มี BMI ≥30 เริ่มโพรไบโอติก 2 สัปดาห์ก่อนเริ่ม semaglutide",
     "สายพันธุ์ B. lactis, L. reuteri, L. casei, L. rhamnosus",
     "อาการข้างเคียงทางเดินอาหาร 47.9% vs 36.2% (p=0.301) น้ำหนักลดเฉลี่ยไม่ต่างกัน",
-    "วิเคราะห์ post hoc พบลดน้ำหนัก ≥5% มากกว่า (62.5% vs 41.3%) แต่ต้องยืนยัน และงานนี้ยังไม่ผ่าน peer review"
+    "วิเคราะห์ post hoc พบลดน้ำหนัก ≥5% มากกว่า (62.5% vs 41.3%) แต่ต้องยืนยัน และงานนี้ยังไม่ผ่าน peer review",
+    "เริ่มรับจริง 98 จาก 102 ราย ให้โพรไบโอติกต่อเนื่องตลอดช่วงเพิ่มขนาด semaglutide 12 สัปดาห์",
+    "อาการทางเดินอาหารจากบันทึกประจำวันก็ไม่ต่างกัน (42.4% vs 38.8%) คะแนนความเจ็บปวด SF-36 ดีกว่าในกลุ่มโพรไบโอติก 3.4 คะแนน (p=0.033 แบบ nominal)"
    ],
    "points_en": [
     "Three-centre double-blind RCT, 102 adults with BMI ≥30; probiotic started 2 weeks before semaglutide",
     "Strains: B. lactis, L. reuteri, L. casei, L. rhamnosus",
     "GI adverse events 47.9% vs 36.2% (p=0.301); mean weight change did not differ",
-    "Post hoc ≥5% weight loss 62.5% vs 41.3% needs confirmation; preprint, not peer reviewed"
+    "Post hoc ≥5% weight loss 62.5% vs 41.3% needs confirmation; preprint, not peer reviewed",
+    "98 of 102 started treatment; probiotic continued through the 12-week semaglutide dose escalation",
+    "Diary-based GI events also did not differ (42.4% vs 38.8%); SF-36 bodily pain score favored probiotic by 3.4 points (nominal p=0.033)"
    ],
    "added": "2026-12-08"
   },
@@ -12062,13 +12088,17 @@
     "สายพันธุ์ Streptococcus salivarius ที่ผลิต Salivaricin 10 (lantibiotic) ให้เป็นอมยิ้มวันละ 2 ครั้ง",
     "RCT double-blind 46 ราย ที่ University of Toronto (NCT07256743) ให้หยุดดูแลช่องปาก 3 สัปดาห์เพื่อกระตุ้นเหงือกอักเสบ",
     "ผลหลัก: bleeding on probing ต่ำกว่ายาหลอกอย่างมีนัยสำคัญ ไม่มีผลข้างเคียงร้ายแรง แต่ยังไม่เปิดตัวเลข effect size",
-    "Stage 2 ดูการเกาะตัวในช่องปากและ microbiome คาดผล Q1 2027"
+    "Stage 2 ดูการเกาะตัวในช่องปากและ microbiome คาดผล Q1 2027",
+    "ดำเนินการที่คณะทันตแพทยศาสตร์ University of Toronto โดย Dr Michael Goldberg ภายใต้การอนุญาตของ Health Canada",
+    "ขั้นตอน: ดูแลช่องปากปกติ 2 สัปดาห์ หยุดดูแล 3 สัปดาห์ แล้วฟื้นตัว 2 สัปดาห์"
    ],
    "points_en": [
     "Salivaricin 10-producing Streptococcus salivarius strain, given as lozenges twice daily",
     "Double-blind RCT, 46 adults, University of Toronto (NCT07256743), with 3 weeks of halted oral hygiene",
     "Primary endpoint: significantly lower bleeding on probing vs placebo; no serious AEs; effect sizes not disclosed",
-    "Stage 2 on oral colonization and microbiome reads out in Q1 2027"
+    "Stage 2 on oral colonization and microbiome reads out in Q1 2027",
+    "Run at the University of Toronto Faculty of Dentistry by Dr Michael Goldberg under Health Canada authorization",
+    "Schedule: 2 weeks normal hygiene, 3 weeks no hygiene, then 2 weeks recovery"
    ],
    "added": "2026-12-08"
   },
@@ -12202,13 +12232,17 @@
     "ทุนจาก USDA-NIFA 800,000 ดอลลาร์",
     "prebiotic จาก polysaccharide ของสาหร่ายผ่านกระบวนการไมโครเวฟแบบควบคุม",
     "ใช้ pasteurization ด้วยสนามไฟฟ้าเพื่อฆ่าเชื้อก่อโรคแต่คงโพรไบโอติกไว้",
-    "เป้าหมายคือให้เชื้อรอดผ่านกระเพาะไปถึงลำไส้ใหญ่"
+    "เป้าหมายคือให้เชื้อรอดผ่านกระเพาะไปถึงลำไส้ใหญ่",
+    "นำโดย Yangchao Luo (โภชนศาสตร์ UConn) ร่วมกับ Christopher Blesso, Zhenlei Xiao และ Fanbin Kong (University of Georgia)",
+    "ทดสอบการรอดในแบบจำลองทางเดินอาหาร 3 มิติของ UGA ผลิตภัณฑ์เป้าหมายคือแคปซูลไฮโดรเจลรวม prebiotic และ probiotic"
    ],
    "points_en": [
     "$800,000 from USDA-NIFA",
     "Prebiotics from seaweed polysaccharides via controlled microwave processing",
     "Electric-field pasteurization to kill pathogens while keeping probiotics alive",
-    "Goal: survive the stomach and reach the colon intact"
+    "Goal: survive the stomach and reach the colon intact",
+    "Led by Yangchao Luo (UConn nutritional sciences) with Christopher Blesso, Zhenlei Xiao and Fanbin Kong (University of Georgia)",
+    "Survival will be tested in UGA's 3D in-vitro digestion model; the end product is a capsule hydrogel combining pre- and probiotics"
    ],
    "added": "2026-12-08"
   },
@@ -12487,13 +12521,17 @@
     "Antwerp University Hospital ประเทศเบลเยียม ในการทดลอง ADDICT-pedGLIO (NCT04911621)",
     "วิเคราะห์เด็ก 10 รายที่เป็น high-grade glioma หรือ DMG เทียบกับผู้ใหญ่ 22 ราย ที่ผลิตวัคซีน DC electroporate WT1 mRNA",
     "ปริมาณเลือดที่ผ่านเครื่อง อัตราไหล และ monocyte ตั้งต้น สัมพันธ์กับผลผลิต CD14+",
-    "การทำ apheresis ซ้ำหลายรอบเพิ่มผลข้างเคียงและลดประสิทธิภาพ แนะนำใช้สายสวนหลอดเลือดดำส่วนกลางและเฝ้าระวังเกลือแร่"
+    "การทำ apheresis ซ้ำหลายรอบเพิ่มผลข้างเคียงและลดประสิทธิภาพ แนะนำใช้สายสวนหลอดเลือดดำส่วนกลางและเฝ้าระวังเกลือแร่",
+    "ผู้วิจัยเสนอให้มี monocyte ในเลือดอย่างน้อย 240/μL ก่อนทำ apheresis ในเด็ก",
+    "ตีพิมพ์ใน Journal of Clinical Apheresis (ธ.ค. 2026, 41(6): e70214)"
    ],
    "points_en": [
     "Antwerp University Hospital, Belgium, within the ADDICT-pedGLIO trial (NCT04911621)",
     "10 children with high-grade glioma or DMG compared with 22 adults; WT1 mRNA-electroporated DC vaccines",
     "Processed blood volume, flow rate and baseline monocytes correlated with CD14+ yield",
-    "Repeated processing raised adverse events and lowered efficiency; central lines and electrolyte monitoring advised"
+    "Repeated processing raised adverse events and lowered efficiency; central lines and electrolyte monitoring advised",
+    "Authors suggest a peripheral monocyte count of at least 240/μL before apheresis in children",
+    "Published in Journal of Clinical Apheresis (Dec 2026, 41(6): e70214)"
    ],
    "added": "2026-12-08"
   },

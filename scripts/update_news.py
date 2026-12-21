@@ -10,14 +10,18 @@ What it does:
 2. Keeps items that match the dashboard's topics, tags them by keyword rules,
    and guesses the kind (news / paper / trial / mfg).
 3. Skips duplicates (same id, url or a very similar title).
-4. Builds the key takeaway and detail bullets from the feed's own summary text
-   (and the article's meta description when the feed text is short).
+4. Builds the key takeaway and at least MIN_POINTS detail bullets from the feed's own
+   summary text. When that is short it also reads the article page (Google News links
+   are resolved to the publisher first) and, as a last resort, adds context bullets
+   (type, topics, region). Earlier items with too few bullets are filled in the same way,
+   BACKFILL_PER_RUN per run.
 5. Machine-translates the English text to Thai (free Google Translate endpoint,
    MyMemory as backup). If both fail, the Thai fields keep the English text.
 6. Keeps items for 90 days (dc/probio/patent 180): the last 30 days in data.json,
    older ones in archive.json. Prunes past calendar entries, adds the Friday weekly summary,
    and sets updated / updated_time so the Vercel cron sends the push alert.
 """
+import base64
 import datetime as dt
 import email.utils
 import html
@@ -43,6 +47,10 @@ PER_SOURCE = 4
 MAX_ITEMS = 3000  # safety cap only; retention is by age (see prune)
 RECENT_DAYS = 30  # items newer than this stay in data.json; older ones move to archive.json
 KEEP_DAYS = 90    # search window on the page (dc/probio/patent: 180)
+MIN_POINTS = int(os.environ.get("MIN_POINTS", "5"))  # detail bullets per item, source line included
+MAX_CONTENT = 7   # bullets taken from the source text (the source line is added after them)
+BACKFILL_PER_RUN = int(os.environ.get("BACKFILL_PER_RUN", "150"))  # earlier items given more bullets per run
+BACKFILL_SECONDS = int(os.environ.get("BACKFILL_SECONDS", "540"))  # ...and at most this long per run
 
 
 def gnews(q):
@@ -318,6 +326,121 @@ def meta_description(url):
             if len(t) > len(best):
                 best = t
     return best
+
+
+# ---------- more detail: publisher page text ----------
+def resolve_gnews(url):
+    """Google News RSS links open a redirect page; return the publisher's own URL (best effort)."""
+    m = re.search(r"news\.google\.com/(?:rss/)?articles/([A-Za-z0-9_-]+)", url)
+    if not m:
+        return url
+    gid = m.group(1)
+    try:  # older ids carry the URL inside the base64 id
+        raw = base64.urlsafe_b64decode(gid + "=" * (-len(gid) % 4))
+        u = re.search(rb"https?://[\x21-\x7e]+", raw)
+        if u and not raw.startswith(b"\x08\x13\"\xe0") and "news.google." not in u.group(0).decode():
+            return u.group(0).decode()
+    except Exception:
+        pass
+    try:  # newer ids: ask Google News for the target with the page's signature
+        page = get(f"https://news.google.com/rss/articles/{gid}", timeout=15).decode("utf-8", "ignore")
+        sg = re.search(r'data-n-a-sg="([^"]+)"', page)
+        ts = re.search(r'data-n-a-ts="([^"]+)"', page)
+        if not (sg and ts):
+            return url
+        inner = ('["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],'
+                 '"X","X",1,[1,1,1],1,1,null,0,0,null,0],"%s",%s,"%s"]' % (gid, ts.group(1), sg.group(1)))
+        body = urllib.parse.urlencode({"f.req": json.dumps([[["Fbv4je", inner]]])}).encode()
+        req = urllib.request.Request("https://news.google.com/_/DotsSplashUi/data/batchexecute", data=body, headers={
+            "User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            txt = r.read().decode("utf-8", "ignore")
+        arr = json.loads(txt.split("\n\n", 1)[1])
+        target = json.loads(arr[0][2])[1]
+        if isinstance(target, str) and target.startswith("http"):
+            return target
+    except Exception:
+        pass
+    return url
+
+
+BOILER_RX = re.compile(r"cookie|subscribe|sign up|sign in|log in|newsletter|copyright|©|all rights reserved|advertis|"
+                       r"click here|read more|follow us|share this|related (articles|stories|content)|javascript|"
+                       r"terms of (use|service)|privacy policy|this article (was|is) (originally|reproduced)|"
+                       r"forward-looking statements?|safe harbor|e-?mail:|tel\.?:|^photo|^image|getty images|"
+                       r"please (enable|disable)|your browser|free trial|paywall|premium content", re.I)
+
+
+def article_paragraphs(url):
+    """Paragraph text from a publisher page (main article body when marked up), boilerplate removed."""
+    try:
+        page = get(url, timeout=20)[:1500000].decode("utf-8", "ignore")
+    except Exception:
+        return []
+    page = re.sub(r"(?is)<(script|style|noscript|nav|footer|header|aside|figure|form|svg)\b.*?</\1>", " ", page)
+    m = re.search(r"(?is)<article\b.*?</article>", page)
+    body = m.group(0) if m and len(m.group(0)) > 1500 else page
+    out = []
+    for p in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", body):
+        t = clean(p)
+        if len(t) < 60 or len(t.split()) < 10 or BOILER_RX.search(t):
+            continue
+        if t not in out:
+            out.append(t)
+    return out[:25]
+
+
+def more_sentences(url, title, have):
+    """Extra sentences for an item from the publisher page, skipping ones already used or repeating the title."""
+    if "news.google." in url:
+        url = resolve_gnews(url)
+        if "news.google." in url:
+            return []
+    add = []
+    for para in article_paragraphs(url):
+        for s in sentences(para):
+            if len(s.split()) > 70 or similar(s, title) or any(similar(s, h) or s in h or h in s for h in have + add):
+                continue
+            add.append(s)
+            if len(have) + len(add) >= MAX_CONTENT:
+                return add
+    return add
+
+
+KIND_EN = {"news": "Industry news", "paper": "Published research", "trial": "Clinical trial", "mfg": "Manufacturing technology"}
+TAG_EN = {"car-t": "CAR-T / cell therapy", "dc": "Dendritic cell", "cgt": "Cell & gene therapy", "io": "Immunotherapy",
+          "probio": "Probiotic / microbiome", "glp1": "GLP-1 / obesity & metabolic", "ai": "AI drug discovery",
+          "autoimmune": "Autoimmune disease", "neuro": "Neurology", "vaccine": "Vaccines", "mab": "mAb / bispecific / ADC",
+          "modality": "New modalities", "fda": "FDA", "reg": "Regulatory & approvals", "biosim": "Biosimilars",
+          "patent": "Patents", "asia": "Thailand & Asia", "onc": "Cancer drugs", "deal": "Deals / funding",
+          "mfg": "Manufacturing", "lifesci": "Life sciences", "preprint": "Preprint"}
+REGION_EN = {"eu": "Europe", "cn": "China", "jpkr": "Japan / Korea", "in": "India", "th": "Thailand"}
+
+
+def detail_points(title, url, kind, tags, source, date, sents, facts=(), feed="", fetch=True):
+    """Detail bullets (English): source text first, then the page, then context; always ends with the source line."""
+    pts = []
+    for s in list(sents) + list(facts):
+        if s and not any(similar(s, h) for h in pts) and len(pts) < MAX_CONTENT:
+            pts.append(s)
+    # Fewer than MIN_POINTS source bullets: read the publisher page (up to MAX_CONTENT bullets in all).
+    if fetch and len(pts) < MIN_POINTS and not feed.startswith(("PubMed", "ClinicalTrials.gov")) and "pubmed." not in url:
+        pts += more_sentences(url, title, pts)
+    if not pts:
+        pts = [title.rstrip(".") + "."]
+    if "preprint" in tags:
+        pts.insert(0, PREPRINT_NOTE)
+    context = [f"Type: {KIND_EN.get(kind, 'News')}."]
+    topics = [TAG_EN[t] for t in tags if t in TAG_EN and t != "preprint"]
+    if topics:
+        context.append("Topics: " + ", ".join(topics) + ".")
+    if REGION.get(feed):
+        context.append(f"Region: {REGION_EN[REGION[feed]]}.")
+    context.append(f"Published by {source} on {date}.")
+    while len(pts) + 1 < MIN_POINTS and context:
+        pts.append(context.pop(0))
+    pts.append(f"Source: {source}, {date}. Summary taken from the source's own text; open the original for full details.")
+    return pts
 
 
 def norm_url(u):
@@ -635,11 +758,23 @@ def collect_ctgov(log, since):
                                    for p in (ps.get("designModule") or {}).get("phases", []))
                 conds = ", ".join(((ps.get("conditionsModule") or {}).get("conditions") or [])[:4])
                 summary = clean((ps.get("descriptionModule") or {}).get("briefSummary", ""))
+                design = ps.get("designModule") or {}
+                enrol = (design.get("enrollmentInfo") or {}).get("count")
+                arms = ps.get("armsInterventionsModule") or {}
+                ivs = ", ".join(f"{i.get('name')} ({i.get('type', '').replace('_', ' ').lower()})"
+                                for i in (arms.get("interventions") or [])[:4] if i.get("name"))
+                status = (stat.get("overallStatus") or "").replace("_", " ").lower()
+                facts = [x for x in (
+                    f"Interventions: {ivs}." if ivs else "",
+                    f"Planned enrolment: {enrol} participants." if enrol else "",
+                    f"Recruitment status: {status}." if status else "",
+                    f"Lead sponsor: {sponsor}." if sponsor else "",
+                    f"Conditions: {conds}." if conds else "") if x]
                 lead = f"New {phases + ' ' if phases else ''}study {nct} registered on ClinicalTrials.gov" + (f" by {sponsor}" if sponsor else "") + (f" in {conds}." if conds else ".")
                 desc = lead + " " + summary
                 cands.append({"title": title, "url": f"https://clinicaltrials.gov/study/{nct}", "desc": desc, "date": d,
                               "source": "ClinicalTrials.gov", "kind": "trial", "tags": tag_item(title + " " + desc, tags),
-                              "prio": 4, "feed": name, "title_th": ""})
+                              "prio": 4, "feed": name, "title_th": "", "facts": facts})
                 n += 1
             log["feeds"][name] = {"ok": True, "entries": len(studies), "kept": n}
         except Exception as e:
@@ -659,12 +794,8 @@ def build_item(c, today, slot, used_ids):
     key_en = (sents[0] if sents else c["title"])
     if len(key_en.split()) > 40:
         key_en = " ".join(key_en.split()[:40]).rstrip(",;:") + "…"
-    points_en = sents[:6]
-    if not points_en:
-        points_en = [c["title"] + "."]
-    if "preprint" in c["tags"]:
-        points_en.insert(0, PREPRINT_NOTE)
-    points_en.append(f"Source: {c['source']}, {c['date'].astimezone(BKK):%Y-%m-%d}. Summary taken from the source's own text; open the original for full details.")
+    points_en = detail_points(c["title"], c["url"], c["kind"], c["tags"], c["source"],
+                              f"{c['date'].astimezone(BKK):%Y-%m-%d}", sents, c.get("facts", []), c["feed"])
     base = slug(c["title"])
     iid, n = base, 2
     while iid in used_ids:
@@ -681,6 +812,27 @@ def build_item(c, today, slot, used_ids):
     }
     translate_item(item, c.get("title_th", ""))
     return item
+
+
+def enrich_item(item):
+    """Rebuild an earlier item's detail bullets so it has at least MIN_POINTS. Returns True if it changed."""
+    old = item.get("points_en") or []
+    sents = [p for p in old if p != PREPRINT_NOTE and not p.startswith("Source: ")]
+    pts = detail_points(item.get("title_en") or item.get("title", ""), item.get("url", ""), item.get("kind", "news"),
+                        item.get("tags", []), item.get("source", ""), item.get("date", ""), sents)
+    if len(pts) <= len(old):
+        return False
+    item["points_en"] = pts
+    r = claude_translate(item.get("title_en", ""), item.get("key_en", ""), pts)
+    if r:
+        title = item.get("title")
+        apply_translation(item, r)
+        if title:
+            item["title"] = title  # keep the existing Thai headline (Thai sources keep their own)
+    else:
+        item["points"] = [to_thai(p) for p in pts]
+        item["tr"] = "mt"
+    return True
 
 
 def prune(items, today):
@@ -808,6 +960,23 @@ def main():
             new.append(build_item(c, today, slot, used_ids))
         except Exception as e:
             log.setdefault("errors", []).append(f"{c['url']}: {e}"[:200])
+
+    # Give earlier items with too few detail bullets more detail (publisher page, then context), newest first.
+    thin = [i for i in items if i.get("auto") and len(i.get("points_en") or []) < MIN_POINTS and not i.get("detail_try")]
+    thin.sort(key=lambda i: (i.get("date", ""), i.get("added", "")), reverse=True)
+    filled, t0, tried = 0, time.time(), 0
+    for i in thin[:BACKFILL_PER_RUN]:
+        if time.time() - t0 > BACKFILL_SECONDS:
+            break
+        tried += 1
+        try:
+            if enrich_item(i):
+                filled += 1
+        except Exception as e:
+            log.setdefault("errors", []).append(f"backfill {i.get('id')}: {e}"[:200])
+        i["detail_try"] = today
+    log["backfilled"] = filled
+    log["thin_left"] = len(thin) - tried
 
     # Re-translate earlier machine-translated items with the specialist rules, newest first.
     if ANTHROPIC_KEY:

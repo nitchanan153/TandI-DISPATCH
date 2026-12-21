@@ -23,7 +23,7 @@ A bilingual (Thai/English) dashboard of biopharma news, published research and c
 - Topic tabs: regulatory & approvals (FDA, EMA, Thai FDA, CMC), biosimilars & patent expiries, new modalities, Thailand & Asia
 - Save items to read later (stored in your browser)
 - Summary button next to the alerts bell: today, this week, this month or a custom date range, with the Friday editor summary and an optional Claude-written summary
-- One-line key takeaway per item, with details on demand
+- One-line key takeaway per item, with at least 5 detail bullets on demand
 - Pop-up alert for items added since your last visit
 - Watch calendar (PDUFA dates and conferences such as ASCO, AACR, ESMO, ASH, BIO) with source links
 - Keyword search, category filters, Thai/English switch
