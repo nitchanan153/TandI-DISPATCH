@@ -1,7 +1,418 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "next_update": "2026-12-21",
  "items": [
+  {
+   "id": "fda-indicates-official-actions-at-cohance-api-plant",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVzBqdzNmd3NoSVY3ZHV4ZE5WWDNNX3BqYU9uc1llYnJ1NTRPcGJpOVFoVEZsdmVZNkpnb3FEZE1KaUwxX1JWb2NZNl9pOTFRRzlTZ3V2TVNUWWk5MkNvVTBaSUYtemRUbk5sekdwNTdGb0dnT2dFVHJWdDRJd0U0VGgybGswTDVqZVVZcXI1Vi1IQ2ZpeUUyYzQweTNJNFVDY3FkejA2eHRqVF9ZTTZSZHRKS241dl8xVnItcjEtZzFhdUpx0gHKAUFVX3lxTE9mQUx4SmdjRG54SnFtcGV6RGNjcFRmYnF3QzBNNm04UWpSd0FCUlh2MG1pbnk1NEk3THlnX2c0R3FTcWxsdHYxNWVtVUZXRzRmTTZTeFE1cUNuWWZGRU5BTGVseHdXNGoyZUgzazdSTnlBdzkxMXpVeWtEMTdxM3NzYUdpUHh0eGVGRDVfRG93SWZVb1RTclFNUmRhbWdEZTBGV1psYXpzaDFyYkExQ0JhTTFyOURDdWhZM0d6NzM5NUdOMGNrQzBITVE?oc=5",
+   "title": "FDA indicates official actions at Cohance API plant",
+   "title_en": "FDA indicates official actions at Cohance API plant",
+   "key": "FDA indicates official actions at Cohance API plant",
+   "key_en": "FDA indicates official actions at Cohance API plant",
+   "tags": [
+    "asia",
+    "fda",
+    "reg",
+    "mfg"
+   ],
+   "points": [
+    "FDA indicates official actions at Cohance API plant.",
+    "Source: ETPharma, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "FDA indicates official actions at Cohance API plant.",
+    "Source: ETPharma, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "us-fda-declines-to-approve-camurus-hormone-disorder",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd0xsLUIyUUcxekN3bl82aEtoSTduSm1TZUV6UTU5c09oT1ltdzdlcFdWbUlSNWlZMjlLTDcxQ05zLWt5bURReGc4MXVjOC1Qd2JqUG45QlpPdFNrWC00dVp2b2lyTGp2ZjktOC14QlU3SEgtc3pEdzI4d2cxWFA5ckc1aGdsSVRiRTF5STVzcTRnS3Zud1l4cW9KSm5TRWcyWHdyRjBZeWNQaVFtQnpsLWN6OTZFdzRzMXdITC0xZUNEeGFPay1mSFJlY3k2SmJ2UDFv0gHYAUFVX3lxTE1UaFBzd2xUZDRRRFdNd1ItVXVOS1REXzNVamJqU1NZSFU0YUIxTTFDT25veTlFLVg5eE9pRTlSTWZKV2NxNG03OWJoc2RqLUlFT1QzWGVSeDZtRjFMVWlSYWFDQzM2aDBXdkhROEtxM21uWFgzOXUxSEJJdl85Y1NHaGRHNnFYVXJSTHVOZTFha2ZUR1lqdTVNM0RXczE1NFNLRGtuZXlVZVdsbGRlTXdEam1SOHdhZlVSbWtpRzgxaXFyeHk4TGpGSUl1VlpjN252Z0dSSnlZbg?oc=5",
+   "title": "US FDA declines to approve Camurus' hormone disorder drug again",
+   "title_en": "US FDA declines to approve Camurus' hormone disorder drug again",
+   "key": "US FDA declines to approve Camurus' hormone disorder drug again",
+   "key_en": "US FDA declines to approve Camurus' hormone disorder drug again",
+   "tags": [
+    "asia",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "US FDA declines to approve Camurus' hormone disorder drug again.",
+    "Source: ETPharma, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "US FDA declines to approve Camurus' hormone disorder drug again.",
+    "Source: ETPharma, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "breast-cancer-vaccine-nanoparticles-still-face-translation-barriers",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUklRY00xVFRfUnBFdzBZUzVnUlpiVDBXQTduQzkzNUdSd1NzdWF6ZFJoZ1V4Y0UydkV2Nk1DakE3ZGJBUkFZaWhyUmtQMTVLQnE0ZThOaWFwaHNxM1FmWDZXY1lxVVoteU1nQWxtV2dwMUNUTWF0aW95RFJTQ1c4RUZPZV9zc19jal9tc3l0MXg4R1h0VGQw?oc=5",
+   "title": "Breast Cancer Vaccine Nanoparticles Still Face Translation Barriers",
+   "title_en": "Breast Cancer Vaccine Nanoparticles Still Face Translation Barriers",
+   "key": "Breast Cancer Vaccine Nanoparticles Still Face Translation Barriers",
+   "key_en": "Breast Cancer Vaccine Nanoparticles Still Face Translation Barriers",
+   "tags": [
+    "dc",
+    "io",
+    "vaccine",
+    "onc"
+   ],
+   "points": [
+    "Breast Cancer Vaccine Nanoparticles Still Face Translation Barriers.",
+    "Source: Bioengineer.org, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "Breast Cancer Vaccine Nanoparticles Still Face Translation Barriers.",
+    "Source: Bioengineer.org, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "jab-raises-hope-for-alzheimer-s-cure-after",
+   "kind": "trial",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "The Times",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnVGQXFlVWdMcnBpSjMwR09nMUFKMzJqRjRKNUdxNXdFV0hSd1lyQV9Dbmw3WjNNQVZSdlpxWXkxLUlTdDJKdm1EcWVLbU9kQWgwN3VDWWhTa3pfZFp0U2VxWW1PUURCREY0ZHFTQk80bWxfbk5QaVZPckNHaFVkZTgtcU1Jb0dSa3Jxa2R3MDNHTlExSzdZWmNiQnlqWmVCcUViQ1FvbWE?oc=5",
+   "title": "Jab raises hope for Alzheimer’s cure after early trial results",
+   "title_en": "Jab raises hope for Alzheimer’s cure after early trial results",
+   "key": "Jab raises hope for Alzheimer’s cure after early trial results",
+   "key_en": "Jab raises hope for Alzheimer’s cure after early trial results",
+   "tags": [
+    "neuro",
+    "deal"
+   ],
+   "points": [
+    "Jab raises hope for Alzheimer’s cure after early trial results.",
+    "Source: The Times, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "Jab raises hope for Alzheimer’s cure after early trial results.",
+    "Source: The Times, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "could-an-anticancer-drug-serve-as-a-new",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "Medical Xpress",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2t6YkhacmVqNTNUYmRaOWNseE9YZkwxRTJOdm1LMkE5cXc5bVN2TmpsdHJzLWRvQmJ4MHZVYlVYRXpMUHhQQVUxQWdwV21rcHhLejlTRGNuVGtyeEhITjM2SG85UmpDLWQ2UzJ5WjdrVUxTbU5QSElQRXE2N1UzOG1ocTZCejl5NHI1Qg?oc=5",
+   "title": "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link",
+   "title_en": "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link",
+   "key": "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link",
+   "key_en": "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link",
+   "tags": [
+    "neuro",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link.",
+    "Source: Medical Xpress, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link.",
+    "Source: Medical Xpress, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "ascletis-pharma-inc-starts-u-s-phase-i",
+   "kind": "trial",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzFObGhlNnNBcGEwcC1jQ1FZd2xiczh4Z0V2UFkyYXM5cC1zRFgzdXlQa0l3SF9PajRBLWJrX210aXdwT3Y5ajB4a2Y5VmR4R2JoNUU3YVEtWWRmWDA0SjlhRW9VejEycFBGUm1xRFRoOE1RUE1nU1FzN3pHbWpjVEpaQ3h3X3V3MVZiMzlZdzZQV2tITEI1QjA0a2dlaEUxT2RjZ0EwdzRLNzJjR3VjdjlnWkE3c1hUYnBYRi1ZWGxGemVJWVZ0Z3Jlell6UzRwYkFR?oc=5",
+   "title": "Ascletis Pharma Inc. Starts U.S. Phase I Study of Oral Obesity Drug Candidate",
+   "title_en": "Ascletis Pharma Inc. Starts U.S. Phase I Study of Oral Obesity Drug Candidate",
+   "key": "Ascletis Pharma Inc. Starts U.S. Phase I Study of Oral Obesity Drug Candidate",
+   "key_en": "Ascletis Pharma Inc. Starts U.S. Phase I Study of Oral Obesity Drug Candidate",
+   "tags": [
+    "glp1",
+    "research"
+   ],
+   "points": [
+    "Ascletis Pharma Inc. Starts U.S. Phase I Study of Oral Obesity Drug Candidate.",
+    "Source: TradingView, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "Ascletis Pharma Inc. Starts U.S. Phase I Study of Oral Obesity Drug Candidate.",
+    "Source: TradingView, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "huge-dementia-breakthrough-as-new-jab-offers-hope",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "Daily Express",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU3pGanE3UFFfRUxUV0phbXdOS1RtNmxxVi1Gd2JsVzM5OGZxdkVNY1paMzZZVzlUOXlGRkM5YnN1T2g1amlTOUVIb080dklLU0l4STNEZExjOXRBWF8xRmNTa3NoWllqcEhyR3cwY3BldWVseTVILVBORjhCSDlPX3V0M3prLWV0cXFPanNhWdIBlAFBVV95cUxPVTVDdXRVSTZMR2l2MmV3WlJUOVczNFk2RUJpY1RWV2stbGZiV1JlOUx4V1JpZXdteXF6Z0lLZHlia244RGxwd3FHc2syb1gtN3RPRDhpYzJsRWwzZS10a3k3dFN4dUQ0aHZfWW9pTF9WZjNXeWtUVjNmU2JqYkpfSjVJUkVHRWdpakZTZlY4YzRUSVFq?oc=5",
+   "title": "Huge dementia breakthrough as new jab offers hope for cure",
+   "title_en": "Huge dementia breakthrough as new jab offers hope for cure",
+   "key": "Huge dementia breakthrough as new jab offers hope for cure",
+   "key_en": "Huge dementia breakthrough as new jab offers hope for cure",
+   "tags": [
+    "neuro"
+   ],
+   "points": [
+    "Huge dementia breakthrough as new jab offers hope for cure.",
+    "Source: Daily Express, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "Huge dementia breakthrough as new jab offers hope for cure.",
+    "Source: Daily Express, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "finding-a-cure-is-really-hard-ai-drug",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0tCamliQ09ILVlJUDZrRktWajB3SElEM05jVTR0aUpZSUZpWU4yOGZuWW1CcGdQMUFxTHhkSjlnSE51cXRoU0hEMkhvenI3NklQdVJOQkpudjBsZnNDaGJOV3FiUlphOC16WnZmTVNQNXhMRU9WU3V6TU81Rm9KOVh1Zmhtdw?oc=5",
+   "title": "'Finding a cure is really hard': AI drug discovery pioneer pushes back claims that chronic diseases will soon be history",
+   "title_en": "'Finding a cure is really hard': AI drug discovery pioneer pushes back claims that chronic diseases will soon be history",
+   "key": "'Finding a cure is really hard': AI drug discovery pioneer pushes back claims that chronic diseases will soon be history",
+   "key_en": "'Finding a cure is really hard': AI drug discovery pioneer pushes back claims that chronic diseases will soon be history",
+   "tags": [
+    "ai",
+    "lifesci"
+   ],
+   "points": [
+    "'Finding a cure is really hard': AI drug discovery pioneer pushes back claims that chronic diseases will soon be history.",
+    "Source: Fortune, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "'Finding a cure is really hard': AI drug discovery pioneer pushes back claims that chronic diseases will soon be history.",
+    "Source: Fortune, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "new-data-2026-on-renting-buying-or-financing",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "GlobeNewswire",
+   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxObjU4RlBXUkFIYW1wMW55RzFpWlllMlAyYm9hanJMNWtlT1ByVDZrMEp0cWh1Q2hGLW1JcUNGZzZ0c2w3R0FubEtYcnBGaGlVWHRtNldwbktjREppUk9OalZoc2RWbWxXZ0N6RExxSDJTREp3XzdPV3l5X3RaUV9mdzZ0MmVmN3prcmVpc01XWnFOSGhzc2phb1BMbjFiNVZEdFFNZGtwdUtMYS0yRmFWTk5DN2trQmdWRjVsV3NEZTFvdmw3UTFla01YUWppdk1XeE1HbE41MW9pTHptWmR4Q3BRUDRnS21BYkgtWFRoTUZ3Q3NKYXlhVzBfT3FhaXpwTzhNQ3FuZWpKdnJIaFBnQ215SVZDS0NjeGRfakQ0QTE5Q3gyV0tob2pCTGRRTmlhbUNnVnQ3M0hzdEpta0RfZTJDSmxxQ0xUcWR3OFhSZ0t5UHRTZ1d0M0NFNWhRSVdUUGNfU1k1MDYyb3I5?oc=5",
+   "title": "New Data 2026 on Renting, Buying or Financing a Water Purifier in Delhi: Over 12 Months, Rentomojo's Nirapure UV+UF at ₹299 a Month and DriftGo RO at ₹399 Carry the Filters and Servicing Owners Pay For Separately",
+   "title_en": "New Data 2026 on Renting, Buying or Financing a Water Purifier in Delhi: Over 12 Months, Rentomojo's Nirapure UV+UF at ₹299 a Month and DriftGo RO at ₹399 Carry the Filters and Servicing Owners Pay For Separately",
+   "key": "New Data 2026 on Renting, Buying or Financing a Water Purifier in Delhi: Over 12 Months, Rentomojo's Nirapure UV+UF at ₹299 a Month and DriftGo RO at ₹399 Carry the Filters and Servicing Owners Pay For Separately",
+   "key_en": "New Data 2026 on Renting, Buying or Financing a Water Purifier in Delhi: Over 12 Months, Rentomojo's Nirapure UV+UF at ₹299 a Month and DriftGo RO at ₹399 Carry the Filters and Servicing Owners Pay For Separately",
+   "tags": [
+    "deal"
+   ],
+   "points": [
+    "New Data 2026 on Renting, Buying or Financing a Water Purifier in Delhi: Over 12 Months, Rentomojo's Nirapure UV+UF at ₹299 a Month and DriftGo RO at ₹399 Carry the Filters and Servicing Owners Pay For Separately.",
+    "Source: GlobeNewswire, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "New Data 2026 on Renting, Buying or Financing a Water Purifier in Delhi: Over 12 Months, Rentomojo's Nirapure UV+UF at ₹299 a Month and DriftGo RO at ₹399 Carry the Filters and Servicing Owners Pay For Separately.",
+    "Source: GlobeNewswire, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "microgel-coated-probiotics-delivering-pd-l1-bearing-vesicles",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "BioCentury",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX2M0R3FOcmlvUFVNUXhYbUM4MEpsblVybTJFOGRzOEFuSWxRS1IzUmFLUFBGQVBkbGV1ckdvdmkwSXJhNjRKLUpDM3NROGRtcXhuM1Nfc3NCSDVQdWtHYXZHS01ZOGxoOG50ZFIxd0xTRld0N21YeXhmVGdqU1pzdEh3WE9JR05na3R2b2ZydkswRXBxRkZ5M1pnRmkzOFFodmlVZThLMG9pQ2VGNy1yeHdaZTk3aW1DTDF0UVMzdnd3LUxiSE1XN2lnck1KOFlH?oc=5",
+   "title": "Microgel-coated probiotics delivering PD-L1-bearing vesicles for inflammatory bowel disease",
+   "title_en": "Microgel-coated probiotics delivering PD-L1-bearing vesicles for inflammatory bowel disease",
+   "key": "Microgel-coated probiotics delivering PD-L1-bearing vesicles for inflammatory bowel disease",
+   "key_en": "Microgel-coated probiotics delivering PD-L1-bearing vesicles for inflammatory bowel disease",
+   "tags": [
+    "asia",
+    "io",
+    "probio",
+    "autoimmune"
+   ],
+   "points": [
+    "Microgel-coated probiotics delivering PD-L1-bearing vesicles for inflammatory bowel disease.",
+    "Source: BioCentury, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "Microgel-coated probiotics delivering PD-L1-bearing vesicles for inflammatory bowel disease.",
+    "Source: BioCentury, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "how-oncologists-sequence-t-dxd-and-trop2-adcs",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "CancerNetwork",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN1Zab0lDcm5Kdm9XLU5uUnBWSHc3bGhjeGt4RVlCTy1OSm9VZ2hYcFF1dXM0OEZESEtiSUtSRWpyT0RoVlhERko3SkJLcXIycWhITm9wU0xfUVJMX0drQmgwOG15V3hBVUpJaTBvcjlXQTdpMHExSVFKUkVXTS02ckFjTUV6VnNpbUk4X09jMzlEbTE5RXRpa1VyQkJOb0tJRFhfNjdxU1UxZw?oc=5",
+   "title": "How Oncologists Sequence T-DXd and TROP2 ADCs in HER2-Low Breast Cancer",
+   "title_en": "How Oncologists Sequence T-DXd and TROP2 ADCs in HER2-Low Breast Cancer",
+   "key": "How Oncologists Sequence T-DXd and TROP2 ADCs in HER2-Low Breast Cancer",
+   "key_en": "How Oncologists Sequence T-DXd and TROP2 ADCs in HER2-Low Breast Cancer",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "How Oncologists Sequence T-DXd and TROP2 ADCs in HER2-Low Breast Cancer.",
+    "Source: CancerNetwork, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "How Oncologists Sequence T-DXd and TROP2 ADCs in HER2-Low Breast Cancer.",
+    "Source: CancerNetwork, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "mastering-latin-america-s-supply-chains-to-unlock",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "Fierce Pharma",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oZ1hZbHlzbF9mcmpHdXlXenhGX3paS2xxWGNPN3k3dzVHRmpsdU1KMC1TMjQyM0w4d09DOGRteUR5bFFrUlhQcWdoWEw5MmNKalZSTEpXVDc5eGdGVk0yV1lwZDcwR05jWEhZZm9Pa0pxaW8?oc=5",
+   "title": "\"Mastering Latin America's Supply Chains to Unlock a Clinical Trials Hotspot\"",
+   "title_en": "\"Mastering Latin America's Supply Chains to Unlock a Clinical Trials Hotspot\"",
+   "key": "\"Mastering Latin America's Supply Chains to Unlock a Clinical Trials Hotspot\"",
+   "key_en": "\"Mastering Latin America's Supply Chains to Unlock a Clinical Trials Hotspot\"",
+   "tags": [
+    "mfg"
+   ],
+   "points": [
+    "\"Mastering Latin America's Supply Chains to Unlock a Clinical Trials Hotspot\".",
+    "Source: Fierce Pharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "\"Mastering Latin America's Supply Chains to Unlock a Clinical Trials Hotspot\".",
+    "Source: Fierce Pharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-orders-new-warning-on-ozempic-wegovy-other",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUU0cTVTSjNxanJ4WkdyRWQyT050MGozbTdhdW1UR1N6aWxnS1ZpS1htVFdzcmtWSS1GLUoxeEoxVWZOU0J6TjRzSWdldWtOaFZvYVNlMTFDY0M0dFJ4MDAtTnZEbTJMcjEtZTlMalhDUWhnTGRYQmtlbzRCR3Q4Wkg2d1Z4aW9tMTF1bllVVGgydGVYY0lJUzJNUdIBoAFBVV95cUxPYTdaNm5iZ0kwc1FQWGp3VEhrQTNIWlBtVmxselFYTDRicXhZUGlQN1RBWHRWOWNVVkNMbGdnT1FoMWNyTmdraV9zRmtVaXJMdDhMZ21GMVFsTk5GVU83NVZncXRvbnN1b0V4LUJwY2JTbDlFcngxOW9RRlo3QnlxcjVDY0FYNnZPYWk2VVUwMTFYT1dEb3dYeWY2ajhuV2U2?oc=5",
+   "title": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition - ABC News",
+   "title_en": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition - ABC News",
+   "key": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition - ABC News",
+   "key_en": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition - ABC News",
+   "tags": [
+    "glp1",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition - ABC News.",
+    "Source: ABC News - Breaking News, Latest News and Videos, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition - ABC News.",
+    "Source: ABC News - Breaking News, Latest News and Videos, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "when-spike-protein-won-t-go-away-long",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "TrialSite News",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQalQzMVV0TGpySm1jYndHejB1R0kxd2xXaWp5eWhQZmtvQ0M5eXdSci0yYnZQYzV5RDJqbE1qVklQbnB5NkpTUms5WkZHeGZ6ZlU2NFk0WFNFQXV5d1F5VEpGU3g3Q3pCVmdaYkdkeDloekgzamJiZ3ROUW5XNlE5amJjeHh2QjBIZjZ2X092MjFFU1kwTjZRMVJxOU9VdWp6aTR1MVN0QUJzZVZJdDZHUkI2ajdEQ1RpQ2d4NFBBRjRmUkUxTmtCZGhfVzV1SVFWeTFoQV9IQWEyYnhJeXNkVUNBMlNtOW1MM2loQ0t1Yw?oc=5",
+   "title": "When Spike Protein Won’t Go Away: Long COVID Study Exposes Vascular Damage and Raises Unanswered mRNA Vaccine Questions",
+   "title_en": "When Spike Protein Won’t Go Away: Long COVID Study Exposes Vascular Damage and Raises Unanswered mRNA Vaccine Questions",
+   "key": "When Spike Protein Won’t Go Away: Long COVID Study Exposes Vascular Damage and Raises Unanswered mRNA Vaccine Questions",
+   "key_en": "When Spike Protein Won’t Go Away: Long COVID Study Exposes Vascular Damage and Raises Unanswered mRNA Vaccine Questions",
+   "tags": [
+    "vaccine",
+    "research",
+    "deal"
+   ],
+   "points": [
+    "When Spike Protein Won’t Go Away: Long COVID Study Exposes Vascular Damage and Raises Unanswered mRNA Vaccine Questions.",
+    "Source: TrialSite News, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "When Spike Protein Won’t Go Away: Long COVID Study Exposes Vascular Damage and Raises Unanswered mRNA Vaccine Questions.",
+    "Source: TrialSite News, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "cheap-ai-audits-expose-reused-images-and-copied",
+   "kind": "news",
+   "date": "2026-12-20",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "Howl.link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE05MUVwMjZnOXR5cUJuQXNQS0UxUEx0dUl5UHo0REhVbHNlRTFkUzRBeEkwbU0xaGIwSnQ4?oc=5",
+   "title": "Cheap AI Audits Expose Reused Images and Copied Numbers in Alzheimer’s Research",
+   "title_en": "Cheap AI Audits Expose Reused Images and Copied Numbers in Alzheimer’s Research",
+   "key": "Cheap AI Audits Expose Reused Images and Copied Numbers in Alzheimer’s Research",
+   "key_en": "Cheap AI Audits Expose Reused Images and Copied Numbers in Alzheimer’s Research",
+   "tags": [
+    "ai",
+    "neuro"
+   ],
+   "points": [
+    "Cheap AI Audits Expose Reused Images and Copied Numbers in Alzheimer’s Research.",
+    "Source: Howl.link, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "Cheap AI Audits Expose Reused Images and Copied Numbers in Alzheimer’s Research.",
+    "Source: Howl.link, 2026-12-20. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
   {
    "id": "joyce-tk-oh-lucky-to-still-be-here",
    "kind": "news",
@@ -26,33 +437,6 @@
    "points_en": [
     "JOYCE TK Oh...lucky to still be here or unlucky? Got a batch of vaccines that had problems Starting to get confused about real and false news. Picture 7.",
     "Source: kapook.com, 2026-12-20. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "us-attacks-ship-suspected-of-carrying-drugs-from",
-   "kind": "news",
-   "date": "2026-12-20",
-   "added": "2026-12-20",
-   "added_time": "16:00",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSlFVazJha2kxaHBybzdEZi14d1pLS0IxVm4tbFdPdjZZMUxiS0RVR3BrLWladlkybkZmTVdUOHc3WXR3LVNpU3NzSzhidTFXQUxnSktIb1NOcTc4akR2Q2tSWDRLQWgwemFFTWI2Ulo3OXZ3cDF5ZlhrV29lM0pna1o3Rm1BQi04aWdPM0lUS0JvODNRMnI1VA?oc=5",
-   "title": "สหรัฐฯ โจมตีเรือต้องสงสัยขนยาเสพติดจากละตินอเมริกา มีผู้รอดชีวิต 3 ราย",
-   "title_en": "US attacks ship suspected of carrying drugs from Latin America There were 3 survivors.",
-   "key": "สหรัฐฯ โจมตีเรือต้องสงสัยขนยาเสพติดจากละตินอเมริกา มีผู้รอดชีวิต 3 ราย",
-   "key_en": "US attacks ship suspected of carrying drugs from Latin America There were 3 survivors.",
-   "tags": [
-    "asia",
-    "reg"
-   ],
-   "points": [
-    "สหรัฐฯ โจมตีเรือต้องสงสัยขนยาเสพติดจากละตินอเมริกา มีผู้รอดชีวิต 3 ราย..",
-    "ที่มา: Vietnam.vn, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "US attacks ship suspected of carrying drugs from Latin America There were 3 survivors..",
-    "Source: Vietnam.vn, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -134,60 +518,6 @@
    "points_en": [
     "Generics, API to remain tariff exempted under Indo-US trade pact - ET Pharma - Indiatimes.",
     "Source: ETPharma, 2026-12-20. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "four-more-dead-in-latest-us-airstrikes-shipbuilder",
-   "kind": "news",
-   "date": "2026-12-20",
-   "added": "2026-12-20",
-   "added_time": "16:00",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2tnSHVuTUd2a1B1UTgxLU16TWp6RHY5SlloLXprczM1VnQ5VWc0b1RJVWVKYnByM2dqQlNpX2JqTGpRek05VGdUaGNhWV85cWhnRklJX0tYa3pkdTQ2Q05pb3NwenV4WVJWdUlRTkdsb21SUC1zamlaZnV3ZlpJRWVYdV9wYm1oMmdUcklhbkRGb1IzZzVzRWpQMmtYbjhkazFtLTViTHNiMDRmTnVad1FrVF9RdmtY?oc=5",
-   "title": "มีผู้เสียชีวิตเพิ่มอีก 4 รายจากการโจมตีทางอากาศครั้งล่าสุดของสหรัฐฯ ต่อเรือต้องสงสัยว่าขนยาเสพติดในทะเลแคริบเบียน",
-   "title_en": "Four more dead in latest US airstrikes Shipbuilder suspected of carrying drugs in the Caribbean",
-   "key": "มีผู้เสียชีวิตเพิ่มอีก 4 รายจากการโจมตีทางอากาศครั้งล่าสุดของสหรัฐฯ ต่อเรือต้องสงสัยว่าขนยาเสพติดในทะเลแคริบเบียน",
-   "key_en": "Four more dead in latest US airstrikes Shipbuilder suspected of carrying drugs in the Caribbean",
-   "tags": [
-    "asia",
-    "reg"
-   ],
-   "points": [
-    "ผู้เสียชีวิตเพิ่ม 4 รายในการโจมตีทางอากาศครั้งล่าสุดของบริษัทต่อเรือสหรัฐฯ ที่ต้องสงสัยขนยาเสพติดในทะเลแคริบเบียน",
-    "ที่มา: Vietnam.vn, 20-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Four more dead in latest US airstrikes Shipbuilder suspected of carrying drugs in the Caribbean.",
-    "Source: Vietnam.vn, 2026-12-20. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "ta-boy-scout-is-shocked-that-pookie-was",
-   "kind": "news",
-   "date": "2026-12-20",
-   "added": "2026-12-20",
-   "added_time": "16:00",
-   "source": "kapook.com",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsU003T05KSTFzOXZ4ZUlqYmVHZVV1V0Zfd3pCbktZcTEyZ3VkSE5ZaWg5YzZ1ZDVRYS0tams4Wjh5NFFYZHJQU2dZVjFaeThVMFRBcE5lZjBudw?oc=5",
-   "title": "ต๊ะ บอยสเก๊าท์ ตกใจ ปุ๊กกี้ โดนจับค้ายา เตือนพลาดแล้วจะถูกตราหน้าตลอดชีวิต รูปที่ 6",
-   "title_en": "Ta Boy Scout is shocked that Pookie was caught dealing drugs. Failure to warn her will mean that she will be branded for the rest of her life. Picture 6",
-   "key": "ต๊ะ บอยสเก๊าท์ ตกใจ ปุ๊กกี้ โดนจับค้ายา เตือนพลาดแล้วจะถูกตราหน้าตลอดชีวิต รูปที่ 6",
-   "key_en": "Ta Boy Scout is shocked that Pookie was caught dealing drugs. Failure to warn her will mean that she will be branded for the rest of her life. Picture 6",
-   "tags": [
-    "asia",
-    "reg"
-   ],
-   "points": [
-    "ตาบอยสเกาต์ตกใจที่ปุ๊กกี้ถูกจับค้ายา การไม่เตือนเธอจะหมายความว่าเธอจะถูกตราหน้าไปตลอดชีวิต ภาพที่ 6.",
-    "ที่มา: kapook.com, 2026-12-20. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Ta Boy Scout is shocked that Pookie was caught dealing drugs. Failure to warn her will mean that she will be branded for the rest of her life. Picture 6.",
-    "Source: kapook.com, 2026-12-20. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -930,32 +1260,6 @@
    "tr": "mt"
   },
   {
-   "id": "japanese-companies-issue-record-160bn-in-foreign-currency",
-   "kind": "news",
-   "date": "2026-12-19",
-   "added": "2026-12-20",
-   "added_time": "07:00",
-   "source": "Nikkei Asia",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNWVqSTdBNE9vNzBpcXJJVHBQcFA0aXJxR1JWLTM5Nng4c2t5dHJ1YzI5NDRzQ0FweGFJWHF1WmpNdk9oaEd6MVE0blFYbTRCMFM0TklyTzF3a2toOEFqbTc0dEktYUxYc0laajFkaEtORHpCRWZwTmZYQ0dZSlRKTjFBUVlRV2JnTkNhSk1HWmV2VG02TTV2d1dJNE5DYWRjbHpJZWs2NA?oc=5",
-   "title": "บริษัทญี่ปุ่นออกพันธบัตรสกุลเงินต่างประเทศมูลค่าสูงสุดเป็นประวัติการณ์ที่ 160,000 ล้านดอลลาร์",
-   "title_en": "Japanese companies issue record $160bn in foreign-currency bonds",
-   "key": "บริษัทญี่ปุ่นออกพันธบัตรสกุลเงินต่างประเทศมูลค่าสูงสุดเป็นประวัติการณ์ที่ 160,000 ล้านดอลลาร์",
-   "key_en": "Japanese companies issue record $160bn in foreign-currency bonds",
-   "tags": [
-    "asia"
-   ],
-   "points": [
-    "บริษัทญี่ปุ่นออกพันธบัตรสกุลเงินต่างประเทศมูลค่าสูงสุดเป็นประวัติการณ์ที่ 160,000 ล้านดอลลาร์",
-    "ที่มา: Nikkei Asia, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Japanese companies issue record $160bn in foreign-currency bonds.",
-    "Source: Nikkei Asia, 2026-12-19. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
    "id": "fda-grants-first-authorizations-for-xylazine-detection-tests",
    "kind": "news",
    "date": "2026-12-19",
@@ -1179,33 +1483,6 @@
    "tr": "mt"
   },
   {
-   "id": "oil-wipada-former-reporter-for-a-famous-channel",
-   "kind": "news",
-   "date": "2026-12-19",
-   "added": "2026-12-19",
-   "added_time": "16:00",
-   "source": "LINE TODAY",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LV3F0TC1Pd1YxcGFXZkdCcnZkVmk2Z3RwcGVQbFpiZ1F6ejJCU0ZLUFdUWlVIcTJ1a2J3eS1FVjVHaFcwYWpQVXJiVWZFeHRKTGJHVXdB?oc=5",
-   "title": "ออย วิภาดา อดีตนักข่าวช่องดัง เผยถูกปลดฟ้าผ่า ล่าสุดตรวจเจอป่วยโรคไตระยะ 2 | News In Thailand",
-   "title_en": "Oil Wipada, former reporter for a famous channel Revealed to have been struck off by lightning Recently diagnosed with stage 2 kidney disease | News In Thailand",
-   "key": "ออย วิภาดา อดีตนักข่าวช่องดัง เผยถูกปลดฟ้าผ่า ล่าสุดตรวจเจอป่วยโรคไตระยะ 2 | News In Thailand",
-   "key_en": "Oil Wipada, former reporter for a famous channel Revealed to have been struck off by lightning Recently diagnosed with stage 2 kidney disease | News In Thailand",
-   "tags": [
-    "asia",
-    "reg"
-   ],
-   "points": [
-    "ออย วิภาดา อดีตนักข่าวช่องดัง เผยถูกฟ้าผ่า ล่าสุดตรวจพบโรคไตระยะที่ 2 | ข่าวในประเทศไทย.",
-    "ที่มา: ไลน์ทูเดย์ 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Oil Wipada, former reporter for a famous channel Revealed to have been struck off by lightning Recently diagnosed with stage 2 kidney disease | News In Thailand.",
-    "Source: LINE TODAY, 2026-12-19. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
    "id": "becton-dickinson-and-wuxi-biologics-deepen-strategic-partnership",
    "kind": "news",
    "date": "2026-12-19",
@@ -1228,32 +1505,6 @@
    "points_en": [
     "Becton Dickinson and WuXi Biologics Deepen Strategic Partnership to Accelerate Innovative Product Development and Expand Global Collaboration.",
     "Source: Thailand Business News, 2026-12-19. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "nikkei-asia-business-politics-economy-and-tech-news",
-   "kind": "news",
-   "date": "2026-12-19",
-   "added": "2026-12-19",
-   "added_time": "16:00",
-   "source": "Nikkei Asia",
-   "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "title": "Nikkei Asia - ข่าวสารและการวิเคราะห์ธุรกิจ การเมือง เศรษฐกิจและเทคโนโลยี",
-   "title_en": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
-   "key": "Nikkei Asia - ข่าวสารและการวิเคราะห์ธุรกิจ การเมือง เศรษฐกิจและเทคโนโลยี",
-   "key_en": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
-   "tags": [
-    "asia"
-   ],
-   "points": [
-    "Nikkei Asia - ข่าวสารและการวิเคราะห์ธุรกิจ การเมือง เศรษฐกิจและเทคโนโลยี",
-    "ที่มา: Nikkei Asia, 12-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis.",
-    "Source: Nikkei Asia, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -1335,60 +1586,6 @@
     "Reimbursement for approved therapies requires licensure as a commercial product.",
     "Instituting the CUA framework would vet investigator-initiated clinical trials of novel therapeutics that have already shown promise in phase I trials, increase availability of biological therapeutics for orphan diseases, and provide more and better candidates for industry-sponsored registration trials toward fully licensed drugs.",
     "Source: J Immunother Cancer (PubMed), 2026-12-19. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "defeat-the-crazy-man-drug-haunting-rampage-in",
-   "kind": "news",
-   "date": "2026-12-19",
-   "added": "2026-12-19",
-   "added_time": "16:00",
-   "source": "ช่อง 7",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0eXNLVFpHaEtQeEs4MnBhX2t0aHg2OVl2UmxXN3hXbkl6QW1RTFFqZ1dIUXVjS3NnbDkxaUhya0dtRmkwelBmWWtjaw?oc=5",
-   "title": "สยบชายคลุ้มคลั่ง หลอนยาอาละวาด จ.ชลบุรี",
-   "title_en": "Defeat the crazy man Drug haunting rampage in Chonburi Province",
-   "key": "สยบชายคลุ้มคลั่ง หลอนยาอาละวาด จ.ชลบุรี",
-   "key_en": "Defeat the crazy man Drug haunting rampage in Chonburi Province",
-   "tags": [
-    "asia",
-    "reg"
-   ],
-   "points": [
-    "ปราบคนบ้า ยาหลอกหลอนในจังหวัดชลบุรี",
-    "ที่มา: ช่อง 7, 2026-12-19. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Defeat the crazy man Drug haunting rampage in Chonburi Province.",
-    "Source: ช่อง 7, 2026-12-19. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "chasing-down-a-drug-trafficking-gang-that-shoots",
-   "kind": "news",
-   "date": "2026-12-19",
-   "added": "2026-12-19",
-   "added_time": "16:00",
-   "source": "ช่อง 7",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VTWtZNFRFRkNsV3MxMTZrMjdNU2IzSGktdXl5Ynh4Z1FPcFZRUUR2WUxaZ3Z0NU1sakVCMHFVWjVDZUZSU0REdVZnYw?oc=5",
-   "title": "ไล่ล่าแก๊งค้ายายิงยางสกัด จ.ศรีสะเกษ",
-   "title_en": "Chasing down a drug trafficking gang that shoots tires in Sisaket Province.",
-   "key": "ไล่ล่าแก๊งค้ายายิงยางสกัด จ.ศรีสะเกษ",
-   "key_en": "Chasing down a drug trafficking gang that shoots tires in Sisaket Province.",
-   "tags": [
-    "asia",
-    "reg"
-   ],
-   "points": [
-    "ไล่ล่าแก๊งค้ายายิงยาง จ.ศรีสะเกษ..",
-    "ที่มา: ช่อง 7, 2026-12-19. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Chasing down a drug trafficking gang that shoots tires in Sisaket Province..",
-    "Source: ช่อง 7, 2026-12-19. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -1497,6 +1694,33 @@
    "points_en": [
     "The major overhaul of clinical trial regulations would be ...",
     "Source: Endpoints News, 2026-12-19. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "specific-oral-bacteria-may-influence-hpv-related-cancer",
+   "kind": "news",
+   "date": "2026-12-18",
+   "added": "2026-12-21",
+   "added_time": "07:00",
+   "source": "News-Medical",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSDhfWUNqbWZZcUlYM1d5OXJOb0lEOGtQeERVc3l5OUFudm9IS3k0eElLdXpQTnhZVlVJR0NtNk95cjUybjVnMjh3Nml4U3VPb3FfRFp0d1lteWhfLTcwaHZTZlpOOU5QSkpFUk9pdWFtWDUyTzJuaVJxOUZ1d1Fla0F5WUxYcDY5czdsXzI5Q1k3dEpYeHlrVFVfZ1NvN2sxUE9adHFYcjN1MHBi?oc=5",
+   "title": "Specific oral bacteria may influence HPV-related cancer risk - News-Medical",
+   "title_en": "Specific oral bacteria may influence HPV-related cancer risk - News-Medical",
+   "key": "Specific oral bacteria may influence HPV-related cancer risk - News-Medical",
+   "key_en": "Specific oral bacteria may influence HPV-related cancer risk - News-Medical",
+   "tags": [
+    "probio",
+    "onc"
+   ],
+   "points": [
+    "Specific oral bacteria may influence HPV-related cancer risk - News-Medical.",
+    "Source: News-Medical, 2026-12-18. Summary taken from the source's own text; open the original for full details."
+   ],
+   "points_en": [
+    "Specific oral bacteria may influence HPV-related cancer risk - News-Medical.",
+    "Source: News-Medical, 2026-12-18. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -3030,59 +3254,6 @@
    "tr": "mt"
   },
   {
-   "id": "japan-s-ruling-coalition-seeks-extra-funding-for",
-   "kind": "news",
-   "date": "2026-12-17",
-   "added": "2026-12-17",
-   "added_time": "16:00",
-   "source": "NAVLIN DAILY",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXV5VlhNTlQ1dkFjbXlVV3hDb1lLR04wR183cXEwc2lVWjlzOEdHcmMtN2dwUnZEZDR5N3hmV01JaUh6ZGZSQlptbTE3V3ZMWl9kWHlZeThtUFg1MTVEOTZNTFNQd2pmR1M0TzZ3LWUxa0Q0ckNub2daa2RwbFpvSmlzOERoYVpZMGR5TGdGeXdaanUzc3pkdkl5UGtnclpwWWxRTnVfSml0eXJrenltTQ?oc=5",
-   "title": "กลุ่มผู้ปกครองของญี่ปุ่นแสวงหาเงินทุนพิเศษสำหรับมาตรการกำหนดราคา MFN",
-   "title_en": "Japan’s Ruling Coalition Seeks Extra Funding for MFN Pricing Measures",
-   "key": "กลุ่มผู้ปกครองของญี่ปุ่นแสวงหาเงินทุนพิเศษสำหรับมาตรการกำหนดราคา MFN",
-   "key_en": "Japan’s Ruling Coalition Seeks Extra Funding for MFN Pricing Measures",
-   "tags": [
-    "asia",
-    "reg"
-   ],
-   "points": [
-    "กลุ่มผู้ปกครองของญี่ปุ่นแสวงหาเงินทุนพิเศษสำหรับมาตรการกำหนดราคา MFN",
-    "ที่มา: NAVLIN DAILY, 17-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Japan’s Ruling Coalition Seeks Extra Funding for MFN Pricing Measures.",
-    "Source: NAVLIN DAILY, 2026-12-17. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "running-trials-across-china-and-europe-a-biocentury",
-   "kind": "news",
-   "date": "2026-12-17",
-   "added": "2026-12-17",
-   "added_time": "16:00",
-   "source": "BioCentury",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcnhxY1NidEI5VHFWd01sUE1mck5scFYyWERVR25wTVdTOVdIUFduQXhmS05uYm14eDdWOW5peHh4bGhaYWZYQ3JDRVZRMmNqb0ZjaVU3VU1SN3hpcnZiYjVlT2QwY2o0b1g4V2pWXzFWQ2tJd2VJaDY0RzQwNnE4b2RLZFVzNHlMeFpxbTdIZG1sc3BEc3hNZms5RXU1aE1xV2RN?oc=5",
-   "title": "ดำเนินการทดลองทั่วประเทศจีนและยุโรป — พอดแคสต์ BioCentury",
-   "title_en": "Running trials across China and Europe — a BioCentury podcast",
-   "key": "ดำเนินการทดลองทั่วประเทศจีนและยุโรป — พอดแคสต์ BioCentury",
-   "key_en": "Running trials across China and Europe — a BioCentury podcast",
-   "tags": [
-    "asia"
-   ],
-   "points": [
-    "ดำเนินการทดลองทั่วประเทศจีนและยุโรป — พอดแคสต์ BioCentury",
-    "ที่มา: BioCentury, 17-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Running trials across China and Europe — a BioCentury podcast.",
-    "Source: BioCentury, 2026-12-17. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
    "id": "canada-singapore-collaboration-brings-ai-quantum-ecosystems-together",
    "kind": "news",
    "date": "2026-12-17",
@@ -3135,33 +3306,6 @@
    "points_en": [
     "Maha FDA suspends 52 manufacturing licences; seizes stock worth ₹2.9 cr.",
     "Source: pharma.economictimes.indiatimes.com, 2026-12-17. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt"
-  },
-  {
-   "id": "sakonthee-urges-the-government-to-expedite-disbursement-of",
-   "kind": "news",
-   "date": "2026-12-17",
-   "added": "2026-12-17",
-   "added_time": "16:00",
-   "source": "banmuang.co.th",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UVi13TTFya21PQ3V2QjdNZlg3TzFLejVESzMtRl9iRVpPLTdfLVduUktUSnBFQkxmQ19CQ2NvRXViY2RZZnR5YXlhWU5KUjBPQm91UTBwTDJuUVNseENsNFJLNA?oc=5",
-   "title": "\"สกลธี\" จี้ รัฐเร่งเบิกจ่ายงบโรคหายาก ยันร่างแก้ พ.ร.บ.บัตรทอง ไม่ล้มสิทธิ-ไม่เรียก \"ร่วมจ่าย\" พร้อมแนะตั้งเจ้าภาพคุมสารพิษ-ใช้วิธีทางการทูตกับจีน",
-   "title_en": "\"Sakonthee\" urges the government to expedite disbursement of funds for rare diseases, confirming the draft amendment to the Gold Card Act. Do not give up rights - do not call for \"co-payment\" and recommend setting up a host to control toxic substances - use diplomacy with China.",
-   "key": "“สกลธี” วอนรัฐบาลเร่งเบิกจ่ายโรคหายาก ยืนยันร่างแก้ไข พ.ร.บ.บัตรทอง อย่าสละสิทธิ์ - อย่าเรียก \"ร่วมชำระเงิน\" และแนะนำให้ตั้งโฮสต์เพื่อควบคุม...",
-   "key_en": "\"Sakonthee\" urges the government to expedite disbursement of funds for rare diseases, confirming the draft amendment to the Gold Card Act. Do not give up rights - do not call for \"co-payment\" and recommend setting up a host to control…",
-   "tags": [
-    "asia",
-    "reg"
-   ],
-   "points": [
-    "“สกลธี” วอนรัฐบาลเร่งเบิกจ่ายโรคหายาก ยืนยันร่างแก้ไข พ.ร.บ.บัตรทอง อย่าสละสิทธิ-อย่าเรียกร้อง “ร่วมจ่าย” พร้อมเสนอตั้งเจ้าบ้านควบคุมสารพิษ-ใช้การทูตกับจีน..",
-    "ที่มา: banmuang.co.th, 2026-12-17. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "\"Sakonthee\" urges the government to expedite disbursement of funds for rare diseases, confirming the draft amendment to the Gold Card Act. Do not give up rights - do not call for \"co-payment\" and recommend setting up a host to control toxic substances - use diplomacy with China..",
-    "Source: banmuang.co.th, 2026-12-17. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -6533,31 +6677,6 @@
    "auto": true
   },
   {
-   "id": "thailand-monitors-pj-2-1-covid-variant-as",
-   "kind": "news",
-   "date": "2026-12-14",
-   "added": "2026-12-14",
-   "added_time": "16:00",
-   "source": "Nation Thailand",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByXzFGN2V0eGFWblhCcWdubWlsNUFzTEZPSXphRnVrUTc3Si02WU45dlFBLUJ5RGh5ZVBubXUyaG41V09uYV9aWDN3UmhkdVBfZ3JrVkZaT1d3Wm5QdlVYc3hraDNiUQ?oc=5",
-   "title": "ประเทศไทยติดตามตัวแปร PJ.2.1 โควิด เนื่องจาก WHO ประเมินความเสี่ยงทั่วโลกอยู่ในระดับต่ำ",
-   "title_en": "Thailand monitors PJ.2.1 Covid variant as WHO assesses global risk as low",
-   "key": "ประเทศไทยติดตามตัวแปร PJ.2.1 โควิด เนื่องจาก WHO ประเมินความเสี่ยงทั่วโลกอยู่ในระดับต่ำ",
-   "key_en": "Thailand monitors PJ.2.1 Covid variant as WHO assesses global risk as low",
-   "tags": [
-    "asia"
-   ],
-   "points": [
-    "ประเทศไทยติดตามตัวแปร PJ.2.1 โควิด เนื่องจาก WHO ประเมินความเสี่ยงทั่วโลกอยู่ในระดับต่ำ",
-    "ที่มา: เนชั่น ประเทศไทย, 2026-12-14. สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Thailand monitors PJ.2.1 Covid variant as WHO assesses global risk as low.",
-    "Source: Nation Thailand, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
    "id": "fda-clears-gazyva-for-lupus",
    "kind": "news",
    "date": "2026-12-14",
@@ -7350,81 +7469,6 @@
    "points_en": [
     "Review Finds Elastin-Like Polypeptide Vaccines Remain Preclinical.",
     "Source: Bioengineer.org, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "thai-traditional-medicine-dept-urges-local-herbs-to",
-   "kind": "news",
-   "date": "2026-12-14",
-   "added": "2026-12-14",
-   "added_time": "16:00",
-   "source": "Nation Thailand",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XSkV5bjZHTllVMnpGQ01jSWFVUWNjaHNRYkwzbzN1U1JrbWdnbVZRdmFzeGNLUnBISlBmSHhlYXNiVms1UDd3WVo5ZnJYd3RCaHJWTk1FdXdKYlBJQnBlV2s5S3Zodw?oc=5",
-   "title": "กรมการแพทย์แผนไทย ชวนสมุนไพรพื้นบ้าน บรรเทาความเครียด PM2.5 หน้าหนาว",
-   "title_en": "Thai Traditional Medicine Dept Urges Local Herbs to Ease Winter PM2.5 Strain",
-   "key": "กรมการแพทย์แผนไทย ชวนสมุนไพรพื้นบ้าน บรรเทาความเครียด PM2.5 หน้าหนาว",
-   "key_en": "Thai Traditional Medicine Dept Urges Local Herbs to Ease Winter PM2.5 Strain",
-   "tags": [
-    "asia"
-   ],
-   "points": [
-    "กรมการแพทย์แผนไทย ชวนสมุนไพรพื้นบ้าน บรรเทาความเครียด PM2.5 หน้าหนาว",
-    "ที่มา: เนชั่น ประเทศไทย, 2026-12-14. สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "Thai Traditional Medicine Dept Urges Local Herbs to Ease Winter PM2.5 Strain.",
-    "Source: Nation Thailand, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "the-gummy-factories-what-asia-s-contract-makers",
-   "kind": "news",
-   "date": "2026-12-14",
-   "added": "2026-12-14",
-   "added_time": "16:00",
-   "source": "NUFFOODS Spectrum ASIA",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObVdBaURUWU1VVVFFZk9LQzRBbnJPVWxyZ1dablJZT3hiR0FVdjVwdzFobWs1c2x6RFFGTzVJemN0SHd6TlhSM0trMVNpcWQ2MlV4S1Ntd1ZGRXdUbmIzTG9BYWswbUJnYnRqb3hUUWNaSG14alJfajlNN1BkZ0pQdmY0X01URS1KTktMSnNRT3pNXzVZZXRGR2J2YUI0OXRjb2lVQUpJd2hndzI1amN3aGVtRFMtLUdEanc?oc=5",
-   "title": "โรงงานเหนียว: สิ่งที่ผู้ทำสัญญาในเอเชียสร้างขึ้นจริง",
-   "title_en": "The Gummy Factories: What Asia's Contract Makers Have Actually Built",
-   "key": "โรงงานเหนียว: สิ่งที่ผู้ทำสัญญาในเอเชียสร้างขึ้นจริง",
-   "key_en": "The Gummy Factories: What Asia's Contract Makers Have Actually Built",
-   "tags": [
-    "asia"
-   ],
-   "points": [
-    "โรงงานเหนียว: สิ่งที่ผู้ทำสัญญาในเอเชียสร้างขึ้นจริง",
-    "ที่มา: NUFFOODS Spectrum ASIA, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "The Gummy Factories: What Asia's Contract Makers Have Actually Built.",
-    "Source: NUFFOODS Spectrum ASIA, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
-   ],
-   "auto": true
-  },
-  {
-   "id": "k-wellness-wave-latest-export-updates-from-kolmar",
-   "kind": "news",
-   "date": "2026-12-14",
-   "added": "2026-12-14",
-   "added_time": "16:00",
-   "source": "NutraIngredients",
-   "url": "https://www.nutraingredients.com/Article/2026/12/14/latest-export-updates-from-kolmar-bnh-ckd-bio/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "title": "K-wellness wave: อัปเดตการส่งออกล่าสุดจาก Kolmar BNH, CKD Bio",
-   "title_en": "K-wellness wave: Latest export updates from Kolmar BNH, CKD Bio",
-   "key": "บริษัทเกาหลีใต้ Kolmar BNH และ Chong Kun Dang Bio ประกาศการพัฒนาใหม่สำหรับการเติบโตด้านการส่งออกและการขยายตลาดในต่างประเทศ",
-   "key_en": "South Korean companies Kolmar BNH and Chong Kun Dang Bio announce new developments for their export growth and overseas market expansion",
-   "tags": [
-    "asia"
-   ],
-   "points": [
-    "บริษัทเกาหลีใต้ Kolmar BNH และ Chong Kun Dang Bio ประกาศการพัฒนาใหม่สำหรับการเติบโตด้านการส่งออกและการขยายตลาดในต่างประเทศ",
-    "ที่มา: NutraIngredients, 14-12-2569 สรุปนำมาจากข้อความของแหล่งที่มาเองและแปลด้วยเครื่อง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
-   ],
-   "points_en": [
-    "South Korean companies Kolmar BNH and Chong Kun Dang Bio announce new developments for their export growth and overseas market expansion",
-    "Source: NutraIngredients, 2026-12-14. Summary taken from the source's own text and machine translated; open the original for full details."
    ],
    "auto": true
   },
@@ -13163,5 +13207,5 @@
    "auto": true
   }
  ],
- "updated_time": "16:00"
+ "updated_time": "07:00"
 }
