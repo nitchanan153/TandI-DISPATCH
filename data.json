@@ -1,7 +1,472 @@
 {
  "updated": "2026-12-22",
- "next_update": "2026-12-22",
+ "next_update": "2026-12-23",
  "items": [
+  {
+   "id": "health-ministry-to-revoke-approval-of-vasculitis-drug",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "The Japan Times",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOakpaTXJCbFYtZVpWdlVFbzJPV2t0Q2FRaWxIeDRrdjhGS0g5VTRmS0xhYWNhZjNPeXJzN3dOZUlGTUhSRFgyT3c5WGFobFQ1QS1teGotTDNJb194QjdPbXJWbjZXd28xZW90TF9PQWVxOVk5cndzN2NDVkg1c1pSMmJFUVlwMDZNUTR6c3pfT2RzODVfa09GRDI3YmgxaTltNWRSbUFQNGhENWtD?oc=5",
+   "title": "กระทรวงสาธารณสุขเพิกถอนการอนุมัติยา vasculitis Tavneos",
+   "title_en": "Health ministry to revoke approval of vasculitis drug Tavneos",
+   "key": "กระทรวงสาธารณสุขเพิกถอนการอนุมัติยา vasculitis Tavneos",
+   "key_en": "Health ministry to revoke approval of vasculitis drug Tavneos",
+   "tags": [
+    "asia",
+    "reg",
+    "autoimmune"
+   ],
+   "points": [
+    "กระทรวงสาธารณสุขเพิกถอนการอนุมัติยา vasculitis Tavneos",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย กฎระเบียบและการอนุมัติ โรคภูมิต้านตนเอง",
+    "ภูมิภาค: ญี่ปุ่น/เกาหลี",
+    "ที่มา: The Japan Times, 22-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Health ministry to revoke approval of vasculitis drug Tavneos.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Regulatory & approvals, Autoimmune disease.",
+    "Region: Japan / Korea.",
+    "Source: The Japan Times, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "medipost-cleared-to-ship-cells-to-japan-from",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "Seoul Economic Daily",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0xBbzRVT1ZsYzNyQW1nYzRMdGplcUpZWS0wSW9TM0RfSXF3cGI4T3QtSjhhM3NMc3pzOEN6NXJjWUY0ZTJHMGFfVDZuY2g0Q3Z0a3RQaE9EdUpoMV9JMUtmMjkwbWxLN2JKdDlOVS1SaERsOV9vcjBmWVNKSVdSbjFlN0VjVURYalI2LUwtcEIzSnM4ZldraWd5YkZzeUJBYXc?oc=5",
+   "title": "Medipost เคลียร์เพื่อจัดส่งเซลล์จากโรงงานในเกาหลีไปยังญี่ปุ่น",
+   "title_en": "Medipost Cleared to Ship Cells to Japan From Korean Plant",
+   "key": "Medipost เคลียร์เพื่อจัดส่งเซลล์จากโรงงานในเกาหลีไปยังญี่ปุ่น",
+   "key_en": "Medipost Cleared to Ship Cells to Japan From Korean Plant",
+   "tags": [
+    "asia",
+    "reg",
+    "mfg"
+   ],
+   "points": [
+    "ญี่ปุ่นอนุญาตให้บริษัทต่างชาติดำเนินการประมวลผลเซลล์ตามสัญญาแยกจากการอนุมัติผลิตภัณฑ์สำหรับการบำบัด เพื่อเพิ่มโอกาสทางธุรกิจให้กับบริษัทในเกาหลี",
+    "เมื่อวันที่ 21 กันยายนที่ผ่านมา ศูนย์ประมวลผลเซลล์ (CPC) ในเมืองปังโย ซองนัม จังหวัดคยองกี ได้รับการรับรองจากกระทรวงสาธารณสุข แรงงาน และสวัสดิการของญี่ปุ่น ให้เป็น \"โรงงานผลิตในต่างประเทศสำหรับเซลล์แปรรูปที่ระบุ\" การรับรองมีอายุห้าปีจนถึงเดือนธันวาคม พ.ศ. 2574",
+    "CPC คือสถานที่สำหรับแยก เพาะเลี้ยง และประมวลผลเซลล์ที่ใช้ในการรักษาและจัดการคุณภาพของเซลล์",
+    "การรับรองดังกล่าวมอบให้กับโรงงานแปรรูปเซลล์ในต่างประเทศภายใต้กฎหมายว่าด้วยความปลอดภัยของเวชศาสตร์ฟื้นฟูของญี่ปุ่น",
+    "ช่วยให้ Medipost สามารถจัดหาเซลล์ที่ผลิตใน Pangyo ให้กับสถาบันเวชศาสตร์ฟื้นฟูในญี่ปุ่น โดยไม่ต้องสร้างโรงงานผลิตแยกต่างหากที่นั่น",
+    "บริษัทมีแผนที่จะจดทะเบียนศูนย์ Guro Good Manufacturing Practice (GMP) ซึ่งจัดตั้งขึ้นเพื่อการพาณิชย์ของ Cartistem ในญี่ปุ่น โดยมี Pharmaceuticals and Medical Devices Agency (PMDA) เป็นโรงงานผลิตยาในต่างประเทศ",
+    "บริษัทมีเป้าหมายที่จะขยายธุรกิจในญี่ปุ่นโดยใช้เสาหลัก 2 ประการ ได้แก่ การค้า Cartistem ในท้องถิ่น และการจัดหาเซลล์ให้กับสถาบันทางการแพทย์",
+    "ที่มา: Seoul Economic Daily, 22-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Japan has allowed foreign companies to take on contract cell processing separately from product approval for therapies, widening business opportunities for Korean firms.",
+    "21 that its cell processing center (CPC) in Pangyo, Seongnam, Gyeonggi Province, has been certified by Japan's Ministry of Health, Labour and Welfare as an \"overseas manufacturing facility for specified processed cells.\" The certification is valid for five years, through December 2031.",
+    "A CPC is a facility that separates, cultures and processes cells used in treatment and manages their quality.",
+    "The certification is granted to overseas cell processing facilities under Japan's Act on the Safety of Regenerative Medicine.",
+    "It allows Medipost to supply cells manufactured in Pangyo to regenerative medicine institutions in Japan without building a separate manufacturing facility there.",
+    "It plans to register the Guro good manufacturing practice (GMP) center, established for Cartistem's commercialization in Japan, with the Pharmaceuticals and Medical Devices Agency (PMDA) as an overseas drug manufacturing site.",
+    "The company aims to expand its Japanese business around two pillars: local commercialization of Cartistem and cell supply to medical institutions.",
+    "Source: Seoul Economic Daily, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "vktx-abbv-stocks-in-focus-analysts-weigh-obesity",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYW55dHZMeHJkRlVJZ29IaGY4UmpHTlNsZE8ycTBlNm1MTU03MFNfTkxxYVg3TUxvdlRnVjBjbTBaXzdGdnk1WVZoTmFCNUFnRklETDV0dmxRd2l0TkV1NW1SNXoxejhLUTV2ZXVJcTNqakwzRlM3YjhrMVZ6LWtoclJ5SlhlZXNoMEpsQ1hSOUdUek9TX1IybHo4Zm1tZGhZemViZjVaUGVsSWVwbGFyLVh1YUFsQW5XWnJZUmpVeU9DYV9CQTdWSjZubGJlZTRBeE12RGY5ZGpORHBkZGZMVXR3Q2UxSTZFNUNaT18yYm0?oc=5",
+   "title": "VKTX, ABBV หุ้นเน้น: นักวิเคราะห์ชั่งน้ำหนักข้อตกลงยาลดความอ้วน ขณะที่ผู้ผลิตยาส่ง TrenibotE ไปยัง FDA อีกครั้ง",
+   "title_en": "VKTX, ABBV Stocks In Focus: Analysts Weigh Obesity Drug Deal As Drugmaker Resubmits TrenibotE To FDA",
+   "key": "VKTX, ABBV หุ้นเน้น: นักวิเคราะห์ชั่งน้ำหนักข้อตกลงยาลดความอ้วน ขณะที่ผู้ผลิตยาส่ง TrenibotE ไปยัง FDA อีกครั้ง",
+   "key_en": "VKTX, ABBV Stocks In Focus: Analysts Weigh Obesity Drug Deal As Drugmaker Resubmits TrenibotE To FDA",
+   "tags": [
+    "asia",
+    "deal",
+    "glp1",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "หุ้นของ AbbVie (ABBV) และ Viking Therapeutics (VKTX) กลับมาอยู่ในโฟกัสอีกครั้งในวันอังคารหลังจาก H.C.",
+    "Wainwright ย้ำคะแนน 'ซื้อ' ใน Viking โดยกล่าวว่าบริษัทยังคงมีเส้นทางที่จะนำยาลดความอ้วนที่ผ่านการตรวจสอบ VK2735 ออกสู่ตลาดโดยอิสระ",
+    "จากข้อมูลของ The Fly นักวิเคราะห์ Joseph Pantginis กล่าวว่าข้อตกลงใบอนุญาตของ AbbVie กับ Guangdong Raynovent Biotech ของจีนเน้นย้ำถึงความสนใจอย่างต่อเนื่องใน GLP-1/GIP dual receptor agonists ในขณะที่ตั้งคำถามว่า AbbVie เพียงเล็กน้อยเท่านั้นที่ตกลงที่จะจ่ายเงินล่วงหน้าภายใต้ข้อตกลงนี้",
+    "บริษัทย้ำเป้าหมายราคาหุ้น VKTX ที่ 102 ดอลลาร์",
+    "ในขณะที่เขียนบทความนี้ หุ้น VKTX ซื้อขายลดลง 2% หลังจากที่ร่วงลง 27.72% ในช่วงปกติของวันจันทร์ ขณะที่หุ้น ABBV ซื้อขายสูงขึ้นเล็กน้อย",
+    "ภายใต้ข้อตกลงดังกล่าว บริษัทเทคโนโลยีชีวภาพของจีน Raynovent จะได้รับเงินล่วงหน้า 150 ล้านดอลลาร์ สูงถึง 2.05 พันล้านดอลลาร์ในการชำระการพัฒนา การปฏิบัติตามกฎระเบียบ และเชิงพาณิชย์ ตลอดจนค่าลิขสิทธิ์",
+    "Andy Hsieh นักวิเคราะห์ของ William Blair แยกกันกล่าวว่าข้อตกลงของ AbbVie น่าจะลบผู้ซื้อรายใหญ่ที่สุดรายหนึ่งของตลาดโรคอ้วนออกจากการพิจารณาของ Viking",
+    "ที่มา: TradingView, 22-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Shares of AbbVie (ABBV) and Viking Therapeutics (VKTX) were back in focus on Tuesday after H.C.",
+    "Wainwright reiterated its ‘Buy’ rating on Viking, saying the company still has a path to bring its investigational obesity drug VK2735 to market independently.",
+    "According to The Fly, analyst Joseph Pantginis said AbbVie’s licensing agreement with China's Guangdong Raynovent Biotech highlights continued interest in GLP-1/GIP dual receptor agonists, while questioning how little AbbVie has agreed to pay upfront under the deal.",
+    "The firm reiterated its $102 price target on VKTX stock.",
+    "At the time of writing, VKTX shares traded 2% lower after plunging 27.72% in Monday's regular session, while ABBV shares traded marginally higher.",
+    "Under the agreement , Chinese biotech firm Raynovent will receive $150 million upfront, up to $2.05 billion in development, regulatory and commercial milestone payments, as well as royalties.",
+    "Separately, William Blair analyst Andy Hsieh said AbbVie's agreement likely removes one of the obesity market's biggest prospective buyers from consideration for Viking.",
+    "Source: TradingView, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "astrazeneca-scraps-experimental-cancer-drug-programme-lupus-drug",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "pharma.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbk41alBqX0h1SjdIRU5ERXhDYVRoWDREemRfS3JVZ3E4bWFwbzJ3SV9CQlZEbVhnN2Z2anZHT1dfbjFsSVc1VnBVWDFxR2dSbFlKeU9iaEo0OXktVV85aEFYNTBhV2ozU19iYUlhRkFxN0ttLTAyajRkWThJa1ozZmZMZFduN29FeGVySFRWNE5Gb20xNmNyck54YllIZjd3VGhYTG1XR0JreVJGbnJIUktiMFg1aUJWT05qMkIzQ1hJd1cwY28zelc0WWkzRlczWW15Rl9FMl8wclkyeWRFWERPNG1tRS1ZODVESENKR0RETnVjUXfSAfsBQVVfeXFMUEFIQXhxS0pOTTk0blZIVjNDSElhS2dHbnJtY0ozcHB1NDhBNGx6cTBIS1N1cE5fUkIwOWVsVjdMRDZEc3RpSm9DSVBhb2d2T3J6QU56dG5kR2hEN0wxZTA2WUZjVjJiOWpxY2lnZ215V1RvNGJzOWg4dHpad2NNeWFvY09INHlZWmZTdXNlVXVaOFRMMi1lMFV4U1VBTDBKYXNPck1WdHBWRTlXVW5TVUloUmdESS1rQzNRc1I3X2QzaWtYUkhBZzNmNy1qcy1QVzI2Xzc5SzdSMDhOeE5SQ1RMa0ktWkZVNUs3cjdsSmQyV1Q2RVhyb0JWQzg?oc=5",
+   "title": "แอสตร้าเซนเนก้ายกเลิกโครงการยารักษามะเร็งทดลอง ยาลูปัสประสบความสำเร็จในการทดลอง",
+   "title_en": "AstraZeneca scraps experimental cancer drug programme; lupus drug succeeds trial",
+   "key": "แอสตร้าเซนเนก้ายกเลิกโครงการยารักษามะเร็งทดลอง ยาลูปัสประสบความสำเร็จในการทดลอง",
+   "key_en": "AstraZeneca scraps experimental cancer drug programme; lupus drug succeeds trial",
+   "tags": [
+    "asia",
+    "autoimmune",
+    "onc"
+   ],
+   "points": [
+    "แอสตร้าเซนเนก้ายกเลิกโครงการยารักษามะเร็งทดลอง ยาลูปัสประสบความสำเร็จในการทดลอง",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย โรคภูมิต้านตนเอง ยารักษาโรคมะเร็ง",
+    "ภูมิภาค: อินเดีย",
+    "ที่มา: pharma.economictimes.indiatimes.com, 22-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "AstraZeneca scraps experimental cancer drug programme; lupus drug succeeds trial.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Autoimmune disease, Cancer drugs.",
+    "Region: India.",
+    "Source: pharma.economictimes.indiatimes.com, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "veraxa-biotech-enters-into-a-strategic-t-cell",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "PharmaShots",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVnJ5R01sdU5nRk9VZGlGWEFzbFk1Vi0yOUtPblV0cTdPSWwwVEpPOTU5TjM1VjFaOVRnb2RaY0lYOWpPTlY3UlFvWkZidFlsSUpMd1dXTEFGQ3FQdTBlV2VpQXQ0bEU4aDRQcVF6QXk3RWsySXNLX2NENFpRNTdtUy14Nks3VWU4QWtCeDFyQ3dZdDB4b2hOVWRwa0lvSkRmeEwyZVBOVkRGRmJlZXRQOWhZekN5NnN0SFY1Z2VJdk1rZDlaVVRYVmVQWTBPeHFxbnc?oc=5",
+   "title": "VERAXA Biotech เข้าร่วมความร่วมมือเชิงกลยุทธ์กับ T-Cell Engager กับ Johnson & Johnson มูลค่าสูงถึง 1.1 พันล้านดอลลาร์",
+   "title_en": "VERAXA Biotech Enters into a Strategic T-Cell Engager Collaboration with Johnson & Johnson Worth up to $1.1B",
+   "key": "VERAXA Biotech เข้าร่วมความร่วมมือเชิงกลยุทธ์กับ T-Cell Engager กับ Johnson & Johnson มูลค่าสูงถึง 1.1 พันล้านดอลลาร์",
+   "key_en": "VERAXA Biotech Enters into a Strategic T-Cell Engager Collaboration with Johnson & Johnson Worth up to $1.1B",
+   "tags": [
+    "io",
+    "modality",
+    "deal"
+   ],
+   "points": [
+    "Ref: VERAXA Biotech | ภาพ: VERAXA Biotech และ Johnson & Johnson | ข่าวประชาสัมพันธ์",
+    "PharmaShots แพลตฟอร์มสื่อที่เข้าถึงได้ของคุณสำหรับข่าวสารที่กำหนดเองซึ่งมีข้อบ่งชี้หลายประการ",
+    "สำหรับข้อมูลเพิ่มเติม เชื่อมต่อกับเราได้ที่ Connect@pharmashots.com",
+    "Saurabh เป็นนักเขียนเนื้อหาอาวุโสที่ PharmaShots เขาเป็นผู้อ่านที่กระตือรือร้นและติดตามแนวโน้มและนวัตกรรมล่าสุดของบริษัทด้านวิทยาศาสตร์ชีวภาพอย่างขยันขันแข็ง",
+    "งานของเขาที่ PharmaShots เกี่ยวข้องกับการเขียนบทความ การแก้ไขเนื้อหา และการพิสูจน์อักษรฉบับร่าง",
+    "เขามีความสามารถพิเศษในการเขียนเนื้อหาที่ครอบคลุมภาคเทคโนโลยีชีวภาพ เทคโนโลยีการแพทย์ เภสัชกรรม และการดูแลสุขภาพ",
+    "ที่มา: PharmaShots, 22-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Ref: VERAXA Biotech | Image: VERAXA Biotech and Johnson & Johnson | Press Release",
+    "PharmaShots, your go-to media platform for customized news ranging across multiple indications.",
+    "For more information, connect with us at connect@pharmashots.com",
+    "Saurabh is a Senior Content Writer at PharmaShots.He is a voracious reader and follows the recent trends and innovations of life science companies diligently.",
+    "His work at PharmaShots involves writing articles, editing content, and proofreading drafts.",
+    "He has a knack for writing content that covers the Biotech, MedTech, Pharmaceutical, and Healthcare sectors.",
+    "Source: PharmaShots, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "japan-s-alfresa-acquires-tanabe-pharma-units-to",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "rancakmedia.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMEl6VWdmUjlRRzFLSVBrcnNHMTZOdVNtSFQyUHRWUFNFSFNhZDZqdy0ydHNPWkFBYjFiMWEzTXQtajExNUpSOENRYmRseTM5M1BWNHRWcW1CUjJ1czMtYmJrNU5vUWN5ZGVQMFQzSEJxVXZkdWRseE4zdnp2MC1qdnBHd1BSZ3NwSDNxNHVFdDEyYm1ZMWszTzRjc2ZvTGttMmpVb082Yjk?oc=5",
+   "title": "Alfresa ของญี่ปุ่นเข้าซื้อกิจการ Tanabe Pharma เพื่อขยายธุรกิจในเอเชีย",
+   "title_en": "Japan's Alfresa Acquires Tanabe Pharma Units To Expand In Asia",
+   "key": "Alfresa ของญี่ปุ่นเข้าซื้อกิจการ Tanabe Pharma เพื่อขยายธุรกิจในเอเชีย",
+   "key_en": "Japan's Alfresa Acquires Tanabe Pharma Units To Expand In Asia",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "Alfresa ของญี่ปุ่นเข้าซื้อกิจการ Tanabe Pharma เพื่อขยายธุรกิจในเอเชีย",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย ข้อเสนอ / เงินทุน",
+    "ภูมิภาค: ประเทศไทย",
+    "ที่มา: rancakmedia.com, 22-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Japan's Alfresa Acquires Tanabe Pharma Units To Expand In Asia.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Deals / funding.",
+    "Region: Thailand.",
+    "Source: rancakmedia.com, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "amgen-souffle-partner-for-drug-development-in-deal",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "pharma.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSnFmeGVwNVp5VnR0YUpxOUpJUG02eXpJbThCekp0Y21jYkFZN2dxVXhPWGlyNHRFRmFIMGwxN0NsRk05S2ttSW5DSzVWQ1ZSNWZ2dzZaSlNXd01SRVBxUzYwRnNNZ3ZrODBNS1Z4ZG9vT0ZMcm9uLU96ODB2Nm5iMzNISVhGa3d6TzU3S3I5LU9RTjlFdHlCZWFpblJwYnNOTDZLejNzN1dkdVhndUVSOThIVm52YmR4cDhMZnM0eHdTZWpBVmtIU2JHMkJqUXREd25oNHpTNWUwNnd20gHiAUFVX3lxTE51UWU1V2pCS1Y1a3FMR3Fhcko0MEpXMmhFWGVENVNDVnBUaVU5UFdBWGxSU1kydWxuTjhaZndlbWZwQjM2dFpjMV9Yc3lpbk1kLXp5SXIwM3ladjhXamJYVzhyY0dEYS1wbU95QTdpLUJVWVNJQ25IOHFnZnctdGRLQ0t1Mmg3VjRkZnZZOVlIUTFUYlFHRWF4azNxbExFcmJNTzdtclRQTEItMVdiSWxwYTBFSWZNYlBOT2xGTXctN0VlajZ1aGRENmpZampiamo2ZzhuN1oxZGc5bXRBUGRha1E?oc=5",
+   "title": "Amgen จับมือ Souffle เพื่อพัฒนายาในข้อตกลงมูลค่าสูงถึง 7.1 พันล้านดอลลาร์",
+   "title_en": "Amgen, Souffle partner for drug development in deal worth up to $7.1 Bn",
+   "key": "Amgen จับมือ Souffle เพื่อพัฒนายาในข้อตกลงมูลค่าสูงถึง 7.1 พันล้านดอลลาร์",
+   "key_en": "Amgen, Souffle partner for drug development in deal worth up to $7.1 Bn",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "Amgen จับมือ Souffle ในการพัฒนายามูลค่าสูงถึง 7.1 พันล้านดอลลาร์",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย ข้อเสนอ / เงินทุน",
+    "ภูมิภาค: อินเดีย",
+    "ที่มา: pharma.economictimes.indiatimes.com, 22-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Amgen, Souffle partner for drug development in deal worth up to $7.1 Bn.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Deals / funding.",
+    "Region: India.",
+    "Source: pharma.economictimes.indiatimes.com, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics/",
+   "title": "AstraZeneca, MacroGenics ละทิ้งความจำเพาะแบบคู่ของ PD-1xCTLA-4",
+   "title_en": "AstraZeneca, MacroGenics abandon PD-1xCTLA-4 bispecifics",
+   "key": "AstraZeneca กล่าวเมื่อวันอังคารว่ากำลังลดปริมาณ volrustomig ...",
+   "key_en": "AstraZeneca said Tuesday it is dropping volrustomig based ...",
+   "tags": [
+    "io",
+    "mab",
+    "modality",
+    "onc"
+   ],
+   "points": [
+    "AstraZeneca กล่าวเมื่อวันอังคารว่ากำลังลดปริมาณ volrustomig ...",
+    "AstraZeneca และ MacroGenics กำลังยุติการพัฒนาแอนติบอดีที่มีความจำเพาะแบบคู่ PD-1xCTLA-4 สำหรับมะเร็ง โดยจะโจมตีกลุ่มยาที่มีปัญหาอย่างรุนแรง",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: การบำบัดด้วยภูมิคุ้มกัน, mAb / biจำเพาะ / ADC, รังสีใหม่, ยารักษาโรคมะเร็ง",
+    "ที่มา: Endpoints News, 22-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "AstraZeneca said Tuesday it is dropping volrustomig based ...",
+    "As­traZeneca and Macro­Gen­ics are end­ing de­vel­op­ment of their re­spec­tive PD-1xCT­LA-4 bis­pe­cif­ic an­ti­bod­ies for can­cer in a ma­jor blow to the trou­bled drug class.",
+    "Type: Industry news.",
+    "Topics: Immunotherapy, mAb / bispecific / ADC, New modalities, Cancer drugs.",
+    "Source: Endpoints News, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "gilead-s-car-t-approval-sets-up-battle",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
+   "title": "การอนุมัติ CAR-T ของ Gilead ทำให้เกิดการต่อสู้กับ Carvykti ใน multiple myeloma",
+   "title_en": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+   "key": "หน่วยงานกำกับดูแล greenlit anito-cel ซึ่งจะเป็น ...",
+   "key_en": "Regulators greenlit anito-cel, which will be ...",
+   "tags": [
+    "car-t",
+    "cgt",
+    "fda",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "หน่วยงานกำกับดูแล greenlit anito-cel ซึ่งจะเป็น ...",
+    "FDA ได้อนุมัติการบำบัดด้วยเซลล์มะเร็งไขกระดูกชนิดใหม่จาก Gilead ซึ่งคาดว่าจะท้าทายผู้นำตลาดอย่าง Johnson & Johnson และ Carvykti จาก Legend Biotech",
+    "ประเภท: งานวิจัยที่ตีพิมพ์.",
+    "หัวข้อ: การบำบัดด้วย CAR-T / เซลล์, เซลล์และยีนบำบัด, FDA, กฎระเบียบและการอนุมัติ, ยารักษาโรคมะเร็ง",
+    "ที่มา: Endpoints News, 22-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Regulators greenlit anito-cel, which will be ...",
+    "The FDA has ap­proved a new mul­ti­ple myelo­ma cell ther­a­py from Gilead that’s ex­pect­ed to chal­lenge the mar­ket-leader, John­son & John­son and Leg­end Biotech’s Carvyk­ti.",
+    "Type: Published research.",
+    "Topics: CAR-T / cell therapy, Cell & gene therapy, FDA, Regulatory & approvals, Cancer drugs.",
+    "Source: Endpoints News, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "3-numbers-showing-what-s-at-stake-if",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
+   "title": "ตัวเลข 3 ตัวแสดงว่ามีอะไรเป็นเดิมพันหากข้อตกลงด้านเทคโนโลยีชีวภาพของจีนถูกระงับ",
+   "title_en": "3 numbers showing what’s at stake if China biotech deals are stifled",
+   "key": "ในขณะที่บริษัทในสหรัฐฯ อนุญาตให้ใช้ยาที่มีแนวโน้มดีจากเทคโนโลยีชีวภาพของจีน เจ้าหน้าที่รัฐบาลกลางกำลังชั่งน้ำหนักข้อจำกัดด้านการลงทุนใหม่ๆ ที่อาจปรับรูปหน้าหรือหดตัว ข้อตกลงที่บูมมูลค่าหลายพันล้านดอลลาร์",
+   "key_en": "As U.S. companies license promising drugs from Chinese biotechs, federal officials are weighing new investment restrictions that could reshape — or shrink — a deal-making boom worth billions.",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "ในขณะที่บริษัทในสหรัฐฯ อนุญาตให้ใช้ยาที่มีแนวโน้มดีจากเทคโนโลยีชีวภาพของจีน เจ้าหน้าที่รัฐบาลกลางกำลังชั่งน้ำหนักข้อจำกัดด้านการลงทุนใหม่ๆ ที่อาจปรับรูปหน้าหรือหดตัว ข้อตกลงที่บูมมูลค่าหลายพันล้านดอลลาร์",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย ข้อเสนอ / เงินทุน",
+    "เผยแพร่โดย BioPharma Dive เมื่อวันที่ 22-12-2569",
+    "ที่มา: BioPharma Dive, 22-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "As U.S. companies license promising drugs from Chinese biotechs, federal officials are weighing new investment restrictions that could reshape — or shrink — a deal-making boom worth billions.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Deals / funding.",
+    "Published by BioPharma Dive on 2026-12-22.",
+    "Source: BioPharma Dive, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "gilead-acquires-a-tentarix-drug-and-formation-does",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/gilead-acquires-a-tentarix-drug-and-formation-does-another-licensing-deal/",
+   "title": "กิเลียดซื้อยาเทนทาริกซ์ และฟอร์เมชั่นทำข้อตกลงใบอนุญาตอีกครั้ง",
+   "title_en": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
+   "key": "กิเลียดซื้อยาเทนทาริกซ์ และฟอร์เมชั่นทำข้อตกลงใบอนุญาตอีกครั้ง",
+   "key_en": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
+   "tags": [
+    "research",
+    "deal"
+   ],
+   "points": [
+    "Gilead Sciences และ Formation Bio กำลังเพิ่มเข้าไปในท่อส่งก๊าซในข้อตกลงแยกต่างหากที่ประกาศในสัปดาห์นี้",
+    "กิเลียดซื้อโปรตีนบำบัดพรีคลินิกในราคา 80 ล้านดอลลาร์",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ข้อเสนอ / การระดมทุน",
+    "ที่มา: Endpoints News, 22-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Gilead Sci­ences and For­ma­tion Bio are adding to their pipelines in sep­a­rate deals an­nounced this week.",
+    "Gilead bought a pre­clin­i­cal pro­tein ther­a­peu­tic for $80 mil­lion …",
+    "Type: Industry news.",
+    "Topics: Deals / funding.",
+    "Source: Endpoints News, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "a-year-of-ai-doctors",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/a-year-of-ai-doctors/",
+   "title": "ปีแห่ง 'หมอเอไอ'",
+   "title_en": "A year of ‘AI doctors’",
+   "key": "ฉันไม่คิดว่าจะใช้เวลาส่วนใหญ่ในปี 2026 ในการเขียนเกี่ยวกับ \"แพทย์ AI\" แต่เรามาถึงแล้ว และเป็นหนึ่งในกิจกรรมที่น่าตื่นเต้นที่สุดที่ฉันเคยมีในรอบกว่าทศวรรษบน ...",
+   "key_en": "Never would I have thought I’d spend much of 2026 writing about “AI doctors.” But here we are, and it’s been one of the most exciting stretches I’ve had in over a decade on the ...",
+   "tags": [
+    "ai"
+   ],
+   "points": [
+    "ฉันไม่คิดว่าจะใช้เวลาส่วนใหญ่ในปี 2026 ในการเขียนเกี่ยวกับ \"แพทย์ AI\" แต่เรามาถึงแล้ว และเป็นหนึ่งในกิจกรรมที่น่าตื่นเต้นที่สุดที่ฉันเคยมีในรอบกว่าทศวรรษบน ...",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: การค้นพบยาด้วย AI",
+    "เผยแพร่โดย Endpoints News เมื่อวันที่ 22-12-2569",
+    "ที่มา: Endpoints News, 22-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Never would I have thought I’d spend much of 2026 writing about “AI doctors.” But here we are, and it’s been one of the most exciting stretches I’ve had in over a decade on the ...",
+    "Type: Industry news.",
+    "Topics: AI drug discovery.",
+    "Published by Endpoints News on 2026-12-22.",
+    "Source: Endpoints News, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "synergistic-activation-of-tumor-resident-t-cells-by",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225152/",
+   "title": "การกระตุ้นการทำงานร่วมกันของเซลล์ T ที่อาศัยอยู่ในเนื้องอกโดยแอนติบอดีที่มีความจำเพาะแบบคู่ B7-H4 × 4-1BB เสริมศักยภาพการตอบสนองต่อการต่อต้านเนื้องอกร่วมกับ pembrolizumab",
+   "title_en": "Synergistic activation of tumor-resident T cells by a B7-H4×4-1BB bispecific antibody potentiates antitumor response in combination with pembrolizumab",
+   "key": "การกระตุ้น 4-1BB ที่ขึ้นกับแอนติเจนที่เกี่ยวข้องกับเนื้องอก (TAA) กระตุ้นให้เกิดการกระตุ้น T-cell ที่จำกัดด้วยเนื้องอกภายในสภาพแวดล้อมจุลภาคของเนื้องอก ขณะเดียวกันก็ลดการกระตุ้นภูมิคุ้มกันทั่วร่างกายและความเป็นพิษต่อตับที่เกี่ยวข้องกับตัวเร่งปฏิกิริยา 4-1BB ทั่วไป",
+   "key_en": "Tumor-associated antigen (TAA) dependent 4-1BB activation induces tumor-restricted T-cell activation within the tumor microenvironment while minimizing the systemic immune activation and hepatotoxicity associated with conventional 4-1BB agonists.",
+   "tags": [
+    "modality",
+    "mab",
+    "onc",
+    "research",
+    "io"
+   ],
+   "points": [
+    "การกระตุ้น 4-1BB ที่ขึ้นกับแอนติเจนที่เกี่ยวข้องกับเนื้องอก (TAA) กระตุ้นให้เกิดการกระตุ้น T-cell ที่จำกัดด้วยเนื้องอกภายในสภาพแวดล้อมจุลภาคของเนื้องอก ขณะเดียวกันก็ลดการกระตุ้นภูมิคุ้มกันทั่วร่างกายและความเป็นพิษต่อตับที่เกี่ยวข้องกับตัวเร่งปฏิกิริยา 4-1BB ทั่วไป",
+    "ในการศึกษานี้ เราตรวจสอบความถูกต้องของฤทธิ์อะโกนิสติก 4-1BB ที่ขึ้นกับเป้าหมายของแอนติบอดีที่มีความจำเพาะแบบคู่ B7-H4x4-1BB (ABL103) และอธิบายกลไกของมัน",
+    "นอกจากนี้ เรายังแสดงให้เห็นว่าการบำบัดแบบผสมผสานที่ใช้ PD-1 ช่วยบรรเทาสภาพแวดล้อมที่กดภูมิคุ้มกันของเนื้องอกเย็นภูมิคุ้มกันได้อย่างมีประสิทธิผล ดังนั้นจึงเพิ่มประสิทธิภาพในการต้านเนื้องอก",
+    "ABL103 กระตุ้น 4-1BB ในลักษณะที่ขึ้นกับ B7-H4 ภายนอกร่างกาย และในร่างกาย อย่างเคร่งครัด",
+    "การกระตุ้นที่ขึ้นกับ B7-H4 นี้เพิ่มการแทรกซึมของ CD8+ ทีเซลล์ โดยเฉพาะอย่างยิ่ง เซลล์ Tim-3+/TCF1- ที่สร้างความแตกต่างส่วนปลายของ PD-1+ และการแสดงออกของ MHC II ที่ดีเพิ่มขึ้นบนมาโครฟาจที่เกี่ยวข้องกับเนื้องอกโดยไม่มีการตอบสนองทางภูมิคุ้มกันทั่วร่างกายที่ตรวจพบได้",
+    "ABL103 สามารถทนต่อยาได้ดีที่ขนาดสูงถึง 100 มก./กก. ในการศึกษาพิษวิทยาของลิงที่สอดคล้องกับ GLP โดยไม่มีการเพิ่มเอนไซม์ตับหรือระดับไซโตไคน์ที่ทำให้เกิดการอักเสบอย่างมีนัยสำคัญ",
+    "โดยเฉพาะอย่างยิ่ง ในการตรวจวิเคราะห์ภายนอกร่างกายโดยใช้เซลล์โมโนนิวเคลียร์ในเลือดจากผู้ป่วยที่เป็นมะเร็งปอดที่ไม่ใช่เซลล์ขนาดเล็ก ABL103 เพิ่มจำนวนทีเซลล์และการปลดปล่อยไซโตไคน์ ผลที่ได้รับการปรับปรุงเพิ่มเติมโดยการปิดกั้น PD-1",
+    "ที่มา: Front Immunol (PubMed), 22-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Tumor-associated antigen (TAA) dependent 4-1BB activation induces tumor-restricted T-cell activation within the tumor microenvironment while minimizing the systemic immune activation and hepatotoxicity associated with conventional 4-1BB agonists.",
+    "In this study, we validated the target-dependent 4-1BB agonistic activity of the B7-H4x4-1BB bispecific antibody (ABL103) and elucidated its mechanism.",
+    "Furthermore, we demonstrated that PD-1-based combination therapy effectively alleviated the immunosuppressive environment of immune-cold tumors, thereby enhancing antitumor efficacy.",
+    "ABL103 activated 4-1BB in a strictly B7-H4-dependent manner in vitro and vivo.",
+    "This B7-H4-dependent activation increased the infiltration of CD8+ T cells, particularly PD-1+ terminally differentiated Tim-3+/TCF1- cells, and enhanced MHC II expression on tumor-associated macrophages without detectable systemic immune response.",
+    "ABL103 was well tolerated at doses up to 100 mg/kg in a GLP-compliant monkey toxicology study, with no significant increases in liver enzyme or proinflammatory cytokine levels.",
+    "Notably, in ex vivo assays using peripheral blood mononuclear cells from patients with non-small-cell lung cancer, ABL103 enhanced T-cell proliferation and cytokine release, effects that were further enhanced by PD-1 blockade.",
+    "Source: Front Immunol (PubMed), 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
   {
    "id": "united-lab-03933-hk-ubt48128-tablets-diabetes-granted",
    "kind": "news",
@@ -274,6 +739,120 @@
     "Topics: Autoimmune disease, mAb / bispecific / ADC, Deals / funding.",
     "Published by BioPharma Dive on 2026-12-22.",
     "Source: BioPharma Dive, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "food-and-drug-administration-fda-approves-novo-nordisk",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUDlkTndYOU0yUkswbUM5NWxucDhfbmxZSUxpUHZkNHZEYUthaU5xQ2l2Q05vN2RIUUI1R0dGZzdKWVRucTgwU1lwMEFTMGRuQmtlRjZ0MmhIQjVfcVA5Rm5kbm1WTTJvSmcwQjNRWUJnUE00TEhVRHI5MkJKcDdONWpoa2hTRW1JVDFtbFBrVElSeGRB?oc=5",
+   "title": "องค์การอาหารและยา (FDA) อนุมัติยาต้านโรคอ้วนรุ่นใหม่ของโนโว นอร์ดิสค์",
+   "title_en": "Food and Drug Administration (FDA) approves Novo Nordisk's new anti-obesity drug",
+   "key": "องค์การอาหารและยา (FDA) อนุมัติยาต้านโรคอ้วนรุ่นใหม่ของโนโว นอร์ดิสค์",
+   "key_en": "Food and Drug Administration (FDA) approves Novo Nordisk's new anti-obesity drug",
+   "tags": [
+    "asia",
+    "reg",
+    "glp1",
+    "fda"
+   ],
+   "points": [
+    "พบกับยาแห่งอเมริกา (FDA) ได้ทันทีอนุมัติ Glemway จาก Novo Nordisk ยาลดน้ำหนักที่ต่อเนื่อง GLP-1 และอะมิลินสามารถควบคุมทิศทางได้ตามปกติเพื่อเพิ่มทางเลือกอื่นๆ",
+    "การควบคุมของ FDA นั้นตามผลที่ตามมาในระยะที่ 3 ของโครงการ REDEFINE สำหรับการกำหนดใหม่ 1 ซึ่งดำเนินการเป็นเวลา 68 สัปดาห์ในผู้ใหญ่ 3,417 คนกลุ่มหนึ่งที่ 2 กลุ่มที่ใช้ CagriSema ฮีบรูลดน้ำตาลในเลือด 22.7% เพดาน 2.3% หอผู้ป่วยยา (ประเมินจากนักวิจารณ์) ผู้ใช้ 60.2% ลดน้ำหนักได้ขลิบ 20% และ 23.1% น้ำหนักได้ 30% เพิ่มเติมนั้น",
+    "Glemway เป็นยาสมุนไพรที่มีส่วนประกอบต่างๆ มากมายบนฉลากเพื่อตรวจสอบคะแนนประสิทธิภาพทางกาย IWQOL-Lite-CT 26.9 ส่วน (จนถึง 14.1 สำหรับข้อมูลเพิ่มเติมของยารักษาโรค) ย่านี้มีข้อมูลที่ตรงไปที่ GLP-1 ฉลากยาได้รวมไปถึงการศึกษา SELECT ระบบควบคุมของโรคหัวใจและหลอดเลือดจากเซมากลูไทด์ที่ส่งผลต่อนี้ต่อ Glemway ยังไม่มากนัก",
+    "ตามแผนงาน โนโวนอร์ดิสค์ พร้อมด้วย Glemway ในอเมริกาในเดือนมกราคม 2027 โดยการกระจายโดยตรงผ่านแพลตฟอร์ม Novocare ผู้ดูแลด้านการแพทย์ทางไกลและเครือข่ายร้านขายยาปลีก",
+    "ที่มา: Vietnam.vn, 21-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "สำนักงานคณะกรรมการอาหารและยาแห่งสหรัฐอเมริกา (FDA) เพิ่งอนุมัติ Glemway จาก Novo Nordisk ซึ่งเป็นยาลดน้ำหนักที่ผสมผสาน GLP-1 และอะมิลิน เพิ่มทางเลือกในการรักษาโรคอ้วนสำหรับผู้ใหญ่ขึ้นอีกหนึ่งทางเลือก",
+    "การตัดสินใจอนุมัติของ FDA นั้นอิงตามผลการทดลองระยะที่ 3 ของโครงการ REDEFINE ในการศึกษา REDEFINE 1 ซึ่งดำเนินการเป็นเวลา 68 สัปดาห์ ในผู้ใหญ่ 3,417 คนที่ไม่มีโรคเบาหวานประเภทที่ 2 กลุ่มที่ใช้ CagriSema มีน้ำหนักลดลงโดยเฉลี่ย 22.7% เมื่อเทียบกับ 2.3% ในกลุ่มยาหลอก (ประเมินจากความร่วมมือในการรักษา) ผู้ใช้ 60.2% ลดน้ำหนักได้อย่างน้อย 20% และ 23.1% ลดน้ำหนักได้ 30% หรือมากกว่านั้น",
+    "Glemway เป็นยาตัวแรกที่มีข้อมูลเกี่ยวกับการเคลื่อนไหวที่ดีขึ้นระบุไว้บนฉลาก โดยมีคะแนนสมรรถภาพทางกาย IWQOL-Lite-CT เพิ่มขึ้น 26.9 คะแนน (เทียบกับ 14.1 คะแนนในกลุ่มยาหลอก) ยานี้มีข้อมูลด้านความปลอดภัยที่ตรงตามมาตรฐาน GLP-1 ฉลากยาได้รวมข้อมูลจากการศึกษา SELECT เกี่ยวกับการลดความเสี่ยงของโรคหัวใจและหลอดเลือดจากเซมากลูไทด์ แม้ว่าผลกระทบนี้ต่อ Glemway ยังไม่ได้รับการยืนยันแยกต่างหากก็ตาม",
+    "ตามแผนงาน โนโว นอร์ดิสค์ จะเปิดตัว Glemway ในตลาดสหรัฐอเมริกาในช่วงต้นเดือนมกราคม 2027 โดยจัดจำหน่ายโดยตรงผ่านแพลตฟอร์ม Novocare ผู้ให้บริการด้านการแพทย์ทางไกล และเครือข่ายร้านขายยาปลีก",
+    "Source: Vietnam.vn, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "tragic-gene-editing-deaths-in-children-expose-weaknesses",
+   "kind": "paper",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-04135-3",
+   "title": "การเสียชีวิตจากการแก้ไขยีนอันน่าเศร้าในเด็กเผยให้เห็นความอ่อนแอในการกำกับดูแลด้านจริยธรรมของจีน",
+   "title_en": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
+   "key": "ธรรมชาติ - ผู้ที่เข้าร่วมการทดลองบำบัดด้วยเซลล์และยีน โดยเฉพาะเด็ก จำเป็นต้องได้รับการปกป้องที่ดีขึ้น",
+   "key_en": "Nature - Those who participate in trials of cell and gene therapies — especially children — need better protection.",
+   "tags": [
+    "cgt",
+    "asia"
+   ],
+   "points": [
+    "ธรรมชาติ - ผู้ที่เข้าร่วมการทดลองบำบัดด้วยเซลล์และยีน โดยเฉพาะเด็ก จำเป็นต้องได้รับการปกป้องที่ดีขึ้น",
+    "อุตสาหกรรมชีวการแพทย์ของจีนสั่นคลอนจากรายงานการเสียชีวิตของเด็ก 2 รายในการทดลองทางคลินิกเพื่อทดสอบวิธีรักษาโรคทางพันธุกรรมที่พบได้ยาก",
+    "ในเดือนกรกฎาคม Science and Retraction Watch รายงานว่าเด็กสาวคนหนึ่งเสียชีวิตในเดือนมีนาคม 2025 หลังจากได้รับการบำบัดด้วยการแก้ไขยีนแบบทดลอง",
+    "ในเดือนสิงหาคม บริษัทตัดแต่งยีน HuidaGene Therapeutics ในเซี่ยงไฮ้ ประกาศว่าเด็กชายคนหนึ่งเสียชีวิตในปี 2568 เช่นกัน ในระหว่างการพิจารณาคดีที่ไม่เกี่ยวข้องกัน",
+    "ทางการจีนอนุมัตินักวิทยาศาสตร์หลายคนที่เกี่ยวข้องกับการพิจารณาคดีที่นำไปสู่การเสียชีวิตของเด็กหญิงรายนี้",
+    "ในรายงานอย่างเป็นทางการของการสืบสวนคดีนี้ ทางการเซี่ยงไฮ้เตือนอย่างชัดเจนถึงอุตสาหกรรมเซลล์และยีนบำบัดว่าต้องปฏิบัติตามกฎที่มีอยู่เพื่อรับประกันความปลอดภัยของการทดลองทางคลินิก",
+    "สิ่งนี้สะท้อนถึงเอกสารนโยบายที่ออกโดยรัฐบาลกลางของจีนในเดือนตุลาคม ซึ่งครอบคลุมเทคโนโลยีล้ำสมัยทั้งหมด รวมถึงหุ่นยนต์ ชีวเวชศาสตร์ และอินเทอร์เฟซสมองและคอมพิวเตอร์",
+    "ที่มา: ธรรมชาติ, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Nature - Those who participate in trials of cell and gene therapies — especially children — need better protection.",
+    "China’s biomedical industry has been shaken by reports of the deaths of two children in clinical trials testing treatments for rare genetic diseases.",
+    "In July, Science and Retraction Watch reported that a young girl had died in March 2025 after receiving an experimental gene-editing therapy.",
+    "In August, Shanghai-based gene-editing company HuidaGene Therapeutics announced that a boy had died, also in 2025, during an unrelated trial.",
+    "Chinese authorities sanctioned several scientists involved in the trial that led to the girl’s death.",
+    "In the official report of their investigation of this case, the Shanghai authorities explicitly warned the cell- and gene-therapy industry that it must comply with existing rules to guarantee the safety of clinical trials.",
+    "This echoes a policy document issued by China’s central government in October covering all cutting-edge technologies, including robotics, biomedicine and brain–computer interfaces.",
+    "Source: Nature, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "cancer-drug-approvals-and-setbacks-in-2026",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-22",
+   "added_time": "16:00",
+   "source": "Nature Cancer",
+   "url": "https://www.nature.com/articles/s43018-026-01304-1",
+   "title": "การอนุมัติยารักษาโรคมะเร็งและความพ่ายแพ้ในปี 2569",
+   "title_en": "Cancer drug approvals and setbacks in 2026",
+   "key": "มะเร็งธรรมชาติ - สารยับยั้ง RAS วัคซีนมะเร็ง และผู้ย่อยสลายถือเป็นประเด็นสำคัญ",
+   "key_en": "Nature Cancer - RAS inhibitors, cancer vaccines and degraders take center stage.",
+   "tags": [
+    "onc",
+    "io",
+    "vaccine",
+    "modality",
+    "reg"
+   ],
+   "points": [
+    "มะเร็งธรรมชาติ - สารยับยั้ง RAS วัคซีนมะเร็ง และผู้ย่อยสลายถือเป็นประเด็นสำคัญ",
+    "27, 1094–1109 https://doi.org/10.1016/S1470-2045(26)00282-2 (2026)",
+    "44 , e14512 https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.e14512 (2026)",
+    "แนท มะเร็ง 7, 1846–1847 (2026) https://doi.org/10.1038/s43018-026-01304-1",
+    "ใครก็ตามที่คุณแชร์ลิงก์ต่อไปนี้ด้วยจะสามารถอ่านเนื้อหานี้ได้:",
+    "ขออภัย ขณะนี้ยังไม่มีลิงก์ที่แชร์ได้สำหรับบทความนี้",
+    "ที่มา: มะเร็งธรรมชาติ, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Nature Cancer - RAS inhibitors, cancer vaccines and degraders take center stage.",
+    "27 , 1094–1109 https://doi.org/10.1016/S1470-2045(26)00282-2 (2026)",
+    "44 , e14512 https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.e14512 (2026).",
+    "Nat Cancer 7 , 1846–1847 (2026). https://doi.org/10.1038/s43018-026-01304-1",
+    "Anyone you share the following link with will be able to read this content:",
+    "Sorry, a shareable link is not currently available for this article.",
+    "Source: Nature Cancer, 2026-12-21. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -17065,5 +17644,5 @@
    "auto": true
   }
  ],
- "updated_time": "07:00"
+ "updated_time": "16:00"
 }
