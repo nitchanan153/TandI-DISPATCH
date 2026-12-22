@@ -1,7 +1,7 @@
 {
- "run": "2026-12-22T00:53:42+07:00",
+ "run": "2026-12-22T10:53:40+07:00",
  "slot": "07:00",
- "since": "2026-12-20T19:00+07:00",
+ "since": "2026-12-21T10:53+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -16,12 +16,12 @@
   "BioPharma Dive": {
    "ok": true,
    "entries": 10,
-   "kept": 4
+   "kept": 5
   },
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 11
+   "kept": 12
   },
   "STAT": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 44,
-   "kept": 16
+   "entries": 49,
+   "kept": 20
   },
   "Google News: oncology": {
    "ok": true,
-   "entries": 76,
-   "kept": 24
+   "entries": 85,
+   "kept": 33
   },
   "Google News: CGT": {
    "ok": true,
@@ -51,12 +51,12 @@
   "Google News: manufacturing": {
    "ok": true,
    "entries": 4,
-   "kept": 0
+   "kept": 3
   },
   "Nature": {
    "ok": true,
    "entries": 75,
-   "kept": 2
+   "kept": 1
   },
   "Nature Biotechnology": {
    "ok": true,
@@ -90,48 +90,48 @@
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 19,
-   "kept": 12
+   "entries": 22,
+   "kept": 13
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 18,
-   "kept": 16
+   "entries": 20,
+   "kept": 14
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 4,
-   "kept": 2
+   "entries": 6,
+   "kept": 3
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 50,
-   "kept": 23
+   "entries": 54,
+   "kept": 26
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 59
+   "kept": 79
   },
   "Google News: AI drug discovery": {
    "ok": true,
    "entries": 8,
-   "kept": 4
+   "kept": 3
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 50,
-   "kept": 30
+   "entries": 49,
+   "kept": 36
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 49,
-   "kept": 37
+   "entries": 54,
+   "kept": 41
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 31,
-   "kept": 10
+   "entries": 30,
+   "kept": 11
   },
   "Google News: Thai pharma": {
    "ok": true,
@@ -140,8 +140,8 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 29,
-   "kept": 10
+   "entries": 28,
+   "kept": 9
   },
   "PharmaTimes": {
    "ok": true,
@@ -160,7 +160,7 @@
   },
   "Google News: European Pharmaceutical Review": {
    "ok": true,
-   "entries": 5,
+   "entries": 4,
    "kept": 0
   },
   "Google News: BioCentury China": {
@@ -170,7 +170,7 @@
   },
   "Google News: PharmaShots": {
    "ok": true,
-   "entries": 15,
+   "entries": 9,
    "kept": 8
   },
   "Google News: Yicai Global": {
@@ -181,67 +181,67 @@
   "Google News: NMPA / CDE": {
    "ok": true,
    "entries": 9,
-   "kept": 6
+   "kept": 5
   },
   "Google News: Nikkei Asia": {
    "ok": true,
-   "entries": 8,
-   "kept": 2
+   "entries": 9,
+   "kept": 3
   },
   "Google News: PMDA": {
    "ok": true,
-   "entries": 9,
+   "entries": 7,
    "kept": 3
   },
   "Korea Biomedical Review": {
    "ok": true,
    "entries": 50,
-   "kept": 14
+   "kept": 17
   },
   "Google News: BioSpectrum Asia": {
    "ok": true,
-   "entries": 11,
-   "kept": 5
+   "entries": 12,
+   "kept": 6
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 65,
-   "kept": 6
+   "entries": 73,
+   "kept": 5
   },
   "Google News: Express Pharma": {
    "ok": true,
-   "entries": 15,
-   "kept": 4
+   "entries": 19,
+   "kept": 5
   },
   "Google News: Thai FDA": {
    "ok": true,
-   "entries": 29,
-   "kept": 6
+   "entries": 26,
+   "kept": 4
   },
   "Google News: NSTDA / BIOTEC": {
    "ok": true,
    "entries": 6,
-   "kept": 2
+   "kept": 0
   },
   "Google News: Prachachat health": {
    "ok": true,
-   "entries": 40,
+   "entries": 36,
    "kept": 0
   },
   "Google News: GlobeNewswire": {
    "ok": true,
    "entries": 100,
-   "kept": 32
+   "kept": 27
   },
   "Google News: Business Wire": {
    "ok": true,
    "entries": 27,
-   "kept": 6
+   "kept": 7
   },
   "medRxiv: oncology": {
    "ok": true,
    "entries": 30,
-   "kept": 6
+   "kept": 7
   },
   "bioRxiv: immunology": {
    "ok": true,
@@ -251,7 +251,7 @@
   "bioRxiv: cancer biology": {
    "ok": true,
    "entries": 30,
-   "kept": 28
+   "kept": 25
   },
   "PubMed: car-t": {
    "ok": true,
@@ -275,8 +275,8 @@
   },
   "ClinicalTrials.gov: car-t": {
    "ok": true,
-   "entries": 4,
-   "kept": 4
+   "entries": 1,
+   "kept": 1
   },
   "ClinicalTrials.gov: modality": {
    "ok": true,
@@ -285,40 +285,35 @@
   }
  },
  "regions": {
-  "eu": 2,
-  "jpkr": 2,
+  "eu": 1,
   "cn": 2,
+  "jpkr": 2,
   "in": 2,
   "th": 2
  },
- "backfilled": 65,
- "thin_left": 2,
+ "backfilled": 2,
+ "thin_left": 0,
  "translator": "machine",
- "candidates": 430,
+ "candidates": 471,
  "added": 16,
  "translation_failures": 0,
  "new_ids": [
-  "trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement",
-  "guidance-covid-19-test-validation-approved-products",
-  "mounjaro-use-for-weight-loss-poses-life-threatening",
-  "nmpa-issues-dec-21-2026-clinical-trial-approval",
-  "baiyunshan-s-wanglaoji-pharmaceutical-wins-china-nmpa-approval",
-  "united-states-drug-delivery-infusion-system-market-faces",
-  "bsv-signs-agreement-with-immunoact-to-commercialise-car",
-  "korean-biotech-aribio-signs-global-rights-deal-for",
-  "watch-3-innovations-for-dental-care-created-by",
-  "dr-reddy-s-receives-fda-complete-response-letter",
-  "ipsen-adds-corellia-to-blood-cancer-dealmaking-in",
-  "novartis-immune-drug-inherited-in-buyout-deal-stumbles",
-  "abbvie-expands-its-obesity-pipeline-with-a-150m",
-  "amgen-leans-heavily-into-sirnas-with-major-souffl",
-  "astrazeneca-ends-silence-partnership-cure-ventures-second-fund",
-  "fda-unveils-new-way-to-speed-drug-trials"
+  "clinical-trials-for-medicines-modifying-a-clinical-trial",
+  "united-lab-03933-hk-ubt48128-tablets-diabetes-granted",
+  "innovent-announces-nmpa-acceptance-of-a-new-indication",
+  "sartorius-expands-genetix-biotherapeutics-partnership-to-scale-commercial",
+  "foxconn-and-rakuten-medical-partner-on-ai-powered",
+  "lupin-alembic-gets-fda-nod-for-blockbuster-depression",
+  "novartis-drug-ianalumab-misses-main-goal-in-late",
+  "the-u-s-fda-has-approved-mineralys-lohypton",
+  "korean-drugmaker-hanmi-shifts-flx475-deal-partner-to",
+  "gsk-stops-new-enrollment-of-key-adc-to",
+  "congress-passes-year-end-healthcare-bill-benefiting-biosimilars",
+  "quralis-raises-86m-as-lilly-partnered-biotech-prepares",
+  "fda-rejects-hansa-s-imlifidase-for-highly-sensitized",
+  "amgen-wagers-more-than-500m-on-a-startup",
+  "senate-passes-healthcare-package-in-congress-final-hours",
+  "stat-fda-raises-concerns-about-bias-with-praxis"
  ],
- "removed_off_topic": [
-  "fda-approves-glemway-a-new-weekly-weight-loss",
-  "new-data-2026-on-renting-buying-or-financing",
-  "top-value-biotechs-to-accumulate-in-2027",
-  "mastering-latin-america-s-supply-chains-to-unlock"
- ]
+ "removed_off_topic": []
 }
