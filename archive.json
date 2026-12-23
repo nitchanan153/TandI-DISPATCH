@@ -1,7 +1,48 @@
 {
  "note": "Items older than 30 days (kept up to 90 days; dc/probio/patent up to 180). Loaded by index.html after data.json.",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "id": "carsgen-ct1182",
+   "date": "2026-11-22",
+   "source": "BioPharm International",
+   "url": "https://www.biopharminternational.com/view/carsgen-reports-first-clinical-data-for-in-vivo-cd19-cd20-car-t-ct1182-in-relapsed-b-cell-lymphoma",
+   "title": "CARsgen เผยข้อมูลมนุษย์ครั้งแรกของ in vivo CAR-T CT1182 ในมะเร็งต่อมน้ำเหลือง",
+   "title_en": "CARsgen reports first clinical data for in vivo CD19/CD20 CAR-T CT1182",
+   "tags": [
+    "car-t",
+    "onc",
+    "research",
+    "modality",
+    "asia",
+    "cgt",
+    "io"
+   ],
+   "points": [
+    "CT1182 (KJ-C2529) เป็น in vivo CAR-T เป้า CD19/CD20 บนแพลตฟอร์ม CARvivo ของ CARsgen ใช้ viral envelope และ promoter เฉพาะ T cell",
+    "ให้ทางหลอดเลือดดำครั้งเดียว ขนาด 1.2–7.2 × 10⁸ TU โดยไม่ต้องให้เคมีบำบัดเตรียมร่างกาย (lymphodepletion)",
+    "ผู้ป่วยประเมินได้ 6 ราย (DLBCL 5 ราย, mantle cell lymphoma 1 ราย) ทุกรายระยะ IV ผ่านการรักษามาแล้วมัธยฐาน 3 สูตร และ 2 รายเคยได้ T-cell engager",
+    "ตอบสนอง 5 ใน 6 ราย (CR 3, PR 2) หรือราว 83% ติดตามมัธยฐาน 3.2 เดือน ทุกรายยังตอบสนองอยู่",
+    "ความปลอดภัย: ไม่มี DLT ไม่มี ICANS หรือ HLH พบ CRS เฉพาะเกรด 1",
+    "รายที่ไม่ตอบสนองดื้อต่อ T-cell engager มาก่อน และ CAR-T ไม่ขยายตัว บริษัทชี้ว่าเกิดจาก T cell อ่อนล้าและเซลล์มะเร็งสูญเสีย CD20",
+    "เป็นการศึกษาที่แพทย์ริเริ่ม (IIT) ตัดข้อมูล 31 ต.ค. 2026 บริษัทระบุว่ารูปแบบความปลอดภัยเอื้อต่อการให้ยาแบบผู้ป่วยนอก",
+    "แผนต่อไป: หาขนาดยา Phase 2 และยื่นการศึกษา registrational ครึ่งแรกปี 2027 ผล B-cell aplasia ยังชี้ศักยภาพในโรคภูมิต้านตนเอง"
+   ],
+   "kind": "trial",
+   "key": "In vivo CAR-T ตัวแรกของ CARsgen ทำให้ผู้ป่วยมะเร็งต่อมน้ำเหลืองตอบสนอง 5 จาก 6 ราย",
+   "added": "2026-12-08",
+   "key_en": "CARsgen's first in vivo CAR-T produced responses in 5 of 6 lymphoma patients",
+   "points_en": [
+    "CT1182 (KJ-C2529) is a CD19/CD20 in vivo CAR-T on CARsgen’s CARvivo platform, using viral envelopes and T-cell-specific promoters",
+    "Single IV infusion at 1.2–7.2 × 10⁸ TU, with no lymphodepleting chemotherapy",
+    "Six evaluable patients (5 DLBCL, 1 blastoid mantle cell), all stage IV, median 3 prior lines, 2 with prior T-cell engagers",
+    "5 of 6 responded (3 CR, 2 PR; about 83%); median follow-up 3.2 months, all responses ongoing",
+    "Safety: no DLTs, no ICANS or HLH-like events; CRS grade 1 only",
+    "The nonresponder was T-cell-engager refractory with no CAR-T expansion, which the company linked to T-cell exhaustion and CD20 loss",
+    "Investigator-initiated trial, Oct 31, 2026 data cutoff; the company says the profile supports outpatient dosing",
+    "Next: define the Phase 2 dose and file a registrational trial in H1 2027; complete B-cell aplasia suggests autoimmune potential"
+   ]
+  },
   {
    "id": "thai-illegal-injectables-raid",
    "kind": "news",
