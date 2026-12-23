@@ -39,6 +39,15 @@ def fixed_line(p):
 
 # English term -> Thai wording used on the site. Longer phrases first; matched case-insensitively.
 GLOSSARY = {
+    "multiple myeloma": "มะเร็งไขกระดูกชนิด multiple myeloma",
+    "breakthrough therapy designation": "สถานะ breakthrough therapy",
+    "fast track designation": "สถานะ fast track",
+    "orphan drug designation": "สถานะยาสำหรับโรคหายาก (orphan drug designation)",
+    "complete response letter": "หนังสือแจ้งยังไม่อนุมัติ (complete response letter)",
+    "accelerated approval": "การอนุมัติแบบเร่งรัด (accelerated approval)",
+    "priority review": "การพิจารณาแบบเร่งด่วน (priority review)",
+    "adc candidates": "ยา ADC ที่อยู่ระหว่างพัฒนา",
+    "adc candidate": "ยา ADC ที่อยู่ระหว่างพัฒนา",
     "progression-free survival": "ระยะเวลาที่โรคไม่ลุกลาม (progression-free survival)",
     "overall survival": "การรอดชีวิตโดยรวม (overall survival)",
     "overall response rate": "อัตราการตอบสนองโดยรวม (overall response rate)",
@@ -74,7 +83,9 @@ GLOSSARY = {
 KEEP_NAMES = ["Nature Reviews Drug Discovery", "Nature Reviews Bioengineering", "Nature Biotechnology", "Nature Medicine",
               "Nature Immunology", "Nature Cancer", "Nature Aging", "Nature", "Science Advances", "Science", "Cell Host & Microbe",
               "Cell", "Blood", "Gut", "The Lancet", "Lancet", "STAT", "Endpoints News", "Endpoints", "Fierce Biotech",
-              "Fierce Pharma", "BioSpace", "BioPharma Dive"]
+              "Fierce Pharma", "BioSpace", "BioPharma Dive",
+              "Merck", "Pfizer", "Novartis", "Roche", "AstraZeneca", "Eli Lilly", "Sandoz", "Bristol Myers Squibb", "Gilead", "Amgen",
+              "Moderna", "BioNTech", "Regeneron", "Sanofi", "Takeda", "Daiichi Sankyo", "Johnson & Johnson", "AbbVie", "Bayer", "GSK"]
 _gloss_rx = re.compile(r"(?<![\w-])(" + "|".join(re.escape(k) for k in sorted(GLOSSARY, key=len, reverse=True)) + r")(?![\w-])", re.I)
 # Journal names that are also everyday words count as names only next to a journal cue.
 _AMBIGUOUS = {"Nature", "Science", "Cell", "Blood", "Gut", "Endpoints"}

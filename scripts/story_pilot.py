@@ -11,6 +11,8 @@ SAMPLES = [
     "Merck's pipeline includes three ADC candidates that missed the primary endpoint.",
     "ORR was 48% (95% CI 40% to 56%; p=0.35) in 676 patients who received TIL therapy.",
     "The FDA granted orphan drug designation to ABBV-400 for multiple myeloma.",
+    "The company received a complete response letter from the FDA for its CAR-T therapy.",
+    "Roche won accelerated approval after a priority review of its bispecific antibody.",
 ]
 lines = []
 
