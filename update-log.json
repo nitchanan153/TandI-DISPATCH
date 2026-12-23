@@ -1,7 +1,7 @@
 {
- "run": "2026-12-23T09:31:54+07:00",
+ "run": "2026-12-23T10:18:08+07:00",
  "slot": "07:00",
- "since": "2026-12-22T04:00+07:00",
+ "since": "2026-12-22T10:18+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 66,
-   "kept": 7
+   "entries": 64,
+   "kept": 6
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 36
+   "kept": 30
   },
   "Google News: CGT": {
    "ok": true,
@@ -91,16 +91,16 @@
   "Google News: Thailand": {
    "ok": true,
    "entries": 21,
-   "kept": 7
+   "kept": 4
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 25,
-   "kept": 4
+   "entries": 33,
+   "kept": 6
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 5,
+   "entries": 3,
    "kept": 3
   },
   "Google News: probiotics": {
@@ -109,27 +109,27 @@
    "kept": 30
   },
   "Google News: GLP-1 / obesity": {
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "entries": 100,
+   "kept": 52
   },
   "Google News: AI drug discovery": {
-   "ok": true,
-   "entries": 10,
-   "kept": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Google News: autoimmune": {
    "ok": true,
    "entries": 45,
-   "kept": 29
+   "kept": 28
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 86,
-   "kept": 40
+   "entries": 85,
+   "kept": 33
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 54,
+   "entries": 53,
    "kept": 29
   },
   "Google News: Thai pharma": {
@@ -139,8 +139,8 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 33,
-   "kept": 9
+   "entries": 35,
+   "kept": 8
   },
   "PharmaTimes": {
    "ok": true,
@@ -159,7 +159,7 @@
   },
   "Google News: European Pharmaceutical Review": {
    "ok": true,
-   "entries": 2,
+   "entries": 1,
    "kept": 0
   },
   "Google News: BioCentury China": {
@@ -178,19 +178,18 @@
    "kept": 2
   },
   "Google News: NMPA / CDE": {
-   "ok": true,
-   "entries": 11,
-   "kept": 5
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Google News: Nikkei Asia": {
    "ok": true,
-   "entries": 9,
-   "kept": 1
+   "entries": 8,
+   "kept": 0
   },
   "Google News: PMDA": {
    "ok": true,
    "entries": 9,
-   "kept": 4
+   "kept": 3
   },
   "Korea Biomedical Review": {
    "ok": true,
@@ -200,57 +199,57 @@
   "Google News: BioSpectrum Asia": {
    "ok": true,
    "entries": 15,
-   "kept": 1
+   "kept": 0
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 76,
-   "kept": 12
+   "entries": 77,
+   "kept": 6
   },
   "Google News: Express Pharma": {
    "ok": true,
-   "entries": 20,
+   "entries": 21,
    "kept": 0
   },
   "Google News: Thai FDA": {
    "ok": true,
-   "entries": 28,
+   "entries": 30,
    "kept": 1
   },
   "Google News: NSTDA / BIOTEC": {
    "ok": true,
    "entries": 5,
-   "kept": 2
+   "kept": 1
   },
   "Google News: Prachachat health": {
    "ok": true,
-   "entries": 41,
+   "entries": 43,
    "kept": 1
   },
   "Google News: GlobeNewswire": {
    "ok": true,
    "entries": 100,
-   "kept": 12
+   "kept": 7
   },
   "Google News: Business Wire": {
    "ok": true,
-   "entries": 38,
-   "kept": 8
+   "entries": 37,
+   "kept": 6
   },
   "medRxiv: oncology": {
    "ok": true,
    "entries": 30,
-   "kept": 10
+   "kept": 8
   },
   "bioRxiv: immunology": {
    "ok": true,
    "entries": 30,
-   "kept": 22
+   "kept": 17
   },
   "bioRxiv: cancer biology": {
    "ok": true,
    "entries": 30,
-   "kept": 25
+   "kept": 15
   },
   "PubMed: car-t": {
    "ok": true,
@@ -284,34 +283,32 @@
   }
  },
  "regions": {
-  "jpkr": 2,
   "cn": 2,
-  "in": 2,
   "th": 2
  },
- "backfilled": 1,
+ "backfilled": 0,
  "thin_left": 0,
  "translator": "machine",
- "candidates": 361,
+ "candidates": 355,
  "added": 16,
  "translation_failures": 0,
  "new_ids": [
-  "medigen-biotechnology-corporation-2026-12-22-earnings-call",
-  "zhongsheng-pharmaceutical-subsidiary-licenses-overseas-rights-to-dual",
-  "cdsco-pulls-up-ethics-committees-over-review-delays",
-  "sana-biotechnology-receives-fda-ind-clearance-for-sc451",
-  "fda-opens-applications-for-entrepreneurs-to-compete-for",
-  "do-not-forget-the-booster-shot-for-japanese",
-  "bharat-biotech-eyes-chikungunya-vaccine-rollout-next-year",
-  "advanced-drugs-ai-tools-shrink-japan-s-medical",
-  "astrazeneca-axes-bispecific-cancer-drug-in-research-setback",
-  "cullinan-reports-neurological-event-in-autoimmune-trial-stock",
-  "rhythm-s-10-1b-deal-spotlights-interest-in",
-  "fda-acting-chief-of-staff-to-resign-next",
-  "astrazeneca-licenses-israeli-startup-s-inhaled-rna-therapy",
-  "clofazimine-suppresses-colitis-associated-colorectal-cancer-by-reprogramming",
-  "putting-t-cell-engagers-in-motion",
-  "cancer-cells-share-thymidylate-to-sustain-proliferation"
+  "hong-kong-biotech-stocks-rise-on-overseas-expansion",
+  "china-launches-first-antibody-drug-bulk-buying-program",
+  "biotech-nstda-reveals-the-successful-results-of-the",
+  "bangladesh-morocco-discuss-cooperation-in-healthcare-pharmaceutical-sectors",
+  "ai-and-the-autonomous-future-of-cancer-research",
+  "calibrating-the-ai-enabled-cancer-lab-as-a",
+  "cancer-research-through-the-prism-of-2026",
+  "a-first-in-class-keap1-dependent-inhibitor-of",
+  "lymphocyte-guided-dexamethasone-is-associated-with-low-parkinsonism",
+  "cartitude-4-subgroup-analysis-shows-durable-cilta-cel",
+  "intismeran-plus-pembrolizumab-gets-fda-priority-review-in",
+  "personalized-cancer-vaccine-market-growth-trends-and-outlook",
+  "new-cancer-vaccine-in-russia-positive-results-recorded",
+  "dual-targeted-adc-strategy-explored-in-advanced-tnbc",
+  "trop2-expression-and-antibody-drug-conjugate-selection",
+  "macrogenics-cuts-midstage-cancer-bispecific-following-serious-side"
  ],
  "removed_off_topic": []
 }
