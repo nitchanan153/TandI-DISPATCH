@@ -1,7 +1,7 @@
 {
- "run": "2026-12-23T13:32:56+07:00",
+ "run": "2026-12-23T15:30:11+07:00",
  "slot": "16:00",
- "since": "2026-12-22T13:32+07:00",
+ "since": "2026-12-22T15:30+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 67,
-   "kept": 6
+   "entries": 66,
+   "kept": 7
   },
   "Google News: oncology": {
    "ok": true,
    "entries": 100,
-   "kept": 29
+   "kept": 28
   },
   "Google News: CGT": {
    "ok": true,
@@ -90,28 +90,28 @@
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 22,
+   "entries": 21,
    "kept": 6
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 25,
+   "entries": 24,
    "kept": 2
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 4,
+   "entries": 3,
    "kept": 3
   },
   "Google News: probiotics": {
    "ok": true,
    "entries": 53,
-   "kept": 29
+   "kept": 32
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 48
+   "kept": 45
   },
   "Google News: AI drug discovery": {
    "ok": true,
@@ -121,27 +121,27 @@
   "Google News: autoimmune": {
    "ok": true,
    "entries": 45,
-   "kept": 28
+   "kept": 19
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 87,
-   "kept": 33
+   "entries": 89,
+   "kept": 27
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 59,
-   "kept": 31
+   "entries": 63,
+   "kept": 32
   },
   "Google News: Thai pharma": {
    "ok": true,
-   "entries": 1,
-   "kept": 0
+   "entries": 2,
+   "kept": 1
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 36,
-   "kept": 10
+   "entries": 35,
+   "kept": 7
   },
   "PharmaTimes": {
    "ok": true,
@@ -171,17 +171,17 @@
   "Google News: PharmaShots": {
    "ok": true,
    "entries": 19,
-   "kept": 10
+   "kept": 3
   },
   "Google News: Yicai Global": {
    "ok": true,
    "entries": 3,
-   "kept": 2
+   "kept": 1
   },
   "Google News: NMPA / CDE": {
    "ok": true,
    "entries": 11,
-   "kept": 3
+   "kept": 2
   },
   "Google News: Nikkei Asia": {
    "ok": true,
@@ -191,12 +191,12 @@
   "Google News: PMDA": {
    "ok": true,
    "entries": 8,
-   "kept": 3
+   "kept": 2
   },
   "Korea Biomedical Review": {
    "ok": true,
    "entries": 50,
-   "kept": 19
+   "kept": 20
   },
   "Google News: BioSpectrum Asia": {
    "ok": true,
@@ -205,18 +205,18 @@
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 68,
+   "entries": 70,
    "kept": 8
   },
   "Google News: Express Pharma": {
    "ok": true,
-   "entries": 21,
-   "kept": 0
+   "entries": 23,
+   "kept": 1
   },
   "Google News: Thai FDA": {
    "ok": true,
    "entries": 36,
-   "kept": 4
+   "kept": 7
   },
   "Google News: NSTDA / BIOTEC": {
    "ok": true,
@@ -225,7 +225,7 @@
   },
   "Google News: Prachachat health": {
    "ok": true,
-   "entries": 46,
+   "entries": 50,
    "kept": 1
   },
   "Google News: Thai deals probiotic": {
@@ -240,23 +240,23 @@
   },
   "Google News: Thai deals medicines": {
    "ok": true,
-   "entries": 9,
+   "entries": 11,
    "kept": 0
   },
   "Google News: Thai deals (English)": {
    "ok": true,
-   "entries": 3,
+   "entries": 4,
    "kept": 0
   },
   "Google News: GlobeNewswire": {
    "ok": true,
    "entries": 100,
-   "kept": 8
+   "kept": 7
   },
   "Google News: Business Wire": {
    "ok": true,
-   "entries": 37,
-   "kept": 6
+   "entries": 38,
+   "kept": 7
   },
   "medRxiv: oncology": {
    "ok": true,
@@ -305,35 +305,33 @@
   }
  },
  "regions": {
-  "jpkr": 2,
-  "thdeal": 1,
-  "in": 2,
   "th": 2,
-  "cn": 2
+  "in": 2
  },
  "backfilled": 0,
  "thin_left": 0,
+ "thai_source_fixed": 9,
  "translator": "machine",
- "candidates": 368,
+ "candidates": 345,
  "added": 16,
  "translation_failures": 0,
  "new_ids": [
-  "biotech-developer-expands-helix-s-potential-reach-with",
-  "ramathibodi-joins-hands-with-the-private-sector-to",
-  "jcr-pharmaceuticals-submits-japanese-marketing-application-for-givinostat",
-  "us-fda-grants-priority-review-to-merck-moderna",
-  "stem-cell-therapy-market-2033-fda-rmat-designation",
-  "blind-people-can-see-again-musk-says-blindsight",
-  "novo-files-us-trade-complaint-to-block-semaglutide",
-  "european-commission-approves-roche-s-gazyva-gazyvaro-for",
-  "zealand-pharma-s-nda-resubmission-for-dasiglucagon-in",
-  "targeting-kras-g12d-and-the-next-frontier-of",
-  "individualizing-bispecific-antibody-treatment-and-care-in-multiple",
-  "i-m-on-sick-leave-but-i-have",
-  "price-cuts-could-make-biosimilar-denosumab-dominant-in",
-  "nccn-expands-ctdna-mrd-testing-guidance-in-dlbcl",
-  "fda-grants-breakthrough-status-to-hlx43-in-advanced",
-  "seed-helps-ulta-gain-ground-on-its-wellness"
+  "natthaphong-urges-to-close-the-loophole-in-importing",
+  "strides-pharma-completes-acquisition-of-sandoz-branded-generics",
+  "new-regulations-regarding-treating-opioid-addiction-using-substitution",
+  "takeda-eyes-rare-disease-portfolio-expansion-trials-for",
+  "fda-approves-foundationone-cdx-for-bristol-myers-squibb",
+  "cross-currents-first-line-her2-directed-adcs",
+  "thai-civil-servants-may-pay-the-difference-on",
+  "navigating-trop2-directed-adcs-in-egfr-mutated-nsclc",
+  "convenience-bridging-and-target-considered-in-early-relapsed",
+  "my-treatment-approach-choosing-a-flt3-inhibitor-for",
+  "neoadjuvant-darovasertib-shrinks-tumors-as-focus-shifts-to",
+  "fda-nod-for-ulcer-drug-marks-first-for",
+  "reading-the-report-a-pathologist-oncologist-approach-to",
+  "birmingham-s-biotech-ambitions-bridging-scientific-discovery-investment",
+  "integrated-oncofertility-care-did-not-delay-neoadjuvant-breast",
+  "congress-advances-biosimilar-interchangeability-and-development-bills"
  ],
  "removed_off_topic": []
 }
