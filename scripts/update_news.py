@@ -687,7 +687,7 @@ def to_thai(text):
             return restore(masked, slots) or text  # nothing left to translate
         th = restore(_translate(masked, "en", "th"), slots)
         if th and is_thai_enough(th):
-            return th
+            return fix_known(text, th)
     return fix_known(text, _translate(text, "en", "th"))
 
 
@@ -789,6 +789,7 @@ def translate_item(item, title_th=""):
     """Fill the Thai fields: Claude with the specialist rules if available, else machine translation."""
     if title_th:  # Thai-language source: keep its own Thai headline
         item["title"] = title_th
+        item["head_lang"] = "th"  # never replaced by a machine translation later
         item["key"] = to_thai(item["key_en"]) if item["key_en"] != item["title_en"] else title_th
         item["points"] = [p if is_thai(p) else to_thai(p) for p in item["points_en"]]
         item["tr"] = "mt"
@@ -884,9 +885,20 @@ def collect_feeds(log, since):
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 
 
+def ncbi(tool, params, timeout=40):
+    """Call an NCBI service, waiting and trying again when it says there were too many requests."""
+    for wait in (3, 8, 0):
+        try:
+            return get(EUTILS + tool + "?" + urllib.parse.urlencode(params), timeout=timeout)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or not wait:
+                raise
+            time.sleep(wait)
+
+
 def pubmed_records(ids):
     """PMID -> title, abstract, journal and PMC id, from PubMed."""
-    root = ET.fromstring(get(EUTILS + "efetch.fcgi?" + urllib.parse.urlencode({"db": "pubmed", "id": ",".join(ids), "retmode": "xml"})))
+    root = ET.fromstring(ncbi("efetch.fcgi", {"db": "pubmed", "id": ",".join(ids), "retmode": "xml"}))
     out = {}
     for art in root.iter("PubmedArticle"):
         pmid, t = art.findtext(".//PMID"), art.find(".//ArticleTitle")
@@ -904,7 +916,7 @@ def pubmed_records(ids):
 def open_access_text(pmc):
     """Body text of a PMC article, only when it carries a Creative Commons licence; otherwise empty."""
     try:
-        raw = get(EUTILS + "efetch.fcgi?" + urllib.parse.urlencode({"db": "pmc", "id": pmc.removeprefix("PMC"), "retmode": "xml"}), timeout=40)
+        raw = ncbi("efetch.fcgi", {"db": "pmc", "id": pmc.removeprefix("PMC"), "retmode": "xml"})
         root = ET.fromstring(raw)
         lic = " ".join(ET.tostring(x, encoding="unicode") for x in root.iter("license"))
         body = root.find(".//body")
@@ -923,8 +935,8 @@ def collect_pubmed(log):
         name = "PubMed: " + label
         try:
             term = f"({q}) AND ({journals})"
-            s = json.loads(get(EUTILS + "esearch.fcgi?" + urllib.parse.urlencode(
-                {"db": "pubmed", "term": term, "reldate": 3, "datetype": "edat", "retmax": 5, "retmode": "json", "sort": "date"})))
+            s = json.loads(ncbi("esearch.fcgi", {
+                "db": "pubmed", "term": term, "reldate": 3, "datetype": "edat", "retmax": 5, "retmode": "json", "sort": "date"}))
             ids = s["esearchresult"]["idlist"]
             if not ids:
                 log["feeds"][name] = {"ok": True, "entries": 0, "kept": 0}
@@ -1100,7 +1112,10 @@ def repair_item(item):
                 key_en = short_key(sents, "paper") or key_en
                 pe = detail_points(item["title_en"], item["url"], "paper", item["source"], item["date"], sents, feed="PubMed")
         new = {"points_en": pe, "key_en": key_en, "points": [to_thai(p) for p in pe], "key": to_thai(key_en)}
-        if not re.search(r"[ก-๙]", item.get("title_en", "")):
+        if item.get("head_lang") == "th":
+            if key_en == item["title_en"]:
+                new["key"] = item["title"]
+        elif not re.search(r"[ก-๙]", item.get("title_en", "")):
             new["title"] = to_thai(item["title_en"])
     if _tr_fail > fails:
         return False
@@ -1152,7 +1167,7 @@ def add_story(item, desc=""):
 
 
 def wants_story(item):
-    return (item.get("auto") and not item.get("story") and item.get("src_lang") != "th" and item.get("tr") != "claude"
+    return (item.get("auto") and not item.get("story") and item.get("src_lang") != "th" and item.get("head_lang") != "th" and item.get("tr") != "claude"
             and item.get("story_try", 0) < 2 and not re.search(r"[ก-๙]", item.get("title_en", "")) and "clinicaltrials.gov" not in item.get("url", ""))
 
 
