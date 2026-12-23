@@ -1,7 +1,503 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "next_update": "2026-12-23",
  "items": [
+  {
+   "id": "astrazeneca-axes-bispecific-cancer-drug-in-research-setback",
+   "kind": "news",
+   "date": "2026-12-23",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+   "title": "แอสตร้าเซนเนก้าขว้างยารักษามะเร็งที่มีความจำเพาะแบบคู่ในการวิจัยที่พ่ายแพ้",
+   "title_en": "AstraZeneca axes bispecific cancer drug in research setback",
+   "key": "การตัดสินใจของผู้ผลิตยาชาวอังกฤษรายนี้ที่จะระงับ volrustomig ซึ่งสิ่งหนึ่งที่คาดว่าจะเป็นหนังดังในอนาคต ช่วยเพิ่มแรงกดดันต่อการลงทุนอื่น ๆ ของบริษัทในการรักษาโรคมะเร็งรุ่นต่อไป นักวิเคราะห์กล่าว",
+   "key_en": "The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said.",
+   "tags": [
+    "mab",
+    "modality",
+    "onc"
+   ],
+   "points": [
+    "การตัดสินใจของผู้ผลิตยาชาวอังกฤษรายนี้ที่จะระงับ volrustomig ซึ่งสิ่งหนึ่งที่คาดว่าจะเป็นหนังดังในอนาคต ช่วยเพิ่มแรงกดดันต่อการลงทุนอื่น ๆ ของบริษัทในการรักษาโรคมะเร็งรุ่นต่อไป นักวิเคราะห์กล่าว",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: mAb / biความจำเพาะ / ADC, รังสีใหม่, ยารักษามะเร็ง",
+    "เผยแพร่โดย BioPharma Dive เมื่อวันที่ 23-12-2569",
+    "ที่มา: BioPharma Dive, 23-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said.",
+    "Type: Industry news.",
+    "Topics: mAb / bispecific / ADC, New modalities, Cancer drugs.",
+    "Published by BioPharma Dive on 2026-12-23.",
+    "Source: BioPharma Dive, 2026-12-23. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-acting-chief-of-staff-to-resign-next",
+   "kind": "news",
+   "date": "2026-12-23",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/fda-chief-of-staff-to-resign-next-month/",
+   "title": "อย.รักษาการผกก.ลาออกเดือนหน้า",
+   "title_en": "FDA acting chief of staff to resign next month",
+   "key": "เมื่อวันที่ 9 กันยายน โฆษกของหน่วยงานยืนยันกับ Endpoints News",
+   "key_en": "9, an agency spokesperson confirmed to Endpoints News.",
+   "tags": [
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "เมื่อวันที่ 9 กันยายน โฆษกของหน่วยงานยืนยันกับ Endpoints News",
+    "ซีต้า ซึ่งรับหน้าที่ตั้งแต่เดือนพฤษภาคม กลับมาที่ต้นสังกัดอีกครั้งในตำแหน่งรอง ...",
+    "Lowell Zeta รักษาการหัวหน้าเจ้าหน้าที่ FDA จะออกจากหน่วยงานในวันที่ 1 มกราคม",
+    "เมื่อวันที่ 9 กันยายน โฆษกของหน่วยงานยืนยันกับ Endpoints News",
+    "ที่มา: Endpoints News, 23-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "9, an agency spokesperson confirmed to Endpoints News.",
+    "Zeta, who's been in the role since May, returned to the agency as deputy ...",
+    "Act­ing FDA Chief of Staff Low­ell Ze­ta will leave the agency on Jan.",
+    "9, an agency spokesper­son con­firmed to End­points News .",
+    "Source: Endpoints News, 2026-12-23. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "clofazimine-suppresses-colitis-associated-colorectal-cancer-by-reprogramming",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "Gut Microbes (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43226585/",
+   "title": "Clofazimine ยับยั้งมะเร็งลำไส้ใหญ่ที่เกี่ยวข้องกับลำไส้ใหญ่โดยการเขียนโปรแกรมใหม่ในสภาพแวดล้อมการอักเสบขนาดเล็กและปรับปรุงการฟื้นฟูจุลินทรีย์",
+   "title_en": "Clofazimine suppresses colitis-associated colorectal cancer by reprogramming the inflammatory microenvironment and improving microbiota restoration",
+   "key": "การลุกลามของมะเร็งลำไส้ใหญ่และทวารหนัก (CRC) เป็นผลมาจากการทำงานร่วมกันของการอักเสบเรื้อรัง การบาดเจ็บของสิ่งกีดขวาง และภาวะ dysbiosis ของจุลินทรีย์",
+   "key_en": "Colorectal cancer (CRC) progression is driven by the interplay of chronic inflammation, barrier injury, and microbial dysbiosis.",
+   "tags": [
+    "probio",
+    "research",
+    "io",
+    "onc"
+   ],
+   "points": [
+    "การลุกลามของมะเร็งลำไส้ใหญ่และทวารหนัก (CRC) เป็นผลมาจากการทำงานร่วมกันของการอักเสบเรื้อรัง การบาดเจ็บของสิ่งกีดขวาง และภาวะ dysbiosis ของจุลินทรีย์",
+    "อย่างไรก็ตาม การแปลข้อมูลเชิงลึกนี้ไปสู่การปฏิบัติทางคลินิกได้พิสูจน์แล้วว่ามีความท้าทาย โดยเฉพาะอย่างยิ่งกลยุทธ์ต่างๆ เช่น การบริหารร่วมกันของโปรไบโอติกหรือการปลูกถ่ายจุลินทรีย์ในอุจจาระ (FMT) ควบคู่ไปกับการรักษามาตรฐาน มักถูกขัดขวางโดยผลการทดลองที่ไม่สอดคล้องกัน",
+    "ในแบบจำลอง AOM/DSS นั้น CFZ ลดภาระของเนื้องอก เพิ่ม CD3⁺CD8⁺PD-1⁺ T เซลล์ส่วนปลาย และชักนำให้เกิดสถานะมาโครฟาจ CD86⁺CD206⁺ ที่เกี่ยวข้องกับเนื้องอก ซึ่งสัมพันธ์เชิงพื้นที่กับการแทรกซึมของ CD8⁺ T-cell",
+    "การวิเคราะห์การถอดเสียงและการทำงานแสดงให้เห็นว่า CFZ เลือกยับยั้งเอาต์พุตการอักเสบที่ขับเคลื่อนด้วย NF-κBซึ่งรวมถึง IL-6 และ MMP-9 ในขณะที่ปรับปรุงโปรแกรมการส่งสัญญาณ JAK-STAT และโปรแกรมการนำเสนอแอนติเจน และการมีส่วนร่วมเป้าหมายของเซลล์และการวิเคราะห์ระดับโครมาตินเชื่อมโยงผลกระทบนี้กับแกน p65 / NF-κB",
+    "โดยเฉพาะอย่างยิ่ง CFZ คัดเลือกโปรไบโอติกและโครงสร้างจุลินทรีย์ในลำไส้ที่มีความเสถียรใน CRC ที่เกี่ยวข้องกับลำไส้ใหญ่ แต่ไม่ได้อยู่ในแบบจำลอง APCmin/+ ทางพันธุกรรม โดยส่งเสริมการเจริญเติบโตของโปรไบโอติกทางอ้อมผ่านการปรับขนาดมาโครฟาจและการซ่อมแซมสภาพแวดล้อมระดับจุลภาคแทนการกระตุ้นโดยตรง",
+    "เพื่อให้สอดคล้องกับสิ่งนี้ การปรับสภาพ CFZ ตามลำดับตามด้วยการถ่ายโอนไมโครไบโอต้ามีประสิทธิภาพดีกว่าการบริหารพร้อมกัน",
+    "การค้นพบเหล่านี้ร่วมกันระบุว่า CFZ เป็นตัวปรับภูมิคุ้มกันและสภาพแวดล้อมจุลภาค และสนับสนุนกลยุทธ์ที่เน้นยาเป็นอันดับแรกและต่อมาเป็นแบคทีเรีย สำหรับการบำบัดด้วยจุลินทรีย์ในมะเร็งลำไส้ใหญ่ที่เกี่ยวข้องกับการอักเสบ",
+    "ที่มา: Gut Microbes (PubMed), 23-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Colorectal cancer (CRC) progression is driven by the interplay of chronic inflammation, barrier injury, and microbial dysbiosis.",
+    "However, translating this insight into clinical practice has proven challenging, in particular, strategies such as the co-administration of probiotics or fecal microbiota transplantation (FMT) alongside standard therapies are often hindered by inconsistent trial outcomes.",
+    "In the AOM/DSS model, CFZ reduced tumor burden, increased peripheral CD3⁺CD8⁺PD-1⁺ T cells, and induced a tumor-associated CD86⁺CD206⁺ macrophage state spatially associated with CD8⁺ T-cell infiltration.",
+    "Transcriptomic and functional analyses showed that CFZ selectively restrained NF-κB-driven inflammatory output, including IL-6 and MMP-9, while enhancing JAK-STAT signaling and antigen-presentation programs, and cellular target-engagement and chromatin-level analyses linked this effect to the p65/NF-κB axis.",
+    "Notably, CFZ selectively enhanced probiotics and stabilized gut microbiota structure in colitis-associated CRC, but not in genetic APCmin/+ model, by indirectly fostering probiotic growth through macrophage modulation and microenvironment repair instead of direct stimulation.",
+    "Consistent with this, sequential CFZ pretreatment followed by microbiota transfer outperformed concurrent administration.",
+    "Together, these findings identify CFZ as an immune-microenvironment modulator and support a drug-first, bacteria-later strategy for microbiota-based therapy in inflammation-associated colorectal cancer.",
+    "Source: Gut Microbes (PubMed), 2026-12-23. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "medigen-biotechnology-corporation-2026-12-22-earnings-call",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "finance.biggo.com",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLVVfWmk4SDdmVmhmd1BQV1QtOXlqN2VxS0pPMXhraEQ4WFU3WlhnM0tJUVpaZjBxTFg2UWhOZ0ZhZG1XMFF4LXZ1MVFtZXB0cmFBVjhCRmd2a1Q2YVhHRzZuUmpMeW5CN2R4a1lyVTNmTnFYakU5R1lSRkd0V1RQbQ?oc=5",
+   "title": "Mediagen Biotechnology Corporation 2026-12-22 แจ้งผลประกอบการ",
+   "title_en": "Medigen Biotechnology Corporation 2026-12-22 Earnings Call",
+   "key": "Mediagen Biotechnology Corporation 2026-12-22 แจ้งผลประกอบการ",
+   "key_en": "Medigen Biotechnology Corporation 2026-12-22 Earnings Call",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "OBP-301 เป็นไวรัสเนื้องอกชนิด adenovirus ชนิด 5 ที่ได้รับการดัดแปลงพันธุกรรม ซึ่งระบุสำหรับมะเร็งหลอดอาหาร ซึ่งไม่สามารถแก้ไขได้ด้วยการผ่าตัดรักษาหรือเคมีบำบัด และได้รับการอนุมัติมาตรฐานโดยไม่มีเงื่อนไขหรือกำหนดเวลา",
+    "กลยุทธ์ของบริษัทมุ่งเน้นไปที่การขยายข้อบ่งชี้สำหรับโรคมะเร็งที่เกี่ยวข้องกับ \"เส้นทางการนำเข้า/ส่งออกอาหาร\" โดยมุ่งเป้าไปที่แนวคิดการพัฒนาที่ไม่ต้องผ่าตัด ไม่ต้องใช้เคมีบำบัด และคุณภาพชีวิตที่ดีขึ้น การทดลองทางคลินิกระยะที่ 1b/2a สำหรับมะเร็งทวารหนักส่วนล่างและมะเร็งทวารหนักเริ่มขึ้นในวันที่ 30 ตุลาคม โดยให้ผู้ป่วยรายแรกได้รับยา ขณะที่การทดลองทางคลินิกระยะที่ 2 สำหรับมะเร็งกล่องเสียงและมะเร็งคอหอยได้ถูกส่งไปยัง PMDA ของญี่ปุ่นเมื่อวันที่ 10 พฤศจิกายน",
+    "บริษัทกำลังเปลี่ยนเส้นทางทรัพยากรไปยัง Magicell-NK ซึ่งเป็นอัลโลจีนิก ซึ่งขณะนี้อยู่ในการทดลองทางคลินิกระยะที่ 1/2 ในไต้หวัน สำหรับการบำบัดแบบเสริมในผู้ป่วยมะเร็งตับอ่อนหรือมะเร็งท่อน้ำดีหลังการผ่าตัด โดยมีเป้าหมายระยะยาวพร้อมจำหน่ายที่มีจำหน่ายทั่วไปและการผลิตอัตโนมัติ",
+    "ในส่วนของแพลตฟอร์มอัตโนมัติ ACE (การขยายเซลล์อัตโนมัติ) Medigen ได้ร่วมมือกับ A*STAR Bioprocessing Technology Institute (BTI) ของสิงคโปร์มาตั้งแต่ปี 2569 และได้รับการสนับสนุนจากกรมพัฒนาเศรษฐกิจของรัฐบาลเมืองไทเปภายใต้โครงการสนับสนุนนวัตกรรม (Innovation Incentive Subsidy Program) โดยมีเป้าหมายที่จะพัฒนา ACE ให้เป็นผลิตภัณฑ์อุปกรณ์ที่จำหน่ายได้ในระดับสากล",
+    "ในการบูรณาการทรัพยากรแบบกลุ่ม Medigen ใช้ MVA ซึ่งเป็นบริษัทในเครือในออสเตรเลีย (ถือหุ้น 51.76%) เป็นศูนย์กลางในโอเชียเนีย ลงนามบันทึกความเข้าใจและเอกสารข้อตกลงความร่วมมือด้านการผลิตและการถ่ายทอดเทคโนโลยีกับ Winston Medical และก่อตั้งบริษัทร่วมทุน Adara Bio ร่วมกับ Centre for Eye Research Australia (CERA) ของออสเตรเลีย เพื่อสร้างจุดยืนในด้านยาสามัญทางตาและยีนบำบัด",
+    "โดยรวมแล้ว การมุ่งเน้นการดำเนินงานของ Medigen ในปีนี้ได้เปลี่ยนจากระยะการวิจัยและพัฒนาไปสู่การใช้งานเชิงพาณิชย์ โดยมีการเปิดตัว OBP-301 ในญี่ปุ่นเป็นจุดเปลี่ยนสำคัญ อย่างไรก็ตาม ต้องรอดูระยะเวลาในการอนุมัติของไต้หวัน ความคืบหน้าในการออกใบอนุญาต และความร่วมมือด้านการบำบัดด้วยเซลล์ระหว่างประเทศ และนักลงทุนควรสังเกตกรอบเวลาการพัฒนาที่ยาวนานและความเสี่ยงที่การวิจัยและพัฒนาจะล้มเหลวในการพัฒนายาใหม่",
+    "ตอบ: ใบอนุญาตยาของญี่ปุ่นไม่อนุญาตให้ทำการตลาดและการขายทางตรงในไต้หวัน ยังคงต้องมีการยื่นขอขึ้นทะเบียนยา",
+    "ที่มา: Finance.biggo.com, 22-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "OBP-301 is a genetically modified type 5 adenovirus oncolytic virus indicated for esophageal cancer not amenable to curative resection or chemoradiotherapy, and it received a standard approval without conditions or time limits.",
+    "The company's strategy centers on expanding indications to cancers related to the \"food import/export pathway,\" targeting a development concept of no surgery, no chemotherapy, and improved quality of life; Phase 1b/2a clinical trials for lower rectal cancer and anal cancer began on October 30 with the first patient dosed, while a Phase 2 clinical trial application for laryngeal and pharyngeal cancer was submitted to Japan's PMDA on November 10.",
+    "The company is redirecting resources to allogeneic Magicell-NK, currently in a Phase 1/2 clinical trial in Taiwan for adjuvant therapy in post-surgical pancreatic or bile duct cancer patients, with off-the-shelf availability and automated production as long-term goals.",
+    "Regarding the automated platform ACE (Automated Cell Expansion), Medigen has partnered with Singapore's A*STAR Bioprocessing Technology Institute (BTI) since 2026 and received support from the Taipei City Government's Department of Economic Development under its Innovation Incentive Subsidy Program, aiming to develop ACE into an internationally sellable equipment product.",
+    "On group resource integration, Medigen uses its Australian subsidiary MVA (51.76% owned) as its Oceania hub, signed a memorandum of understanding and a manufacturing collaboration and technology transfer term sheet with Winston Medical, and formed a joint venture, Adara Bio, with Australia's Centre for Eye Research Australia (CERA) to build a position in ophthalmic generics and gene therapy.",
+    "Overall, Medigen's operational focus this year has shifted from the R&D stage to commercialization, with the Japanese launch of OBP-301 as the key turning point; however, the timing of Taiwan approval, licensing progress, and international cell therapy collaborations remain to be seen, and investors should note the long development timelines and risk of R&D failure inherent in new drug development.",
+    "A: A Japanese drug license does not permit direct marketing and sales in Taiwan; a drug registration application is still required.",
+    "Source: finance.biggo.com, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "zhongsheng-pharmaceutical-subsidiary-licenses-overseas-rights-to-dual",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fMHVQcWF1THN3bWRuV3B3TDRhSDNXdHhjTzNCcFBDLWQtOW1FcE53ZjlPM3ZXTGJrR0N6a3dIRUpXejZDeXNqWjR6WjNHYjlYZlIyMzhWdkJNRVhKY0k2TnROUmV5d0tWdEQ5c2REd3ZOVDZVY2c?oc=5",
+   "title": "บริษัทในเครือ Zhongsheng Pharmaceutical อนุญาตสิทธิในต่างประเทศสำหรับยาลดน้ำหนักแบบสองเป้าหมาย RAY1225 ให้กับ AbbVie ในข้อตกลงมูลค่าสูงถึง 2.2 พันล้านดอลลาร์",
+   "title_en": "Zhongsheng Pharmaceutical Subsidiary Licenses Overseas Rights to Dual-Target Weight-Loss Drug RAY1225 to AbbVie in Deal Worth Up to $2.2 Billion",
+   "key": "บริษัทในเครือ Zhongsheng Pharmaceutical อนุญาตสิทธิในต่างประเทศสำหรับยาลดน้ำหนักแบบสองเป้าหมาย RAY1225 ให้กับ AbbVie ในข้อตกลงมูลค่าสูงถึง 2.2 พันล้านดอลลาร์",
+   "key_en": "Zhongsheng Pharmaceutical Subsidiary Licenses Overseas Rights to Dual-Target Weight-Loss Drug RAY1225 to AbbVie in Deal Worth Up to $2.2 Billion",
+   "tags": [
+    "asia",
+    "deal",
+    "glp1"
+   ],
+   "points": [
+    "ในตอนเย็นของวันที่ 21 ธันวาคม บริษัท Zhongsheng Pharmaceutical ( 002317.SZ ) ของจีน ประกาศว่าบริษัทในเครือ Guangdong Zhongsheng Ruichuang Biotechnology Co., Ltd.",
+    "ภายใต้ข้อตกลงดังกล่าว Zhongsheng Ruichuang จะได้รับเงินล่วงหน้า 150 ล้านดอลลาร์ และจะมีสิทธิ์ได้รับการชำระเงินตามหลักการพัฒนา การกำกับดูแล และเชิงพาณิชย์ มูลค่ารวมสูงถึง 2.05 พันล้านดอลลาร์ บวกกับค่าลิขสิทธิ์ตามลำดับขั้นที่สูงถึงเปอร์เซ็นต์สองหลักของยอดขายสุทธิในพื้นที่ที่ได้รับใบอนุญาต ส่งผลให้มูลค่าข้อตกลงรวมสูงถึง 2.2 พันล้านดอลลาร์",
+    "การประกาศยังตั้งข้อสังเกตอีกว่า RAY1225 เป็นยาเปปไทด์ที่มีโครงสร้างนวัตกรรมที่สามารถกระตุ้นตัวรับ GLP-1 และ GIP ได้พร้อมกัน มีครึ่งชีวิตประมาณ 10 วัน รองรับการให้ยาหนึ่งครั้งทุกสองสัปดาห์ และมีศักยภาพในการพัฒนาแผนการบำรุงรักษาเดือนละครั้งเพิ่มเติม",
+    "ปัจจุบัน การทดลองทางคลินิกระยะที่ 3 สร้างใหม่ 2 ของยาในกลุ่มชาวจีนที่มีน้ำหนักเกินหรือเป็นโรคอ้วน ได้รับข้อมูลการวิเคราะห์เบื้องต้น การทดลองระยะที่ 3 อีก 2 รายการในผู้ป่วยเบาหวานชนิดที่ 2 กำลังอยู่ระหว่างดำเนินการ",
+    "โดยเฉพาะอย่างยิ่ง นี่ไม่ใช่การออกใบอนุญาตครั้งแรกของ RAY1225",
+    "การแยกสิทธิในจีนและในต่างประเทศของยาที่ใช้ในการวิจัยชนิดเดียวกันออกเป็นใบอนุญาตที่แยกกัน กลายเป็นหนทางสำหรับ Zhongsheng Pharmaceutical ในการปลดล็อกมูลค่าจากทรัพย์สินที่เป็นนวัตกรรมของบริษัท",
+    "รากฐานของธุรกิจยาแผนโบราณของ Zhongsheng Pharmaceutical ยังคงได้รับผลกระทบจากนโยบายการจัดซื้อแบบรวมศูนย์ของจีน",
+    "ที่มา: BigGo Finance, 22-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "On the evening of December 21, China's Zhongsheng Pharmaceutical ( 002317.SZ ) announced that its controlling subsidiary Guangdong Zhongsheng Ruichuang Biotechnology Co., Ltd.",
+    "Under the agreement, Zhongsheng Ruichuang will receive a $150 million upfront payment and will be eligible for development, regulatory and commercialization milestone payments totaling up to $2.05 billion, plus tiered royalties at up to double-digit percentages of net sales in the licensed territories, bringing the total deal value to as much as $2.2 billion.",
+    "The announcement also noted that RAY1225 is a peptide drug with an innovative structure that can simultaneously activate GLP-1 and GIP receptors, has a half-life of about 10 days, supports once-every-two-weeks dosing, and has the potential for further development of a once-monthly maintenance regimen.",
+    "Currently, the Phase III clinical trial REBUILDING 2 of the drug in overweight or obese Chinese populations has obtained topline analysis data; two other Phase III trials in patients with type 2 diabetes are underway.",
+    "Notably, this is not the first out-licensing of RAY1225.",
+    "Splitting the China and overseas rights of the same investigational drug into separate licenses has become a way for Zhongsheng Pharmaceutical to unlock value from its innovative assets.",
+    "The foundation of Zhongsheng Pharmaceutical's traditional drug business remains affected by China's centralized procurement policies.",
+    "Source: BigGo Finance, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "sana-biotechnology-receives-fda-ind-clearance-for-sc451",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "PharmaShots",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWmowX0xhU2ZRZU1FT0pHa04xN05LY1lJdmp4SS1RLTNEeHlTUmxuNktRSnVYM3UzV3BQRlhlVld5SXFMTU5BU3BLWmtsN2pyTnZ1NFBjbDEwUTU0T2JkY1JoUkpsMTRPV09DWU51UkFUUXR2aGFOVWFUU2tRc0pTdjhKeGppYXljYndISWtIUmZnMHRfV2RKMm04cVUwMF9ITUg1c3ozREduMXlOSDVaaHY0amFzeG1PUUtoMnp0MFFBUF9kcTVuQ29sVjVFNzhNNVN5bjZzVURCb2tpM3ZFT2RqaTlvQ0hRdS1yREgyME5rLTRwQW1WRlktUkhCN1JoelAyU0NyajVEd1U5ZXc?oc=5",
+   "title": "Sana Biotechnology ได้รับการรับรองจาก FDA IND สำหรับ SC451 ซึ่งเป็นเซลล์บำบัด Hypoimmune Islet Cell สำหรับโรคเบาหวานประเภท 1 และราคาเสนอขายตรงที่จดทะเบียนมูลค่า 100 ล้านดอลลาร์",
+   "title_en": "Sana Biotechnology Receives FDA IND Clearance for SC451, a Hypoimmune Islet Cell Therapy for Type 1 Diabetes, and Prices $100M Registered Direct Offering",
+   "key": "Sana Biotechnology ได้รับการรับรองจาก FDA IND สำหรับ SC451 ซึ่งเป็นเซลล์บำบัด Hypoimmune Islet Cell สำหรับโรคเบาหวานประเภท 1 และราคาเสนอขายตรงที่จดทะเบียนมูลค่า 100 ล้านดอลลาร์",
+   "key_en": "Sana Biotechnology Receives FDA IND Clearance for SC451, a Hypoimmune Islet Cell Therapy for Type 1 Diabetes, and Prices $100M Registered Direct Offering",
+   "tags": [
+    "cgt",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "PharmaShots แพลตฟอร์มสื่อที่เข้าถึงได้ของคุณสำหรับข่าวสารที่กำหนดเองซึ่งมีข้อบ่งชี้หลายประการ",
+    "สำหรับข้อมูลเพิ่มเติม เชื่อมต่อกับเราได้ที่ Connect@pharmashots.com",
+    "Saurabh เป็นนักเขียนเนื้อหาอาวุโสที่ PharmaShots เขาเป็นผู้อ่านที่กระตือรือร้นและติดตามแนวโน้มและนวัตกรรมล่าสุดของบริษัทด้านวิทยาศาสตร์ชีวภาพอย่างขยันขันแข็ง",
+    "งานของเขาที่ PharmaShots เกี่ยวข้องกับการเขียนบทความ การแก้ไขเนื้อหา และการพิสูจน์อักษรฉบับร่าง",
+    "เขามีความสามารถพิเศษในการเขียนเนื้อหาที่ครอบคลุมภาคเทคโนโลยีชีวภาพ เทคโนโลยีการแพทย์ เภสัชกรรม และการดูแลสุขภาพ",
+    "ที่มา: PharmaShots, 22-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "PharmaShots, your go-to media platform for customized news ranging across multiple indications.",
+    "For more information, connect with us at connect@pharmashots.com",
+    "Saurabh is a Senior Content Writer at PharmaShots.He is a voracious reader and follows the recent trends and innovations of life science companies diligently.",
+    "His work at PharmaShots involves writing articles, editing content, and proofreading drafts.",
+    "He has a knack for writing content that covers the Biotech, MedTech, Pharmaceutical, and Healthcare sectors.",
+    "Source: PharmaShots, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-opens-applications-for-entrepreneurs-to-compete-for",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "Matichon Online",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81Ty1XYlNUbVhFbFB0NFVETnYycGhwa215dkx1X19XV2ZxZG5YMXlVdFVILTlqczcxZU82eTl5ZTBYekxtSU1hTFM1TEltTjZuYlUxV2JleFp0bjhTQXNpREd3c3NtSEdSd0E?oc=5",
+   "title": "อย.เปิดรับสมัครผู้ประกอบการชิงรางวัล ‘อย.ควอลิตี้อวอร์ด’ ปี’70 รีบยื่นก่อนหมดเขต",
+   "title_en": "FDA opens applications for entrepreneurs to compete for awards 'FDA Quality Award' year '70, hurry and submit before the deadline.",
+   "key": "อย.เปิดรับสมัครผู้ประกอบการชิงรางวัล ‘อย.ควอลิตี้อวอร์ด’ ปี’70 รีบยื่นก่อนหมดเขต",
+   "key_en": "FDA opens applications for entrepreneurs to compete for awards 'FDA Quality Award' year '70, hurry and submit before the deadline.",
+   "tags": [
+    "asia",
+    "reg",
+    "fda"
+   ],
+   "points": [
+    "22 คำอธิบาย ภญ.สุภัทรา บุญเสริมในการควบคุมอาหารยา ระบบควบคุมการปฏิบัติตามกฎระเบียบยา (อย.) มุ่งส่งเสริมและยกระดับผู้ประกอบการผลิตภัณฑ์สุขภาพไทยให้ดำเนินธุรกิจอย่างมีคุณภาพได้มาตรฐานและการควบคุมผู้บริโภคเป็นศูนย์กลางของรางวัล อย. คลิฟตี้ อวอร์ด เป็นประจำทุกปีในการเชิดชูเกียรติสถานประกอบการที่รูปลักษณ์ภายนอกโดดเด่นเช่นแบบของไดรฟ์ธุรกิจและกระแสสังคมสร้างประวัติศาสตร์ให้ผู้ประกอบการพัฒนาส่วนประกอบและมาตรฐานอย่างต่อเนื่องตลอด 18 ที่โดดเด่นและมอบรางวัลสถานประกอบการดีเด่นและรางวัลผลิตภัณฑ์สุขภาพดีรวมกว่า 1,200 รางวัล",
+    "ภญ.สุภัทราคลินิกปี 2570 เปิดรับสมัครรางวัล 2 ประเภทได้แก่ 1.รางวัลสถานประกอบการดีเด่น 7 สาขาผลิตภัณฑ์สุขภาพอาหารยาผลิตภัณฑ์สมุนไพร เครื่องสำอางองค์ประกอบแพทย์วัตถุอันตรายที่ใช้ในเรือนหอ สุขภาพชุมชน ส่วนรางวัล Best of the Best สำหรับสถานประกอบการที่มีผลงานโดดเด่นเป็นเลิศและรางวัลประจำปีเยี่ยมชมสถานประกอบการที่มีระบบและภาพรวม 2.รางวัลแกนนำผลิตภัณฑ์สุขภาพสำหรับองค์กรเพิ่มความสำคัญไทย ทัศนคติของระบบและนวัตกรรม การส่งเสริมเศรษฐกิจฐานรากมีความสำคัญอย่างยิ่งและเป็นตัวอย่างผลิตภัณฑ์สุขภาพชุมชนที่สะท้อนให้เห็นการพัฒนาผลิตภัณฑ์ไทยให้เน้นย้ำให้เห็นเด่นชัดและต่อยอดสู่ตลาดในและต่างประเทศ",
+    "ผู้ควบคุมการประชุมสามารถควบคุมการควบคุมอย. คลิวอตี้ อวอร์ดสำหรับประชาสัมพันธ์สถานประกอบการห้างสรรพสินค้าตามเป้าหมายที่กำหนดช่วยสร้างภาพลักษณ์และความน่าเชื่อถือ สร้างความมั่นใจให้แก่ผู้บริโภคในโอกาสที่สภาและการสร้างเครือข่ายธุรกิจในและต่างประเทศ ผู้สนใจสามารถศึกษาวิจัยและสมัครผ่าน QR Code ได้ตั้งแต่บัดนี้เป็นต้นไป 12 กุมภาพันธ์ 2570",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "Source: Matichon Online, 2026-12-22. สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "เมื่อวันที่ 22 ธันวาคม ภญ.สุภัทรา บุญเสริม เลขาธิการคณะกรรมการอาหารและยา เปิดเผยว่า สำนักงานคณะกรรมการอาหารและยา (อย.) มุ่งส่งเสริมและยกระดับผู้ประกอบการผลิตภัณฑ์สุขภาพไทยให้ดำเนินธุรกิจอย่างมีคุณภาพ ได้มาตรฐาน และคำนึงถึงความปลอดภัยของผู้บริโภค จึงจัดให้มีรางวัล อย. ควอลิตี้ อวอร์ด เป็นประจำทุกปี เพื่อเชิดชูเกียรติสถานประกอบการและผลิตภัณฑ์สุขภาพที่มีความโดดเด่น เป็นต้นแบบของการประกอบธุรกิจที่มีคุณภาพและความรับผิดชอบต่อสังคม ตลอดจนสร้างแรงจูงใจให้ผู้ประกอบการพัฒนาศักยภาพและมาตรฐานการดำเนินงานอย่างต่อเนื่องตลอด 18 ปีที่ผ่านมา มีการมอบรางวัลสถานประกอบการดีเด่นและรางวัลผลิตภัณฑ์สุขภาพดีเด่นรวมกว่า 1,200 รางวัล",
+    "ภญ.สุภัทรา กล่าวว่า สำหรับปี 2570 เปิดรับสมัครรางวัล 2 ประเภท ได้แก่ 1.รางวัลสถานประกอบการดีเด่น ครอบคลุม 7 สาขาผลิตภัณฑ์สุขภาพ ได้แก่ อาหาร ยา ผลิตภัณฑ์สมุนไพร เครื่องสำอาง เครื่องมือแพทย์ วัตถุอันตรายที่ใช้ในบ้านเรือน และผลิตภัณฑ์สุขภาพชุมชน แบ่งเป็นรางวัล Best of the Best สำหรับสถานประกอบการที่มีผลงานโดดเด่นเป็นเลิศ และรางวัลประจำปี เพื่อยกย่องสถานประกอบการที่มีระบบการบริหารจัดการและการดำเนินงานตามมาตรฐานที่กำหนด 2.รางวัลผลิตภัณฑ์สุขภาพดีเด่น มุ่งส่งเสริมผลิตภัณฑ์สุขภาพที่มีศักยภาพและสร้างมูลค่าเพิ่มให้แก่เศรษฐกิจไทย ครอบคลุมผลงานด้านนวัตกรรมและความคิดสร้างสรรค์ การส่งเสริมเศรษฐกิจฐานราก การใช้วัตถุดิบภายในประเทศ และการส่งออกผลิตภัณฑ์สุขภาพชุมชน ซึ่งสะท้อนความสามารถในการพัฒนาผลิตภัณฑ์ไทยให้มีเอกลักษณ์ เพิ่มขีดความสามารถในการแข่งขัน และต่อยอดสู่ตลาดทั้งในและต่างประเทศ",
+    "ผู้ได้รับรางวัลสามารถใช้ตราสัญลักษณ์ อย. ควอลิตี้ อวอร์ด เพื่อประชาสัมพันธ์สถานประกอบการและผลิตภัณฑ์ตามหลักเกณฑ์ที่กำหนด ช่วยเสริมสร้างภาพลักษณ์และความน่าเชื่อถือ สร้างความมั่นใจให้แก่ผู้บริโภค เพิ่มโอกาสทางการตลาดและการสร้างเครือข่ายธุรกิจทั้งในและต่างประเทศ ผู้สนใจสามารถศึกษาหลักเกณฑ์และสมัครผ่าน QR Code นี้ ได้ตั้งแต่บัดนี้ถึงวันที่ 12 กุมภาพันธ์ 2570",
+    "Type: Industry news.",
+    "Source: Matichon Online, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "do-not-forget-the-booster-shot-for-japanese",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNelMxVzhvWGVkUlF2Z3dNSEJ4U1o1Q28wNWs5RG9YSlBrWVB6c3ZJNnRVOHl4REwwVlhTZDZFM3FnRm9KQXRiU3JVdThLZE92dzU4SWQ2TXYyNzBERWFXeXhwLTlYWlh4SHYxZU1MZ2RlaDVWOWVkYlFnRmhWQVB0ZUt5X1pZOW9Zd1EzN0NWYWliS3M?oc=5",
+   "title": "อย่าลืมฉีดวัคซีนกระตุ้นไข้สมองอักเสบญี่ปุ่นในเด็กโตด้วย",
+   "title_en": "Do not forget the booster shot for Japanese encephalitis vaccine in older children.",
+   "key": "อย่าลืมฉีดวัคซีนกระตุ้นไข้สมองอักเสบญี่ปุ่นในเด็กโตด้วย",
+   "key_en": "Do not forget the booster shot for Japanese encephalitis vaccine in older children.",
+   "tags": [
+    "asia",
+    "vaccine"
+   ],
+   "points": [
+    "การฉีดวัคซีนป้องกันโรคไข้สมองอักเสบญี่ปุ่นครบ 3 โดสในช่วงปีแรกๆ ไม่ได้รับประกันว่าจะได้รับความคุ้มครองตลอดชีวิต",
+    "ผู้ปกครองควรตรวจสอบตารางการฉีดวัคซีนในเชิงรุกเพื่อหลีกเลี่ยงการพลาดการฉีดวัคซีนเสริมที่แนะนำ",
+    "การรวมวัคซีนไข้สมองอักเสบเจแปนไว้ในโครงการขยายภูมิคุ้มกันตั้งแต่ปี 1997 และการเปิดตัวทั่วประเทศตั้งแต่ปี 2014 ได้ลดจำนวนผู้ป่วยในเวียดนามลงอย่างมาก",
+    "อย่างไรก็ตาม กรณีของเด็กวัยเรียนที่ติดโรคนี้และมีอาการรุนแรงแม้จะได้รับการฉีดวัคซีนแล้ว เน้นย้ำถึงความจำเป็นในการรักษาภูมิคุ้มกันในการป้องกันตลอดวัยผู้ใหญ่",
+    "ในเดือนมิถุนายน พ.ศ. 2569 ฮานอยบันทึกกรณีเด็กอายุ 13 ปีติดโรคไข้สมองอักเสบญี่ปุ่น แม้ว่าจะได้รับวัคซีนพื้นฐานครบ 3 โดสแล้วก็ตาม",
+    "ในเมืองเหงะอาน เด็กอายุ 14 ปีต้องใช้เครื่องช่วยหายใจและการดูแลผู้ป่วยหนักเนื่องจากโรคนี้ เด็กมีประวัติได้รับวัคซีนโดสพื้นฐานทั้งหมดแต่ไม่ได้รับการฉีดวัคซีนกระตุ้น",
+    "ก่อนหน้านี้ นักเรียนหญิงวัย 14 ปีในเมืองแทงฮวา เสียชีวิตด้วยโรคไข้สมองอักเสบญี่ปุ่น",
+    "ที่มา: Vietnam.vn, 22-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Completing the three basic Japanese encephalitis vaccine doses in the early years of life does not guarantee lifelong protection.",
+    "Parents should proactively review the vaccination schedule to avoid missing any recommended booster shots.",
+    "The inclusion of the Japanese encephalitis vaccine in the Expanded Immunization Program since 1997 and its nationwide rollout since 2014 has significantly reduced the number of cases in Vietnam.",
+    "However, cases of school-aged children contracting the disease and experiencing severe symptoms despite being vaccinated highlight the need to maintain protective immunity throughout adulthood.",
+    "In June 2026, Hanoi recorded a case of a 13-year-old child contracting Japanese encephalitis despite having received all three basic vaccine doses.",
+    "In Nghe An, a 14-year-old child required mechanical ventilation and intensive care due to the disease; the child had a history of receiving all basic vaccine doses but had not received booster shots.",
+    "Previously, a 14-year-old female student in Thanh Hoa died from Japanese encephalitis.",
+    "Source: Vietnam.vn, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "bharat-biotech-eyes-chikungunya-vaccine-rollout-next-year",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "pharma.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTlprLUZPVUNEbDRWTnRnbW9NX294X09haXFtcDQxTFZtLUZqMTMtMmlUSU9QUkl0cWh2Wm1KNlJWUzg3bkxJd3hJY1hDUzg4eVdfdm1tUm9Gd2U0bDU0MGlKN2E4ajVuNjhieFR0N1VaazdTZ2JjRFF6aXhTWnRyNGVQS2MxM2w2Zkxsbzg0XzVQZ1pEclFzSDNMXzUtbmdBZjd2WWk5d1VDTFRuVmtQRFZuTXk0Zm55d3h0YUNJdVo2Q0dPZUxxbWRvVGxQR0dDR2hSS2hNbVQxLTk4bkZRdkVIUTFQT1RPa09jMkRxWV83djBQYmxfb0JOSlRZaDcwdnZMZlFMWHQxZ9IB1AFBVV95cUxNR0p6UFBOSUdwNmlYdXFwOVVqQ0dfUnhkV0tiVVRpWHRRN3JLSHBVTzNYRFUtcFRwR1VGZ093N3hFb1poa3dIaThTTFd1MUtnQXJCdXZod1RVd2RQZGc0UlNwbUdvYXc3T3B0a18xNHQwTU1ja2I1c2M3LU81b2hKQ2lSSEtwOHVRR2tRSllIZzkwS25kaGpHaVE4Z0h3bEJ2eXhJbTlIMTlUejgtQjlZdXpqajFCV1UzN0xqdWU4QjN1Rk9uLXBNbUp0cFlVS2JVU2NDZw?oc=5",
+   "title": "Bharat Biotech เตรียมเปิดตัววัคซีนชิคุนกุนยาในปีหน้า: CDO Raches Ella",
+   "title_en": "Bharat Biotech eyes Chikungunya vaccine rollout next year: CDO Raches Ella",
+   "key": "Bharat Biotech เตรียมเปิดตัววัคซีนชิคุนกุนยาในปีหน้า: CDO Raches Ella",
+   "key_en": "Bharat Biotech eyes Chikungunya vaccine rollout next year: CDO Raches Ella",
+   "tags": [
+    "asia",
+    "vaccine"
+   ],
+   "points": [
+    "Bharat Biotech เตรียมเปิดตัววัคซีนชิคุนกุนยาในปีหน้า: CDO Raches Ella",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, วัคซีน.",
+    "ภูมิภาค: อินเดีย",
+    "ที่มา: pharma.economictimes.indiatimes.com, 22-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Bharat Biotech eyes Chikungunya vaccine rollout next year: CDO Raches Ella.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, Vaccines.",
+    "Region: India.",
+    "Source: pharma.economictimes.indiatimes.com, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-approves-hikma-s-generic-of-j-j",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYUFmWDNoR3N1V1RGRTU0QXJ4a1VUR0k3ZzJRVWc0ZmN2ZDFtakx4SEJaa0t4NlpJb0lkWUNGVkx6bUFJQ2JZODg4ZWJhaGI3dDBPNkNSdHJkMEQwZXZCWU5TckNmNTA2Ui1sZ25rOEsxeThycG5HaUcwSEVwRktudW5hYWlPUTZvM21tWDVHa2pnaG9JbnZ2RmkyOXlQYWRHeVQ5OHl3YmFSRDRhV1VvaTg3MFc2QWlzN0xTNTloeWpEa3R4V0ducVBRSWZOTWNNdnZoVFpZdXBwVzI5VmJ3RGF30gHnAUFVX3lxTE5ialRiZ0lEdFpISC1XRjhPV2d3TGRZUzd3V3lya0VBTUFGbmZiTjAtQ2NDY0Y2SnJfbjRJalhoVEtsOHE1aGZ5UHE3UW9YdjZZeWcwVzZkd1EyLW9nVVZUT0NlVVhEY1BIRjZiLWlhb2l4aUR5ekJQd0lyNmZ5aHExWTdJcnBSQzdLQmpCNm94MlpPdkJLanZmdmFLQjE0Nk9qLWtubnloSGwxZVpVc1pfUjdsNE91a3FaNEJmWWlSSmlhRXMzSTZMQVdrQzBmQ2JyOUJEaGtvTk1Cd3RxSldtNG9Odm9CVQ?oc=5",
+   "title": "FDA อนุมัติสเปรย์พ่นจมูก J&J ชนิดสามัญของ Hikma สำหรับภาวะซึมเศร้า",
+   "title_en": "FDA approves Hikma's generic of J&J's nasal spray for depression",
+   "key": "FDA อนุมัติสเปรย์พ่นจมูก J&J ชนิดสามัญของ Hikma สำหรับภาวะซึมเศร้า",
+   "key_en": "FDA approves Hikma's generic of J&J's nasal spray for depression",
+   "tags": [
+    "asia",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "FDA อนุมัติสเปรย์พ่นจมูก J&J ชนิดสามัญของ Hikma สำหรับภาวะซึมเศร้า",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย, FDA, กฎระเบียบและการอนุมัติ",
+    "ภูมิภาค: อินเดีย",
+    "ที่มา: ETPharma, 22-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "FDA approves Hikma's generic of J&J's nasal spray for depression.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, FDA, Regulatory & approvals.",
+    "Region: India.",
+    "Source: ETPharma, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "advanced-drugs-ai-tools-shrink-japan-s-medical",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "Nikkei Asia",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSVk1cGpQOVZMeUZuTkFjQVFqcXE5MkhhcXk5UXFQN29KQ2tYNVhmT1U3LW9QZlFwZ2loVHphQ2ZkT2lSTVl5Y0dGblhzdnBiRkI3Znc5dWRKQWNTWXBHekFlWksta3NXQTBtQVF6MWFfQVB0Q3NqcDJ1R3pTR3MzYjNoUGVRUFozaHR5MEs5QmR3M3Y0ZjZXdG04c0FDZDFpY0tZS1hTcm05VGs?oc=5",
+   "title": "ยาขั้นสูง เครื่องมือ AI ลดกำลังขายทางการแพทย์ของญี่ปุ่น",
+   "title_en": "Advanced drugs, AI tools shrink Japan's medical sales force",
+   "key": "ยาขั้นสูง เครื่องมือ AI ลดกำลังขายทางการแพทย์ของญี่ปุ่น",
+   "key_en": "Advanced drugs, AI tools shrink Japan's medical sales force",
+   "tags": [
+    "asia",
+    "ai"
+   ],
+   "points": [
+    "บริษัทยาของญี่ปุ่นบางแห่งกำลังลดจำนวนตัวแทนขายลง เนื่องจากต้นทุนในการพัฒนาและผลิตวิธีการรักษาขั้นสูง เช่น ชีววิทยาและการบำบัดด้วยยีนเพิ่มขึ้น",
+    "โตเกียว -- จำนวนตัวแทนขายยาในญี่ปุ่นลดลงอย่างต่อเนื่อง เนื่องจากการเปลี่ยนไปใช้การบำบัดเฉพาะทาง และการเพิ่มขึ้นของปัญญาประดิษฐ์ ส่งผลให้บริษัทต่างๆ เลิกใช้กลยุทธ์ที่เน้นพนักงาน",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ประเทศไทยและเอเชีย การค้นพบยาด้วย AI",
+    "ที่มา: นิกเคอิ เอเชีย, 22-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Some Japanese pharmaceutical companies are reducing their sales rep numbers as costs rise for developing and producing advanced treatments like biologics and gene therapies.",
+    "TOKYO -- The number of pharmaceutical sales representatives in Japan is falling steadily as a shift toward specialized therapies and the rise of artificial intelligence push companies away from staff-intensive strategies.",
+    "Type: Industry news.",
+    "Topics: Thailand & Asia, AI drug discovery.",
+    "Source: Nikkei Asia, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "cullinan-reports-neurological-event-in-autoimmune-trial-stock",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/cullinan-reports-neurological-event-in-autoimmune-trial-stock-tumbles/",
+   "title": "คัลลิแนนรายงานเหตุการณ์ทางระบบประสาทในการทดลองแพ้ภูมิตนเอง หุ้นตก",
+   "title_en": "Cullinan reports neurological event in autoimmune trial, stock tumbles",
+   "key": "แต่ผลข้างเคียงทางระบบประสาททำให้ความตื่นเต้นของนักลงทุนลดลง",
+   "key_en": "But a neurological side effect curbed investors’ excitement.",
+   "tags": [
+    "io",
+    "autoimmune",
+    "modality"
+   ],
+   "points": [
+    "แต่ผลข้างเคียงทางระบบประสาททำให้ความตื่นเต้นของนักลงทุนลดลง",
+    "ผู้ป่วยโรคข้ออักเสบรูมาตอยด์รายหนึ่งมีประสบการณ์ Grade ...",
+    "Cullinan Therapeutics กล่าวเมื่อวันอังคารว่าการมีส่วนร่วมของ T เซลล์แสดงให้เห็นถึงสัญญาณเริ่มต้นที่ \"ส่งเสริม\" ของประสิทธิภาพของโรคภูมิต้านตนเองสามโรค",
+    "ประเภท: งานวิจัยที่ตีพิมพ์.",
+    "ที่มา: Endpoints News, 22-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "But a neurological side effect curbed investors’ excitement.",
+    "One patient with rheumatoid arthritis experienced Grade ...",
+    "Cul­li­nan Ther­a­peu­tics said on Tues­day that its T cell en­gager showed “en­cour­ag­ing” ear­ly signs of ef­fi­ca­cy across three au­toim­mune dis­eases.",
+    "Type: Published research.",
+    "Source: Endpoints News, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "rhythm-s-10-1b-deal-spotlights-interest-in",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/rhythms-10-1b-deal-spotlights-interest-in-once-blackballed-mc4r/",
+   "title": "ข้อตกลงมูลค่า 10.1 พันล้านดอลลาร์ของ Rhythm เน้นความสนใจใน MC4R ที่ 'แบล็กบอล' ครั้งหนึ่ง",
+   "title_en": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
+   "key": "ศูนย์ควบคุมความอยากอาหารและพลังงานในไฮโปทาลามัสมีผู้ผลิตยาที่สนใจมานานหลายทศวรรษ แต่ต้องใช้เวลาหลายทศวรรษกว่าจะค้นพบความก้าวหน้าในการรักษาในสนามเมลาโนคอร์ติน-4 รีเซพเตอร์ (MC4R)",
+   "key_en": "An appetite and energy control center in the hypothalamus has long interested drugmakers, but it took decades for a treatment breakthrough in the melanocortin-4 receptor (MC4R) field.",
+   "tags": [
+    "glp1",
+    "deal"
+   ],
+   "points": [
+    "ศูนย์ควบคุมความอยากอาหารและพลังงานในไฮโปทาลามัสมีผู้ผลิตยาที่สนใจมานานหลายทศวรรษ แต่ต้องใช้เวลาหลายทศวรรษกว่าจะค้นพบความก้าวหน้าในการรักษาในสนามเมลาโนคอร์ติน-4 รีเซพเตอร์ (MC4R)",
+    "ความสำเร็จของยารักษาโรคอ้วนทางพันธุกรรมของ Rhythm Pharmaceuticals ...",
+    "ศูนย์ควบคุมความอยากอาหารและพลังงานในไฮโปทาลามัสมีผู้ผลิตยาที่สนใจมาเป็นเวลานาน แต่ต้องใช้เวลาหลายทศวรรษกว่าจะค้นพบความก้าวหน้าในการรักษาในตัวรับเมลาโนคอร์ติน-4 …",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "ที่มา: Endpoints News, 22-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "An appetite and energy control center in the hypothalamus has long interested drugmakers, but it took decades for a treatment breakthrough in the melanocortin-4 receptor (MC4R) field.",
+    "The success of Rhythm Pharmaceuticals’ genetic obesity medicine ...",
+    "An ap­petite and en­er­gy con­trol cen­ter in the hy­po­thal­a­mus has long in­ter­est­ed drug­mak­ers, but it took decades for a treat­ment break­through in the melanocortin-4 re­cep­tor …",
+    "Type: Industry news.",
+    "Source: Endpoints News, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "astrazeneca-licenses-israeli-startup-s-inhaled-rna-therapy",
+   "kind": "news",
+   "date": "2026-12-22",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/",
+   "title": "AstraZeneca ออกใบอนุญาตการบำบัด RNA แบบสูดดมของสตาร์ทอัพอิสราเอล",
+   "title_en": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
+   "key": "SpliSense เชื่อว่าสามารถแก้ไขความท้าทายที่มีมายาวนานในการส่งมอบการบำบัด RNA บางประเภทเข้าไปในปอดได้ และขณะนี้ AstraZeneca ได้ให้ใบอนุญาตแก่หนึ่งในตัวเลือกยาพรีคลินิกของบริษัทในราคาสูงถึง 440 ล้านดอลลาร์ ...",
+   "key_en": "SpliSense believes it has solved a longstanding challenge of delivering certain kinds of RNA therapies into the lungs, and now AstraZeneca has licensed one of its preclinical drug candidates for as much as $440 million ...",
+   "tags": [
+    "research",
+    "deal"
+   ],
+   "points": [
+    "SpliSense เชื่อว่าสามารถแก้ไขความท้าทายที่มีมายาวนานในการส่งมอบการบำบัด RNA บางประเภทเข้าไปในปอดได้ และขณะนี้ AstraZeneca ได้ให้ใบอนุญาตแก่หนึ่งในตัวเลือกยาพรีคลินิกของบริษัทในราคาสูงถึง 440 ล้านดอลลาร์ ...",
+    "ประเภท: ข่าวอุตสาหกรรม.",
+    "หัวข้อ: ข้อเสนอ / การระดมทุน",
+    "เผยแพร่โดย Endpoints News เมื่อวันที่ 22-12-2569",
+    "ที่มา: Endpoints News, 22-12-2026 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "SpliSense believes it has solved a longstanding challenge of delivering certain kinds of RNA therapies into the lungs, and now AstraZeneca has licensed one of its preclinical drug candidates for as much as $440 million ...",
+    "Type: Industry news.",
+    "Topics: Deals / funding.",
+    "Published by Endpoints News on 2026-12-22.",
+    "Source: Endpoints News, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
   {
    "id": "health-ministry-to-revoke-approval-of-vasculitis-drug",
    "kind": "news",
@@ -739,6 +1235,85 @@
     "Topics: Autoimmune disease, mAb / bispecific / ADC, Deals / funding.",
     "Published by BioPharma Dive on 2026-12-22.",
     "Source: BioPharma Dive, 2026-12-22. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "putting-t-cell-engagers-in-motion",
+   "kind": "paper",
+   "date": "2026-12-21",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "Nature Cancer",
+   "url": "https://www.nature.com/articles/s43018-026-01296-y",
+   "title": "การทำให้ส่วนเกี่ยวพันของทีเซลล์เคลื่อนไหว",
+   "title_en": "Putting T cell engagers in motion",
+   "key": "เนื้องอกที่เป็นก้อนมีสิ่งกีดขวางทางกายภาพที่ลดการแทรกซึมของตัวประกอบทีเซลล์ ซึ่งส่งผลให้เกิดการออกฤทธิ์ที่ต่ำกว่าปกติที่ถูกจำกัดโดยความเป็นพิษของยาทั่วร่างกาย",
+   "key_en": "Solid tumors present physical barriers that reduce the penetration of T cell engagers, resulting in suboptimal activity limited by systemic drug toxicity.",
+   "tags": [
+    "onc",
+    "io",
+    "modality"
+   ],
+   "points": [
+    "เนื้องอกที่เป็นก้อนมีสิ่งกีดขวางทางกายภาพที่ลดการแทรกซึมของตัวประกอบทีเซลล์ ซึ่งส่งผลให้เกิดการออกฤทธิ์ที่ต่ำกว่าปกติที่ถูกจำกัดโดยความเป็นพิษของยาทั่วร่างกาย",
+    "อนุภาคนาโนที่เคลือบด้วยแอปทาเมอร์ผสมผสานการเคลื่อนไหวที่ขับเคลื่อนด้วยแสงเข้ากับการมีส่วนร่วมของทีเซลล์และการตายของเซลล์เนื้องอกที่อักเสบ เพื่อปรับปรุงการเข้าถึงของเนื้องอก และจำกัดบริเวณที่การกระตุ้นภูมิคุ้มกันเริ่มต้นขึ้น",
+    "นี่คือตัวอย่างเนื้อหาการสมัครสมาชิก เข้าถึงได้ผ่านสถาบันของคุณ",
+    "ราคาอาจต้องเสียภาษีท้องถิ่นซึ่งคำนวณระหว่างการชำระเงิน",
+    "393 , 349–361 https://doi.org/10.1056/NEJMoa2502099 (2025)",
+    "จาง, วาย., ชุย, ต., จ้าว, เอช., เรน, เจ. & คู, เอ็กซ์.",
+    "มะเร็ง https://doi.org/10.1038/s43018-026-01288-y (2026)",
+    "ที่มา: มะเร็งธรรมชาติ, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Solid tumors present physical barriers that reduce the penetration of T cell engagers, resulting in suboptimal activity limited by systemic drug toxicity.",
+    "An aptamer-coated nanoparticle combines light-driven motion with T cell engagement and inflammatory tumor cell death to improve tumor access and restrict where immune activation begins.",
+    "This is a preview of subscription content, access via your institution",
+    "Prices may be subject to local taxes which are calculated during checkout",
+    "393 , 349–361 https://doi.org/10.1056/NEJMoa2502099 (2025).",
+    "Zhang, Y., Cui, T., Zhao, H., Ren, J. & Qu, X.",
+    "Cancer https://doi.org/10.1038/s43018-026-01288-y (2026).",
+    "Source: Nature Cancer, 2026-12-21. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tr": "mt"
+  },
+  {
+   "id": "cancer-cells-share-thymidylate-to-sustain-proliferation",
+   "kind": "news",
+   "date": "2026-12-21",
+   "added": "2026-12-23",
+   "added_time": "07:00",
+   "source": "Nature Cancer",
+   "url": "https://www.nature.com/articles/s43018-026-01291-3",
+   "title": "เซลล์มะเร็งแบ่งไทมิไดเลทเพื่อรักษาการแพร่กระจาย",
+   "title_en": "Cancer cells share thymidylate to sustain proliferation",
+   "key": "เซลล์มะเร็งที่ไม่สามารถสังเคราะห์ไทมิไดเลทได้สามารถแบ่งตัวต่อไปได้โดยการได้รับจากเซลล์ข้างเคียงผ่านทางแยกช่องว่าง",
+   "key_en": "Cancer cells that cannot synthesize thymidylate can keep dividing by acquiring it from neighboring cells through gap junctions.",
+   "tags": [
+    "onc",
+    "deal"
+   ],
+   "points": [
+    "เซลล์มะเร็งที่ไม่สามารถสังเคราะห์ไทมิไดเลทได้สามารถแบ่งตัวต่อไปได้โดยการได้รับจากเซลล์ข้างเคียงผ่านทางแยกช่องว่าง",
+    "การแบ่งปันโดยอาศัยการสัมผัสนี้สนับสนุนการเติบโตของเนื้องอกในแบบจำลองเมาส์ และอาจลดการตอบสนองต่อการรักษาที่ขัดขวางการสังเคราะห์ไทมิไดเลท",
+    "นี่คือตัวอย่างเนื้อหาการสมัครสมาชิก เข้าถึงได้ผ่านสถาบันของคุณ",
+    "ราคาอาจต้องเสียภาษีท้องถิ่นซึ่งคำนวณระหว่างการชำระเงิน",
+    "เมแทบอลิซึมของนิวคลีโอไทด์: การพึ่งพาเมตาบอลิซึมของมะเร็งในกระทะ",
+    "มะเร็ง 23, 275–294 (2023)",
+    "การทบทวนเมแทบอลิซึมของนิวคลีโอไทด์และความสำคัญในการรักษาโรคมะเร็ง",
+    "ที่มา: มะเร็งธรรมชาติ, 21-12-2569 สรุปนำมาจากข้อความของแหล่งข่าวเอง เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Cancer cells that cannot synthesize thymidylate can keep dividing by acquiring it from neighboring cells through gap junctions.",
+    "This contact-dependent sharing supports tumor growth in mouse models and may weaken responses to therapies that block thymidylate synthesis.",
+    "This is a preview of subscription content, access via your institution",
+    "Prices may be subject to local taxes which are calculated during checkout",
+    "Nucleotide metabolism: a pan-cancer metabolic dependency.",
+    "Cancer 23 , 275–294 (2023).",
+    "A review of nucleotide metabolism and its therapeutic importance in cancer.",
+    "Source: Nature Cancer, 2026-12-21. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "tr": "mt"
@@ -17231,6 +17806,41 @@
    "added": "2026-12-08"
   },
   {
+   "id": "thai-siriraj-celltac-sirigevity",
+   "kind": "news",
+   "date": "2026-11-26",
+   "added": "2026-11-26",
+   "added_time": "16:00",
+   "source": "ThaiPR.net",
+   "url": "https://www.thaipr.net/health/3782543",
+   "title": "ศิริราช–มหิดล ให้สิทธิ Celltac และ Edencolors บริการเซลล์ไฟโบรบลาสต์ SiRiGevity",
+   "title_en": "Siriraj and Mahidol appoint Celltac and Edencolors to provide SiRiGevity fibroblast cell services",
+   "key": "งานวิจัยเซลล์ไฟโบรบลาสต์ของศิริราชออกสู่บริการจริงผ่านเอกชนไทย 2 ราย",
+   "key_en": "Siriraj's fibroblast cell research moves into real-world service through two Thai companies",
+   "tags": [
+    "thaideal",
+    "asia",
+    "cgt",
+    "deal"
+   ],
+   "points": [
+    "ลงนามเมื่อ 24 พ.ย. 2569 เป็นสัญญาแต่งตั้งผู้ให้บริการควบคู่กับการให้สิทธิใช้เทคโนโลยี",
+    "ฝ่ายวิจัยคือคณะแพทยศาสตร์ศิริราชพยาบาล โดยสถาบัน iNT ของมหิดลดูแลเรื่องสิทธิ",
+    "Celltac เป็นผู้ให้บริการเซลล์ ส่วน Edencolors (Thailand) พัฒนาแบรนด์และเครือข่ายบริการ",
+    "ใช้เซลล์ไฟโบรบลาสต์ของผู้รับบริการเอง (autologous)",
+    "เทคโนโลยีเลี้ยงเซลล์รุ่นแรกได้สิทธิบัตรในปี 2566 ส่วนรุ่นที่ 2 ยื่นคำขอแล้ว",
+    "ข้อควรระวัง: แหล่งข่าวระบุว่าผลระดับเซลล์ในห้องแล็บยังใช้แทนหลักฐานประสิทธิผลในคนไม่ได้ และการใช้เซลล์นี้มีความเสี่ยง"
+   ],
+   "points_en": [
+    "Signed on Nov 24, 2026: a service-provider appointment combined with a technology license",
+    "The research comes from the Faculty of Medicine Siriraj Hospital; Mahidol's iNT institute handles licensing",
+    "Celltac provides the cell service, while Edencolors (Thailand) builds the brand and service network",
+    "It uses the client's own (autologous) fibroblasts",
+    "The first-generation culture technology was patented in 2023; a patent application is filed for the second generation",
+    "Caution: the source says lab results in cells cannot replace proof of effectiveness in people, and the procedure carries risks"
+   ]
+  },
+  {
    "id": "amt130-huntington-priority-review",
    "kind": "news",
    "date": "2026-11-25",
@@ -17341,44 +17951,39 @@
    ]
   },
   {
-   "id": "carsgen-ct1182",
-   "date": "2026-11-22",
-   "source": "BioPharm International",
-   "url": "https://www.biopharminternational.com/view/carsgen-reports-first-clinical-data-for-in-vivo-cd19-cd20-car-t-ct1182-in-relapsed-b-cell-lymphoma",
-   "title": "CARsgen เผยข้อมูลมนุษย์ครั้งแรกของ in vivo CAR-T CT1182 ในมะเร็งต่อมน้ำเหลือง",
-   "title_en": "CARsgen reports first clinical data for in vivo CD19/CD20 CAR-T CT1182",
+   "id": "thai-tufts-chulabhorn-mou",
+   "kind": "news",
+   "date": "2026-11-24",
+   "added": "2026-11-24",
+   "added_time": "16:00",
+   "source": "Tufts Now",
+   "url": "https://now.tufts.edu/2026/11/24/tufts-announces-agreement-thai-research-institute",
+   "title": "สถาบันวิจัยจุฬาภรณ์ลงนาม MOU กับ Tufts University ด้านพัฒนายา วัคซีน และชีววัตถุ",
+   "title_en": "Chulabhorn Research Institute and Tufts University sign MOU on drugs, vaccines and biologics",
+   "key": "กรอบความร่วมมือไทย–สหรัฐฯ ครอบคลุมยาโรคติดเชื้อ วัคซีน แอนติบอดี และเซลล์/ยีนบำบัด",
+   "key_en": "A Thai–US framework covers infectious-disease drugs, vaccines, antibodies and cell and gene therapy",
    "tags": [
-    "car-t",
-    "onc",
-    "research",
-    "modality",
+    "thaideal",
     "asia",
-    "cgt",
-    "io"
+    "vaccine",
+    "mab",
+    "research"
    ],
    "points": [
-    "CT1182 (KJ-C2529) เป็น in vivo CAR-T เป้า CD19/CD20 บนแพลตฟอร์ม CARvivo ของ CARsgen ใช้ viral envelope และ promoter เฉพาะ T cell",
-    "ให้ทางหลอดเลือดดำครั้งเดียว ขนาด 1.2–7.2 × 10⁸ TU โดยไม่ต้องให้เคมีบำบัดเตรียมร่างกาย (lymphodepletion)",
-    "ผู้ป่วยประเมินได้ 6 ราย (DLBCL 5 ราย, mantle cell lymphoma 1 ราย) ทุกรายระยะ IV ผ่านการรักษามาแล้วมัธยฐาน 3 สูตร และ 2 รายเคยได้ T-cell engager",
-    "ตอบสนอง 5 ใน 6 ราย (CR 3, PR 2) หรือราว 83% ติดตามมัธยฐาน 3.2 เดือน ทุกรายยังตอบสนองอยู่",
-    "ความปลอดภัย: ไม่มี DLT ไม่มี ICANS หรือ HLH พบ CRS เฉพาะเกรด 1",
-    "รายที่ไม่ตอบสนองดื้อต่อ T-cell engager มาก่อน และ CAR-T ไม่ขยายตัว บริษัทชี้ว่าเกิดจาก T cell อ่อนล้าและเซลล์มะเร็งสูญเสีย CD20",
-    "เป็นการศึกษาที่แพทย์ริเริ่ม (IIT) ตัดข้อมูล 31 ต.ค. 2026 บริษัทระบุว่ารูปแบบความปลอดภัยเอื้อต่อการให้ยาแบบผู้ป่วยนอก",
-    "แผนต่อไป: หาขนาดยา Phase 2 และยื่นการศึกษา registrational ครึ่งแรกปี 2027 ผล B-cell aplasia ยังชี้ศักยภาพในโรคภูมิต้านตนเอง"
+    "ลงนามเมื่อ 20 พ.ย. 2569 ที่วิทยาเขต Medford/Somerville ของ Tufts",
+    "ฝ่ายไทยคือสถาบันวิจัยจุฬาภรณ์ (CRI) และสถาบันบัณฑิตศึกษาจุฬาภรณ์ (CGI)",
+    "มี 5 ด้านหลัก รวมถึงยาสำหรับโรคติดเชื้อและโรคอุบัติใหม่ วัคซีน และยาชีววัตถุ",
+    "ด้านชีววัตถุรวม monoclonal antibody และการรักษาด้วยยีนและเซลล์",
+    "อีก 2 ด้านคือกฎระเบียบด้านการประเมินทางคลินิก และการเฝ้าระวังโรคแบบ One Health",
+    "เป็นกรอบความร่วมมือ ยังไม่ประกาศงบประมาณหรือโครงการเฉพาะ"
    ],
-   "kind": "trial",
-   "key": "In vivo CAR-T ตัวแรกของ CARsgen ทำให้ผู้ป่วยมะเร็งต่อมน้ำเหลืองตอบสนอง 5 จาก 6 ราย",
-   "added": "2026-12-08",
-   "key_en": "CARsgen's first in vivo CAR-T produced responses in 5 of 6 lymphoma patients",
    "points_en": [
-    "CT1182 (KJ-C2529) is a CD19/CD20 in vivo CAR-T on CARsgen’s CARvivo platform, using viral envelopes and T-cell-specific promoters",
-    "Single IV infusion at 1.2–7.2 × 10⁸ TU, with no lymphodepleting chemotherapy",
-    "Six evaluable patients (5 DLBCL, 1 blastoid mantle cell), all stage IV, median 3 prior lines, 2 with prior T-cell engagers",
-    "5 of 6 responded (3 CR, 2 PR; about 83%); median follow-up 3.2 months, all responses ongoing",
-    "Safety: no DLTs, no ICANS or HLH-like events; CRS grade 1 only",
-    "The nonresponder was T-cell-engager refractory with no CAR-T expansion, which the company linked to T-cell exhaustion and CD20 loss",
-    "Investigator-initiated trial, Oct 31, 2026 data cutoff; the company says the profile supports outpatient dosing",
-    "Next: define the Phase 2 dose and file a registrational trial in H1 2027; complete B-cell aplasia suggests autoimmune potential"
+    "Signed on Nov 20, 2026 at Tufts' Medford/Somerville campus",
+    "The Thai parties are the Chulabhorn Research Institute (CRI) and Chulabhorn Graduate Institute (CGI)",
+    "Five focus areas include drugs for infectious and emerging diseases, vaccines and biologics",
+    "The biologics area includes monoclonal antibodies and gene- and cell-based therapies",
+    "The other two are regulatory work on clinical evaluation and One Health disease surveillance",
+    "This is a framework agreement; no budget or specific project was announced"
    ]
   }
  ],
@@ -17644,5 +18249,5 @@
    "auto": true
   }
  ],
- "updated_time": "16:00"
+ "updated_time": "07:00"
 }
