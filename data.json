@@ -306,9 +306,9 @@
    "added_time": "16:00",
    "source": "bangkokbiznews",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nVjlpTWVNbzIzM1ZvbW11OTJ5bGcxSElIaUJjT0JHSndOandTMWVDdHFYbURaTTY1NG9hS3lLTGdMUDV3SktCdWg0VmpoVHJyWllMWkdiazJiamRoVDVCajFjbjVMamh4VlZn?oc=5",
-   "title": "ร้านค้าปลีกยาไป 'Telepharmacy' FDA อนุมัติ '15 โปรแกรม' ห้ามส่งเกิน 15 กม.",
+   "title": "ค้าปลีกยาลุย ‘เทเลฟาร์มาซี’ อย.รับรอง ‘15 โปรแกรม’ คุมห้ามส่งเกิน 15 กม.",
    "title_en": "Drug retailers go 'Telepharmacy', FDA approves '15 programs', prohibits delivery beyond 15 km.",
-   "key": "ร้านค้าปลีกยาไป 'Telepharmacy' FDA อนุมัติ '15 โปรแกรม' ห้ามส่งเกิน 15 กม.",
+   "key": "ค้าปลีกยาลุย ‘เทเลฟาร์มาซี’ อย.รับรอง ‘15 โปรแกรม’ คุมห้ามส่งเกิน 15 กม.",
    "key_en": "Drug retailers go 'Telepharmacy', FDA approves '15 programs', prohibits delivery beyond 15 km.",
    "tags": [
     "asia",
@@ -326,7 +326,8 @@
    "auto": true,
    "tr": "mt",
    "detail_try": "2026-12-23",
-   "tv": 2
+   "tv": 2,
+   "head_lang": "th"
   },
   {
    "id": "haleon-secures-the-us-fda-approval-for-two",
@@ -4246,7 +4247,8 @@
    ],
    "auto": true,
    "tr": "mt",
-   "detail_try": "2026-12-23"
+   "detail_try": "2026-12-23",
+   "head_lang": "th"
   },
   {
    "id": "korean-drugmaker-hanmi-shifts-flx475-deal-partner-to",
@@ -4274,7 +4276,8 @@
    ],
    "auto": true,
    "tr": "mt",
-   "detail_try": "2026-12-23"
+   "detail_try": "2026-12-23",
+   "head_lang": "th"
   },
   {
    "id": "congress-passes-year-end-healthcare-bill-benefiting-biosimilars",
@@ -4707,7 +4710,8 @@
    ],
    "auto": true,
    "tr": "mt",
-   "detail_try": "2026-12-23"
+   "detail_try": "2026-12-23",
+   "head_lang": "th"
   },
   {
    "id": "watch-3-innovations-for-dental-care-created-by",

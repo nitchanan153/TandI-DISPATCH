@@ -127,6 +127,9 @@ def restore(text, slots):
 
 # Known wrong renderings, corrected when the markers could not be used: (word in the English text, wrong Thai, right Thai).
 FIXES = [
+    (r"\bcandidates?\b(?! (for|to)\b)", "ผู้สมัคร", "ยาที่อยู่ระหว่างพัฒนา"),
+    (r"\bclearance\b", "การกวาดล้าง", "การอนุญาต"),
+    (r"\bperipheral\b", "อุปกรณ์ต่อพ่วง", "ในกระแสเลือด"),
     (r"\bOS\b", "ระบบปฏิบัติการ", "OS"),
     (r"\bpipelines?\b", "ท่อส่งก๊าซ", "รายการยาที่กำลังพัฒนา"),
     (r"\bpipelines?\b", "ท่อส่ง", "รายการยาที่กำลังพัฒนา"),
