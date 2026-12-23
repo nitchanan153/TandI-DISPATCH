@@ -17,7 +17,7 @@ What it does:
    BACKFILL_PER_RUN per run.
 5. Machine-translates the English text to Thai (free Google Translate endpoint,
    MyMemory as backup). If both fail, the Thai fields keep the English text.
-6. Keeps items for 90 days (dc/probio/patent 180): the last 30 days in data.json,
+6. Keeps items for 90 days (dc/probio/patent 180, Thai partnerships 365): the last 30 days in data.json,
    older ones in archive.json. Prunes past calendar entries, adds the Friday weekly summary,
    and sets updated / updated_time so the Vercel cron sends the push alert.
 """
@@ -30,6 +30,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -38,6 +39,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data.json")
 LOG = os.path.join(ROOT, "update-log.json")
 ARCHIVE = os.path.join(ROOT, "archive.json")
+THAI_DEALS = os.path.join(ROOT, "scripts", "thai_deals.json")  # hand-checked Thai partnership stories
 UA = "Mozilla/5.0 (compatible; TI-Dispatch-updater/1.0; +https://ti-dispatch.vercel.app/)"
 BKK = dt.timezone(dt.timedelta(hours=7))
 
@@ -46,7 +48,7 @@ REGION_MIN = 2   # up to this many new items per run are kept aside for each non
 PER_SOURCE = 4
 MAX_ITEMS = 3000  # safety cap only; retention is by age (see prune)
 RECENT_DAYS = 30  # items newer than this stay in data.json; older ones move to archive.json
-KEEP_DAYS = 90    # search window on the page (dc/probio/patent: 180)
+KEEP_DAYS = 90    # search window on the page (dc/probio/patent: 180, thaideal: 365)
 MIN_POINTS = int(os.environ.get("MIN_POINTS", "5"))  # detail bullets per item, source line included
 MAX_CONTENT = 7   # bullets taken from the source text (the source line is added after them)
 BACKFILL_PER_RUN = int(os.environ.get("BACKFILL_PER_RUN", "150"))  # earlier items given more bullets per run
@@ -58,10 +60,10 @@ def gnews(q):
         {"q": q + " when:3d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
 
 
-def gnews_th(q):
+def gnews_th(q, days=3):
     """Google News, Thai edition: headlines come back in Thai."""
     return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-        {"q": q + " when:3d", "hl": "th", "gl": "TH", "ceid": "TH:th"})
+        {"q": f"{q} when:{days}d", "hl": "th", "gl": "TH", "ceid": "TH:th"})
 
 
 # name, url, default kind (None = guess), extra tags, needs topic match, priority (higher first)
@@ -118,6 +120,11 @@ FEEDS = [
     ("Google News: Thai FDA", gnews_th('"อย." OR "สำนักงานคณะกรรมการอาหารและยา" (ยา OR วัคซีน OR ขึ้นทะเบียน OR อนุมัติ)'), "news", ["asia", "reg"], False, 5),
     ("Google News: NSTDA / BIOTEC", gnews_th('สวทช. OR ไบโอเทค OR BIOTEC (วิจัย OR วัคซีน OR ยา OR เทคโนโลยีชีวภาพ)'), "news", ["asia"], False, 5),
     ("Google News: Prachachat health", gnews_th('site:prachachat.net (ยา OR วัคซีน OR เภสัช OR โรงพยาบาล OR ไบโอเทค)'), "news", ["asia"], False, 4),
+    # ---- Thai partnerships: co-investment, licensing, technology transfer (kept only when is_thai_deal() agrees) ----
+    ("Google News: Thai deals probiotic", gnews_th('(โพรไบโอติก OR โพรไบโอติกส์ OR โพสต์ไบโอติก OR จุลินทรีย์สายพันธุ์ไทย) (ลงนาม OR ร่วมมือ OR ผนึก OR จับมือ OR ถ่ายทอดเทคโนโลยี OR อนุญาตให้ใช้สิทธิ OR ร่วมทุน)', 7), "news", ["asia"], False, 6),
+    ("Google News: Thai deals cell therapy", gnews_th('("CAR-T" OR เซลล์บำบัด OR ยีนบำบัด OR สเต็มเซลล์ OR ATMP OR ภูมิคุ้มกันบำบัด) (ลงนาม OR ร่วมมือ OR ผนึก OR จับมือ OR ถ่ายทอดเทคโนโลยี OR ร่วมทุน OR ลงทุน OR ถือหุ้น)', 7), "news", ["asia"], False, 6),
+    ("Google News: Thai deals medicines", gnews_th('(ยาชีววัตถุ OR ไบโอซิมิลาร์ OR วัคซีน OR ยามะเร็ง OR ผลิตยา OR วิจัยยา OR เภสัชกรรม OR ชีวเภสัชภัณฑ์) (ลงนาม OR ร่วมทุน OR ถ่ายทอดเทคโนโลยี OR อนุญาตให้ใช้สิทธิ OR MOU)', 7), "news", ["asia"], False, 6),
+    ("Google News: Thai deals (English)", gnews('(Thailand OR Thai) (pharmaceutical OR biotech OR "cell therapy" OR "CAR-T" OR probiotic OR biosimilar OR vaccine) (partnership OR MOU OR licensing OR "joint venture" OR "technology transfer")'), "news", ["asia"], False, 6),
     # ---- Primary sources: company press releases ----
     # GlobeNewswire's own RSS answers 403 to GitHub Actions, so it is read through Google News.
     ("Google News: GlobeNewswire", gnews("site:globenewswire.com (biotech OR therapeutics OR pharmaceuticals) (trial OR FDA OR approval OR data)"), None, [], True, 4),
@@ -138,8 +145,14 @@ REGION = {
     "Google News: ETPharma": "in", "Google News: Express Pharma": "in",
     "Google News: Thailand": "th", "Google News: Thai pharma": "th", "Google News: Thai FDA": "th",
     "Google News: NSTDA / BIOTEC": "th", "Google News: Prachachat health": "th",
+    # Own slots, so partnership stories do not compete with other Thai news.
+    "Google News: Thai deals probiotic": "thdeal", "Google News: Thai deals cell therapy": "thdeal",
+    "Google News: Thai deals medicines": "thdeal", "Google News: Thai deals (English)": "thdeal",
 }
-THAI_FEEDS = {"Google News: Thai FDA", "Google News: NSTDA / BIOTEC", "Google News: Prachachat health"}
+THAI_DEAL_FEEDS = {n for n, r in REGION.items() if r == "thdeal"}
+THAI_DEAL_DAYS = 7  # these stories are often indexed late; duplicates are skipped anyway
+THAI_FEEDS = {"Google News: Thai FDA", "Google News: NSTDA / BIOTEC", "Google News: Prachachat health"} | (
+    THAI_DEAL_FEEDS - {"Google News: Thai deals (English)"})
 THAI_PER_FEED = 15  # Thai headlines translated per feed per run (keeps the free translator within its limits)
 # Broad feeds (general Asian/Thai news searches) must also show a clear biopharma/medical signal,
 # because "Thai", "approval" or "deal" alone also match politics, markets, sport and travel.
@@ -218,6 +231,68 @@ def off_topic(item):
     return bool(SPORTS_RX.search(t_en + " " + t_th) or CRIME_RX.search(t_en + " " + t_th)) or (t_en.count("+") >= 3 and " " not in t_en)
 
 
+# "thaideal": a Thai organisation + a partnership/licensing/investment word + a medicine or biotech word, all in the
+# headline (English or Thai). Bare "ยา" is not used because it also sits inside มหาวิทยาลัย and พัทยา.
+TH_PLACE_RX = re.compile(r"Thailand|\bThai\b|Bangkok|\bGPO\b|Government Pharmaceutical|Mahidol|Chulalongkorn|\bChula\b|Siriraj|Ramathibodi|"
+                         r"Srinakharinwirot|\bSWU\b|Khon Kaen|Chiang Mai|Prince of Songkla|Kasetsart|Thammasat|Chulabhorn|NSTDA|\bBIOTEC\b|TILSNA|"
+                         r"\bBDMS\b|Siam Bio|Genepeutic|GNPT|MEDEZE|Medical Investment Hub|Innobic|ไทย|มหาวิทยาลัย|จุฬา|มหิดล|ศิริราช|รามาธิบดี|มศว|(?<![ก-๙])ม\.|(?<![ก-๙])มช\.|(?<![ก-๙])มข\.|"
+                         r"องค์การเภสัช|อภ\.|สธ\.|(?<![ก-๙])อย\.|สวทช|ไบโอเทค|สยามไบโอ|เจเนพูติก|เมดีซ", re.I)
+DEAL_RX = re.compile(r"\bMOUs?\b|memorandum|joint venture|co-?invest|\binvest(s|ed|ment)?\b|licen[sc]|technology transfer|transfers? technology|partner|"
+                     r"collaborat|cooperat|commerciali[sz]|join(s|ed)? (hands|forces)|team(s|ed)? up|sign(s|ed)?\b|\bstake\b|acqui|ลงนาม|ร่วมทุน|ร่วมลงทุน|ลงทุน|"
+                     r"ถ่ายทอดเทคโนโลยี|เชิงพาณิชย์|ใช้สิทธิ|ผนึก|จับมือ|ร่วมมือ|บันทึกความเข้าใจ|เอ็มโอยู|ถือหุ้น|ซื้อหุ้น", re.I)
+DEAL_BIO_RX = re.compile(r"\bdrugs?\b|pharmaceutical|\bmedicines\b|biotech|biologic|biopharm|biosimilar|vaccin|probiotic|postbiotic|microbiome|CAR[- ]?T\b|"
+                         r"(cell|gene|immuno)[- ]?therap|stem cell|antibod|exosome|\bATMPs?\b|clinical (trial|research)|cancer (drug|treatment|therap|vaccine)|"
+                         r"ไบโอติก|เซลล์บำบัด|ยีนบำบัด|สเต็มเซลล์|เซลล์ต้นกำเนิด|ภูมิคุ้มกันบำบัด|วัคซีน|ชีววัตถุ|ชีวเภสัช|ไบโอซิมิลาร์|แอนติบอดี|"
+                         r"ยามะเร็ง|รักษามะเร็ง|รักษาโรคมะเร็ง|เภสัชกรรม|ความมั่นคงด้านยา|ความมั่นคงทางยา|ผลิตยา|วิจัยยา|พัฒนายา|นวัตกรรมยา|วิจัยทางคลินิก|วิจัยคลินิก|"
+                         r"\b(GSK|Roche|Bayer|MSD|Sandoz|Pfizer|Novartis|AstraZeneca|Sanofi|Takeda|Novo Nordisk|Lilly)\b", re.I)
+DEAL_SKIP_RX = re.compile(r"poultry|chicken|broiler|swine|\bpigs?\b|shrimp|livestock|aquacultur|veterinar|animal|\bpets?\b|cannabis|"
+                          r"ไก่|สุกร|หมู|กุ้ง|ปศุสัตว์|อาหารสัตว์|สัตว์เลี้ยง|สัตว์น้ำ|กัญชา", re.I)
+
+
+def is_thai_deal(title, title_th=""):
+    """True when the headline reports a Thai medicine/biotech partnership, license, technology transfer or investment."""
+    t = title + " " + title_th
+    return all(rx.search(t) for rx in (TH_PLACE_RX, DEAL_RX, DEAL_BIO_RX)) and not DEAL_SKIP_RX.search(t)
+
+
+def similar_th(a, b):
+    """Same press release under slightly different Thai headlines (Thai has no spaces between words, so compare letter trigrams)."""
+    ga, gb = ({x[i:i + 3] for i in range(len(x) - 2)} for x in (re.sub(r"[^ก-๙a-z0-9]", "", t.lower()) for t in (a, b)))
+    return min(len(ga), len(gb)) >= 15 and len(ga & gb) / min(len(ga), len(gb)) >= 0.55
+
+
+# Names that identify a deal, so one signing reported by several outlets is taken once.
+DEAL_NAMES = {k: re.compile(v, re.I) for k, v in {
+    "gpo": r"\bGPO\b|Government Pharmaceutical|องค์การเภสัช|อภ\.", "moph": r"Public Health|สธ\.|กระทรวงสาธารณสุข|Medical Investment Hub",
+    "bdms": r"BDMS|Bangkok Dusit", "genepeutic": r"Genepeutic|GNPT|เจเนพูติก", "siambio": r"Siam Bio|สยามไบโอ", "medeze": r"MEDEZE|เมดีซ",
+    "mahidol": r"Mahidol|มหิดล", "siriraj": r"Siriraj|ศิริราช", "rama": r"Ramathibodi|รามาธิบดี", "chula": r"\bChula|จุฬาฯ|จุฬาลงกรณ์",
+    "swu": r"Srinakharinwirot|\bSWU\b|มศว", "livplus": r"Li[fv]e?plus|ลิฟพลัส", "greater": r"Greater Pharma|เกร๊ทเตอร์", "kmp": r"\bK\.?M\.?P|เค\.?เอ็ม\.?พี",
+    "sandoz": r"Sandoz|แซนดอส", "gsk": r"\bGSK", "roche": r"Roche|โรช", "bayer": r"Bayer|ไบเออร์", "msd": r"\bMSD\b|เอ็มเอสดี", "novo": r"Novo Nordisk|โนโว",
+    "innobic": r"Innobic|อินโนบิก", "oxford": r"Oxford|ออกซ์ฟอร์ด", "tufts": r"Tufts", "wincell": r"Wincell|วินเซลล์"}.items()}
+
+
+def same_deal(a, date_a, b, date_b):
+    """Two headlines within 14 days of each other that name the same two (or more) organisations."""
+    na, nb = ({k for k, rx in DEAL_NAMES.items() if rx.search(t)} for t in (a, b))
+    try:
+        gap = abs((dt.date.fromisoformat(date_a) - dt.date.fromisoformat(date_b)).days)
+    except ValueError:
+        return False
+    return gap <= 14 and len(na & nb) >= 2
+
+
+def load_thai_deals(items, today):
+    """Hand-checked stories from scripts/thai_deals.json that are not on the site yet and are still within their keep time."""
+    try:
+        with open(THAI_DEALS, encoding="utf-8") as fh:
+            deals = json.load(fh)["items"]
+    except (OSError, ValueError, KeyError):
+        return []
+    ids, urls = {i.get("id") for i in items}, {norm_url(i.get("url", "")) for i in items}
+    recent, old = prune([d for d in deals if d["id"] not in ids and norm_url(d["url"]) not in urls], today)
+    return recent + old
+
+
 PREPRINT_NOTE = "Preprint: not yet peer reviewed. Findings are preliminary and may change; do not treat them as established evidence."
 
 # ClinicalTrials.gov API v2: newly registered interventional studies in the dashboard's core topics.
@@ -270,6 +345,7 @@ PAPER_RX = re.compile(r"published in|\bNEJM\b|New England Journal|\bLancet\b|Nat
 MFG_RX = re.compile(TAG_RULES["mfg"], re.I)
 ASIA_RX = re.compile(TAG_RULES["asia"], re.I)
 LONG_LIFE = {"dc", "probio", "patent"}
+THAI_DEAL_KEEP = 365  # Thai partnership stories are rare, so keep a year of them
 
 
 def now_bkk():
@@ -280,6 +356,22 @@ def get(url, timeout=25, data=None):
     req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, "Accept": "*/*"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
+
+
+_retries_429 = 0
+
+
+def get_feed(url):
+    """get(), with one retry after a pause when the site says "too many requests" (at most 3 such pauses per run)."""
+    global _retries_429
+    try:
+        return get(url)
+    except urllib.error.HTTPError as e:
+        if e.code != 429 or _retries_429 >= 3:
+            raise
+        _retries_429 += 1
+        time.sleep(20)
+        return get(url)
 
 
 def clean(s):
@@ -437,9 +529,9 @@ TAG_EN = {"car-t": "CAR-T / cell therapy", "dc": "Dendritic cell", "cgt": "Cell 
           "probio": "Probiotic / microbiome", "glp1": "GLP-1 / obesity & metabolic", "ai": "AI drug discovery",
           "autoimmune": "Autoimmune disease", "neuro": "Neurology", "vaccine": "Vaccines", "mab": "mAb / bispecific / ADC",
           "modality": "New modalities", "fda": "FDA", "reg": "Regulatory & approvals", "biosim": "Biosimilars",
-          "patent": "Patents", "asia": "Thailand & Asia", "onc": "Cancer drugs", "deal": "Deals / funding",
+          "patent": "Patents", "asia": "Thailand & Asia", "thaideal": "Thai partnerships", "onc": "Cancer drugs", "deal": "Deals / funding",
           "mfg": "Manufacturing", "lifesci": "Life sciences", "preprint": "Preprint"}
-REGION_EN = {"eu": "Europe", "cn": "China", "jpkr": "Japan / Korea", "in": "India", "th": "Thailand"}
+REGION_EN = {"eu": "Europe", "cn": "China", "jpkr": "Japan / Korea", "in": "India", "th": "Thailand", "thdeal": "Thailand"}
 
 
 def detail_points(title, url, kind, tags, source, date, sents, facts=(), feed="", fetch=True):
@@ -652,7 +744,7 @@ def collect_feeds(log, since):
     cands = []
     for name, url, kind, extra, need_topic, prio in FEEDS:
         try:
-            entries = parse_feed(get(url))
+            entries = parse_feed(get_feed(url))
             log["feeds"][name] = {"ok": True, "entries": len(entries)}
         except Exception as e:
             log["feeds"][name] = {"ok": False, "error": str(e)[:200]}
@@ -664,6 +756,8 @@ def collect_feeds(log, since):
             limit = since - dt.timedelta(days=30) if long_life else since
             if name.startswith(("Nature", "medRxiv", "bioRxiv")):
                 limit = since - dt.timedelta(days=4)  # journals post date-only stamps; duplicates are skipped later
+            if name in THAI_DEAL_FEEDS:
+                limit = min(limit, dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=THAI_DEAL_DAYS))
             if d and d < limit:
                 continue
             if not d:
@@ -711,7 +805,10 @@ def collect_feeds(log, since):
                     continue  # Nature also runs careers, columns and non-biomedical news
             if not matched & (TOPIC_TAGS | {"lifesci", "research"}):
                 continue
-            tags = tag_item(text, extra)
+            deal = is_thai_deal(title, title_th)
+            if name in THAI_DEAL_FEEDS and not deal:
+                continue
+            tags = tag_item(text, (["thaideal", "asia"] if deal else []) + extra)
             cands.append({"title": title, "url": f["link"], "desc": f["desc"], "date": d, "source": source,
                           "kind": guess_kind(kind, text), "tags": tags, "prio": prio, "feed": name, "title_th": title_th})
             kept += 1
@@ -868,7 +965,8 @@ def prune(items, today):
             age = (t - dt.date.fromisoformat(i.get("date", today))).days
         except ValueError:
             age = 0
-        limit = 180 if LONG_LIFE & set(i.get("tags", [])) else KEEP_DAYS
+        tags = set(i.get("tags", []))
+        limit = THAI_DEAL_KEEP if "thaideal" in tags else 180 if LONG_LIFE & tags else KEEP_DAYS
         if age <= limit:
             i["_age"] = age
             keep.append(i)
@@ -933,6 +1031,7 @@ def main():
         arch = []
     ids = {i["id"] for i in items}
     items = items + [i for i in arch if i.get("id") not in ids]
+    items += load_thai_deals(items, today)
     removed = [i["id"] for i in items if off_topic(i)]
     items = [i for i in items if not off_topic(i)]
 
@@ -956,6 +1055,8 @@ def main():
 
     seen_urls = {norm_url(i.get("url", "")) for i in items}
     titles = [i.get("title_en") or i.get("title", "") for i in items]
+    deals = [(i.get("title", "") + " " + i.get("title_en", ""), i.get("title", ""), i.get("date", ""))
+             for i in items if "thaideal" in i.get("tags", [])]  # both headlines, Thai headline, date
     used_ids = {i["id"] for i in items}
     cands.sort(key=lambda c: (c["prio"], len(set(c["tags"]) & TOPIC_TAGS), c["date"]), reverse=True)
     chosen, per_src, per_region = [], {}, {}
@@ -964,10 +1065,16 @@ def main():
         u = norm_url(c["url"])
         if u in seen_urls or any(similar(c["title"], t) for t in titles):
             return False
+        if "thaideal" in c["tags"]:
+            th, both, day = c.get("title_th") or "", c["title"] + " " + (c.get("title_th") or ""), f"{c['date'].astimezone(BKK):%Y-%m-%d}"
+            if any((th and similar_th(th, t)) or same_deal(both, day, b, d) for b, t, d in deals):
+                return False
         if per_src.get(c["source"], 0) >= PER_SOURCE:
             return False
         seen_urls.add(u)
         titles.append(c["title"])
+        if "thaideal" in c["tags"]:
+            deals.append((both, th, day))
         per_src[c["source"]] = per_src.get(c["source"], 0) + 1
         chosen.append(c)
         return True
@@ -1054,7 +1161,7 @@ def main():
         json.dump(data, fh, ensure_ascii=False, indent=1)
     json.load(open(tmp, encoding="utf-8"))  # validate
     os.replace(tmp, DATA)
-    arc = {"note": "Items older than %d days (kept up to %d days; dc/probio/patent up to 180). Loaded by index.html after data.json." % (RECENT_DAYS, KEEP_DAYS), "updated": today, "items": old_items}
+    arc = {"note": "Items older than %d days (kept up to %d days; dc/probio/patent up to 180, thaideal up to 365). Loaded by index.html after data.json." % (RECENT_DAYS, KEEP_DAYS), "updated": today, "items": old_items}
     with open(ARCHIVE + ".tmp", "w", encoding="utf-8") as fh:
         json.dump(arc, fh, ensure_ascii=False, indent=1)
     os.replace(ARCHIVE + ".tmp", ARCHIVE)

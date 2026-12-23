@@ -20,7 +20,7 @@ A bilingual (Thai/English) dashboard of biopharma news, published research and c
 ## Features
 
 - Tabs: industry news, published research, clinical trials, manufacturing technology
-- Topic tabs: regulatory & approvals (FDA, EMA, Thai FDA, CMC), biosimilars & patent expiries, new modalities, Thailand & Asia
+- Topic tabs: regulatory & approvals (FDA, EMA, Thai FDA, CMC), biosimilars & patent expiries, new modalities, Thailand & Asia, Thai partnerships & licensing (`#thai-partnerships`)
 - Save items to read later (stored in your browser)
 - Summary button next to the alerts bell: today, this week, this month or a custom date range, with the Friday editor summary and an optional Claude-written summary
 - One-line key takeaway per item, with at least 5 detail bullets on demand
@@ -80,6 +80,7 @@ The twice-daily update (`scripts/update_news.py`, GitHub Actions) reads the feed
 - Japan/Korea: Nikkei Asia, PMDA/MHLW news, Korea Biomedical Review, BioSpectrum Asia
 - India: ETPharma, Express Pharma
 - Thailand: Thai FDA (อย.), NSTDA/BIOTEC, Prachachat (Thai headlines, machine translated to English for tagging)
+- Thai partnerships (`thaideal` tag): Google News searches for co-investment, licensing and technology transfer in probiotics, cell therapy/CAR-T, biologics, vaccines and other medicines. `is_thai_deal()` keeps a story only when its headline names a Thai organisation, a deal and a medicine or biotech topic; animal-health stories are skipped. These items stay for 12 months. `scripts/thai_deals.json` holds hand-checked stories that the script adds if they are missing.
 - Primary sources: GlobeNewswire and Business Wire press releases, ClinicalTrials.gov
 - Preprints: medRxiv (oncology), bioRxiv (immunology, cancer biology). These get the `preprint` tag, a "not peer reviewed" chip on the page and a warning as their first bullet.
 
@@ -92,7 +93,7 @@ Each item in `data.json` → `items`:
 ```json
 {"id":"kebab-case","kind":"news|paper|trial|mfg","date":"YYYY-MM-DD","added":"YYYY-MM-DD",
  "source":"...","url":"https://...","title":"(TH)","title_en":"...",
- "key":"(TH one line)","key_en":"...","tags":["car-t","dc","cgt","io","probio","glp1","ai","autoimmune","neuro","vaccine","patent","mab","fda","onc","research","deal","lifesci","mfg","reg","biosim","modality","asia","preprint"],
+ "key":"(TH one line)","key_en":"...","tags":["car-t","dc","cgt","io","probio","glp1","ai","autoimmune","neuro","vaccine","patent","mab","fda","onc","research","deal","lifesci","mfg","reg","biosim","modality","asia","thaideal","preprint"],
  "points":["(TH)"],"points_en":["..."]}
 ```
 
