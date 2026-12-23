@@ -23,7 +23,7 @@ A bilingual (Thai/English) dashboard of biopharma news, published research and c
 - Topic tabs: regulatory & approvals (FDA, EMA, Thai FDA, CMC), biosimilars & patent expiries, new modalities, Thailand & Asia, Thai partnerships & licensing (`#thai-partnerships`)
 - Save items to read later (stored in your browser)
 - Summary button next to the alerts bell: today, this week, this month or a custom date range, with the Friday editor summary and an optional Claude-written summary
-- One-line key takeaway per item, with at least 5 detail bullets on demand
+- One-line key takeaway per item, with details on demand (headline-only items say so instead of being padded)
 - Pop-up alert for items added since your last visit
 - Watch calendar (PDUFA dates and conferences such as ASCO, AACR, ESMO, ASH, BIO) with source links
 - Keyword search, category filters, Thai/English switch
@@ -81,6 +81,7 @@ The twice-daily update (`scripts/update_news.py`, GitHub Actions) reads the feed
 - India: ETPharma, Express Pharma
 - Thailand: Thai FDA (อย.), NSTDA/BIOTEC, Prachachat (Thai headlines, machine translated to English for tagging)
 - Thai partnerships (`thaideal` tag): Google News searches for co-investment, licensing and technology transfer in probiotics, cell therapy/CAR-T, biologics, vaccines and other medicines. `is_thai_deal()` keeps a story only when its headline names a Thai organisation, a deal and a medicine or biotech topic; animal-health stories are skipped. These items stay for 12 months. `scripts/thai_deals.json` holds hand-checked stories that the script adds if they are missing.
+- Broader science (`SCIENCE_QUERIES`, `SCIENCE_JOURNALS`): tissue repair, gut and immunity, ageing, protein and immune engineering, plus the Nature Aging and Nature Reviews Bioengineering feeds. Up to 2 places per run (`SCIENCE_MIN`)
 - Primary sources: GlobeNewswire and Business Wire press releases, ClinicalTrials.gov
 - Preprints: medRxiv (oncology), bioRxiv (immunology, cancer biology). These get the `preprint` tag, a "not peer reviewed" chip on the page and a warning as their first bullet.
 
@@ -104,3 +105,15 @@ Content is summarized from public news, journals and press releases for tracking
 ## Thai translation
 
 New items are translated to Thai inside `scripts/update_news.py`. If the GitHub secret `ANTHROPIC_API_KEY` is set (repo Settings → Secrets and variables → Actions), each item is translated by Claude (`CLAUDE_MODEL`, default `claude-sonnet-5-5`) with the specialist-translator rules in `TRANSLATOR_RULES`: keep meaning and technical detail, concise formal Thai, keep drug/gene/protein/agency names and codes in English, and add short notes for ambiguous terms (shown as "หมายเหตุการแปล" under the details). Each run also re-translates up to 20 older machine-translated items. Without the secret, the free machine translation is used and the card says so.
+
+`scripts/thai_text.py` guards the machine translation: source and date lines come from Thai templates, names and codes (journals, drugs, genes, OS/PFS) are masked before translating, and specialist terms use a fixed glossary. For abstracts it always keeps the findings and conclusion. Items translated under older rules are redone a few minutes per run (`REPAIR_SECONDS`, tracked by `tv`).
+
+## Thai explainers (Gemini)
+
+`scripts/thai_story.py` writes a full Thai explainer for a few items per run (`STORY_NEW`, plus `STORY_BACKFILL` for research already on the site). It reads the abstract, the full text when PubMed Central has it under a Creative Commons licence, or the open part of a news page. Before an explainer is used, the script checks that its numbers, names and codes stand in the source, that lab or animal results are labelled as such, and that no long passage is copied. If a check fails twice, or the free quota runs out, the item keeps its machine translation.
+
+1. Create a key at https://aistudio.google.com/apikey and save it as the repository **secret** `GEMINI_API_KEY`. On the free tier Google may use the submitted text to improve its products; only public source text is sent.
+2. Try it: Actions → Update news → Run workflow → tick **pilot**. Five sample stories appear in the run summary and the site does not change.
+3. Turn it on: add the repository **variable** `STORIES` with the value `on`. Any other value turns it off.
+
+These items have `"tr":"gemini"` and `"story":{"paras":[],"limits":"","evidence":"","terms":[{"term":"","meaning":""}]}`. The page shows the story inside the card's details, in Thai only. Searching for "เรื่องเต็ม" lists them.
