@@ -17,7 +17,7 @@ What it does:
    BACKFILL_PER_RUN per run.
 5. Machine-translates the English text to Thai (free Google Translate endpoint,
    MyMemory as backup). If both fail, the Thai fields keep the English text.
-6. Keeps items for 90 days (dc/probio/patent 180, Thai partnerships 365): the last 30 days in data.json,
+6. Keeps items for 45 days (dc/probio/patent 180, Thai partnerships 365): the last 30 days in data.json,
    older ones in archive.json. Prunes past calendar entries, adds the Friday weekly summary,
    and sets updated / updated_time so the Vercel cron sends the push alert.
 """
@@ -48,7 +48,7 @@ REGION_MIN = 2   # up to this many new items per run are kept aside for each non
 PER_SOURCE = 4
 MAX_ITEMS = 3000  # safety cap only; retention is by age (see prune)
 RECENT_DAYS = 30  # items newer than this stay in data.json; older ones move to archive.json
-KEEP_DAYS = 90    # search window on the page (dc/probio/patent: 180, thaideal: 365)
+KEEP_DAYS = 45    # search window on the page (dc/probio/patent: 180, thaideal: 365)
 MIN_POINTS = int(os.environ.get("MIN_POINTS", "5"))  # detail bullets per item, source line included
 MAX_CONTENT = 7   # bullets taken from the source text (the source line is added after them)
 BACKFILL_PER_RUN = int(os.environ.get("BACKFILL_PER_RUN", "150"))  # earlier items given more bullets per run

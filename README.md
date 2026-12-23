@@ -14,7 +14,7 @@ A bilingual (Thai/English) dashboard of biopharma news, published research and c
 | `manifest.webmanifest`, `icons/` | Lets phones and tablets install the page as an app |
 | `sw.js` | Service worker that shows push notifications |
 | `api/` | Vercel functions for phone notifications (`vapid`, `subscribe`, `notify`) and the view counter (`hit`) |
-| `archive.json` | Items older than 30 days (kept up to 90 days; dc/probio/patent up to 180). The page loads it after `data.json`, so search and the "past 3 months" filter cover it |
+| `archive.json` | Items older than 30 days (kept up to 45 days; dc/probio/patent up to 180, Thai partnerships up to 365). The page loads it after `data.json`, so search and the "past 1.5 months" filter cover it |
 | `vercel.json` | Crons at 07:30 and 16:30 Bangkok send a notification after each update run (07:00 and 16:00), with backup runs an hour later that send only if nothing was sent yet |
 
 ## Features
