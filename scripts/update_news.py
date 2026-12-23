@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Update data.json from public RSS feeds and PubMed, without any LLM.
+"""Update data.json from public RSS feeds and PubMed, without using Claude.
 
 Runs in GitHub Actions twice a day (see .github/workflows/update-news.yml).
 Standard library only. Every network step is best effort: a feed that fails is
@@ -12,11 +12,12 @@ What it does:
 3. Skips duplicates (same id, url or a very similar title).
 4. Builds the key takeaway and at least MIN_POINTS detail bullets from the feed's own
    summary text. When that is short it also reads the article page (Google News links
-   are resolved to the publisher first) and, as a last resort, adds context bullets
-   (type, topics, region). Earlier items with too few bullets are filled in the same way,
-   BACKFILL_PER_RUN per run.
+   are resolved to the publisher first). When only a headline can be read, the item says so
+   instead of being padded. Abstracts always keep their findings and conclusion.
 5. Machine-translates the English text to Thai (free Google Translate endpoint,
-   MyMemory as backup). If both fail, the Thai fields keep the English text.
+   MyMemory as backup), with names, codes and specialist terms protected (thai_text.py).
+   If both fail, the Thai fields keep the English text.
+   With STORIES=on and a GEMINI_API_KEY, a few items per run get a Thai explainer (thai_story.py).
 6. Keeps items for 45 days (dc/probio/patent 180, Thai partnerships 365): the last 30 days in data.json,
    older ones in archive.json. Prunes past calendar entries, adds the Friday weekly summary,
    and sets updated / updated_time so the Vercel cron sends the push alert.
@@ -34,6 +35,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+
+import thai_story
+from thai_text import (HEADLINE_ONLY_EN, HEADLINE_ONLY_TH, PADDING_RX, SOURCE_NOTE_EN, abstract_sentences, fix_known,
+                       fixed_line, protect, restore, takeaway, thai_date)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data.json")
@@ -53,6 +58,13 @@ MIN_POINTS = int(os.environ.get("MIN_POINTS", "5"))  # detail bullets per item, 
 MAX_CONTENT = 7   # bullets taken from the source text (the source line is added after them)
 BACKFILL_PER_RUN = int(os.environ.get("BACKFILL_PER_RUN", "150"))  # earlier items given more bullets per run
 BACKFILL_SECONDS = int(os.environ.get("BACKFILL_SECONDS", "540"))  # ...and at most this long per run
+
+SCIENCE_MIN = 2     # slots per run kept for the broader science topics (SCIENCE_QUERIES and SCIENCE_FEEDS)
+STORIES = os.environ.get("STORIES", "off").lower() == "on"
+STORY_NEW = int(os.environ.get("STORY_NEW", "5"))            # Thai explainers for new items, per run
+STORY_BACKFILL = int(os.environ.get("STORY_BACKFILL", "5"))  # ...and for research already on the site
+REPAIR_SECONDS = int(os.environ.get("REPAIR_SECONDS", "420"))  # time per run for redoing earlier machine translations
+TEXT_VERSION = 2    # items translated under older rules are redone
 
 
 def gnews(q):
@@ -86,6 +98,8 @@ FEEDS = [
     ("Nature Reviews Drug Discovery", "https://www.nature.com/nrd.rss", None, [], True, 6),
     ("Nature Cancer", "https://www.nature.com/natcancer.rss", None, ["onc"], True, 6),
     ("Nature Immunology", "https://www.nature.com/ni.rss", None, [], True, 5),
+    ("Nature Aging", "https://www.nature.com/nataging.rss", "paper", ["research"], True, 5),
+    ("Nature Reviews Bioengineering", "https://www.nature.com/natrevbioeng.rss", "paper", ["research"], True, 5),
     ("NutraIngredients", "https://www.nutraingredients.com/arc/outboundfeeds/rss/", None, [], True, 5),
     ("Google News: Thailand", gnews('(Thailand OR Thai) (biotech OR pharmaceutical OR "Thai FDA" OR vaccine OR "cell therapy")'), "news", ["asia"], False, 5),
     ("Google News: China licensing", gnews('Chinese biotech licensing deal upfront'), "news", ["asia", "deal"], False, 5),
@@ -312,6 +326,25 @@ PUBMED_JOURNALS = ('"N Engl J Med"[ta] OR "Lancet"[ta] OR "Lancet Oncol"[ta] OR 
                    '"J Immunother Cancer"[ta] OR "Mol Ther"[ta] OR "Front Immunol"[ta] OR "Gut"[ta] OR '
                    '"Gut Microbes"[ta] OR "Microbiome"[ta] OR "Nutrients"[ta]')
 
+# Broader science topics: tissue repair, gut and immunity, ageing, protein and immune engineering. They use their own
+# journal list and their own slots (SCIENCE_MIN), and carry the existing "research" tag, so no new category appears.
+SCIENCE_JOURNALS = " OR ".join(f'"{j}"[ta]' for j in (
+    "Science", "Sci Adv", "Sci Transl Med", "Sci Immunol", "Cell", "Cell Host Microbe", "Immunity", "Cell Metab", "Cell Rep Med",
+    "Nature", "Nat Med", "Nat Biotechnol", "Nat Commun", "Nat Immunol", "Nat Microbiol", "Nat Aging", "Gut", "Gastroenterology",
+    "N Engl J Med", "Lancet", "Biochim Biophys Acta Rev Cancer"))
+SCIENCE_QUERIES = [
+    ("tissue repair", '("wound healing"[tiab] OR "tissue regeneration"[tiab] OR "tissue healing"[tiab] OR "regenerative medicine"[tiab]) '
+                      'AND (protein OR "growth factor" OR biologic OR "cell therapy")', ["research"]),
+    ("gut and immunity", '("inflammatory bowel disease"[tiab] OR "gut microbiota"[tiab] OR "Helicobacter pylori"[tiab] OR butyrate[tiab]) '
+                         'AND (immun* OR cancer)', ["research"]),
+    ("ageing and immunity", '(immunosenescence[tiab] OR senolytic*[tiab] OR "cellular senescence"[tiab] OR inflammaging[tiab]) '
+                            'AND (immun* OR cancer OR therap*)', ["research"]),
+    ("protein and immune engineering", '("protein engineering"[tiab] OR immunoengineering[tiab] OR "engineered protein"[tiab] OR organoid*[tiab]) '
+                                       'AND (therap* OR immun*)', ["research"]),
+]
+SCIENCE_FEEDS = {"PubMed: " + n for n, _, _ in SCIENCE_QUERIES} | {"Nature Aging", "Nature Reviews Bioengineering"}
+SCIENCE_RX = re.compile(r"immun|ag(e)?ing|senescen|regenerat|wound|healing|organoid|microbio|tissue engineer|protein engineer", re.I)
+
 # tag -> regex (matched on title + summary, case-insensitive)
 TAG_RULES = {
     "car-t": r"\bCAR[- ]?T\b|chimeric antigen receptor|\bBCMA\b|\bGPRC5D\b|cilta-cel|anito-cel|axi-cel|liso-cel|allogeneic CAR|off-the-shelf CAR",
@@ -485,7 +518,9 @@ BOILER_RX = re.compile(r"cookie|subscribe|sign up|sign in|log in|newsletter|copy
                        r"terms of (use|service)|privacy policy|this article (was|is) (originally|reproduced)|"
                        r"forward-looking statements?|safe harbor|e-?mail:|tel\.?:|^photo|^image|getty images|"
                        r"please (enable|disable)|your browser|free trial|paywall|premium content|editorial process|"
-                       r"editors have highlighted|reviewed according to|fact-checked|proofread", re.I)
+                       r"editors have highlighted|reviewed according to|fact-checked|proofread|"
+                       r"^(he|she|they|\w+ \w+) (is|works as) an? [\w ]*(editor|reporter|journalist|correspondent|writer)\b|"
+                       r"your go-to media platform|connect with us at|loves to read|^\w+ is an? [\w ]*researcher who follows|^\w+ is (the|an?) [\w ]*(editor|writer) at", re.I)
 
 
 def article_paragraphs(url):
@@ -524,19 +559,12 @@ def more_sentences(url, title, have):
     return add
 
 
-KIND_EN = {"news": "Industry news", "paper": "Published research", "trial": "Clinical trial", "mfg": "Manufacturing technology"}
-TAG_EN = {"car-t": "CAR-T / cell therapy", "dc": "Dendritic cell", "cgt": "Cell & gene therapy", "io": "Immunotherapy",
-          "probio": "Probiotic / microbiome", "glp1": "GLP-1 / obesity & metabolic", "ai": "AI drug discovery",
-          "autoimmune": "Autoimmune disease", "neuro": "Neurology", "vaccine": "Vaccines", "mab": "mAb / bispecific / ADC",
-          "modality": "New modalities", "fda": "FDA", "reg": "Regulatory & approvals", "biosim": "Biosimilars",
-          "patent": "Patents", "asia": "Thailand & Asia", "thaideal": "Thai partnerships", "onc": "Cancer drugs", "deal": "Deals / funding",
-          "mfg": "Manufacturing", "lifesci": "Life sciences", "preprint": "Preprint"}
-REGION_EN = {"eu": "Europe", "cn": "China", "jpkr": "Japan / Korea", "in": "India", "th": "Thailand", "thdeal": "Thailand"}
-
-
-def detail_points(title, url, kind, tags, source, date, sents, facts=(), feed="", fetch=True):
-    """Detail bullets (English): source text first, then the page, then context; always ends with the source line."""
+def detail_points(title, url, kind, source, date, sents, facts=(), feed="", preprint=False, fetch=True):
+    """Detail bullets (English): source text first, then the publisher page; always ends with the source line."""
     pts = []
+    if kind == "paper":  # an abstract is short and every sentence differs: keep its findings and conclusion
+        pts = abstract_sentences(list(dict.fromkeys(sents)), MAX_CONTENT)
+        sents = []
     for s in list(sents) + list(facts):
         if s and not any(similar(s, h) for h in pts) and len(pts) < MAX_CONTENT:
             pts.append(s)
@@ -544,19 +572,10 @@ def detail_points(title, url, kind, tags, source, date, sents, facts=(), feed=""
     if fetch and len(pts) < MIN_POINTS and not feed.startswith(("PubMed", "ClinicalTrials.gov")) and "pubmed." not in url:
         pts += more_sentences(url, title, pts)
     if not pts:
-        pts = [title.rstrip(".") + "."]
-    if "preprint" in tags:
+        pts = [HEADLINE_ONLY_EN]
+    if preprint:
         pts.insert(0, PREPRINT_NOTE)
-    context = [f"Type: {KIND_EN.get(kind, 'News')}."]
-    topics = [TAG_EN[t] for t in tags if t in TAG_EN and t != "preprint"]
-    if topics:
-        context.append("Topics: " + ", ".join(topics) + ".")
-    if REGION.get(feed):
-        context.append(f"Region: {REGION_EN[REGION[feed]]}.")
-    context.append(f"Published by {source} on {date}.")
-    while len(pts) + 1 < MIN_POINTS and context:
-        pts.append(context.pop(0))
-    pts.append(f"Source: {source}, {date}. Summary taken from the source's own text; open the original for full details.")
+    pts.append(f"Source: {source}, {date}. {SOURCE_NOTE_EN}")
     return pts
 
 
@@ -635,7 +654,7 @@ def _mymemory(text, sl="en", tl="th"):
     return html.unescape(t)
 
 
-def to_thai(text, sl="en", tl="th"):
+def _translate(text, sl, tl):
     global _tr_fail
     if not text or _tr_fail >= 6:
         return text
@@ -653,6 +672,30 @@ def to_thai(text, sl="en", tl="th"):
                 time.sleep(1.5 * (attempt + 1))
     _tr_fail += 1
     return text
+
+
+def to_thai(text):
+    """English -> Thai. Fixed lines use set wording; names, codes and specialist terms are kept out of the translator."""
+    if not text:
+        return text
+    line = fixed_line(text)
+    if line:
+        return line
+    masked, slots = protect(text)
+    if slots:
+        if not re.search(r"[a-z]{3}", MARK_FREE_RX.sub("", masked)):
+            return restore(masked, slots) or text  # nothing left to translate
+        th = restore(_translate(masked, "en", "th"), slots)
+        if th and is_thai_enough(th):
+            return th
+    return fix_known(text, _translate(text, "en", "th"))
+
+
+MARK_FREE_RX = re.compile(r"\[\[\d+\]\]")
+
+
+def is_thai_enough(text):
+    return bool(re.search(r"[ก-๙]{4}", text))
 
 
 # ---------- specialist translation with Claude (used when ANTHROPIC_API_KEY is set) ----------
@@ -718,7 +761,7 @@ def apply_translation(item, r):
 
 def to_english(text):
     """Thai headline -> English (machine translation), so the English tag rules and the EN view work."""
-    return to_thai(text, "th", "en")
+    return _translate(text, "th", "en") if text else text
 
 
 def is_thai(text):
@@ -816,16 +859,16 @@ def collect_feeds(log, since):
             matched = set(tag_item(text, []))
             if name in BROAD_FEEDS and not (matched & BIO_TAGS) and not BIO_RX.search(text + " " + title_th):
                 continue
-            if need_topic and not matched & TOPIC_TAGS:
+            if need_topic and not matched & TOPIC_TAGS and not (name in SCIENCE_FEEDS and SCIENCE_RX.search(text)):
                 continue
             if name == "MHRA" and re.match(r"Class \d+ Medicines? (Recall|Defect)|Company[- ]led|Field Safety", title, re.I):
                 continue  # routine batch recalls and defect notices
             if name.startswith("Nature"):
                 if re.match(r"(Author|Publisher)? ?Correction|Retraction|Addendum|Erratum|Expression of Concern", title, re.I):
                     continue
-                if not matched & NATURE_TAGS:
+                if not matched & NATURE_TAGS and not (name in SCIENCE_FEEDS and SCIENCE_RX.search(text)):
                     continue  # Nature also runs careers, columns and non-biomedical news
-            if not matched & (TOPIC_TAGS | {"lifesci", "research"}):
+            if not matched & (TOPIC_TAGS | {"lifesci", "research"}) and name not in SCIENCE_FEEDS:
                 continue
             deal = is_thai_deal(title, title_th)
             if name in THAI_DEAL_FEEDS and not deal:
@@ -838,32 +881,62 @@ def collect_feeds(log, since):
     return cands
 
 
+EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+
+
+def pubmed_records(ids):
+    """PMID -> title, abstract, journal and PMC id, from PubMed."""
+    root = ET.fromstring(get(EUTILS + "efetch.fcgi?" + urllib.parse.urlencode({"db": "pubmed", "id": ",".join(ids), "retmode": "xml"})))
+    out = {}
+    for art in root.iter("PubmedArticle"):
+        pmid, t = art.findtext(".//PMID"), art.find(".//ArticleTitle")
+        if not pmid:
+            continue
+        own_ids = art.findall("./PubmedData/ArticleIdList/ArticleId")
+        out[pmid] = {
+            "title": clean("".join(t.itertext())) if t is not None else "",
+            "abstract": " ".join(clean("".join(a.itertext())) for a in art.findall(".//Abstract/AbstractText")),
+            "journal": art.findtext(".//Journal/ISOAbbreviation") or art.findtext(".//Journal/Title") or "PubMed",
+            "pmc": next((x.text for x in own_ids if x.get("IdType") == "pmc" and x.text), "")}
+    return out
+
+
+def open_access_text(pmc):
+    """Body text of a PMC article, only when it carries a Creative Commons licence; otherwise empty."""
+    try:
+        raw = get(EUTILS + "efetch.fcgi?" + urllib.parse.urlencode({"db": "pmc", "id": pmc.removeprefix("PMC"), "retmode": "xml"}), timeout=40)
+        root = ET.fromstring(raw)
+        lic = " ".join(ET.tostring(x, encoding="unicode") for x in root.iter("license"))
+        body = root.find(".//body")
+        if body is None or "creativecommons.org" not in lic:
+            return ""
+        return " ".join(clean("".join(p.itertext())) for p in body.iter("p"))
+    except Exception:
+        return ""
+
+
 def collect_pubmed(log):
     cands = []
-    base = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
-    for q, tags in PUBMED_QUERIES:
-        name = "PubMed: " + tags[0]
+    queries = [(tags[0], q, tags, PUBMED_JOURNALS) for q, tags in PUBMED_QUERIES]
+    queries += [(name, q, tags, SCIENCE_JOURNALS) for name, q, tags in SCIENCE_QUERIES]
+    for label, q, tags, journals in queries:
+        name = "PubMed: " + label
         try:
-            term = f"({q}) AND ({PUBMED_JOURNALS})"
-            s = json.loads(get(base + "esearch.fcgi?" + urllib.parse.urlencode(
+            term = f"({q}) AND ({journals})"
+            s = json.loads(get(EUTILS + "esearch.fcgi?" + urllib.parse.urlencode(
                 {"db": "pubmed", "term": term, "reldate": 3, "datetype": "edat", "retmax": 5, "retmode": "json", "sort": "date"})))
             ids = s["esearchresult"]["idlist"]
             if not ids:
                 log["feeds"][name] = {"ok": True, "entries": 0, "kept": 0}
                 continue
             time.sleep(0.5)
-            root = ET.fromstring(get(base + "efetch.fcgi?" + urllib.parse.urlencode(
-                {"db": "pubmed", "id": ",".join(ids), "retmode": "xml"})))
             n = 0
-            for art in root.iter("PubmedArticle"):
-                pmid = art.findtext(".//PMID")
-                title = clean("".join(art.find(".//ArticleTitle").itertext())) if art.find(".//ArticleTitle") is not None else ""
-                abstract = " ".join(clean("".join(a.itertext())) for a in art.iter("AbstractText"))
-                journal = art.findtext(".//Journal/ISOAbbreviation") or art.findtext(".//Journal/Title") or "PubMed"
-                if not title or not pmid or not abstract:
+            for pmid, rec in pubmed_records(ids).items():
+                title, abstract = rec["title"], rec["abstract"]
+                if not title or not abstract or re.match(r"(Author |Publisher )?(Correction|Erratum|Retraction)", title, re.I):
                     continue
                 cands.append({"title": title.rstrip("."), "url": f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/", "desc": abstract,
-                              "date": dt.datetime.now(dt.timezone.utc), "source": f"{journal} (PubMed)", "kind": "paper",
+                              "date": dt.datetime.now(dt.timezone.utc), "source": f"{rec['journal']} (PubMed)", "kind": "paper",
                               "tags": tag_item(title + " " + abstract, tags), "prio": 6, "feed": name})
                 n += 1
             log["feeds"][name] = {"ok": True, "entries": len(ids), "kept": n}
@@ -926,6 +999,13 @@ def collect_ctgov(log, since):
     return cands
 
 
+def short_key(sents, kind):
+    """One-line takeaway: what a paper found, or the opening sentence of a news story."""
+    key = takeaway(sents) if kind == "paper" else (sents[0] if sents else "")
+    limit = 60 if kind == "paper" else 40
+    return " ".join(key.split()[:limit]).rstrip(",;:") + "…" if len(key.split()) > limit else key
+
+
 def build_item(c, today, slot, used_ids):
     desc = c["desc"]
     if len(desc) < 160 and not c["feed"].startswith(("PubMed", "ClinicalTrials.gov", "medRxiv", "bioRxiv")):
@@ -935,11 +1015,9 @@ def build_item(c, today, slot, used_ids):
     sents = [s for s in sentences(desc) if not similar(s, c["title"])]
     if not sents and desc and not similar(desc, c["title"]):
         sents = [desc]
-    key_en = (sents[0] if sents else c["title"])
-    if len(key_en.split()) > 40:
-        key_en = " ".join(key_en.split()[:40]).rstrip(",;:") + "…"
-    points_en = detail_points(c["title"], c["url"], c["kind"], c["tags"], c["source"],
-                              f"{c['date'].astimezone(BKK):%Y-%m-%d}", sents, c.get("facts", []), c["feed"])
+    key_en = short_key(sents, c["kind"]) or c["title"]
+    points_en = detail_points(c["title"], c["url"], c["kind"], c["source"], f"{c['date'].astimezone(BKK):%Y-%m-%d}",
+                              sents, c.get("facts", []), c["feed"], "preprint" in c["tags"])
     base = slug(c["title"])
     iid, n = base, 2
     while iid in used_ids:
@@ -952,7 +1030,7 @@ def build_item(c, today, slot, used_ids):
         "key": "", "key_en": key_en,
         "tags": c["tags"],
         "points": [], "points_en": points_en,
-        "auto": True,
+        "auto": True, "detail_try": today, "tv": TEXT_VERSION,
     }
     translate_item(item, c.get("title_th", ""))
     return item
@@ -961,9 +1039,9 @@ def build_item(c, today, slot, used_ids):
 def enrich_item(item):
     """Rebuild an earlier item's detail bullets so it has at least MIN_POINTS. Returns True if it changed."""
     old = item.get("points_en") or []
-    sents = [p for p in old if p != PREPRINT_NOTE and not p.startswith("Source: ")]
+    sents = source_bullets(item)
     pts = detail_points(item.get("title_en") or item.get("title", ""), item.get("url", ""), item.get("kind", "news"),
-                        item.get("tags", []), item.get("source", ""), item.get("date", ""), sents)
+                        item.get("source", ""), item.get("date", ""), sents, preprint="preprint" in item.get("tags", []))
     if len(pts) <= len(old):
         return False
     item["points_en"] = pts
@@ -982,6 +1060,121 @@ def enrich_item(item):
         item["points"] = [to_thai(p) for p in pts]
         item["tr"] = "mt"
     return True
+
+
+def source_bullets(item):
+    """An item's English bullets that carry source text (not the source line, notes, old padding or the headline again)."""
+    title = (item.get("title_en") or "").rstrip(" .").lower()
+    return [p for p in item.get("points_en") or [] if p not in (PREPRINT_NOTE, HEADLINE_ONLY_EN) and not p.startswith("Source: ")
+            and not PADDING_RX.match(p) and not BOILER_RX.search(p) and p.rstrip(" .").lower() != title]
+
+
+def drop_padding(item):
+    """Remove filler bullets from an earlier item and rewrite its fixed Thai lines. No network. True if it changed."""
+    pe, pt = item.get("points_en") or [], item.get("points") or []
+    if len(pe) != len(pt):
+        return False
+    real = set(source_bullets(item))
+    pairs = [(e, t) for e, t in zip(pe, pt) if e in real or e == PREPRINT_NOTE or e == HEADLINE_ONLY_EN or e.startswith("Source: ")]
+    if not real and not any(e == HEADLINE_ONLY_EN for e, _ in pairs):
+        pairs.insert(1 if pairs and pairs[0][0] == PREPRINT_NOTE else 0, (HEADLINE_ONLY_EN, HEADLINE_ONLY_TH))
+    pairs = [(e, fixed_line(e) or t) for e, t in pairs]
+    if pairs == list(zip(pe, pt)):
+        return False
+    item["points_en"], item["points"] = [e for e, _ in pairs], [t for _, t in pairs]
+    return True
+
+
+def repair_item(item):
+    """Redo an earlier machine translation under the current rules. False when the translator failed (item untouched)."""
+    fails = _tr_fail
+    new = {}
+    if item.get("src_lang") != "th" and not any(is_thai(p) for p in item.get("points_en") or []):
+        pe, key_en = item["points_en"], item.get("key_en", "")
+        m = re.search(r"pubmed\.ncbi\.nlm\.nih\.gov/(\d+)", item.get("url", ""))
+        if m:  # earlier runs could cut an abstract before its results: read it again
+            time.sleep(0.4)
+            rec = pubmed_records([m.group(1)]).get(m.group(1))
+            if rec and rec["abstract"]:
+                sents = sentences(rec["abstract"])
+                key_en = short_key(sents, "paper") or key_en
+                pe = detail_points(item["title_en"], item["url"], "paper", item["source"], item["date"], sents, feed="PubMed")
+        new = {"points_en": pe, "key_en": key_en, "points": [to_thai(p) for p in pe], "key": to_thai(key_en)}
+        if not re.search(r"[ก-๙]", item.get("title_en", "")):
+            new["title"] = to_thai(item["title_en"])
+    if _tr_fail > fails:
+        return False
+    item.update(new)
+    item["tv"] = TEXT_VERSION
+    return True
+
+
+# ---------- Thai explainers ----------
+def story_source(item, desc=""):
+    """The fullest text that may be read for an item: abstract or licensed full text, or the open part of a news page."""
+    url = item.get("url", "")
+    m = re.search(r"pubmed\.ncbi\.nlm\.nih\.gov/(\d+)", url)
+    if m:
+        rec = pubmed_records([m.group(1)]).get(m.group(1)) or {}
+        body = open_access_text(rec["pmc"]) if rec.get("pmc") else ""
+        return (rec.get("abstract", "") + " " + body).strip()
+    if "clinicaltrials.gov" in url:
+        return ""
+    if "news.google." in url:
+        url = resolve_gnews(url)
+        if "news.google." in url:
+            return desc
+    page = " ".join(article_paragraphs(url))
+    return max((desc + " " + page).strip(), " ".join(source_bullets(item)), key=len)
+
+
+def add_story(item, desc=""):
+    """Give an item a checked Thai explainer. True when it was added; on failure the item keeps its translation."""
+    text = story_source(item, desc)
+    preprint = "preprint" in item.get("tags", [])
+    st = thai_story.write(item.get("title_en", ""), item.get("source", ""), item.get("kind", ""), text, preprint)
+    if not st:
+        if len(text) < thai_story.MIN_SOURCE or not thai_story.stopped:
+            item["story_try"] = item.get("story_try", 0) + 1
+        return False
+    item["title"], item["key"], item["key_en"] = st["title"], st["summary"], st["summary_en"]
+    note = (fixed_line(PREPRINT_NOTE), PREPRINT_NOTE)
+    pairs = ([note] if preprint else []) + st["points"]
+    pairs.append((f"ที่มา: {item['source']}, {thai_date(item['date'])} เรียบเรียงโดย AI จากต้นฉบับ เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด",
+                  f"Source: {item['source']}, {item['date']}. Rewritten by AI from the source; open the original for full details."))
+    item["points"], item["points_en"] = [t for t, _ in pairs], [e for _, e in pairs]
+    item["story"] = {"paras": st["paras"], "limits": st["limits"], "terms": st["terms"],
+                     "evidence": thai_story.EVIDENCE[st["evidence"]] + (" (preprint ยังไม่ผ่าน peer review)" if preprint else "")}
+    item["tr"], item["tv"] = "gemini", TEXT_VERSION
+    item.pop("tr_notes", None)
+    item.pop("story_try", None)
+    return True
+
+
+def wants_story(item):
+    return (item.get("auto") and not item.get("story") and item.get("src_lang") != "th" and item.get("tr") != "claude"
+            and item.get("story_try", 0) < 2 and not re.search(r"[ก-๙]", item.get("title_en", "")) and "clinicaltrials.gov" not in item.get("url", ""))
+
+
+def write_stories(new, items, descs, log):
+    """Up to STORY_NEW stories for new items (research first), then STORY_BACKFILL for research already on the site."""
+    rank = lambda i: (i["kind"] == "paper" and "preprint" not in i["tags"], i["kind"] in ("paper", "trial"), len(source_bullets(i)))
+    fresh = sorted((i for i in new if wants_story(i) and source_bullets(i)), key=rank, reverse=True)
+    older = sorted((i for i in items if i.get("kind") in ("paper", "trial") and wants_story(i) and source_bullets(i)),
+                   key=lambda i: (i["kind"] == "paper", i.get("date", "")), reverse=True)
+    done = []
+    for pool, limit in ((fresh, STORY_NEW), (older, STORY_BACKFILL)):
+        added = 0
+        for i in pool[:limit * 4]:
+            if added >= limit or thai_story.stopped:
+                break
+            try:
+                if add_story(i, descs.get(i["id"], "")):
+                    added += 1
+                    done.append(i["id"])
+            except Exception as e:
+                log.setdefault("errors", []).append(f"story {i.get('id')}: {e}"[:200])
+    log["stories"] = {"added": done, "stopped": thai_story.stopped, "last_error": thai_story.last_error}
 
 
 def prune(items, today):
@@ -1111,6 +1304,12 @@ def main():
         r = REGION.get(c["feed"])
         if r and per_region.get(r, 0) < REGION_MIN and len(chosen) < MAX_NEW and take(c):
             per_region[r] = per_region.get(r, 0) + 1
+    # ...and SCIENCE_MIN for the broader science topics.
+    science = 0
+    for c in cands:
+        if c["feed"] in SCIENCE_FEEDS and science < SCIENCE_MIN and len(chosen) < MAX_NEW and take(c):
+            science += 1
+    log["science"] = science
     # 2) Fill the rest by priority, from every source.
     for c in cands:
         if len(chosen) >= MAX_NEW:
@@ -1119,27 +1318,33 @@ def main():
             take(c)
     log["regions"] = per_region
 
-    new = []
+    new, descs = [], {}
     for c in chosen:
         try:
             new.append(build_item(c, today, slot, used_ids))
+            descs[new[-1]["id"]] = c["desc"]
         except Exception as e:
             log.setdefault("errors", []).append(f"{c['url']}: {e}"[:200])
 
     # Drop page boilerplate that slipped into earlier bullets (Thai bullets share the same positions).
     for i in items:
         pe, pt = i.get("points_en") or [], i.get("points") or []
-        if not i.get("auto") or len(pe) != len(pt):
+        if not i.get("auto") or i.get("story") or len(pe) != len(pt):
             continue
-        keep = [k for k, p in enumerate(pe) if p.startswith(("Source: ", "Type: ", "Topics: ", "Region: ", "Published by "))
-                or p == PREPRINT_NOTE or not BOILER_RX.search(p)]
+        keep = [k for k, p in enumerate(pe) if p.startswith("Source: ") or PADDING_RX.match(p)
+                or p in (PREPRINT_NOTE, HEADLINE_ONLY_EN) or not BOILER_RX.search(p)]
         if len(keep) < len(pe):
             i["points_en"], i["points"] = [pe[k] for k in keep], [pt[k] for k in keep]
             if len(keep) < MIN_POINTS:
                 i.pop("detail_try", None)
 
-    # Give earlier items with too few detail bullets more detail (publisher page, then context), newest first.
-    thin = [i for i in items if i.get("auto") and len(i.get("points_en") or []) < MIN_POINTS and not i.get("detail_try")]
+    # Earlier items: no filler bullets, and set wording for dates and sources.
+    for i in items:
+        if i.get("auto") and not i.get("story") and drop_padding(i):
+            i.setdefault("detail_try", today)
+
+    # Give earlier items with too few detail bullets more detail from the publisher page, newest first.
+    thin = [i for i in items if i.get("auto") and not i.get("story") and len(i.get("points_en") or []) < MIN_POINTS and not i.get("detail_try")]
     thin.sort(key=lambda i: (i.get("date", ""), i.get("added", "")), reverse=True)
     filled, t0, tried = 0, time.time(), 0
     for i in thin[:BACKFILL_PER_RUN]:
@@ -1158,9 +1363,28 @@ def main():
     # Repair earlier items whose English fields hold Thai source text.
     log["thai_source_fixed"] = sum(keep_thai_source(i) for i in items if i.get("auto"))
 
+    # Thai explainers, when switched on.
+    if STORIES and thai_story.KEY:
+        write_stories(new, items, descs, log)
+
+    # Redo earlier machine translations under the current rules, newest first, within a time limit.
+    old_mt = [i for i in items if i.get("auto") and i.get("tr") == "mt" and i.get("tv", 1) < TEXT_VERSION and i.get("points_en")]
+    old_mt.sort(key=lambda i: (i.get("date", ""), i.get("added", "")), reverse=True)
+    repaired, t0 = 0, time.time()
+    for i in old_mt:
+        if time.time() - t0 > REPAIR_SECONDS:
+            break
+        try:
+            if not repair_item(i):
+                break
+            repaired += 1
+        except Exception as e:
+            log.setdefault("errors", []).append(f"repair {i.get('id')}: {e}"[:200])
+    log["repaired"], log["repair_left"] = repaired, len(old_mt) - repaired
+
     # Re-translate earlier machine-translated items with the specialist rules, newest first.
     if ANTHROPIC_KEY:
-        redo = [i for i in items if i.get("auto") and i.get("tr") != "claude" and i.get("src_lang") != "th" and i.get("points_en")]
+        redo = [i for i in items if i.get("auto") and i.get("tr") not in ("claude", "gemini") and i.get("src_lang") != "th" and i.get("points_en")]
         redo.sort(key=lambda i: (i.get("date", ""), i.get("added", "")), reverse=True)
         done = 0
         for i in redo[:RETRANSLATE_PER_RUN]:
