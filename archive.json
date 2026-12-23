@@ -1,7 +1,48 @@
 {
- "note": "Items older than 30 days (kept up to 90 days; dc/probio/patent up to 180). Loaded by index.html after data.json.",
- "updated": "2026-12-22",
+ "note": "Items older than 30 days (kept up to 90 days; dc/probio/patent up to 180, thaideal up to 365). Loaded by index.html after data.json.",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "id": "carsgen-ct1182",
+   "date": "2026-11-22",
+   "source": "BioPharm International",
+   "url": "https://www.biopharminternational.com/view/carsgen-reports-first-clinical-data-for-in-vivo-cd19-cd20-car-t-ct1182-in-relapsed-b-cell-lymphoma",
+   "title": "CARsgen เผยข้อมูลมนุษย์ครั้งแรกของ in vivo CAR-T CT1182 ในมะเร็งต่อมน้ำเหลือง",
+   "title_en": "CARsgen reports first clinical data for in vivo CD19/CD20 CAR-T CT1182",
+   "tags": [
+    "car-t",
+    "onc",
+    "research",
+    "modality",
+    "asia",
+    "cgt",
+    "io"
+   ],
+   "points": [
+    "CT1182 (KJ-C2529) เป็น in vivo CAR-T เป้า CD19/CD20 บนแพลตฟอร์ม CARvivo ของ CARsgen ใช้ viral envelope และ promoter เฉพาะ T cell",
+    "ให้ทางหลอดเลือดดำครั้งเดียว ขนาด 1.2–7.2 × 10⁸ TU โดยไม่ต้องให้เคมีบำบัดเตรียมร่างกาย (lymphodepletion)",
+    "ผู้ป่วยประเมินได้ 6 ราย (DLBCL 5 ราย, mantle cell lymphoma 1 ราย) ทุกรายระยะ IV ผ่านการรักษามาแล้วมัธยฐาน 3 สูตร และ 2 รายเคยได้ T-cell engager",
+    "ตอบสนอง 5 ใน 6 ราย (CR 3, PR 2) หรือราว 83% ติดตามมัธยฐาน 3.2 เดือน ทุกรายยังตอบสนองอยู่",
+    "ความปลอดภัย: ไม่มี DLT ไม่มี ICANS หรือ HLH พบ CRS เฉพาะเกรด 1",
+    "รายที่ไม่ตอบสนองดื้อต่อ T-cell engager มาก่อน และ CAR-T ไม่ขยายตัว บริษัทชี้ว่าเกิดจาก T cell อ่อนล้าและเซลล์มะเร็งสูญเสีย CD20",
+    "เป็นการศึกษาที่แพทย์ริเริ่ม (IIT) ตัดข้อมูล 31 ต.ค. 2026 บริษัทระบุว่ารูปแบบความปลอดภัยเอื้อต่อการให้ยาแบบผู้ป่วยนอก",
+    "แผนต่อไป: หาขนาดยา Phase 2 และยื่นการศึกษา registrational ครึ่งแรกปี 2027 ผล B-cell aplasia ยังชี้ศักยภาพในโรคภูมิต้านตนเอง"
+   ],
+   "kind": "trial",
+   "key": "In vivo CAR-T ตัวแรกของ CARsgen ทำให้ผู้ป่วยมะเร็งต่อมน้ำเหลืองตอบสนอง 5 จาก 6 ราย",
+   "added": "2026-12-08",
+   "key_en": "CARsgen's first in vivo CAR-T produced responses in 5 of 6 lymphoma patients",
+   "points_en": [
+    "CT1182 (KJ-C2529) is a CD19/CD20 in vivo CAR-T on CARsgen’s CARvivo platform, using viral envelopes and T-cell-specific promoters",
+    "Single IV infusion at 1.2–7.2 × 10⁸ TU, with no lymphodepleting chemotherapy",
+    "Six evaluable patients (5 DLBCL, 1 blastoid mantle cell), all stage IV, median 3 prior lines, 2 with prior T-cell engagers",
+    "5 of 6 responded (3 CR, 2 PR; about 83%); median follow-up 3.2 months, all responses ongoing",
+    "Safety: no DLTs, no ICANS or HLH-like events; CRS grade 1 only",
+    "The nonresponder was T-cell-engager refractory with no CAR-T expansion, which the company linked to T-cell exhaustion and CD20 loss",
+    "Investigator-initiated trial, Oct 31, 2026 data cutoff; the company says the profile supports outpatient dosing",
+    "Next: define the Phase 2 dose and file a registrational trial in H1 2027; complete B-cell aplasia suggests autoimmune potential"
+   ]
+  },
   {
    "id": "thai-illegal-injectables-raid",
    "kind": "news",
@@ -190,6 +231,78 @@
    "added": "2026-12-08"
   },
   {
+   "id": "thai-bdms-siam-biocell-cart",
+   "kind": "mfg",
+   "date": "2026-11-13",
+   "added": "2026-11-13",
+   "added_time": "16:00",
+   "source": "The Nation",
+   "url": "https://www.nationthailand.com/health-wellness/40073479",
+   "title": "BDMS จับมือ Siam Biocell & Gene และ Genepeutic Bio ขยายการผลิต CAR-T ในไทย",
+   "title_en": "BDMS partners with Siam Biocell & Gene and Genepeutic Bio to expand CAR-T production in Thailand",
+   "key": "ตั้งเป้าค่ายา CAR-T ราว 3.5 ล้านบาท พร้อมโรงงานรองรับประมาณ 500 รายต่อปี",
+   "key_en": "Target CAR-T price of about THB3.5 million, with a facility planned for about 500 patients a year",
+   "tags": [
+    "thaideal",
+    "asia",
+    "car-t",
+    "cgt",
+    "onc",
+    "mfg"
+   ],
+   "points": [
+    "Siam Biocell & Gene เกิดจากความร่วมมือของสยามไบโอไซเอนซ์, BDMS, SCG, ธนาคารกรุงเทพ และมหาวิทยาลัยมหิดล",
+    "วางแผนรับจ้างพัฒนาและผลิต (CDMO) ผลิตภัณฑ์การแพทย์ขั้นสูง (ATMP) ตามมาตรฐาน GMP",
+    "ค่ารักษา CAR-T ในต่างประเทศที่ข่าวอ้างถึงอยู่ที่ 20–100 ล้านบาท",
+    "ไวรัลเวกเตอร์นำเข้าคิดเป็นราวครึ่งหนึ่งของต้นทุนการผลิต",
+    "ระยะแรกเน้นมะเร็งเม็ดเลือดขาว ส่วนธาลัสซีเมียและมะเร็งก้อนแข็งเป็นเป้าหมายวิจัยในอนาคต",
+    "ข่าวไม่ได้เปิดเผยมูลค่าของความร่วมมือ"
+   ],
+   "points_en": [
+    "Siam Biocell & Gene was set up through collaboration among Siam Bioscience, BDMS, SCG, Bangkok Bank and Mahidol University",
+    "It plans to be a contract developer and manufacturer (CDMO) of advanced therapies (ATMPs) under GMP",
+    "CAR-T overseas is cited at THB20–100 million",
+    "Imported viral vectors make up roughly half of manufacturing cost",
+    "Leukaemia comes first; thalassaemia and solid tumours are possible later research targets",
+    "The value of the partnership was not disclosed"
+   ]
+  },
+  {
+   "id": "thai-swu-livplus-probiotic",
+   "kind": "news",
+   "date": "2026-11-12",
+   "added": "2026-11-12",
+   "added_time": "16:00",
+   "source": "สยามรัฐ (Siamrath)",
+   "url": "https://siamrath.co.th/press-release/335115",
+   "title": "คณะแพทย์ มศว ลงนาม MOU กับ Livplus พัฒนาโพรไบโอติกสายพันธุ์ไทย",
+   "title_en": "SWU Faculty of Medicine signs MOU with Livplus to develop Thai-strain probiotics",
+   "key": "ความร่วมมือ 5 ปี ตั้งเป้าผลิตภัณฑ์สุขภาพใหม่ 5 รายการจากโพรไบโอติกสายพันธุ์ไทย",
+   "key_en": "A five-year partnership targets five new health products from Thai probiotic strains",
+   "tags": [
+    "thaideal",
+    "asia",
+    "probio",
+    "research"
+   ],
+   "points": [
+    "ลงนามเมื่อ 9 พ.ย. 2569 ระหว่างคณะแพทยศาสตร์ มศว กับบริษัท Livplus Health Solution",
+    "ครอบคลุมการวิจัยและพัฒนาผลิตภัณฑ์ ทุนวิจัย ทุนนิสิต และการแลกเปลี่ยนความรู้",
+    "ทีมวิจัยโพรไบโอติกของ มศว ทำงานด้านนี้มากว่า 15 ปี",
+    "งานต่อไปจะศึกษาผลต่อไขมันในตับและไขมันในเลือด",
+    "มศว ระบุว่ามีการทดสอบทั้งในสัตว์ทดลองและในคนไทย",
+    "ข้อควรระวัง: ผลด้านสุขภาพเป็นข้อมูลจากผู้วิจัยและบริษัทในข่าวประชาสัมพันธ์"
+   ],
+   "points_en": [
+    "Signed on Nov 9, 2026 between SWU's Faculty of Medicine and Livplus Health Solution",
+    "Covers product R&D, research grants, student scholarships and knowledge exchange",
+    "SWU's probiotic team has worked in this field for more than 15 years",
+    "Next studies will look at effects on liver fat and blood lipids",
+    "SWU says the strains were tested in laboratory animals and in Thai people",
+    "Caution: the health claims come from the researchers and company in a press release"
+   ]
+  },
+  {
    "id": "zolgensma-tumors",
    "kind": "news",
    "date": "2026-11-09",
@@ -370,6 +483,42 @@
     "NETTER-3 tests first-line Lu-177 dotatate and NET RETREAT tests retreatment (~50% enrolled); sequencing and long-term toxicity remain unknown"
    ],
    "added": "2026-12-08"
+  },
+  {
+   "id": "thai-moph-gsk-roche-bayer",
+   "kind": "news",
+   "date": "2026-11-06",
+   "added": "2026-11-06",
+   "added_time": "16:00",
+   "source": "กรุงเทพธุรกิจ (Bangkokbiznews)",
+   "url": "https://www.bangkokbiznews.com/health/public-health/1259632",
+   "title": "สธ. ลงนามกับ GSK, Roche และ Bayer ลงทุนวิจัยทางคลินิกในไทย รวม 5 บริษัทกว่า 6,800 ล้านบาท",
+   "title_en": "Thailand signs GSK, Roche and Bayer for clinical research; five-company total tops THB6.8 billion",
+   "key": "5 บริษัทยาข้ามชาติรับปากลงทุนวิจัยในไทยรวมอย่างน้อย 6,800 ล้านบาท",
+   "key_en": "Five global drugmakers commit at least THB6.8 billion to research in Thailand",
+   "tags": [
+    "thaideal",
+    "asia",
+    "onc",
+    "vaccine",
+    "deal"
+   ],
+   "points": [
+    "GSK, Roche และ Bayer ลงนาม MOU กับกระทรวงสาธารณสุขเมื่อ 6 พ.ย. 2569",
+    "Roche: 1,500 ล้านบาท วิจัยมะเร็งตับและมะเร็งเต้านมถึงปี 2572 พร้อมยกระดับศูนย์วิจัย",
+    "GSK: เพิ่ม 1,500 ล้านบาทสำหรับวิจัยมาลาเรีย และรวมเรื่องการผลิตวัคซีน",
+    "Bayer: เริ่มราว 153 ล้านบาท และขยายการคัดกรองจอประสาทตาด้วย AI จาก 2 เป็น 4 ล้านคน",
+    "ก่อนหน้านี้มี MSD (2,500 ล้านบาท) และ Sandoz (1,200 ล้านบาท)",
+    "อย. กำลังศึกษาช่องทางเร่งรัดและการผ่อนผันกฎ เพื่อให้เริ่มการทดลองทางคลินิกได้เร็วขึ้น"
+   ],
+   "points_en": [
+    "GSK, Roche and Bayer signed MOUs with the Public Health Ministry on Nov 6, 2026",
+    "Roche: THB1.5 billion for liver and breast cancer research to 2029, plus research-centre upgrades",
+    "GSK: a further THB1.5 billion for malaria research, with vaccine production also covered",
+    "Bayer: about THB153 million to start, and AI retinal screening expanded from 2 to 4 million people",
+    "Earlier signatories were MSD (THB2.5 billion) and Sandoz (THB1.2 billion)",
+    "The Thai FDA is studying fast-track routes and rule waivers so trials can start sooner"
+   ]
   },
   {
    "id": "ace723",
@@ -785,6 +934,45 @@
    "added": "2026-12-08"
   },
   {
+   "id": "thai-bdms-genepeutic-55",
+   "kind": "news",
+   "date": "2026-10-19",
+   "added": "2026-10-19",
+   "added_time": "16:00",
+   "source": "โพสต์ทูเดย์ (Posttoday)",
+   "url": "https://www.posttoday.com/smart-life/750625",
+   "title": "BDMS ลงทุน 170 ล้านบาท เพิ่มหุ้นใน Genepeutic Bio ผู้ผลิต CAR-T ไทย เป็น 55%",
+   "title_en": "BDMS invests THB170 million to lift its stake in Thai CAR-T maker Genepeutic Bio to 55%",
+   "key": "บริษัท CAR-T สัญชาติไทยกลายเป็นบริษัทย่อยของเครือโรงพยาบาล BDMS",
+   "key_en": "A Thai CAR-T company becomes a subsidiary of hospital group BDMS",
+   "tags": [
+    "thaideal",
+    "asia",
+    "car-t",
+    "cgt",
+    "onc",
+    "deal"
+   ],
+   "points": [
+    "สัดส่วนหุ้นเพิ่มจาก 19.9% เป็น 55%",
+    "ผลิตภัณฑ์ ProtaCAR เป็น CAR-T แบบใช้เซลล์ผู้บริจาค มุ่งเป้า CD19 สำหรับมะเร็งเม็ดเลือดขาวเฉียบพลันชนิด B-cell",
+    "ต่อยอดจากงานวิจัยของโรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
+    "อย. ขึ้นทะเบียนแบบมีเงื่อนไขสำหรับผู้ป่วยอายุ 4–24 ปี และต้องติดตามความปลอดภัยระยะยาว",
+    "โรงงานที่อุทยานวิทยาศาสตร์ฯ ปทุมธานี รองรับราว 40 รายต่อปี ขยายได้สูงสุดราว 200 ราย",
+    "คาดเริ่มรักษาผู้ป่วยในไตรมาส 1 ปี 2570",
+    "ข้อควรระวัง: ตัวเลขตอบสนอง 100% มาจากผู้ป่วยเพียง 6 ราย ยังต้องรอข้อมูลระยะยาว"
+   ],
+   "points_en": [
+    "The stake rises from 19.9% to 55%",
+    "ProtaCAR is a donor-derived CAR-T targeting CD19 for B-cell acute lymphoblastic leukaemia",
+    "It builds on research from Ramathibodi Hospital, Mahidol University",
+    "The Thai FDA granted conditional registration for ages 4–24, with long-term safety follow-up required",
+    "The plant at Thailand Science Park handles about 40 patients a year, expandable to about 200",
+    "First patient treatment is expected in Q1 2027",
+    "Caution: the 100% response figure comes from only 6 patients; long-term data are still needed"
+   ]
+  },
+  {
    "id": "sequencing-review",
    "date": "2026-10-14",
    "source": "MDLinx",
@@ -826,6 +1014,42 @@
    ]
   },
   {
+   "id": "thai-gpo-sandoz-biosimilar",
+   "kind": "news",
+   "date": "2026-10-14",
+   "added": "2026-10-14",
+   "added_time": "16:00",
+   "source": "มติชน (Matichon)",
+   "url": "https://www.matichon.co.th/local/quality-life/news_5932038",
+   "title": "องค์การเภสัชกรรมลงนาม MOU กับ Sandoz ปูทางผลิตยาชีววัตถุคล้ายคลึงในไทย",
+   "title_en": "GPO and Sandoz sign MOU that could bring biosimilar production to Thailand",
+   "key": "เริ่มจาก biosimilar กลุ่มมะเร็ง กระดูกพรุน หรือรูมาตอยด์ มูลค่าประเมินราว 3,000 ล้านบาท",
+   "key_en": "Starts with biosimilars for cancer, osteoporosis or rheumatoid arthritis, valued at about THB3 billion",
+   "tags": [
+    "thaideal",
+    "asia",
+    "biosim",
+    "onc",
+    "mfg"
+   ],
+   "points": [
+    "ลงนามเมื่อ 14 ต.ค. 2569 ที่กระทรวงสาธารณสุข",
+    "ระยะแรกศึกษาการเข้าสู่ตลาด รวมถึงการโอนทะเบียนยาให้องค์การเภสัชกรรม",
+    "ระยะถัดไปอาจแบ่งบรรจุยาในไทย หากคุ้มค่าทางเศรษฐกิจ",
+    "เป้าหมายคือลดการนำเข้า เพิ่มการเข้าถึงยา และเสริมความมั่นคงทางยา",
+    "แหล่งข่าวให้กลุ่มโรคเริ่มต้นต่างกัน: มติชนระบุมะเร็งหรือรูมาตอยด์ ส่วนข่าวประชาสัมพันธ์ระบุกระดูกพรุนและโรคที่เกี่ยวกับมะเร็ง",
+    "เป็นกรอบการศึกษา การดำเนินงานจริงต้องทำสัญญาแยกต่างหาก"
+   ],
+   "points_en": [
+    "Signed on Oct 14, 2026 at the Public Health Ministry",
+    "Phase one studies market entry, including transferring drug registrations to GPO",
+    "A later phase could fill and pack the drugs in Thailand if it makes economic sense",
+    "The aims are fewer imports, wider access and a more secure drug supply",
+    "Sources differ on the first diseases: Matichon says cancer or rheumatoid arthritis; the press release says osteoporosis and cancer-related conditions",
+    "This is a study framework; actual work needs a separate agreement"
+   ]
+  },
+  {
    "id": "cart-tcrt-solid",
    "kind": "paper",
    "date": "2026-10-07",
@@ -863,6 +1087,41 @@
     "A2B694, a logic-gated mesothelin CAR-T, produced the first reported CAR-T complete response in NSCLC",
     "Mutation-targeted TCR-T: NT-175 (TP53 R175H) ORR 40.9% in 22 patients, 71% in pancreatic cancer; KRAS G12V TCR-T ORR 33%",
     "Challenges: small cohorts, HLA restriction, tumor heterogeneity, immunosuppressive microenvironment, complex manufacturing, CRS/ICANS"
+   ]
+  },
+  {
+   "id": "thai-cmu-imed-antibody",
+   "kind": "news",
+   "date": "2026-10-06",
+   "added": "2026-10-06",
+   "added_time": "16:00",
+   "source": "มหาวิทยาลัยเชียงใหม่ (CMU)",
+   "url": "https://ora.oou.cmu.ac.th/%E0%B8%A1%E0%B8%8A-%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%97%E0%B8%AD%E0%B8%94%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99/",
+   "title": "มช. ให้สิทธิ iMed Laboratory ผลิตแอนติบอดีสำหรับชุดตรวจพาหะธาลัสซีเมีย",
+   "title_en": "Chiang Mai University licenses antibody technology to iMed Laboratory for thalassaemia carrier tests",
+   "key": "แอนติบอดีจากงานวิจัยไทยต่อยอดเป็นชุดตรวจคัดกรองพาหะอัลฟาธาลัสซีเมีย",
+   "key_en": "A Thai-developed antibody heads into a rapid screening test for alpha-thalassaemia carriers",
+   "tags": [
+    "thaideal",
+    "asia",
+    "mab",
+    "deal"
+   ],
+   "points": [
+    "ลงนามอนุญาตให้ใช้สิทธิเมื่อ 6 ต.ค. 2569",
+    "สิทธิครอบคลุมเซลล์ไฮบริโดมา Clone PB1 ซึ่งใช้ผลิต monoclonal antibody",
+    "ถ่ายทอดความรู้การผลิตแอนติบอดีและการเตรียม colloidal gold ด้วย",
+    "งานวิจัยมาจากคณะเทคนิคการแพทย์ มช.",
+    "ชุดตรวจแบบแถบจับเป้าหมาย Hemoglobin Bart's",
+    "เป้าหมายคือพัฒนาเป็นชุดตรวจเชิงพาณิชย์"
+   ],
+   "points_en": [
+    "The license was signed on Oct 6, 2026",
+    "It covers the Clone PB1 hybridoma cell line, used to make a monoclonal antibody",
+    "Know-how for antibody production and colloidal gold preparation is transferred too",
+    "The research comes from CMU's Faculty of Associated Medical Sciences",
+    "The strip test targets Hemoglobin Bart's",
+    "The aim is a commercial test kit"
    ]
   },
   {
@@ -972,6 +1231,42 @@
    ]
   },
   {
+   "id": "thai-gpo-msd-hiv-license",
+   "kind": "news",
+   "date": "2026-09-10",
+   "added": "2026-09-10",
+   "added_time": "16:00",
+   "source": "กรุงเทพธุรกิจ (Bangkokbiznews)",
+   "url": "https://www.bangkokbiznews.com/health/public-health/1251323",
+   "title": "องค์การเภสัชกรรมได้สิทธิจาก MSD ผลิตยาป้องกัน HIV แบบกินเดือนละเม็ด",
+   "title_en": "Thailand's GPO gains MSD license to make a once-monthly HIV prevention pill",
+   "key": "ไทยผลิตยา PrEP รุ่นใหม่ได้ก่อนสิทธิบัตรหมด คาดราคาลดลง 50–70%",
+   "key_en": "Thailand can make a new PrEP pill before its patent expires, with prices expected to fall 50–70%",
+   "tags": [
+    "thaideal",
+    "asia",
+    "mfg",
+    "deal",
+    "patent"
+   ],
+   "points": [
+    "เป็นการให้สิทธิโดยสมัครใจ (voluntary license) พร้อมถ่ายทอดเทคโนโลยี รวมถึงการผลิตตัวยาสำคัญ (API)",
+    "MSD เป็นบริษัทแรกที่ลงนาม MOU ภายใต้นโยบาย Medical Investment Hub",
+    "คาดใช้เวลา 1–1.5 ปี ก่อนเริ่มผลิตและทดลองผลิต",
+    "จากนั้น อย. ใช้เวลาพิจารณาราว 220 วันทำการ",
+    "องค์การเภสัชกรรมวางแผนส่งออกเมื่อโรงงานรังสิต 2 เสร็จ",
+    "การผลิตในไทยและราคาที่ลดลงยังเป็นแผน ยังไม่เกิดขึ้นจริง"
+   ],
+   "points_en": [
+    "This is a voluntary license with technology transfer, including production of the active ingredient (API)",
+    "MSD was the first company to sign an MOU under the Medical Investment Hub policy",
+    "Production and trial batches are expected to take 1–1.5 years to begin",
+    "Thai FDA review would then take about 220 working days",
+    "GPO plans exports once its Rangsit 2 plant is finished",
+    "Local production and lower prices are still plans, not results"
+   ]
+  },
+  {
    "id": "upc-bcma-cart-patent-2seventy-jnj",
    "kind": "news",
    "date": "2026-09-08",
@@ -1008,6 +1303,77 @@
    "added": "2026-12-09"
   },
   {
+   "id": "thai-innobic-xuanzhu-bireociclib",
+   "kind": "news",
+   "date": "2026-09-03",
+   "added": "2026-09-03",
+   "added_time": "16:00",
+   "source": "ifeng (凤凰网)",
+   "url": "https://i.ifeng.com/c/8w7bylqzrS6",
+   "title": "Innobic (Asia) ของไทยได้สิทธิจำหน่าย bireociclib ยามะเร็งเต้านมจาก Xuanzhu ของจีน",
+   "title_en": "Thailand's Innobic (Asia) gains rights to Xuanzhu's breast cancer drug bireociclib",
+   "key": "ยามะเร็งเต้านมกลุ่ม CDK4/6 จากจีนเตรียมขึ้นทะเบียนในไทย",
+   "key_en": "A Chinese CDK4/6 breast cancer drug heads for Thai registration",
+   "tags": [
+    "thaideal",
+    "asia",
+    "onc",
+    "deal"
+   ],
+   "points": [
+    "Xuanzhu Biopharm (HKEX: 02575) ประกาศข้อตกลง 3 ฝ่ายเมื่อ 3 ก.ย. 2569",
+    "Innobic (Asia) และ ZaoAn International Trading ได้สิทธิเชิงพาณิชย์ร่วมกันแต่ผู้เดียวในไทย",
+    "Innobic ดูแลการขึ้นทะเบียน การตลาด และการจำหน่าย และจะเป็นผู้ถือทะเบียนยา",
+    "มีค่าสิทธิงวดแรกเมื่อลงนาม และอีกงวดเมื่อ อย. ไทยอนุมัติ โดยข่าวไม่ระบุจำนวนเงิน",
+    "กำหนดยอดซื้อขั้นต่ำต่อปี และข้อตกลงมีผลถึง 30 มิ.ย. 2579",
+    "bireociclib ได้รับอนุมัติในจีนแล้วสำหรับมะเร็งเต้านม"
+   ],
+   "points_en": [
+    "Xuanzhu Biopharm (HKEX: 02575) announced the three-party agreement on Sep 3, 2026",
+    "Innobic (Asia) and ZaoAn International Trading jointly hold exclusive commercial rights in Thailand",
+    "Innobic handles registration, marketing and distribution, and will hold the marketing authorization",
+    "License fees are due at signing and again on Thai FDA approval; amounts were not given",
+    "There is a yearly minimum purchase, and the deal runs to June 30, 2036",
+    "Bireociclib is already approved in China for breast cancer"
+   ]
+  },
+  {
+   "id": "thai-fda-siam-bioscience-mou",
+   "kind": "news",
+   "date": "2026-08-28",
+   "added": "2026-08-28",
+   "added_time": "16:00",
+   "source": "สยามรัฐ (Siamrath)",
+   "url": "https://siamrath.co.th/press-release/317864",
+   "title": "อย. ลงนาม MOU กับสยามไบโอไซเอนซ์ หนุนผลิตยาสมัยใหม่และ ATMP ในไทย",
+   "title_en": "Thai FDA and Siam Bioscience sign MOU to support local production of modern medicines and ATMPs",
+   "key": "ความร่วมมือ 3 ปี มุ่งลดการนำเข้ายาและเสริมความมั่นคงทางยา",
+   "key_en": "A three-year partnership aims to cut drug imports and secure supply",
+   "tags": [
+    "thaideal",
+    "asia",
+    "reg",
+    "cgt",
+    "mfg"
+   ],
+   "points": [
+    "ลงนามเมื่อ 27 ส.ค. 2569 มีอายุ 3 ปี",
+    "ครอบคลุมยาแผนปัจจุบัน ผลิตภัณฑ์การแพทย์ขั้นสูง (ATMP) และสารควบคุมที่ใช้ทางการแพทย์",
+    "เน้นยาที่จำเป็นต่อระบบสาธารณสุขและเสี่ยงขาดแคลน",
+    "ในงานเดียวกัน อย. ลงนาม MOU อีกฉบับกับดอยคำด้านผลิตภัณฑ์สุขภาพ",
+    "ขั้นต่อไปคือทำแผนงาน แลกเปลี่ยนข้อมูล และติดตามผล",
+    "ไม่มีการเปิดเผยมูลค่าหรือเป้าหมายเป็นตัวเลข"
+   ],
+   "points_en": [
+    "Signed on Aug 27, 2026 for a three-year term",
+    "Covers modern medicines, advanced therapies (ATMPs) and controlled substances for medical use",
+    "The focus is on medicines the health system depends on and that risk shortages",
+    "The FDA signed a second MOU with Doi Kham on health products at the same event",
+    "Next steps are a work plan, information sharing and progress tracking",
+    "No financial value or numeric targets were disclosed"
+   ]
+  },
+  {
    "id": "dc-vaccine-review",
    "kind": "paper",
    "date": "2026-07-24",
@@ -1042,6 +1408,149 @@
     "Practical barriers: 9–11 days of GMP manufacturing for monocyte-derived DCs and no standard response biomarkers"
    ],
    "added": "2026-12-08"
+  },
+  {
+   "id": "thai-chula-greater-pharma-probiotic",
+   "kind": "news",
+   "date": "2026-07-23",
+   "added": "2026-07-23",
+   "added_time": "16:00",
+   "source": "ThaiPR.net",
+   "url": "https://www.thaipr.net/education/3743322",
+   "title": "จุฬาฯ ให้สิทธิเกร๊ทเตอร์ฟาร์ม่า พัฒนาโพรไบโอติก 3 สายพันธุ์ไทย",
+   "title_en": "Chulalongkorn licenses a three-strain Thai probiotic to Greater Pharma",
+   "key": "โพรไบโอติกสายพันธุ์ไทยจากงานวิจัยจุฬาฯ ออกสู่ตลาดในแบรนด์ Prometa",
+   "key_en": "Thai probiotic strains from Chulalongkorn research reach the market under the Prometa brand",
+   "tags": [
+    "thaideal",
+    "asia",
+    "probio",
+    "deal"
+   ],
+   "points": [
+    "ลงนามสัญญาอนุญาตให้ใช้สิทธิเมื่อ 16 ก.ค. 2569 ผ่าน CU Innovation Hub",
+    "สูตรผสม 3 สายพันธุ์: L. rhamnosus L34, L. paracasei L45 และ B. bifidum NB42",
+    "มุ่งดูแลสุขภาพเมแทบอลิก เช่น น้ำหนักเกิน ดื้ออินซูลิน ไขมันในเลือด และไขมันพอกตับ",
+    "หวังลดการนำเข้าจุลินทรีย์จากต่างประเทศ",
+    "ผู้วิจัยหลักคือ ศ.ดร.สมหญิง ธัมวาสร",
+    "ข้อควรระวัง: ผลที่รายงานมาจากสัตว์ทดลอง ยังไม่ใช่ผลในคน"
+   ],
+   "points_en": [
+    "The license was signed on July 16, 2026 through CU Innovation Hub",
+    "The blend has three strains: L. rhamnosus L34, L. paracasei L45 and B. bifidum NB42",
+    "It targets metabolic health, such as excess weight, insulin resistance, blood lipids and fatty liver",
+    "The partners hope to reduce imports of probiotic strains",
+    "Prof. Somying Tumwasorn leads the research",
+    "Caution: reported results come from animals, not people"
+   ]
+  },
+  {
+   "id": "thai-kku-wincell-nk-dc",
+   "kind": "news",
+   "date": "2026-07-13",
+   "added": "2026-07-13",
+   "added_time": "16:00",
+   "source": "มหาวิทยาลัยขอนแก่น (KKU)",
+   "url": "https://www.kku.ac.th/en/300009/",
+   "title": "ม.ขอนแก่น จับมือ Wincell Research พัฒนาเซลล์ NK และ dendritic cell รักษามะเร็ง",
+   "title_en": "Khon Kaen University and Wincell Research team up on NK and dendritic cells for cancer",
+   "key": "MOU 2 ปี ถ่ายทอดเทคโนโลยีเพาะเลี้ยงและแช่แข็งเซลล์ภูมิคุ้มกัน",
+   "key_en": "A two-year MOU transfers know-how in growing and freezing immune cells",
+   "tags": [
+    "thaideal",
+    "asia",
+    "dc",
+    "cgt",
+    "io",
+    "onc"
+   ],
+   "points": [
+    "ลงนามเมื่อ 13 ก.ค. 2569 มีผลถึง 12 ก.ค. 2571",
+    "เน้นการเพาะเลี้ยง เพิ่มจำนวน และแช่แข็งเซลล์ NK และ dendritic cell",
+    "ศูนย์เซลล์บำบัดของ มข. สนับสนุนงานวิจัย วิชาการ และการฝึกบุคลากร",
+    "Wincell สนับสนุนผู้เชี่ยวชาญ เครื่องมือ และบริการห้องปฏิบัติการ",
+    "ห้องปฏิบัติการของ มข. อยู่ระหว่างขอรับรอง GMP",
+    "ไม่มีการเปิดเผยมูลค่า"
+   ],
+   "points_en": [
+    "Signed on July 13, 2026 and valid until July 12, 2028",
+    "Focuses on culturing, expanding and freezing NK cells and dendritic cells",
+    "KKU's Cellular Therapy Center provides research, academic support and staff training",
+    "Wincell provides experts, equipment and laboratory services",
+    "KKU's laboratories are still going through GMP certification",
+    "No financial value was disclosed"
+   ]
+  },
+  {
+   "id": "thai-gpo-medeze-culture-media",
+   "kind": "mfg",
+   "date": "2026-07-09",
+   "added": "2026-07-09",
+   "added_time": "16:00",
+   "source": "The Nation",
+   "url": "https://www.nationthailand.com/health-wellness/40068434",
+   "title": "องค์การเภสัชกรรม–MEDEZE ตั้งบริษัทร่วมทุน ผลิตน้ำยาเลี้ยงเซลล์ในไทย",
+   "title_en": "GPO and MEDEZE form joint venture to make cell culture media in Thailand",
+   "key": "ทุนจดทะเบียน 105 ล้านบาท ตั้งเป้าลดต้นทุนการผลิตและเซลล์บำบัด 30–50%",
+   "key_en": "THB105 million venture aims to cut production and cell therapy costs by 30–50%",
+   "tags": [
+    "thaideal",
+    "asia",
+    "cgt",
+    "mfg",
+    "deal"
+   ],
+   "points": [
+    "บริษัทร่วมทุนชื่อ GPO MEDEZE Empower มี Cretan Associates เป็นผู้ร่วมทุนรายที่สาม",
+    "วางแผนกำลังผลิตน้ำยาเลี้ยงเซลล์ 150,000 ลิตรต่อปี",
+    "ผลิตตามมาตรฐาน GMP และรวมผลิตภัณฑ์ ATMP ด้วย",
+    "ปัจจุบันไทยนำเข้าน้ำยาเลี้ยงเซลล์ทั้งหมด",
+    "คาดเริ่มดำเนินงานในปี 2570 และอาจต่อยอดเป็น CDMO",
+    "จำหน่ายทั้งในประเทศและส่งออกในเอเชีย"
+   ],
+   "points_en": [
+    "The venture is named GPO MEDEZE Empower, with Cretan Associates as the third partner",
+    "Planned capacity is 150,000 litres of culture media a year",
+    "Production will follow GMP and also cover ATMPs",
+    "Thailand now imports all of its cell culture media",
+    "Operations are expected to start in 2027, and it may grow into a CDMO",
+    "Output is for domestic use and export within Asia"
+   ]
+  },
+  {
+   "id": "thai-chula-vajira-cancer-mou",
+   "kind": "news",
+   "date": "2026-04-21",
+   "added": "2026-04-21",
+   "added_time": "16:00",
+   "source": "Pattaya Mail",
+   "url": "https://www.pattayamail.com/thailandnews/thailand-moves-closer-to-homegrown-cancer-treatment-with-major-university-partnership-544980",
+   "title": "แพทย์จุฬาฯ จับมือวชิรพยาบาล เร่งยาภูมิคุ้มกันบำบัดมะเร็งของไทยสู่การทดลองในคน",
+   "title_en": "Chulalongkorn and Vajira Hospital partner to bring a Thai cancer immunotherapy into human trials",
+   "key": "ยาภูมิคุ้มกันบำบัดที่พัฒนาในไทยเตรียมก้าวจากห้องแล็บสู่การทดลองทางคลินิก",
+   "key_en": "A Thai-developed immunotherapy prepares to move from the lab to clinical trials",
+   "tags": [
+    "thaideal",
+    "asia",
+    "io",
+    "onc"
+   ],
+   "points": [
+    "เป็น MOU ระหว่างคณะแพทยศาสตร์ จุฬาฯ กับคณะแพทยศาสตร์วชิรพยาบาล มหาวิทยาลัยนวมินทราธิราช",
+    "วชิรพยาบาลสนับสนุนสถานที่และบุคลากรสำหรับติดตามผู้ป่วย",
+    "ตั้งใจผลิตยาชีววัตถุในประเทศตามมาตรฐาน GMP",
+    "เป้าหมายคือลดภาระค่ายามะเร็งนำเข้า",
+    "ระยะยาวหวังนำเข้าสู่ระบบหลักประกันสุขภาพของประเทศ",
+    "ข่าวไม่ระบุงบประมาณ ขนาดการทดลอง หรือกำหนดเวลา"
+   ],
+   "points_en": [
+    "The MOU is between Chulalongkorn's Faculty of Medicine and Vajira Hospital's Faculty of Medicine, Navamindradhiraj University",
+    "Vajira provides facilities and staff to monitor patients",
+    "The partners intend to make the biologics locally under GMP",
+    "The aim is to ease the cost of imported cancer drugs",
+    "In the long run they hope to bring it into the national health system",
+    "No budget, trial size or timeline was given"
+   ]
   }
  ]
 }

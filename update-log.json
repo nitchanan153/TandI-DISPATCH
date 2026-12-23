@@ -1,7 +1,7 @@
 {
- "run": "2026-12-22T22:51:23+07:00",
- "slot": "16:00",
- "since": "2026-12-21T19:00+07:00",
+ "run": "2026-12-23T09:36:17+07:00",
+ "slot": "07:00",
+ "since": "2026-12-22T04:00+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -11,22 +11,22 @@
   "EMA": {
    "ok": true,
    "entries": 16,
-   "kept": 1
+   "kept": 0
   },
   "BioPharma Dive": {
    "ok": true,
    "entries": 10,
-   "kept": 6
+   "kept": 3
   },
   "Endpoints News": {
    "ok": true,
    "entries": 24,
-   "kept": 16
+   "kept": 9
   },
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 3
+   "kept": 2
   },
   "BioSpace": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 61,
-   "kept": 22
+   "entries": 66,
+   "kept": 7
   },
   "Google News: oncology": {
    "ok": true,
-   "entries": 92,
-   "kept": 44
+   "entries": 100,
+   "kept": 36
   },
   "Google News: CGT": {
    "ok": true,
@@ -50,8 +50,8 @@
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 2,
-   "kept": 2
+   "entries": 4,
+   "kept": 1
   },
   "Nature": {
    "ok": true,
@@ -86,21 +86,21 @@
   "NutraIngredients": {
    "ok": true,
    "entries": 20,
-   "kept": 8
+   "kept": 5
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 22,
-   "kept": 11
+   "entries": 21,
+   "kept": 7
   },
   "Google News: China licensing": {
    "ok": true,
    "entries": 24,
-   "kept": 17
+   "kept": 3
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 6,
+   "entries": 5,
    "kept": 3
   },
   "Google News: probiotics": {
@@ -111,27 +111,27 @@
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 80
+   "kept": 59
   },
   "Google News: AI drug discovery": {
    "ok": true,
-   "entries": 9,
-   "kept": 3
+   "entries": 10,
+   "kept": 2
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 39,
-   "kept": 27
+   "entries": 46,
+   "kept": 30
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 79,
-   "kept": 49
+   "entries": 86,
+   "kept": 40
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 43,
-   "kept": 23
+   "entries": 54,
+   "kept": 29
   },
   "Google News: Thai pharma": {
    "ok": true,
@@ -140,7 +140,7 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 31,
+   "entries": 34,
    "kept": 9
   },
   "PharmaTimes": {
@@ -156,36 +156,36 @@
   "MHRA": {
    "ok": true,
    "entries": 20,
-   "kept": 1
+   "kept": 0
   },
   "Google News: European Pharmaceutical Review": {
    "ok": true,
-   "entries": 3,
+   "entries": 1,
    "kept": 0
   },
   "Google News: BioCentury China": {
    "ok": true,
-   "entries": 1,
+   "entries": 0,
    "kept": 0
   },
   "Google News: PharmaShots": {
    "ok": true,
    "entries": 19,
-   "kept": 13
+   "kept": 10
   },
   "Google News: Yicai Global": {
    "ok": true,
-   "entries": 4,
+   "entries": 3,
    "kept": 2
   },
   "Google News: NMPA / CDE": {
    "ok": true,
-   "entries": 10,
-   "kept": 4
+   "entries": 11,
+   "kept": 5
   },
   "Google News: Nikkei Asia": {
    "ok": true,
-   "entries": 8,
+   "entries": 9,
    "kept": 1
   },
   "Google News: PMDA": {
@@ -196,27 +196,27 @@
   "Korea Biomedical Review": {
    "ok": true,
    "entries": 50,
-   "kept": 20
+   "kept": 15
   },
   "Google News: BioSpectrum Asia": {
    "ok": true,
    "entries": 15,
-   "kept": 3
+   "kept": 1
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 80,
-   "kept": 10
+   "entries": 73,
+   "kept": 11
   },
   "Google News: Express Pharma": {
    "ok": true,
-   "entries": 21,
+   "entries": 20,
    "kept": 0
   },
   "Google News: Thai FDA": {
    "ok": true,
-   "entries": 30,
-   "kept": 4
+   "entries": 28,
+   "kept": 1
   },
   "Google News: NSTDA / BIOTEC": {
    "ok": true,
@@ -225,23 +225,43 @@
   },
   "Google News: Prachachat health": {
    "ok": true,
-   "entries": 38,
+   "entries": 41,
    "kept": 1
+  },
+  "Google News: Thai deals probiotic": {
+   "ok": true,
+   "entries": 0,
+   "kept": 0
+  },
+  "Google News: Thai deals cell therapy": {
+   "ok": true,
+   "entries": 6,
+   "kept": 0
+  },
+  "Google News: Thai deals medicines": {
+   "ok": true,
+   "entries": 9,
+   "kept": 0
+  },
+  "Google News: Thai deals (English)": {
+   "ok": true,
+   "entries": 8,
+   "kept": 0
   },
   "Google News: GlobeNewswire": {
    "ok": true,
    "entries": 100,
-   "kept": 27
+   "kept": 12
   },
   "Google News: Business Wire": {
    "ok": true,
    "entries": 38,
-   "kept": 7
+   "kept": 8
   },
   "medRxiv: oncology": {
    "ok": true,
    "entries": 30,
-   "kept": 7
+   "kept": 10
   },
   "bioRxiv: immunology": {
    "ok": true,
@@ -270,8 +290,8 @@
   },
   "PubMed: probio": {
    "ok": true,
-   "entries": 0,
-   "kept": 0
+   "entries": 1,
+   "kept": 1
   },
   "ClinicalTrials.gov: car-t": {
    "ok": true,
@@ -287,32 +307,32 @@
  "regions": {
   "jpkr": 2,
   "cn": 2,
-  "in": 2,
-  "th": 2
+  "th": 2,
+  "in": 2
  },
  "backfilled": 0,
  "thin_left": 0,
  "translator": "machine",
- "candidates": 516,
+ "candidates": 419,
  "added": 16,
  "translation_failures": 0,
  "new_ids": [
-  "health-ministry-to-revoke-approval-of-vasculitis-drug",
-  "medipost-cleared-to-ship-cells-to-japan-from",
-  "vktx-abbv-stocks-in-focus-analysts-weigh-obesity",
-  "astrazeneca-scraps-experimental-cancer-drug-programme-lupus-drug",
-  "veraxa-biotech-enters-into-a-strategic-t-cell",
-  "food-and-drug-administration-fda-approves-novo-nordisk",
-  "japan-s-alfresa-acquires-tanabe-pharma-units-to",
-  "amgen-souffle-partner-for-drug-development-in-deal",
-  "astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics",
-  "gilead-s-car-t-approval-sets-up-battle",
-  "3-numbers-showing-what-s-at-stake-if",
-  "gilead-acquires-a-tentarix-drug-and-formation-does",
-  "a-year-of-ai-doctors",
-  "tragic-gene-editing-deaths-in-children-expose-weaknesses",
-  "cancer-drug-approvals-and-setbacks-in-2026",
-  "synergistic-activation-of-tumor-resident-t-cells-by"
+  "medigen-biotechnology-corporation-2026-12-22-earnings-call",
+  "zhongsheng-pharmaceutical-subsidiary-licenses-overseas-rights-to-dual",
+  "sana-biotechnology-receives-fda-ind-clearance-for-sc451",
+  "fda-opens-applications-for-entrepreneurs-to-compete-for",
+  "do-not-forget-the-booster-shot-for-japanese",
+  "bharat-biotech-eyes-chikungunya-vaccine-rollout-next-year",
+  "fda-approves-hikma-s-generic-of-j-j",
+  "advanced-drugs-ai-tools-shrink-japan-s-medical",
+  "astrazeneca-axes-bispecific-cancer-drug-in-research-setback",
+  "cullinan-reports-neurological-event-in-autoimmune-trial-stock",
+  "rhythm-s-10-1b-deal-spotlights-interest-in",
+  "fda-acting-chief-of-staff-to-resign-next",
+  "astrazeneca-licenses-israeli-startup-s-inhaled-rna-therapy",
+  "clofazimine-suppresses-colitis-associated-colorectal-cancer-by-reprogramming",
+  "putting-t-cell-engagers-in-motion",
+  "cancer-cells-share-thymidylate-to-sustain-proliferation"
  ],
  "removed_off_topic": []
 }
