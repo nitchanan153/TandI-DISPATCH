@@ -77,7 +77,7 @@ GLOSSARY = {
     "tumor microenvironment": "สภาพแวดล้อมรอบเนื้องอก (tumor microenvironment)",
     "tumour microenvironment": "สภาพแวดล้อมรอบเนื้องอก (tumour microenvironment)",
     "murine models": "หนูทดลอง",
-    "sanctioned": "ลงโทษ",
+    "authorities sanctioned": "หน่วยงานรัฐลงโทษ",
 }
 # Kept exactly as written.
 KEEP_NAMES = ["Nature Reviews Drug Discovery", "Nature Reviews Bioengineering", "Nature Biotechnology", "Nature Medicine",
