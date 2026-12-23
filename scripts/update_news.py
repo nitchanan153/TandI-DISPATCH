@@ -721,13 +721,35 @@ def to_english(text):
     return to_thai(text, "th", "en")
 
 
+def is_thai(text):
+    """True when the text is mostly Thai (an English sentence may still quote a Thai name)."""
+    return len(re.findall(r"[ก-๙]", text or "")) > len(re.findall(r"[A-Za-z]", text or ""))
+
+
+def keep_thai_source(item):
+    """Thai publishers' pages give Thai sentences: show those as they are in Thai, and put a translation in the English
+    fields. (Sending them through the English-to-Thai translator garbles them.) Returns True if the item changed."""
+    changed = False
+    pe, pt = item.get("points_en") or [], item.get("points") or []
+    if len(pe) == len(pt):
+        for n, p in enumerate(pe):
+            if is_thai(p):
+                pt[n], pe[n], changed = p, to_english(p), True
+    if is_thai(item.get("key_en", "")):
+        item["key"], item["key_en"], changed = item["key_en"], to_english(item["key_en"]), True
+    if changed:
+        item["src_lang"] = "th"
+    return changed
+
+
 def translate_item(item, title_th=""):
     """Fill the Thai fields: Claude with the specialist rules if available, else machine translation."""
     if title_th:  # Thai-language source: keep its own Thai headline
         item["title"] = title_th
         item["key"] = to_thai(item["key_en"]) if item["key_en"] != item["title_en"] else title_th
-        item["points"] = [to_thai(p) for p in item["points_en"]]
+        item["points"] = [p if is_thai(p) else to_thai(p) for p in item["points_en"]]
         item["tr"] = "mt"
+        keep_thai_source(item)
         return
     r = claude_translate(item["title_en"], item["key_en"], item["points_en"])
     if r:
@@ -945,6 +967,11 @@ def enrich_item(item):
     if len(pts) <= len(old):
         return False
     item["points_en"] = pts
+    if any(is_thai(p) for p in pts):
+        item["points"] = [p if is_thai(p) else to_thai(p) for p in pts]
+        item["tr"] = "mt"
+        keep_thai_source(item)
+        return True
     r = claude_translate(item.get("title_en", ""), item.get("key_en", ""), pts)
     if r:
         title = item.get("title")
@@ -1128,9 +1155,12 @@ def main():
     log["backfilled"] = filled
     log["thin_left"] = len(thin) - tried
 
+    # Repair earlier items whose English fields hold Thai source text.
+    log["thai_source_fixed"] = sum(keep_thai_source(i) for i in items if i.get("auto"))
+
     # Re-translate earlier machine-translated items with the specialist rules, newest first.
     if ANTHROPIC_KEY:
-        redo = [i for i in items if i.get("auto") and i.get("tr") != "claude" and i.get("points_en")]
+        redo = [i for i in items if i.get("auto") and i.get("tr") != "claude" and i.get("src_lang") != "th" and i.get("points_en")]
         redo.sort(key=lambda i: (i.get("date", ""), i.get("added", "")), reverse=True)
         done = 0
         for i in redo[:RETRANSLATE_PER_RUN]:
