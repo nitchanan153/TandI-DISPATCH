@@ -23008,6 +23008,43 @@
     "ivonescimab-versus-separately-administered-pd-l-1-inhibitor"
    ],
    "auto": true
+  },
+  {
+   "id": "2026-w52",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "title": "สรุปสัปดาห์ 21–25 ธ.ค. 2026",
+   "title_en": "Week of Dec 21–25, 2026",
+   "summary": [
+    "FDA อนุมัติ anito-cel เซลล์บำบัด CAR-T ของ Gilead สำหรับมะเร็งไขกระดูกมัลติเพิลมัยอีโลมา เตรียมชิงตลาดกับ Carvykti ของ J&J และ Legend",
+    "FDA รับพิจารณาวัคซีนมะเร็ง mRNA เฉพาะบุคคล intismeran ของ Merck–Moderna แบบเร่งด่วน รู้ผลภายใน 28 มิ.ย. 2027 โดยผล Phase 3 ในผู้ป่วยเมลาโนมา 1,137 คน พบว่าอัตรารอดโดยโรคไม่กลับมาที่ 24 เดือนอยู่ที่ 82.2% เทียบกับ 70.0%",
+    "AstraZeneca และ MacroGenics เลิกพัฒนาแอนติบอดีสองเป้าหมาย PD-1xCTLA-4 ส่วน GSK หยุดรับผู้ป่วยใหม่ในการทดลอง ADC ที่ได้สิทธิ์จาก Hansoh เพื่อตรวจสอบการเสียชีวิตจากภาวะติดเชื้อในกระแสเลือด",
+    "จีนเริ่มจัดซื้อรวมยาแอนติบอดีครั้งแรก 8 ชนิด ผู้เชี่ยวชาญคาดว่าราคาอาจลดเฉลี่ย 35–45%",
+    "สภาคองเกรสสหรัฐฯ ผ่านร่างกฎหมายสาธารณสุขที่ลดข้อกำหนดการทดสอบทางคลินิกของยาชีววัตถุคล้ายคลึง และส่งต่อให้ประธานาธิบดีลงนาม",
+    "ดีลใหญ่ของสัปดาห์: Amgen จับมือ Soufflé พัฒนายา siRNA มูลค่าสูงสุด 7.1 พันล้านดอลลาร์ และ AbbVie ซื้อสิทธิ์ยาลดน้ำหนัก RAY1225 จากจีน มูลค่าสูงสุด 2.2 พันล้านดอลลาร์",
+    "เอเชีย: BSV จับมือ ImmunoACT เตรียมนำ CAR-T จากอินเดียเข้าฟิลิปปินส์ ส่วนข้าราชการไทยอาจต้องจ่ายส่วนต่างหากเลือกยาต้นแบบที่หมดสิทธิบัตรแล้ว เริ่มไม่เกิน 1 มี.ค. 2027"
+   ],
+   "summary_en": [
+    "The FDA approved Gilead's CAR-T anito-cel for multiple myeloma, setting up a contest with J&J and Legend's Carvykti",
+    "The FDA granted priority review to Merck and Moderna's personalized mRNA cancer vaccine intismeran, with a decision due by June 28, 2027; in a Phase 3 trial of 1,137 melanoma patients, 24-month recurrence-free survival was 82.2% vs 70.0%",
+    "AstraZeneca and MacroGenics dropped their PD-1xCTLA-4 bispecifics, while GSK paused enrollment in trials of its Hansoh-licensed ADC to investigate fatal sepsis cases",
+    "China launched its first bulk-buying program for antibody drugs, covering 8 types; one expert expects average price cuts of 35–45%",
+    "The US Congress passed a healthcare package that eases clinical assessment requirements for biosimilars and sent it to the president's desk",
+    "Big deals: Amgen partnered with Soufflé on siRNA drugs for up to $7.1B, and AbbVie licensed China's obesity drug RAY1225 for up to $2.2B",
+    "Asia: BSV and ImmunoACT plan to bring an Indian CAR-T to the Philippines, and Thai civil servants may have to pay the difference for off-patent brand-name drugs by March 1, 2027"
+   ],
+   "watch": "สัปดาห์หน้าไม่มีกำหนดการสำคัญในปฏิทิน งานใหญ่ถัดไปคือ J.P. Morgan Healthcare Conference วันที่ 11–14 ม.ค. 2027 ที่ San Francisco",
+   "watch_en": "No major dates on the calendar next week; the next big event is the J.P. Morgan Healthcare Conference, Jan 11–14, 2027, in San Francisco",
+   "top": [
+    "gilead-s-car-t-approval-sets-up-battle",
+    "intismeran-plus-pembrolizumab-gets-fda-priority-review-in",
+    "astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics",
+    "gsk-stops-new-enrollment-of-key-adc-to",
+    "china-launches-first-antibody-drug-bulk-buying-program",
+    "congress-passes-year-end-healthcare-bill-benefiting-biosimilars",
+    "amgen-leans-heavily-into-sirnas-with-major-souffl",
+    "bsv-signs-agreement-with-immunoact-to-commercialise-car"
+   ]
   }
  ],
  "updated_time": "07:00"
