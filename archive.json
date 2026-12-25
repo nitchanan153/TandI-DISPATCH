@@ -1,7 +1,116 @@
 {
  "note": "Items older than 30 days (kept up to 45 days; dc/probio/patent up to 180, thaideal up to 365). Loaded by index.html after data.json.",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
+  {
+   "id": "amgen-abp206-opdivo-settlement",
+   "kind": "news",
+   "date": "2026-11-24",
+   "added": "2026-12-10",
+   "added_time": "07:00",
+   "source": "Amgen (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/amgen-secures-pathway-for-us-launch-of-biosimilar-to-opdivo-following-settlement-agreement-302949586.html",
+   "title": "Amgen ยุติคดีสิทธิบัตรกับ BMS เปิดทางเปิดตัวไบโอซิมิลาร์ Opdivo ในสหรัฐฯ 1 ต.ค. 2028",
+   "title_en": "Amgen settles with BMS, clearing US launch of Opdivo biosimilar on Oct 1, 2028",
+   "key": "ข้อตกลงให้ Amgen เปิดตัว ABP 206 (nivolumab biosimilar) ในสหรัฐฯ 1 ต.ค. 2028 ก่อนสิทธิบัตรหมดอายุ",
+   "key_en": "The deal lets Amgen launch ABP 206 (nivolumab biosimilar) in the US on Oct 1, 2028, ahead of patent expiry",
+   "tags": [
+    "biosim",
+    "patent",
+    "mab",
+    "io",
+    "reg",
+    "deal"
+   ],
+   "points": [
+    "Amgen ประกาศเมื่อ 24 พ.ย. 2026 ว่ายุติคดีสิทธิบัตรในสหรัฐฯ กับ BMS, E.R. Squibb และ Ono เรื่อง ABP 206",
+    "ABP 206 เป็นไบโอซิมิลาร์ของ Opdivo (nivolumab) แอนติบอดีที่จับ PD-1",
+    "ข้อตกลงให้ Amgen เปิดตัวก่อนสิทธิบัตรที่อาจถูกใช้ฟ้องจะหมดอายุ โดยเงื่อนไขเป็นความลับ",
+    "กำหนดเปิดตัวในสหรัฐฯ วันที่ 1 ต.ค. 2028 หาก FDA อนุมัติ",
+    "FDA รับพิจารณา BLA แล้ว และคาดว่าจะตัดสินภายในสิ้นปี 2026",
+    "นับเป็นหนึ่งในไบโอซิมิลาร์ checkpoint inhibitor ตัวแรก ๆ ที่มีวันเปิดตัวชัดเจนในสหรัฐฯ"
+   ],
+   "points_en": [
+    "Amgen announced on Nov 24, 2026 that it settled US patent litigation with BMS, E.R. Squibb and Ono over ABP 206",
+    "ABP 206 is a biosimilar to Opdivo (nivolumab), a PD-1-binding antibody",
+    "The settlement allows launch before patents that could have been asserted expire; terms are confidential",
+    "Amgen plans a US launch on Oct 1, 2028, subject to FDA approval",
+    "The FDA has accepted the BLA and is expected to act by the end of 2026",
+    "It is among the first checkpoint-inhibitor biosimilars with a set US launch date"
+   ]
+  },
+  {
+   "id": "sanofi-insmed",
+   "date": "2026-11-24",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
+   "title": "Sanofi ซื้อ Insmed 41 พันล้านดอลลาร์ ดีลใหญ่ที่สุดของปี",
+   "title_en": "Sanofi inks year's biggest biopharma acquisition with $41B Insmed buy",
+   "tags": [
+    "deal",
+    "lifesci"
+   ],
+   "points": [
+    "Sanofi ตกลงซื้อ Insmed มูลค่าราว 4.1 หมื่นล้านดอลลาร์ เป็นดีลใหญ่ที่สุดของปี และใหญ่ที่สุดนับตั้งแต่ Pfizer ซื้อ Seagen (4.3 หมื่นล้าน) ในปี 2023",
+    "ราคา 175 ดอลลาร์ต่อหุ้น พรีเมียม 26% จากราคาปิดวันจันทร์ และ 46% จากราคาก่อนมีข่าวการเจรจา",
+    "Arikayce เป็นยาปฏิชีวนะชนิดสูดสำหรับโรคปอดจากเชื้อ MAC ได้รับอนุมัติจาก FDA ปี 2018",
+    "Brinsupri (brensocatib) อนุมัติปี 2025 สำหรับผู้ป่วย bronchiectasis โดยออกฤทธิ์ลดการอักเสบ",
+    "ยอดขายรวมไตรมาส 3 ที่ 524 ล้านดอลลาร์ และ Insmed คาดยอดขายทั้งปี 2026 สูงสุด 1.87 พันล้านดอลลาร์",
+    "ใน pipeline มี TPIP (prodrug ของ treprostinil) สำหรับความดันหลอดเลือดปอดสูงและพังผืดในปอด",
+    "Sanofi มองว่าเสริมธุรกิจภูมิคุ้มกันและโรคหายาก Jefferies คาดยอดขาย Brinsupri 6.8 พันล้านดอลลาร์ภายในปี 2035 และเป็นการรองรับการหมดสิทธิบัตร Dupixent",
+    "คาดปิดดีลครึ่งแรกปี 2027 หุ้น Sanofi ขึ้นเกือบ 10% ในวันประกาศ"
+   ],
+   "kind": "news",
+   "key": "Sanofi ซื้อ Insmed 41 พันล้านดอลลาร์ ดีลยาใหญ่สุดของปี 2026",
+   "added": "2026-12-08",
+   "key_en": "Sanofi buys Insmed for $41B, the biggest pharma deal of 2026",
+   "points_en": [
+    "Sanofi agreed to buy Insmed for about $41 billion, the year’s largest biopharma deal and the biggest since Pfizer–Seagen ($43B) in 2023",
+    "$175 per share: a 26% premium to Monday’s close and 46% above the pre-leak price",
+    "Arikayce is an inhaled antibacterial for MAC lung disease, FDA-approved in 2018",
+    "Brinsupri (brensocatib) was approved in 2025 for select bronchiectasis patients; it works by reducing inflammation",
+    "The two drugs sold $524 million in Q3; Insmed guides up to $1.87 billion for 2026",
+    "Pipeline includes TPIP, a treprostinil prodrug for pulmonary hypertension and lung fibrosis",
+    "Sanofi says it complements immunology and rare disease; Jefferies sees $6.8B Brinsupri sales by 2035 and a hedge against Dupixent patent loss",
+    "Expected to close in H1 2027; Sanofi shares rose nearly 10% on the news"
+   ]
+  },
+  {
+   "id": "thai-tufts-chulabhorn-mou",
+   "kind": "news",
+   "date": "2026-11-24",
+   "added": "2026-11-24",
+   "added_time": "16:00",
+   "source": "Tufts Now",
+   "url": "https://now.tufts.edu/2026/11/24/tufts-announces-agreement-thai-research-institute",
+   "title": "สถาบันวิจัยจุฬาภรณ์ลงนาม MOU กับ Tufts University ด้านพัฒนายา วัคซีน และชีววัตถุ",
+   "title_en": "Chulabhorn Research Institute and Tufts University sign MOU on drugs, vaccines and biologics",
+   "key": "กรอบความร่วมมือไทย–สหรัฐฯ ครอบคลุมยาโรคติดเชื้อ วัคซีน แอนติบอดี และเซลล์/ยีนบำบัด",
+   "key_en": "A Thai–US framework covers infectious-disease drugs, vaccines, antibodies and cell and gene therapy",
+   "tags": [
+    "thaideal",
+    "asia",
+    "vaccine",
+    "mab",
+    "research"
+   ],
+   "points": [
+    "ลงนามเมื่อ 20 พ.ย. 2569 ที่วิทยาเขต Medford/Somerville ของ Tufts",
+    "ฝ่ายไทยคือสถาบันวิจัยจุฬาภรณ์ (CRI) และสถาบันบัณฑิตศึกษาจุฬาภรณ์ (CGI)",
+    "มี 5 ด้านหลัก รวมถึงยาสำหรับโรคติดเชื้อและโรคอุบัติใหม่ วัคซีน และยาชีววัตถุ",
+    "ด้านชีววัตถุรวม monoclonal antibody และการรักษาด้วยยีนและเซลล์",
+    "อีก 2 ด้านคือกฎระเบียบด้านการประเมินทางคลินิก และการเฝ้าระวังโรคแบบ One Health",
+    "เป็นกรอบความร่วมมือ ยังไม่ประกาศงบประมาณหรือโครงการเฉพาะ"
+   ],
+   "points_en": [
+    "Signed on Nov 20, 2026 at Tufts' Medford/Somerville campus",
+    "The Thai parties are the Chulabhorn Research Institute (CRI) and Chulabhorn Graduate Institute (CGI)",
+    "Five focus areas include drugs for infectious and emerging diseases, vaccines and biologics",
+    "The biologics area includes monoclonal antibodies and gene- and cell-based therapies",
+    "The other two are regulatory work on clinical evaluation and One Health disease surveillance",
+    "This is a framework agreement; no budget or specific project was announced"
+   ]
+  },
   {
    "id": "carsgen-ct1182",
    "date": "2026-11-22",
@@ -336,77 +445,6 @@
     "SWU says the strains were tested in laboratory animals and in Thai people",
     "Caution: the health claims come from the researchers and company in a press release"
    ]
-  },
-  {
-   "id": "zolgensma-tumors",
-   "kind": "news",
-   "date": "2026-11-09",
-   "source": "BioSpace",
-   "url": "https://www.biospace.com/drug-development/novartis-confirms-9-reported-cases-of-tumors-in-patients-treated-with-zolgensma",
-   "tags": [
-    "cgt",
-    "fda",
-    "reg",
-    "onc"
-   ],
-   "title": "FDA สอบสวนยีนบำบัด Zolgensma หลังพบเนื้องอก 9 รายในผู้ที่เคยได้รับยา",
-   "title_en": "FDA investigates Novartis’ Zolgensma after 9 tumor cases",
-   "key": "พบเนื้องอก 9 รายหลังรับ Zolgensma โดย 2 รายพบ vector แทรกเข้า DNA แต่ FDA ยังมองว่าประโยชน์มากกว่าความเสี่ยง",
-   "key_en": "Nine tumors after Zolgensma, two with vector integration; FDA still sees benefit outweighing risk",
-   "points": [
-    "Novartis ยืนยันรายงานเนื้องอก 9 รายนับตั้งแต่อนุมัติปี 2019 ในผู้ป่วยที่ได้รับยามากกว่า 6,000 คน",
-    "FDA (แถลงด้านความปลอดภัย 6 พ.ย. 2026) ยืนยัน insertional oncogenesis ที่เกี่ยวกับยีนก่อมะเร็ง GLI1",
-    "3 รายเกี่ยวกับ GLI1 โดย 2 รายพบ DNA ของเวกเตอร์ AAV แทรกในจีโนมพร้อม promoter อยู่หน้าหรือภายใน GLI1",
-    "เนื้องอกพบที่ระบบประสาทส่วนกลาง/ส่วนปลาย บริเวณไขสันหลัง และไต ระยะแฝงในรายที่ยืนยันราว 18-60 เดือน",
-    "ความเสี่ยงครอบคลุมทั้ง Zolgensma (IV) และ Itvisma (ฉีดเข้าไขสันหลัง) เพราะใช้เวกเตอร์และโครงสร้างเดียวกัน แม้ยังไม่พบเนื้องอกหลัง Itvisma",
-    "FDA ยังมองว่าประโยชน์มากกว่าความเสี่ยง แต่กำลังพิจารณาฉลากและการศึกษาติดตามระยะยาว และขอให้เฝ้าระวังเนื้องอก",
-    "เป็นสัญญาณความปลอดภัยระยะยาวที่วงการ AAV จับตา ร่วมกับเหตุการณ์แทรกยีนในโครงการ FBX-101 และ RGX-111 ที่ตีพิมพ์ใน NEJM ปี 2026"
-   ],
-   "points_en": [
-    "Novartis confirmed 9 reported tumors since the 2019 approval among more than 6,000 treated patients",
-    "An FDA safety communication (Nov 6, 2026) confirmed product-related insertional oncogenesis involving the GLI1 oncogene",
-    "Three cases involved GLI1; in two, AAV vector DNA had integrated with the promoter upstream of or within GLI1",
-    "Tumors arose in the central/peripheral nervous system, spinal/paraspinal regions and kidney; latency in confirmed cases was ~18-60 months",
-    "The risk applies to both Zolgensma (IV) and Itvisma (intrathecal), which share the vector and construct, though none has been seen after Itvisma",
-    "FDA still sees benefits outweighing risks but is reviewing labeling and long-term follow-up and asks for tumor monitoring",
-    "A long-term AAV safety signal, alongside integration events in FBX-101 and RGX-111 published in NEJM in 2026"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "amsokicel-sitc",
-   "kind": "trial",
-   "date": "2026-11-09",
-   "source": "MD Anderson (SITC 2026)",
-   "url": "https://www.mdanderson.org/newsroom/research-newsroom/sitc-2026--ut-md-anderson-highlights-advances-in-cancer-immunoth.h00-159860079.html",
-   "tags": [
-    "io",
-    "cgt",
-    "onc",
-    "research",
-    "modality"
-   ],
-   "title": "SITC 2026: TIL ดัดแปลงยีน amsoki-cel ตอบสนอง 66.7% ในเมลาโนมาที่ดื้อ checkpoint inhibitor",
-   "title_en": "SITC 2026: engineered TIL amsoki-cel shows 66.7% response in checkpoint-refractory melanoma",
-   "key": "TIL ดัดแปลงยีนให้ผลตอบสนอง 66.7% ในเมลาโนมาที่ดื้อ immunotherapy โดยไม่มีพิษจำกัดขนาดยา",
-   "key_en": "Engineered TIL gave a 66.7% response rate in immunotherapy-refractory melanoma with no dose-limiting toxicity",
-   "points": [
-    "amsoki-cel (OBX-115) รวมข้อมูล 2 การศึกษาระยะแรกในผู้ป่วยเมลาโนมาที่ลุกลามหลังใช้ checkpoint inhibitor",
-    "ที่ขนาดยาแนะนำ ORR 66.7% มี complete response 2 ราย",
-    "ผู้ป่วย 37 รายไม่มี dose-limiting toxicity ไม่มีการเสียชีวิตจากยา และไม่ต้องเข้า ICU",
-    "อีกงานคือ SOT201 (PD-1 ร่วมกระตุ้นภูมิ) ควบคุมโรคได้ 63.6% ใน 22 รายที่ผ่านการรักษามาแล้วเฉลี่ย 3 สูตร",
-    "ข้อมูล amsoki-cel นำเสนอโดย Rodabe Amaria และตีพิมพ์ใน Nature Medicine",
-    "SOT201 (ระยะ 1 นำเสนอโดย Aung Naing) ทำให้ก้อนเนื้องอกยุบใน 2 ราย คือมะเร็งหลอดอาหารและมะเร็งปากมดลูก"
-   ],
-   "points_en": [
-    "amsoki-cel (OBX-115): pooled data from two early trials in melanoma progressing after checkpoint inhibitors",
-    "ORR 66.7% at the recommended Phase 2 dose, with 2 complete responses",
-    "Across 37 patients, no dose-limiting toxicities, treatment-related deaths or ICU admissions",
-    "Also: SOT201 (PD-1 plus immune stimulation) achieved 63.6% disease control in 22 heavily pretreated patients",
-    "Amsoki-cel data presented by Rodabe Amaria and published in Nature Medicine",
-    "SOT201 (Phase 1, presented by Aung Naing) shrank tumors in 2 patients, with esophageal and cervical cancer"
-   ],
-   "added": "2026-12-08"
   },
   {
    "id": "biocodex-lbp-platform-beauvais",

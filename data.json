@@ -1,7 +1,578 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "next_update": "2026-12-25",
  "items": [
+  {
+   "id": "new-balance-telepharmacy-business-moves-forward-is-human",
+   "kind": "news",
+   "date": "2026-12-25",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "bangkokbiznews",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tUEo3RnRQWkhMcmhOc0VnR05PaU9rLWIxZnJ4ejdMVUdvdHFzNmtGVFM2aWVjWThYRDJiVE1mVVA3QmMtR3FGdUY1ZWg5ZUloWm1HazhyUE1jdlB1eHRsMFlwdTdhMzZ6ejJKRmZFMA?oc=5",
+   "title": "สมดุลใหม่ ‘เทเลฟาร์มาซี’ ธุรกิจเดินหน้า ชีวิตคนปลอดภัย?",
+   "title_en": "New balance: 'Telepharmacy' business moves forward Is human life safe?",
+   "key": "สมดุลใหม่ ‘เทเลฟาร์มาซี’ ธุรกิจเดินหน้า ชีวิตคนปลอดภัย?",
+   "key_en": "New balance: 'Telepharmacy' business moves forward Is human life safe?",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: bangkokbiznews, 25 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: bangkokbiznews, 2026-12-25. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "head_lang": "th",
+   "tr": "mt"
+  },
+  {
+   "id": "pharma-manufacturing-standards",
+   "kind": "news",
+   "date": "2026-12-25",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "pharma.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZGFfNW91Xy1JRi1TREtNSm1EaU4xV0ZUWU1IM0YxMHBmenB1NHY1YUE3UXFINHFEbDZ5UklzMnNzSU9BV1NhYTQwZ1JXN1dGZ3lBWTVhZGo1R01tamo5T2RzeGtaUDFZaGRzRHBTUUYybG9yTVNpY1dpUldoQzVENkVNTVg?oc=5",
+   "title": "ยา+การผลิต+มาตรฐาน",
+   "title_en": "Pharma+manufacturing+standards",
+   "key": "ยา+การผลิต+มาตรฐาน",
+   "key_en": "Pharma+manufacturing+standards",
+   "tags": [
+    "asia",
+    "mfg"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: pharma.economictimes.indiatimes.com, 25 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: pharma.economictimes.indiatimes.com, 2026-12-25. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "antigen-discovery-for-solid-tumor-car-t-cell",
+   "kind": "paper",
+   "date": "2026-12-25",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43236479/",
+   "title": "การค้นพบแอนติเจนสำหรับการบำบัดเซลล์เนื้องอกแข็ง CAR-T: จากการแสดงออกที่แตกต่างกันไปจนถึงเอกลักษณ์ทางชีวภาพที่จำเพาะต่อเนื้องอก",
+   "title_en": "Antigen discovery for solid-tumor CAR-T cell therapy: from differential expression to tumor-specific biological identity",
+   "key": "การบำบัดด้วยทีเซลล์ตัวรับแอนติเจนไคเมอริก (CAR-T) ประสบความสำเร็จทางคลินิกอย่างมากในมะเร็งทางโลหิตวิทยา แต่การประยุกต์ใช้กับเนื้องอกที่เป็นก้อนยังคงถูกจำกัดด้วยอุปสรรคหลายประการ ซึ่งรวมถึงความยากลำบากในการระบุแอนติเจนเป้าหมายที่เหมาะสม",
+   "key_en": "Chimeric antigen receptor T-cell (CAR-T) therapy has achieved substantial clinical success in hematological malignancies, but its application to solid tumors remains limited by several barriers, including the difficulty of identifying suitable target antigens.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "ai",
+    "onc"
+   ],
+   "points": [
+    "การบำบัดด้วยทีเซลล์ตัวรับแอนติเจนไคเมอริก (CAR-T) ประสบความสำเร็จทางคลินิกอย่างมากในมะเร็งทางโลหิตวิทยา แต่การประยุกต์ใช้กับเนื้องอกที่เป็นก้อนยังคงถูกจำกัดด้วยอุปสรรคหลายประการ ซึ่งรวมถึงความยากลำบากในการระบุแอนติเจนเป้าหมายที่เหมาะสม",
+    "การค้นพบแอนติเจนแบบเดิมๆ มักเริ่มต้นด้วยการแสดงออกที่แตกต่างกันระหว่างเนื้อเยื่อเนื้อร้ายและเนื้อเยื่อปกติ",
+    "แม้ว่าวิธีการนี้จะมีประโยชน์สำหรับการระบุตัวตนของยาที่อยู่ระหว่างพัฒนา แต่ความอุดมสมบูรณ์ของการแสดงออกเพียงอย่างเดียวไม่ได้สร้างการรับรู้แบบเลือกเนื้องอก CAR หรือหน้าต่างการรักษาที่ยอมรับได้",
+    "ในทางกลับกัน ความผิดปกติระดับโมเลกุลที่เกี่ยวข้องกับเนื้องอกอาจจัดให้มีความจำเพาะทางชีวภาพมากขึ้นโดยไม่จำเป็นต้องสร้างเอพิโทปที่พื้นผิวเซลล์ที่สามารถเข้าถึงได้",
+    "การทบทวนนี้ตรวจสอบกลยุทธ์การค้นพบแอนติเจนซึ่งครอบคลุมแอนติเจนที่เกี่ยวข้องกับเนื้องอก การเปลี่ยนแปลงโมเลกุลที่จำเพาะต่อเนื้องอก และสถานะโมเลกุลที่ผิดปกติที่เกิดจากการประมวลผล RNA การดัดแปลงหลังการแปล และการจัดโครงสร้างโปรตีน",
+    "แทนที่จะแนะนำหมวดหมู่แอนติเจนใหม่หรืออัลกอริธึมการทำนายที่ได้รับการตรวจสอบแล้ว กรอบการทำงานนี้มีจุดมุ่งหมายเพื่อจัดระเบียบหลักฐาน ระบุช่องว่างในการตรวจสอบความถูกต้อง และสนับสนุนการประเมินเป้าหมายที่โปร่งใสมากขึ้น",
+    "มูลค่าที่เพิ่มขึ้นจากแนวทางการคัดเลือกที่กำหนดไว้ยังคงต้องได้รับการพิจารณาผ่านการตรวจสอบความถูกต้องและการทำงานที่เป็นอิสระ",
+    "ที่มา: Front Immunol (PubMed), 25 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Chimeric antigen receptor T-cell (CAR-T) therapy has achieved substantial clinical success in hematological malignancies, but its application to solid tumors remains limited by several barriers, including the difficulty of identifying suitable target antigens.",
+    "Conventional antigen discovery frequently begins with differential expression between malignant and normal tissues.",
+    "Although this approach is valuable for candidate identification, expression abundance alone does not establish tumor-selective CAR recognition or an acceptable therapeutic window.",
+    "Conversely, tumor-associated molecular abnormalities may provide greater biological specificity without necessarily generating accessible cell-surface epitopes.",
+    "This Review examines antigen-discovery strategies spanning tumor-associated antigens, tumor-specific molecular alterations, and aberrant molecular states arising from RNA processing, post-translational modifications, and protein conformation.",
+    "Rather than introducing a new antigen category or a validated predictive algorithm, this framework aims to organize evidence, identify validation gaps, and support more transparent assessment of candidate targets.",
+    "Its incremental value over established selection approaches remains to be determined through independent and functional validation.",
+    "Source: Front Immunol (PubMed), 2026-12-25. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "enhancing-car-t-cells-against-solid-tumors-through",
+   "kind": "paper",
+   "date": "2026-12-25",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43236193/",
+   "title": "เพิ่มประสิทธิภาพเซลล์ CAR-T เพื่อต่อต้านเนื้องอกที่เป็นก้อนผ่านวิศวกรรมปัจจัยการถอดรหัส",
+   "title_en": "Enhancing CAR-T cells against solid tumors through transcription factor engineering",
+   "key": "ตัวรับแอนติเจนไคเมอริก (CAR) การบำบัดด้วยทีเซลล์ประสบความสำเร็จในความก้าวหน้าที่โดดเด่นในมะเร็งทางโลหิตวิทยา",
+   "key_en": "Chimeric antigen receptor (CAR) T cell therapy has achieved notable breakthroughs in hematological malignancies.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "onc"
+   ],
+   "points": [
+    "ตัวรับแอนติเจนไคเมอริก (CAR) การบำบัดด้วยทีเซลล์ประสบความสำเร็จในความก้าวหน้าที่โดดเด่นในมะเร็งทางโลหิตวิทยา",
+    "อย่างไรก็ตาม การประยุกต์ใช้ในเนื้องอกที่เป็นก้อนยังคงถูกจำกัดด้วยอุปสรรคหลายประการ รวมถึงการกดภูมิคุ้มกัน สภาพแวดล้อมรอบเนื้องอก (tumor microenvironment) (TME) การอ่อนแรงของทีเซลล์ และการคงอยู่ที่ไม่เพียงพอ",
+    "ปัจจัยการถอดรหัสทำหน้าที่เป็นศูนย์กลางในเครือข่ายการควบคุมยีน ซึ่งควบคุมชะตากรรมของทีเซลล์และประสิทธิภาพในการต้านเนื้องอก",
+    "บทบาทสำคัญของพวกเขาทำให้พวกเขาเป็นเป้าหมายที่น่าสนใจในการเอาชนะปัญหาคอขวดในการรักษาในปัจจุบัน",
+    "การทบทวนนี้จะตรวจสอบฟังก์ชันการควบคุมหลายแง่มุมอย่างเป็นระบบของปัจจัยการถอดรหัสในเซลล์ CAR-T ซึ่งรวมถึงการถ่ายโอนสัญญาณ การเพิ่มจำนวนเซลล์ และข้อกำหนดเฉพาะของเชื้อสาย",
+    "ที่มา: Front Immunol (PubMed), 25 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Chimeric antigen receptor (CAR) T cell therapy has achieved notable breakthroughs in hematological malignancies.",
+    "However, its application in solid tumors remains constrained by multiple obstacles, including the immunosuppressive tumor microenvironment (TME), T cell exhaustion, and inadequate persistence.",
+    "Transcription factors act as central hubs in gene regulatory networks, orchestrating T cell fate and antitumor efficacy.",
+    "Their pivotal role renders them attractive targets for overcoming current therapeutic bottlenecks.",
+    "This review systematically examines the multifaceted regulatory functions of transcription factors in CAR-T cells, encompassing signal transduction, cell proliferation, and lineage specification.",
+    "Source: Front Immunol (PubMed), 2026-12-25. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "mmr-status-and-real-world-first-line-immunotherapy",
+   "kind": "news",
+   "date": "2026-12-25",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaThSVXRtQzBFWmFSbzFmUm8yQkhXdjc3NWxUSUFJa2ladV9tRUE2ZDJPMHE3WnRIQjhnNEZPdlRhdlFpRVJ6UTBjcVFVVEJWRlFCRGVYQXY5aWFvYmVoaGxITnRWUHRvTktOU2I4ZlNwSHZWQm9nNURqdFhqUTN0b1RGYlUwVnNTd0dWMWdyUm41Zw?oc=5",
+   "title": "MMR สถานะและผลลัพธ์ของการบำบัดด้วยภูมิคุ้มกันบรรทัดแรกในโลกแห่งความเป็นจริง",
+   "title_en": "MMR Status and Real-World First-Line Immunotherapy Outcomes",
+   "key": "MMR สถานะและผลลัพธ์ของการบำบัดด้วยภูมิคุ้มกันบรรทัดแรกในโลกแห่งความเป็นจริง",
+   "key_en": "MMR Status and Real-World First-Line Immunotherapy Outcomes",
+   "tags": [
+    "onc",
+    "io"
+   ],
+   "points": [
+    "ปริญญาเอก Christian Marth MD แนะนำการอภิปรายว่าใครจะได้ประโยชน์จากการเพิ่มการบำบัดด้วยภูมิคุ้มกันให้กับเคมีบำบัดบรรทัดแรกในการซ่อมแซมที่ไม่ตรงกัน (pMMR) มะเร็งเยื่อบุโพรงมดลูกขั้นสูงหรือที่เกิดซ้ำ",
+    "เขากล่าวว่าการบำบัดด้วยภูมิคุ้มกันได้เปลี่ยนการรักษาโรคที่ไม่ตรงกันในการซ่อมแซมข้อบกพร่อง (dMMR) โดยประมาณการว่าขณะนี้แพทย์สามารถรักษาผู้ป่วยที่เป็นโรค dMMR ระยะลุกลามได้ประมาณ 50%",
+    "Marth ทบทวนการศึกษาในโลกแห่งความเป็นจริง US โดย Adam Pyrzak และเพื่อนร่วมงาน ซึ่งนำเสนอในการประชุมระดับโลกประจำปี IGCS ปี 2026 ซึ่งมีผู้ป่วยมากกว่า 1,000 ราย โดย 290 รายได้รับการบำบัดด้วยภูมิคุ้มกันร่วมกับเคมีบำบัด และ 787 รายได้รับ carboplatin และ paclitaxel เพียงอย่างเดียว",
+    "การบำบัดด้วยภูมิคุ้มกันดีขึ้นอย่างมีนัยสำคัญ ระยะเวลาที่โรคไม่ลุกลาม (progression-free survival) และ การรอดชีวิตโดยรวม (overall survival) ในโรค dMMR; อย่างไรก็ตาม การศึกษาพบว่าไม่มีประโยชน์ที่มีนัยสำคัญทางสถิติในโรค pMMR ตรงกันข้ามกับการทดลองแบบสุ่มก่อนหน้านี้",
+    "Marth ตั้งข้อสังเกตว่าสถานะการกลายพันธุ์ TP53 ซึ่งข้อมูล RUBY แนะนำอาจทำนายการตอบสนองในโรค pMMR ไม่ได้แสดงค่าการทำนายที่นี่",
+    "เขาเน้นย้ำว่าข้อมูลเชิงสังเกตแบบย้อนหลังเหล่านี้มีปัจจัยในการคัดเลือกผู้ป่วยที่ไม่ทราบ และจำเป็นต้องมีการศึกษาวิจัยเชิงคาดการณ์ก่อนที่จะมีการเปลี่ยนแปลงแนวทางปฏิบัติ",
+    "ที่มา: OncLive, 25 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Christian Marth, MD, PhD, introduces a discussion on who benefits from adding immunotherapy to first-line chemotherapy in mismatch repair–proficient (pMMR) advanced or recurrent endometrial cancer.",
+    "He says immunotherapy has changed treatment in mismatch repair–deficient (dMMR) disease, estimating that clinicians can now cure approximately 50% of patients with metastatic dMMR disease.",
+    "Marth reviews a US real-world study by Adam Pyrzak and colleagues, presented at the IGCS 2026 Annual Global Meeting, that included more than 1000 patients: 290 received immunotherapy plus chemotherapy and 787 received carboplatin and paclitaxel alone.",
+    "Immunotherapy significantly improved progression-free survival and overall survival in dMMR disease; however, the study found no statistically significant benefit in pMMR disease, in contrast with prior randomized trials.",
+    "Marth notes that TP53 mutation status, which RUBY data suggest may predict response in pMMR disease, showed no predictive value here.",
+    "He stresses that these retrospective, observational data carry unknown patient selection factors and warrant prospective investigation before guidelines change.",
+    "Source: OncLive, 2026-12-25. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "vietnam-emerges-as-a-promising-market-for-south",
+   "kind": "news",
+   "date": "2026-12-25",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "Báo VietNamNet",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSEoxM1dQR1k3TEJGWS1GaHRUY0RWNUFsUnRReWZMTmkzRUlHbWN4OE1CRWFSSEk0UFBUZjU3dmVaSHAxY0ZydGZ3LUpXemlMUDhnOXEyLWdwclBfa2ZfbUVJTU1sck94RU5yWGNLdlNHeFFMRGlCdkxFeFdvZ292aTJlNkQtNVh6U18wOTROMEdkR2JhZTJGdDhHczc3enJVeGRCMjhvNU8?oc=5",
+   "title": "เวียดนามกลายเป็นตลาดที่มีศักยภาพสำหรับบริษัทยาเกาหลีใต้",
+   "title_en": "Vietnam emerges as a promising market for South Korean pharmaceutical firms",
+   "key": "เวียดนามกลายเป็นตลาดที่มีศักยภาพสำหรับบริษัทยาเกาหลีใต้",
+   "key_en": "Vietnam emerges as a promising market for South Korean pharmaceutical firms",
+   "tags": [
+    "asia",
+    "lifesci"
+   ],
+   "points": [
+    "สาธารณรัฐเกาหลี (RoK) กำลังเพิ่มความพยายามในการค้นหาโอกาสในการขยายการส่งออกยาทั่วเอเชีย โดยเวียดนามระบุว่าเป็นหนึ่งในตลาดที่มีแนวโน้มสำหรับธุรกิจยาและเทคโนโลยีชีวภาพ",
+    "สำนักงานส่งเสริมการค้าและการลงทุนแห่งเกาหลี (KOTRA) ร่วมมือกับสมาคมผู้ค้ายาแห่งเกาหลี เผยแพร่ \"รายงานการวิเคราะห์ตลาดยาในต่างประเทศ\" โดยวิเคราะห์ตลาดยาและระบบการออกใบอนุญาตของ 4 ประเทศ ได้แก่ ญี่ปุ่น เวียดนาม ไทย และมาเลเซีย",
+    "ตลาดได้รับการคัดเลือกโดยอิงจากการสำรวจความต้องการของบริษัทสมาชิกของ Korea Pharmaceutical Traders Association",
+    "รายงานจะตรวจสอบโอกาสทางธุรกิจ กรอบการกำกับดูแลด้านเภสัชกรรม ขั้นตอนการออกใบอนุญาต และกลยุทธ์การเข้าสู่ตลาดที่เหมาะสมสำหรับวิสาหกิจในเกาหลี",
+    "จากการค้นพบพบว่า ญี่ปุ่นมีศักยภาพสำหรับยาและยาชีววัตถุคล้ายคลึงใหม่ๆ ในขณะที่ตลาดเอเชียตะวันออกเฉียงใต้กำลังมองเห็นความต้องการยาสามัญและยาจำเป็นที่เพิ่มขึ้น",
+    "การเลือกตลาดเป้าหมายตามความต้องการเฉพาะและเงื่อนไขด้านกฎระเบียบถือเป็นสิ่งสำคัญในการพัฒนากลยุทธ์การส่งออกที่มีประสิทธิภาพสำหรับอุตสาหกรรมยาของ RoK",
+    "นอกจากการรับรองคุณภาพผลิตภัณฑ์และความสามารถในการแข่งขันด้านราคาแล้ว ธุรกิจต่างๆ ยังจำเป็นต้องปฏิบัติตามข้อกำหนดการจดทะเบียนยาและการอนุญาตทางการตลาด สร้างเครือข่ายการจัดจำหน่าย และแสวงหาพันธมิตรในท้องถิ่นที่เหมาะสม",
+    "ที่มา: Báo VietNamNet, 25 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The Republic of Korea (RoK) is stepping up efforts to explore opportunities for expanding pharmaceutical exports across Asia, with Vietnam identified as one of the promising markets for its pharmaceutical and biotechnology businesses.",
+    "The Korea Trade-Investment Promotion Agency (KOTRA), in coordination with the Korea Pharmaceutical Traders Association, recently released its \"Overseas Pharmaceutical Market Analysis Report\", analysing the pharmaceutical markets and licensing systems of four countries, namely Japan, Vietnam, Thailand and Malaysia.",
+    "The markets were selected based on a survey of demand among member companies of the Korea Pharmaceutical Traders Association.",
+    "The report examines business opportunities, pharmaceutical regulatory frameworks, licensing procedures and suitable market entry strategies for Korean enterprises.",
+    "According to its findings, Japan offers potential for new drugs and biosimilars while Southeast Asian markets are seeing growing demand for generic medicines and essential drugs.",
+    "Selecting target markets based on their specific demand and regulatory conditions is considered important to developing effective export strategies for the RoK’s pharmaceutical industry.",
+    "Besides ensuring product quality and price competitiveness, businesses need to comply with drug registration and marketing authorisation requirements, establish distribution networks and seek suitable local partners.",
+    "Source: Báo VietNamNet, 2026-12-25. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "the-top-bladder-cancer-news-of-2026",
+   "kind": "news",
+   "date": "2026-12-25",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "Targeted Oncology",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FTGlmaUltSDgyZ1ZpVTYyTzJrV3lwbC1QUlhtbUlQYXNaRFVSUmwzLU1MZmJia2xraVBSeEF6U01MQURRTjBqeFljeTUxSzlIQ3dpcVNyVkw4aTBsUkFVeXJRZ3A?oc=5",
+   "title": "ข่าวมะเร็งกระเพาะปัสสาวะยอดนิยมประจำปี 2569",
+   "title_en": "The Top Bladder Cancer News of 2026",
+   "key": "ข่าวมะเร็งกระเพาะปัสสาวะยอดนิยมประจำปี 2569",
+   "key_en": "The Top Bladder Cancer News of 2026",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Targeted Oncology, 25 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Targeted Oncology, 2026-12-25. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "nxera-pharma-receives-japan-s-mhlw-orphan-drug",
+   "kind": "news",
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "PharmaShots",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRk0zNjdDMTNERTloLThwaHVrcTdPZC16Tms4STZDRlJFZTJLcEtHelVBbXA5S2V1WXpRRGhJMGY3VzRwWWViaHVtbW9HNzVuOEwwWkJYVmQ5YTBmTjdvbTNxcTBLcFhST1hTSUlHOUtOSGJvY3Z0NjJyYlprQ2t4bzRDT3pVNmJneDRrb2hndE1uUQ?oc=5",
+   "title": "Nxera Pharma ได้รับ MHLW สถานะยาสำหรับโรคหายาก (orphan drug designation) ของญี่ปุ่นสำหรับยา Vamorolone ในโรคกล้ามเนื้อเสื่อม Duchenne",
+   "title_en": "Nxera Pharma Receives Japan’s MHLW Orphan Drug Designation for Vamorolone in Duchenne Muscular Dystrophy",
+   "key": "Nxera Pharma ได้รับ MHLW สถานะยาสำหรับโรคหายาก (orphan drug designation) ของญี่ปุ่นสำหรับยา Vamorolone ในโรคกล้ามเนื้อเสื่อม Duchenne",
+   "key_en": "Nxera Pharma Receives Japan’s MHLW Orphan Drug Designation for Vamorolone in Duchenne Muscular Dystrophy",
+   "tags": [
+    "reg",
+    "asia"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: PharmaShots, 24 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: PharmaShots, 2026-12-24. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "abivax-submits-nda-to-the-us-fda-for",
+   "kind": "news",
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "PharmaShots",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObExpQUxVVzdVRlhPaFhUS2R3TU1pQWdyYTZNOHpKRGdtODAybFItbVhPRnk0STJCcENsN2k1M1pWeHhHQWxXWlZTSno3MGI1b3hRYmJlTVB0cTd5VW90c2F1TlBVSkFXTks0UzdhaDc2Q3Y1ckdpWmUtR2lXeFZfcHZLeTN6X3VDOFpKZ0F5OA?oc=5",
+   "title": "Abivax ส่ง NDA ไปที่ US FDA เพื่อให้ Obefazimod ได้รับการรักษาอาการลำไส้ใหญ่บวมเป็นแผลในระยะปานกลางถึงรุนแรง",
+   "title_en": "Abivax Submits NDA to the US FDA for Obefazimod to Treat Moderately to Severely Active Ulcerative Colitis",
+   "key": "Abivax ส่ง NDA ไปที่ US FDA เพื่อให้ Obefazimod ได้รับการรักษาอาการลำไส้ใหญ่บวมเป็นแผลในระยะปานกลางถึงรุนแรง",
+   "key_en": "Abivax Submits NDA to the US FDA for Obefazimod to Treat Moderately to Severely Active Ulcerative Colitis",
+   "tags": [
+    "autoimmune",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: PharmaShots, 24 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: PharmaShots, 2026-12-24. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "jsp-pharmaceutical-manufacturing-thailand-public-co-ltd-jsp",
+   "kind": "news",
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "Yahoo! Finance Canada",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82X3VBbmdTMFdobGN0YWtsVWgyWG5RMG55WHdkeF9lSVVucjhRcXQ2cHpPVVpsUWFnNGpMWklESm9SV1U0SWRGOThUaTZkRHYwYzA0OU9wNzc3bnpfNjVhaFNmeTNzOExUVEE?oc=5",
+   "title": "JSP บริษัท ฟาร์มาซูติคอล แมนูแฟคเจอริ่ง (ประเทศไทย) จำกัด (มหาชน) (JSP-R.BK) ราคาหุ้น ข่าวสาร คำพูด & ประวัติความเป็นมา",
+   "title_en": "JSP Pharmaceutical Manufacturing (Thailand) Public Co., Ltd. (JSP-R.BK) Stock Price, News, Quote & History",
+   "key": "JSP บริษัท ฟาร์มาซูติคอล แมนูแฟคเจอริ่ง (ประเทศไทย) จำกัด (มหาชน) (JSP-R.BK) ราคาหุ้น ข่าวสาร คำพูด & ประวัติความเป็นมา",
+   "key_en": "JSP Pharmaceutical Manufacturing (Thailand) Public Co., Ltd. (JSP-R.BK) Stock Price, News, Quote & History",
+   "tags": [
+    "asia",
+    "mfg"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Yahoo! Finance Canada, 24 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Yahoo! Finance Canada, 2026-12-24. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "innovent-buys-puhe-biopharma-for-rmb1-5-b",
+   "kind": "news",
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "BioSpectrum Asia",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSmZJS1Y2ekZzYkhnRlloc0o4ZDlnZjJKWkhCZTZkUVdHRkh4RDJyWXFXSVFmZFhYRWtqTjdWZFp0bFlVNGZwS1BZZk9rRXpHV2hZNE5DV205SHhObF9BYzF0Qzl2dFBIcmVvN2lFVFotQ0ctWlJmVVF4b3EyMGppeDBuTTNaaEdNV0pvU1RUZjRHRld5cWl0Sllxd0FUZU5Oc2d5NU14Sm9sNmVyYzhtSDYzcW8wNkQ4TTQ4NHNaN1FHcE5jU0V1U2V5c3FUTnhYc2sweUUxMkpWWGszVUx3?oc=5",
+   "title": "Innovent ซื้อ Puhe Biopharma ในราคา RMB1.5 B เพื่อเสริมศักยภาพด้านการวิจัยและพัฒนาโมเลกุลขนาดเล็กในจีน",
+   "title_en": "Innovent buys Puhe Biopharma for RMB1.5 B to strengthen small-molecule R&D capabilities in China",
+   "key": "Innovent ซื้อ Puhe Biopharma ในราคา RMB1.5 B เพื่อเสริมศักยภาพด้านการวิจัยและพัฒนาโมเลกุลขนาดเล็กในจีน",
+   "key_en": "Innovent buys Puhe Biopharma for RMB1.5 B to strengthen small-molecule R&D capabilities in China",
+   "tags": [
+    "asia",
+    "lifesci"
+   ],
+   "points": [
+    "การพิจารณาธุรกรรมประกอบด้วยการจ่ายเงินสด RMB1.5 พันล้าน และการชำระเงินที่อาจเกิดขึ้นในอนาคตซึ่งเชื่อมโยงกับรายได้จากการออกใบอนุญาต",
+    "การเข้าซื้อกิจการเชิงกลยุทธ์นี้แสดงให้เห็นถึงความคิดริเริ่มที่สำคัญสำหรับ Innovent ในภาคส่วนการบำบัดด้วยความแม่นยำระดับโมเลกุลขนาดเล็ก",
+    "เมื่อเสร็จสิ้น Puhe Biopharma จะกลายเป็นบริษัทในเครือของ Innovent ที่ถือหุ้นทั้งหมด",
+    "การทำธุรกรรมดังกล่าวจะช่วยเสริมเชิงกลยุทธ์ให้กับแพลตฟอร์มโมเลกุลขนาดใหญ่ที่ได้เปรียบของ Innovent ซึ่งจะทำให้บริษัทสามารถสร้างกลุ่มผลิตภัณฑ์ในการรักษาโรคที่หลากหลายและปรับขนาดได้ในด้านเนื้องอกวิทยาและโรคเรื้อรัง",
+    "Puhe Biopharma มีทีมงานหลักที่มีประสบการณ์ซึ่งเชี่ยวชาญด้านเคมียาโมเลกุลขนาดเล็กและการวิจัยและพัฒนาเชิงการแปล",
+    "ที่มา: BioSpectrum Asia, 24 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The transaction consideration comprises a cash payment of RMB1.5 billion, and future potential contingent payments linked to out-licensing revenues.",
+    "This strategic acquisition represents an important initiative for Innovent in the small-molecule precision therapy sector.",
+    "Upon completion, Puhe Biopharma will become a wholly-owned subsidiary of Innovent.",
+    "The transaction will also be strategically complementary to Innovent's advantageous large-molecule platform, enabling the company to continue building a diversified and scalable therapeutic asset portfolio in oncology and chronic diseases.",
+    "Puhe Biopharma has an experienced core team specialising in small-molecule medicinal chemistry and translational R&D.",
+    "Source: BioSpectrum Asia, 2026-12-24. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "krystal-4-puts-adagrasib-plus-chemoimmunotherapy-to-the",
+   "kind": "news",
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUl94d3E2RS0xdW5ROFJWLU9Kb3pCX2ZSVlQ4Ym9EVjVjeWY0M0NBV2U2cmNmSHhfQ2lOXzUyaVdvT1NFbnZVRXlqVmhGcmwtNG1HM3d6MEpfeks1amZzemdvdG1VbHNrZEtNWHZvN1dBd0RTMnBNQ2tYM0dzcExFZEpmSTVkTER6ZW11cUVFaldqMllpaHdfLXowaGVQUXNLQ3VobWE0TFV0Vl9zVnpYamNLUlJ1MmZmUnc?oc=5",
+   "title": "KRYSTAL-4 นำการบำบัดด้วยเคมีบำบัด Adagrasib Plus ไปสู่การทดสอบในแนวหน้า KRAS G12C–กลายพันธุ์ NSCLC",
+   "title_en": "KRYSTAL-4 Puts Adagrasib Plus Chemoimmunotherapy to the Test in Frontline KRAS G12C–Mutated NSCLC",
+   "key": "KRYSTAL-4 นำการบำบัดด้วยเคมีบำบัด Adagrasib Plus ไปสู่การทดสอบในแนวหน้า KRAS G12C–กลายพันธุ์ NSCLC",
+   "key_en": "KRYSTAL-4 Puts Adagrasib Plus Chemoimmunotherapy to the Test in Frontline KRAS G12C–Mutated NSCLC",
+   "tags": [
+    "onc",
+    "io"
+   ],
+   "points": [
+    "การทดลองระยะที่ 3 KRYSTAL-4 (NCT06875310) ที่กำลังดำเนินอยู่จะตัดสินว่าสูตรยา 4 ชนิดช่วยเพิ่มผลลัพธ์การรอดชีวิตมากกว่าการบำบัดด้วยเคมีบำบัดเพียงอย่างเดียวหรือไม่ ตามข้อมูลของเมลิสซา จอห์นสัน MD",
+    "“ถ้าสี่เท่า [ของ] การบำบัดด้วยเคมีบำบัดและ adagrasib ได้รับการอนุมัติ มันจะสร้างความกดดันให้กับทุกคน มากกว่าที่มีอยู่แล้วที่จะต้องทำการทดสอบการกลายพันธุ์ [ KRAS เพื่อให้การรักษาทั้งหมดสามารถเริ่มต้นได้โดยเร็วที่สุด” จอห์นสันกล่าวในการให้สัมภาษณ์กับ OncLive ®",
+    "การทดลองแบบสุ่มอำพรางสองฝ่ายมีผู้ป่วย 630 รายที่เป็นโรคที่ไม่ได้รับการรักษาก่อนหน้านี้ ลุกลามเฉพาะที่ หรือแพร่กระจาย และมีการแสดงออกของ PD-L1 ในระดับใดก็ตาม",
+    "1 ผู้ป่วยจะได้รับ adagrasib หรือยาหลอก โดยแต่ละรายใช้ร่วมกับเคมีบำบัดเพมโบรลิซูแมบและแพลตตินัม-ดับเบิ้ลเล็ต",
+    "จุดสิ้นสุดหลักคือ ระยะเวลาที่โรคไม่ลุกลาม (progression-free survival) (PFS) โดยการทบทวนจากส่วนกลางที่เป็นอิสระโดยไม่เปิดเผย และ การรอดชีวิตโดยรวม (overall survival) (OS)",
+    "ในการวิเคราะห์ผู้ป่วยที่มี KRAS G12C–กลายพันธุ์ NSCLC ที่ได้รับเคมีบำบัดทางเลือกแรกที่ 2 สถาบัน (n = 138) ค่ามัธยฐาน PFS อยู่ที่ 6.8 เดือน (95% CI, 5.5-10) และค่ามัธยฐาน OS คือ 15 เดือน (95% CI, 11-28)",
+    "2 การกลายพันธุ์ที่เกิดขึ้นพร้อมกัน KEAP1 และ STK11 มีความสัมพันธ์กับ PFS ( P = .015) และ OS ( P = .009) ที่แย่ลงในแบบจำลองหลายตัวแปร",
+    "ที่มา: OncLive, 24 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The ongoing phase 3 KRYSTAL-4 trial (NCT06875310) will determine whether the 4-drug regimen improves survival outcomes over chemoimmunotherapy alone, according to Melissa Johnson, MD.",
+    "\"If the quadruplet [of] chemoimmunotherapy and adagrasib were to get approved, it would put pressure on everybody, even more than [there] already is, to get that [ KRAS mutation] testing done, so all treatments could be started as soon as possible,\" Johnson said in an interview with OncLive ® .",
+    "The randomized, double-blind trial has an estimated enrollment of 630 patients with previously untreated, locally advanced or metastatic disease and any level of PD-L1 expression.",
+    "1 Patients receive adagrasib or placebo, each in combination with pembrolizumab and platinum-doublet chemotherapy.",
+    "The primary end points are progression-free survival (PFS) by blinded independent central review and overall survival (OS).",
+    "In an analysis of patients with KRAS G12C–mutated NSCLC who received first-line chemoimmunotherapy at 2 institutions (n = 138), the median PFS was 6.8 months (95% CI, 5.5-10) and the median OS was 15 months (95% CI, 11-28).",
+    "2 Concurrent KEAP1 and STK11 mutations were associated with worse PFS ( P = .015) and OS ( P = .009) in multivariable models.",
+    "Source: OncLive, 2026-12-24. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "foresee-pharmaceuticals-out-licenses-aldh2-activator-globally-receives",
+   "kind": "news",
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KeFBFQnk4c2RWSU1oT3FuSHJhU1VBdVpKQ1BKWXV4NV9qaWhiME1HV1BWOTk5bGJYUmIyZGdTQ2Q5V19rSDlZa1VGNWtMdFVkN0lmS29OZVJILWFhbHY0RzB6ZlY5YndKTkN6N1Q4TmhpdkV1Q1E?oc=5",
+   "title": "Foresee Pharmaceuticals Out-Licenses ALDH2 Activator ทั่วโลก รับเงินล่วงหน้า 5 ล้านดอลลาร์ มูลค่ารวมที่เป็นไปได้ 473 ล้านดอลลาร์",
+   "title_en": "Foresee Pharmaceuticals Out-Licenses ALDH2 Activator Globally, Receives $5 Million Upfront with Potential Total Value of $473 Million",
+   "key": "Foresee Pharmaceuticals Out-Licenses ALDH2 Activator ทั่วโลก รับเงินล่วงหน้า 5 ล้านดอลลาร์ มูลค่ารวมที่เป็นไปได้ 473 ล้านดอลลาร์",
+   "key_en": "Foresee Pharmaceuticals Out-Licenses ALDH2 Activator Globally, Receives $5 Million Upfront with Potential Total Value of $473 Million",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "ภายใต้ข้อตกลงดังกล่าว บริษัทในเครือของ Foresee ในสหรัฐฯ จะได้รับเงินจำนวน 5 ล้านดอลลาร์ เงินจ่ายล่วงหน้า โดยถือหุ้น 19% ใน Mitovera และมีสิทธิ์ได้รับเงินสูงสุดถึง 473 ล้านดอลลาร์จากการชำระหนี้ตามหลักเหตุการณ์สำคัญและค่าลิขสิทธิ์การขาย",
+    "ธุรกรรมดังกล่าวซึ่งมีผลหลังจากได้รับอนุมัติจากที่ประชุมวิสามัญผู้ถือหุ้น ถือเป็นก้าวสำคัญของบริษัทในการลดภาระด้านการวิจัยและพัฒนาในอนาคต และมุ่งเน้นทรัพยากรในการจำหน่ายผลิตภัณฑ์ของบริษัทเองในเชิงพาณิชย์",
+    "Mirivadelgat สำหรับความดันโลหิตสูงในปอดที่เกี่ยวข้องกับโรคปอดคั่นระหว่างหน้า (PH-ILD) กำลังได้รับการประเมินในการทดลองระยะที่ 2 WINDWARD แบบหลายศูนย์ระดับนานาชาติ โดยคาดว่าจะมีข้อมูลการวิเคราะห์ระหว่างกาลหลังจากเสร็จสิ้นการลงทะเบียนในกลุ่มแรก",
+    "สำหรับโรคพาร์กินสัน (PD) ยาดังกล่าวได้รับเลือกในเดือนมิถุนายนของปีนี้สำหรับการทดลองแพลตฟอร์ม SLEIPNIR ระยะที่ 2 ซึ่งเป็นความร่วมมือระหว่างโรงพยาบาลมหาวิทยาลัย Haukeland University ในนอร์เวย์และ Cure Parkinson's องค์กรการกุศลในสหราชอาณาจักร เพื่อประเมินการทะลุผ่านของอุปสรรคเลือดและสมอง การมีส่วนร่วมของเป้าหมาย และตัวชี้วัดทางชีวภาพที่เกี่ยวข้องกับกลไก",
+    "ในแง่ของโครงสร้างข้อตกลง Foresee ยังไม่ได้ออกโดยสมบูรณ์ แต่ยังคงรักษามูลค่าในอนาคตของโครงการไว้ผ่านทางสัดส่วนการถือหุ้น การจ่ายเงินตามเหตุการณ์สำคัญ และค่าสิทธิในการขาย",
+    "ผู้สังเกตการณ์ตลาดตั้งข้อสังเกตว่าการออกใบอนุญาตเป็นไปตามรูปแบบเทคโนโลยีชีวภาพทั่วไปที่มี เงินจ่ายล่วงหน้า ต่ำและมีศักยภาพแบ็คเอนด์สูง การบริจาคเงินสดในระยะสั้นนั้นมีจำกัด และมูลค่าที่สำคัญจะขึ้นอยู่กับว่ายาที่อยู่ระหว่างพัฒนาสามารถผ่านอุปสรรคทางคลินิกและกฎระเบียบที่ตามมาได้หรือไม่",
+    "Mitovera เป็นบริษัทที่ก่อตั้งขึ้นในเดลาแวร์โดยฝ่ายที่เกี่ยวข้อง QPS และด้วยประสิทธิผลของข้อตกลง สัดส่วนการถือหุ้นของ Foresee ในบริษัทจึงสูงถึง 19%",
+    "ที่มา: BigGo Finance, 24 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Under the agreement, Foresee's U.S. subsidiary will receive a $5 million upfront payment, hold a 19% equity stake in Mitovera, and be eligible for up to $473 million in potential milestone payments and sales royalties.",
+    "The transaction, which took effect after approval by an extraordinary shareholders' meeting, is positioned by the company as a key step to reduce future R&D burdens and concentrate resources on commercializing its own products.",
+    "Mirivadelgat for pulmonary hypertension associated with interstitial lung disease (PH-ILD) is currently being evaluated in the multinational, multicenter Phase 2 WINDWARD trial, with interim analysis data expected after completion of enrollment in the first cohort.",
+    "In Parkinson's disease (PD), the drug was selected in June this year for the SLEIPNIR platform Phase 2 trial, a collaboration between Norway's Haukeland University Hospital and the U.K. charity Cure Parkinson's, to evaluate blood-brain barrier penetration, target engagement, and mechanism-related biomarkers.",
+    "In terms of deal structure, Foresee is not fully exiting but retains exposure to the program's future value through its equity stake, milestone payments, and sales royalties.",
+    "Market observers noted that the licensing follows the typical biotech model of a low upfront payment with high back-end potential; near-term cash contribution is limited, and the substantive value will depend on whether the candidate can clear subsequent clinical and regulatory hurdles.",
+    "Mitovera is a company established in Delaware by related party QPS, and with the agreement's effectiveness, Foresee's stake in the company reaches 19%.",
+    "Source: BigGo Finance, 2026-12-24. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "2026-year-in-review-korean-drugmakers-make-gains",
+   "kind": "news",
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "Korea Biomedical Review",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JR011eENZeGRIWlprM0F3c2VUZkx0Ui1UN2hmWE5Ra21xeHZ1LXprNDZJdWRnZm12QllSMWFSSkNSLW55Q090NzRhclZtYnM5U3AzTjZjSUZKLW9xcXgxRUw3eHBjZjRpQmNOUFBR0gFyQVVfeXFMTlE3d2JEWjltVkFwODJTN3o2UzdFS2JsX2FUTUxQYjNKbnNyVll5M1pFQXdyUzNqMnIzREpxSmVfcGpERHVtbW9wZ29BeW4wcmpCV012LV9mbE1nTE82RS02MWtmRGxZcjA5UXZjMkZTeG5B?oc=5",
+   "title": "[ทบทวนปี 2569] ผู้ผลิตยาเกาหลีทำกำไรแต่เผชิญกับอุปสรรคในการพัฒนายาทั่วโลก",
+   "title_en": "[2026 Year in Review] Korean drugmakers make gains but face hurdles in global drug development",
+   "key": "[ทบทวนปี 2569] ผู้ผลิตยาเกาหลีทำกำไรแต่เผชิญกับอุปสรรคในการพัฒนายาทั่วโลก",
+   "key_en": "[2026 Year in Review] Korean drugmakers make gains but face hurdles in global drug development",
+   "tags": [
+    "biosim",
+    "asia"
+   ],
+   "points": [
+    "ในเดือนกรกฎาคม FDA ปฏิเสธเป็นครั้งที่สามในรอบสามปีในการอนุมัติการรวมกันของมะเร็งตับจาก HLB ของเกาหลีและ Elevar Therapeutics ซึ่งเป็นบริษัทในเครือในสหรัฐฯ",
+    "เช่นเดียวกับการปฏิเสธก่อนหน้านี้ ข้อกังวลของหน่วยงานรวมถึงการผลิตด้วย",
+    "หนังสือแจ้งยังไม่อนุมัติ (complete response letter) (CRL) ถือเป็นความพ่ายแพ้ของอุตสาหกรรมที่ต้องการเป็นที่รู้จักมายาวนานในด้านยาที่เป็นนวัตกรรมใหม่และไบโอซิมิลาร์",
+    "บริษัทเกาหลีมีความก้าวหน้าไปสู่เป้าหมายดังกล่าวในปี 2569",
+    "Elevar ได้รับการอนุมัติ FDA สำหรับยารักษามะเร็งท่อน้ำดี และผู้ป่วยที่เป็นโรคอ้วนหลายรายได้ย้ายเข้าหรือเข้าใกล้การพัฒนาทางคลินิกมากขึ้น",
+    "แต่ความก้าวหน้าส่วนใหญ่ยังคงอยู่กับโรงงานของพันธมิตรและข้อมูลจากสัตว์หรือการทดลองที่มีขนาดเล็กมาก",
+    "Elevar กำลังขออนุมัติยา rivoceranib ซึ่งเป็นสารยับยั้งปัจจัยการเจริญเติบโตของผนังหลอดเลือดในช่องปาก (VEGFR) พร้อมด้วย camrelizumab ซึ่งเป็นแอนติบอดีโปรตีนการตายของเซลล์ 1 (PD-1) ที่ตั้งโปรแกรมไว้จากบริษัท Jiangsu Hengrui Pharmaceuticals ของจีน เพื่อเป็นการรักษาทางเลือกแรกสำหรับมะเร็งเซลล์ตับที่ผ่าตัดไม่ได้หรือแพร่กระจาย (HCC)",
+    "ที่มา: Korea Biomedical Review, 24 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "In July, the FDA declined for the third time in three years to approve a liver cancer combination from Korea's HLB and its U.S. subsidiary, Elevar Therapeutics.",
+    "As in the earlier rejections, the agency's concerns included manufacturing.",
+    "The complete response letter (CRL) was a setback for an industry that has long wanted to be known for innovative drugs as well as biosimilars.",
+    "Korean companies made progress toward that goal in 2026.",
+    "Elevar won FDA approval for a bile duct cancer drug, and several obesity candidates moved into or closer to clinical development.",
+    "But much of that progress still rests on partners' factories and on data from animals or very small trials.",
+    "Elevar is seeking approval of rivoceranib, an oral vascular endothelial growth factor receptor (VEGFR) inhibitor, with camrelizumab, a programmed cell death protein 1 (PD-1) antibody from China's Jiangsu Hengrui Pharmaceuticals, as a first-line treatment for unresectable or metastatic hepatocellular carcinoma (HCC).",
+    "Source: Korea Biomedical Review, 2026-12-24. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-finds-38-of-imported-vegetables-in-chiang",
+   "kind": "news",
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "Chiang Rai Times",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NY1RhOG9LNXdSaC1tZ25lM3ZSc2JlSk81ZlZrNU1NaFotNDhRTXFmMTVWTmZtcWpwRTFpcGZzTWJyMEpldGJBSDkwbTkyTkxVMVgxNlVVcGk?oc=5",
+   "title": "อย.พบผักนำเข้าเชียงรายตกเกณฑ์ 38% ฝ่ายค้านจี้ออกกฎหมาย",
+   "title_en": "FDA finds 38% of imported vegetables in Chiang Rai fall short of criteria. Opposition urges legislation to be passed.",
+   "key": "อย.พบผักนำเข้าเชียงรายตกเกณฑ์ 38% ฝ่ายค้านจี้ออกกฎหมาย",
+   "key_en": "FDA finds 38% of imported vegetables in Chiang Rai fall short of criteria. Opposition urges legislation to be passed.",
+   "tags": [
+    "asia",
+    "reg",
+    "fda"
+   ],
+   "points": [
+    "เชียงราย — สำนักงานคณะกรรมการอาหารและยา (อย.) เปิดเผยผลตรวจสอบสารพิษตกค้างในผักและผลไม้นำเข้าประจำปีงบประมาณ 2569 พบว่าจากตัวอย่างที่สุ่มตรวจทั้งหมด 2,301 ตัวอย่าง มีถึง 881 ตัวอย่าง หรือร้อยละ 38.29 ที่ไม่ผ่านมาตรฐานความปลอดภัย ข้อมูลดังกล่าวสร้างความกังวลต่อผู้บริโภคและเกษตรกรในพื้นที่จังหวัดเชียงรายอย่างหนัก ท่ามกลางมูลค่าการนำเข้าผักผลไม้สูงถึง 33,000 ล้านบาทต่อปี โดยร้อยละ 72 มาจากประเทศจีน",
+    "วิกฤตความปลอดภัยทางอาหารครั้งนี้ยังซ้ำเติมเกษตรกรไทยในพื้นที่ เมื่อราคาพืชผลในประเทศอย่างกะหล่ำปลีร่วงลงเหลือเพียงกิโลกรัมละ 1 บาท ส่งผลให้ นายณัฐพงษ์ เรืองปัญญาวุฒิ ผู้นำฝ่ายค้านในสภาผู้แทนราษฎรและหัวหน้าพรรคประชาชน ลงพื้นที่ด่านอาหารและยาเชียงของเมื่อวันที่ 23 ธันวาคม 2569 เพื่อตรวจสอบปัญหาและเสนอทางออกเร่งด่วน 4 ประการ รวมถึงการแก้กฎหมายให้อำนาจ อย. สั่งเรียกคืนสินค้าอันตรายได้ทันที",
+    "เบื้องหลังตัวเลขการตกมาตรฐานที่สูงเกือบ 40% สะท้อนข้อจำกัดเชิงโครงสร้างของด่านชายแดน ข้อมูลจากการลงพื้นที่ตรวจสอบของ เดอะ รีพอร์ตเตอร์ส ระบุว่าแม้ อย. จะมีมาตรการตรวจสอบสินค้ากลุ่มเสี่ยงสูงมากแบบร้อยเปอร์เซ็นต์ และนำระบบ One Daan One Lab One Day ที่ทราบผลตรวจภายใน 24 ชั่วโมงมาใช้ตามข้อมูลของศูนย์บริการข้อมูลภาครัฐ แต่ในทางปฏิบัติ ด่านอาหารและยาเชียงของมีงบประมาณและบุคลากรจำกัด ทำให้ตรวจวิเคราะห์ได้จริงเพียงประมาณ 524 ตัวอย่างต่อปี หรือราวร้อยละ 2 ของผักและผลไม้นำเข้าทั้งหมดเท่านั้น",
+    "ปัญหาทางกฎหมายยังเปิดช่องให้ผู้ค้าบางรายหลบเลี่ยงความรับผิดชอบ เมื่อตรวจพบสารตกค้างเกินมาตรฐาน ผู้ส่งออกหรือผู้นำเข้าสามารถสลับชื่อบริษัทหรือเปลี่ยนโรงคัดบรรจุเพื่อส่งสินค้าล็อตใหม่เข้ามาได้ ขณะที่สินค้ากลุ่มเสี่ยงสูงที่พบการตกมาตรฐานบ่อยครั้ง ได้แก่ ขึ้นฉ่าย ผักชี องุ่น ปวยเล้ง และพริก ซึ่งล้วนเป็นวัตถุดิบหลักในครัวเรือนไทย",
+    "ในกิจกรรมครั้งนี้ โรงเรียนเชิญคุณวิชาวีร์ กมลภักดีวัฒน ผู้ปกครองของเด็กหญิงติณณา กมลภักดีวัฒน นักเรียนชั้นอนุบาล 3/2 มาเป็นวิทยากรหลัก ถ่ายทอดความรู้ในหัวข้อ “หนูน้อยฮีโร่ รู้จักขอความช่วยเหลือ” ให้แก่นักเรียนชั้นอนุบาลปีที่ 3/2",
+    "การจัดห้องเรียนลักษณะนี้ไม่ได้เกิดขึ้นโดยบังเอิญ ข้อมูลจากงานวิจัยด้าน การมีส่วนร่วมของผู้ปกครองในการพัฒนาเด็กปฐมวัย ระบุว่า ความร่วมมือระหว่างครอบครัวกับสถานศึกษาเป็นฐานสำคัญของพัฒนาการเด็กเล็ก การให้พ่อแม่เข้ามาเป็นอาสาสมัครช่วยสอนตรงกับแนวทางของ สำนักงานเลขาธิการสภาการศึกษา ที่เน้นให้บ้านกับโรงเรียนทำงานสอดประสานกัน 6 ด้าน ซึ่งรวมถึงการเป็นอาสาสมัครช่วยจัดกิจกรรมเรียนรู้",
+    "เชียงราย — สภากาชาดไทย ผนึกกำลังจังหวัดเชียงรายและภาคีเครือข่าย เปิดโครงการ “หนาวนี้ทำดีเพื่อพ่อ 2570” อย่างเป็นทางการ ณ องค์การบริหารส่วนตำบลตับเต่า อำเภอเทิง เมื่อวันที่ 24 ธันวาคม 2569 เพื่อบรรเทาภัยหนาวและดูแลสุขภาพประชาชนในพื้นที่ห่างไกล",
+    "ที่มา: Chiang Rai Times, 24 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Chiang Rai — The Food and Drug Administration (FDA) has revealed the results of its inspection of pesticide residues in imported fruits and vegetables for the fiscal year 2026. It was found that out of a total of 2,301 randomly tested samples, there were 881 samples, or 38.29 percent, that did not pass safety standards. Such information has caused serious concern to consumers and farmers in Chiang Rai Province. Among the value of imported fruits and vegetables is as high as 33,000 million baht per year, with 72 percent coming from China.",
+    "This food safety crisis also aggravates Thai farmers in the area. When the price of domestic crops such as cabbage fell to only 1 baht per kilogram, it resulted in Mr. Natthaphong Ruangpanyawut. Leader of the opposition in the House of Representatives and leader of the People's Party Visited the Chiang Khong Food and Drug Administration checkpoint on December 23, 2026 to investigate the problem and propose four urgent solutions, including amending the law to give the FDA authority to order the immediate recall of dangerous products.",
+    "Behind the high standard drop of nearly 40% reflects the structural limitations of border checkpoints. Information from the inspection of The Reporters indicates that even though the FDA has measures to inspect products in the very high risk group 100 percent and has implemented the One Daan One Lab One Day system where inspection results are known within 24 hours, according to information from the government information center. But in practice The Chiang Khong Food and Drug Administration has a limited budget and personnel. This makes it possible to actually analyze only approximately 524 samples per year. or only about 2 percent of all imported fruits and vegetables.",
+    "Legal issues also allow some merchants to evade responsibility. When residues exceeding the standard are detected Exporters or importers can change company names or change packing plants to send new batches of products. Meanwhile, high-risk products that are frequently found to fall short of standards include celery, coriander, grapes, spinach, and chili, which are all main ingredients in Thai households.",
+    "In this activity The school invited Mr. Wichawee Kamolphakdiwatana, the parent of Tinna Kamonphakdiwatana, a kindergarten 3/2 student, to be the main speaker. Transfer knowledge on the topic “Little Hero Know how to ask for help” to students in Kindergarten Year 3/2",
+    "This type of classroom arrangement does not happen by accident. Information from research on Parental participation in early childhood development indicates that cooperation between families and educational institutions is an important base for young children's development. Allowing parents to volunteer to help teach is consistent with the guidelines of Office of the Secretariat of the Education Council It emphasizes that the home and school work together in 6 areas, including volunteering to help organize learning activities.",
+    "Chiang Rai — The Thai Red Cross joins forces with Chiang Rai Province and network partners to officially launch the \"Do Good for Father 2027\" project at Tap Tao Subdistrict Administrative Organization, Thoeng District, on December 24, 2026, to alleviate the cold and take care of the health of people in remote areas.",
+    "Source: Chiang Rai Times, 2026-12-24. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "head_lang": "th",
+   "tr": "mt",
+   "src_lang": "th"
+  },
+  {
+   "id": "dr-mehnert-on-interpath-001-efficacy-and-safety",
+   "kind": "news",
+   "date": "2026-12-24",
+   "added": "2026-12-25",
+   "added_time": "07:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdC1EdzhGaHFsUUZyV3lqNmRHTHdyU1ZDdV9jRjhrX3FfWlJMRFBlSFFZc3RoMFU2UHBwLTNmWTduajgyZl92TlczMVpWRGZWVmFsS0NGXzZ5U3FmM2VqTmVDcFRlSUo4aDJHbEl4YzFfbFg4eFBreWFTRUJfTXA4Y0JKcG50b29NUE9FcUZIMDc3SzR2NTc3Ty1kQ3FxZkRqMkQzci1icTJDcEx5QzBuZWxTZ2ZBekQ3VUZSaUczV3dHbFljVzh2X2kxTE02TFNJbFVQOA?oc=5",
+   "title": "ดร. เมห์เนิร์ตเกี่ยวกับข้อมูลประสิทธิภาพและความปลอดภัยของ INTerpath-001 ด้วยอินทิสเมแรนออโตยีนที่ใช้ mRNA ในมะเร็งผิวหนังที่ผ่าตัด",
+   "title_en": "Dr Mehnert on INTerpath-001 Efficacy and Safety Data With mRNA-Based Intismeran Autogene in Resected Melanoma",
+   "key": "ดร. เมห์เนิร์ตเกี่ยวกับข้อมูลประสิทธิภาพและความปลอดภัยของ INTerpath-001 ด้วยอินทิสเมแรนออโตยีนที่ใช้ mRNA ในมะเร็งผิวหนังที่ผ่าตัด",
+   "key_en": "Dr Mehnert on INTerpath-001 Efficacy and Safety Data With mRNA-Based Intismeran Autogene in Resected Melanoma",
+   "tags": [
+    "onc",
+    "io"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: OncLive, 24 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: OncLive, 2026-12-24. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-25",
+   "tv": 2,
+   "tr": "mt"
+  },
   {
    "id": "lupin-s-denosumab-biosimilar-secures-pmda-approval-in",
    "kind": "news",
@@ -22186,115 +22757,6 @@
     "FDA reversed itself in Nov 2025, then confirmed in June 2026 that 36-month data could support a BLA",
     "A ~200-patient confirmatory trial randomizes 2:1 vs standard of care with TFC at 36 months as primary endpoint"
    ]
-  },
-  {
-   "id": "amgen-abp206-opdivo-settlement",
-   "kind": "news",
-   "date": "2026-11-24",
-   "added": "2026-12-10",
-   "added_time": "07:00",
-   "source": "Amgen (PR Newswire)",
-   "url": "https://www.prnewswire.com/news-releases/amgen-secures-pathway-for-us-launch-of-biosimilar-to-opdivo-following-settlement-agreement-302949586.html",
-   "title": "Amgen ยุติคดีสิทธิบัตรกับ BMS เปิดทางเปิดตัวไบโอซิมิลาร์ Opdivo ในสหรัฐฯ 1 ต.ค. 2028",
-   "title_en": "Amgen settles with BMS, clearing US launch of Opdivo biosimilar on Oct 1, 2028",
-   "key": "ข้อตกลงให้ Amgen เปิดตัว ABP 206 (nivolumab biosimilar) ในสหรัฐฯ 1 ต.ค. 2028 ก่อนสิทธิบัตรหมดอายุ",
-   "key_en": "The deal lets Amgen launch ABP 206 (nivolumab biosimilar) in the US on Oct 1, 2028, ahead of patent expiry",
-   "tags": [
-    "biosim",
-    "patent",
-    "mab",
-    "io",
-    "reg",
-    "deal"
-   ],
-   "points": [
-    "Amgen ประกาศเมื่อ 24 พ.ย. 2026 ว่ายุติคดีสิทธิบัตรในสหรัฐฯ กับ BMS, E.R. Squibb และ Ono เรื่อง ABP 206",
-    "ABP 206 เป็นไบโอซิมิลาร์ของ Opdivo (nivolumab) แอนติบอดีที่จับ PD-1",
-    "ข้อตกลงให้ Amgen เปิดตัวก่อนสิทธิบัตรที่อาจถูกใช้ฟ้องจะหมดอายุ โดยเงื่อนไขเป็นความลับ",
-    "กำหนดเปิดตัวในสหรัฐฯ วันที่ 1 ต.ค. 2028 หาก FDA อนุมัติ",
-    "FDA รับพิจารณา BLA แล้ว และคาดว่าจะตัดสินภายในสิ้นปี 2026",
-    "นับเป็นหนึ่งในไบโอซิมิลาร์ checkpoint inhibitor ตัวแรก ๆ ที่มีวันเปิดตัวชัดเจนในสหรัฐฯ"
-   ],
-   "points_en": [
-    "Amgen announced on Nov 24, 2026 that it settled US patent litigation with BMS, E.R. Squibb and Ono over ABP 206",
-    "ABP 206 is a biosimilar to Opdivo (nivolumab), a PD-1-binding antibody",
-    "The settlement allows launch before patents that could have been asserted expire; terms are confidential",
-    "Amgen plans a US launch on Oct 1, 2028, subject to FDA approval",
-    "The FDA has accepted the BLA and is expected to act by the end of 2026",
-    "It is among the first checkpoint-inhibitor biosimilars with a set US launch date"
-   ]
-  },
-  {
-   "id": "sanofi-insmed",
-   "date": "2026-11-24",
-   "source": "BioPharma Dive",
-   "url": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
-   "title": "Sanofi ซื้อ Insmed 41 พันล้านดอลลาร์ ดีลใหญ่ที่สุดของปี",
-   "title_en": "Sanofi inks year's biggest biopharma acquisition with $41B Insmed buy",
-   "tags": [
-    "deal",
-    "lifesci"
-   ],
-   "points": [
-    "Sanofi ตกลงซื้อ Insmed มูลค่าราว 4.1 หมื่นล้านดอลลาร์ เป็นดีลใหญ่ที่สุดของปี และใหญ่ที่สุดนับตั้งแต่ Pfizer ซื้อ Seagen (4.3 หมื่นล้าน) ในปี 2023",
-    "ราคา 175 ดอลลาร์ต่อหุ้น พรีเมียม 26% จากราคาปิดวันจันทร์ และ 46% จากราคาก่อนมีข่าวการเจรจา",
-    "Arikayce เป็นยาปฏิชีวนะชนิดสูดสำหรับโรคปอดจากเชื้อ MAC ได้รับอนุมัติจาก FDA ปี 2018",
-    "Brinsupri (brensocatib) อนุมัติปี 2025 สำหรับผู้ป่วย bronchiectasis โดยออกฤทธิ์ลดการอักเสบ",
-    "ยอดขายรวมไตรมาส 3 ที่ 524 ล้านดอลลาร์ และ Insmed คาดยอดขายทั้งปี 2026 สูงสุด 1.87 พันล้านดอลลาร์",
-    "ใน pipeline มี TPIP (prodrug ของ treprostinil) สำหรับความดันหลอดเลือดปอดสูงและพังผืดในปอด",
-    "Sanofi มองว่าเสริมธุรกิจภูมิคุ้มกันและโรคหายาก Jefferies คาดยอดขาย Brinsupri 6.8 พันล้านดอลลาร์ภายในปี 2035 และเป็นการรองรับการหมดสิทธิบัตร Dupixent",
-    "คาดปิดดีลครึ่งแรกปี 2027 หุ้น Sanofi ขึ้นเกือบ 10% ในวันประกาศ"
-   ],
-   "kind": "news",
-   "key": "Sanofi ซื้อ Insmed 41 พันล้านดอลลาร์ ดีลยาใหญ่สุดของปี 2026",
-   "added": "2026-12-08",
-   "key_en": "Sanofi buys Insmed for $41B, the biggest pharma deal of 2026",
-   "points_en": [
-    "Sanofi agreed to buy Insmed for about $41 billion, the year’s largest biopharma deal and the biggest since Pfizer–Seagen ($43B) in 2023",
-    "$175 per share: a 26% premium to Monday’s close and 46% above the pre-leak price",
-    "Arikayce is an inhaled antibacterial for MAC lung disease, FDA-approved in 2018",
-    "Brinsupri (brensocatib) was approved in 2025 for select bronchiectasis patients; it works by reducing inflammation",
-    "The two drugs sold $524 million in Q3; Insmed guides up to $1.87 billion for 2026",
-    "Pipeline includes TPIP, a treprostinil prodrug for pulmonary hypertension and lung fibrosis",
-    "Sanofi says it complements immunology and rare disease; Jefferies sees $6.8B Brinsupri sales by 2035 and a hedge against Dupixent patent loss",
-    "Expected to close in H1 2027; Sanofi shares rose nearly 10% on the news"
-   ]
-  },
-  {
-   "id": "thai-tufts-chulabhorn-mou",
-   "kind": "news",
-   "date": "2026-11-24",
-   "added": "2026-11-24",
-   "added_time": "16:00",
-   "source": "Tufts Now",
-   "url": "https://now.tufts.edu/2026/11/24/tufts-announces-agreement-thai-research-institute",
-   "title": "สถาบันวิจัยจุฬาภรณ์ลงนาม MOU กับ Tufts University ด้านพัฒนายา วัคซีน และชีววัตถุ",
-   "title_en": "Chulabhorn Research Institute and Tufts University sign MOU on drugs, vaccines and biologics",
-   "key": "กรอบความร่วมมือไทย–สหรัฐฯ ครอบคลุมยาโรคติดเชื้อ วัคซีน แอนติบอดี และเซลล์/ยีนบำบัด",
-   "key_en": "A Thai–US framework covers infectious-disease drugs, vaccines, antibodies and cell and gene therapy",
-   "tags": [
-    "thaideal",
-    "asia",
-    "vaccine",
-    "mab",
-    "research"
-   ],
-   "points": [
-    "ลงนามเมื่อ 20 พ.ย. 2569 ที่วิทยาเขต Medford/Somerville ของ Tufts",
-    "ฝ่ายไทยคือสถาบันวิจัยจุฬาภรณ์ (CRI) และสถาบันบัณฑิตศึกษาจุฬาภรณ์ (CGI)",
-    "มี 5 ด้านหลัก รวมถึงยาสำหรับโรคติดเชื้อและโรคอุบัติใหม่ วัคซีน และยาชีววัตถุ",
-    "ด้านชีววัตถุรวม monoclonal antibody และการรักษาด้วยยีนและเซลล์",
-    "อีก 2 ด้านคือกฎระเบียบด้านการประเมินทางคลินิก และการเฝ้าระวังโรคแบบ One Health",
-    "เป็นกรอบความร่วมมือ ยังไม่ประกาศงบประมาณหรือโครงการเฉพาะ"
-   ],
-   "points_en": [
-    "Signed on Nov 20, 2026 at Tufts' Medford/Somerville campus",
-    "The Thai parties are the Chulabhorn Research Institute (CRI) and Chulabhorn Graduate Institute (CGI)",
-    "Five focus areas include drugs for infectious and emerging diseases, vaccines and biologics",
-    "The biologics area includes monoclonal antibodies and gene- and cell-based therapies",
-    "The other two are regulatory work on clinical evaluation and One Health disease surveillance",
-    "This is a framework agreement; no budget or specific project was announced"
-   ]
   }
  ],
  "calendar": [
@@ -22548,5 +23010,5 @@
    "auto": true
   }
  ],
- "updated_time": "16:00"
+ "updated_time": "07:00"
 }
