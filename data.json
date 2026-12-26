@@ -1,7 +1,502 @@
 {
  "updated": "2026-12-26",
- "next_update": "2026-12-26",
+ "next_update": "2026-12-27",
  "items": [
+  {
+   "id": "revealing-the-facts-viagra-helps-stop-the-spread",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "Sanook",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13dndna0FZOEtNS0VIcWJCVlJxMmlHcGpOSHk2V2x4OF9HeEYzSzFYS0dYTV9hb2ZSTVFYZ0JVbWt4UC1tVGZ6S0R4NXk?oc=5",
+   "title": "ไขข้อเท็จจริง \"ไวอากร้า\" ช่วยยับยั้งการแพร่กระจาย \"เซลล์มะเร็ง\" ได้จริงหรือ?",
+   "title_en": "Revealing the facts: \"Viagra\" helps stop the spread. Can it really be \"cancer cells\"?",
+   "key": "ไขข้อเท็จจริง \"ไวอากร้า\" ช่วยยับยั้งการแพร่กระจาย \"เซลล์มะเร็ง\" ได้จริงหรือ?",
+   "key_en": "Revealing the facts: \"Viagra\" helps stop the spread. Can it really be \"cancer cells\"?",
+   "tags": [
+    "asia",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Sanook, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Sanook, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "head_lang": "th",
+   "tr": "mt"
+  },
+  {
+   "id": "us-biosimilar-market",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PM0dwNTNvV0pTaWdDUU9Db0lHQXpOWVB0aE4yUHhzOWNXenE5eWNOOTEyQ3BXMjA0TEhyTlVpcWlpaFRQTXVwU2VlQi00XzU0elZnU1N1TmZEOThUcC1uck9oNU51dmloS0s0dXpUbTJNaXFfQ2Nn?oc=5",
+   "title": "เรา+ชีววัตถุคล้ายคลึง+ตลาด",
+   "title_en": "Us+biosimilar+market",
+   "key": "เรา+ชีววัตถุคล้ายคลึง+ตลาด",
+   "key_en": "Us+biosimilar+market",
+   "tags": [
+    "asia",
+    "biosim"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: ETPharma, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: ETPharma, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "prevotella-intermedia-rewires-tumour-proteostasis-through-stip1-succinylation",
+   "kind": "paper",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "Gut (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43241958/",
+   "title": "Prevotella intermedia สร้างโปรตีโอสเตซิสของเนื้องอกอีกครั้งผ่านการซัคซินิเลชัน STIP1 เพื่อกระตุ้นการยกเว้นภูมิคุ้มกันในมะเร็งลำไส้ใหญ่และทวารหนัก",
+   "title_en": "Prevotella intermedia rewires tumour proteostasis through STIP1 succinylation to drive immune exclusion in colorectal cancer",
+   "key": "การรักษาด้วยเมโทรนิดาโซลลดความอุดมสมบูรณ์ของสื่อกลาง P. ในเนื้องอก และลดการเติบโตของเนื้องอก ขณะเดียวกันก็เพิ่มผลต้านเนื้องอกของการปิดล้อม PD-1 ในแบบจำลองเมาส์",
+   "key_en": "Metronidazole treatment reduced intratumoural P. intermedia abundance and attenuated tumour growth while enhancing the antitumour effect of PD-1 blockade in mouse models.",
+   "tags": [
+    "research",
+    "io",
+    "probio",
+    "onc"
+   ],
+   "points": [
+    "จุลินทรีย์ในลำไส้มีอิทธิพลต่อการลุกลามของมะเร็งลำไส้ใหญ่และทวารหนัก (CRC) และการตอบสนองต่อการรักษา แต่วิธีที่สารเมตาบอไลต์ของจุลินทรีย์เปลี่ยนรูปร่างการปรับเปลี่ยนโปรตีนของเซลล์เนื้องอกและภูมิคุ้มกันต่อต้านเนื้องอกยังไม่ชัดเจน",
+    "เพื่อตรวจสอบว่าสารที่เกี่ยวข้องกับจุลินทรีย์ในลำไส้ควบคุมการปรับเปลี่ยนโปรตีนของเซลล์เนื้องอกและความก้าวหน้าของรูปร่าง CRC และภูมิคุ้มกันต้านมะเร็งหรือไม่",
+    "เราบูรณาการการทำโปรไฟล์จุลินทรีย์ การถอดเสียง เมตาโบโลมิกส์ ไลซีน ซัคซินิล-โปรตีโอมิกส์ และการวิเคราะห์การถอดเสียงเซลล์เดียว เข้ากับการศึกษาเชิงฟังก์ชันโดยใช้แบบจำลอง CRC ออร์แกนอยด์ที่ได้มาจากผู้ป่วย แบบจำลองเนื้องอกของหนู และกลุ่มประชากรตามรุ่น CRC ของมนุษย์",
+    "กิจกรรม YAP1 ที่ได้รับการปรับปรุงสัมพันธ์กับการแสดงออกของ COX2 ที่เพิ่มขึ้นและยากดภูมิคุ้มกัน สภาพแวดล้อมรอบเนื้องอก (tumour microenvironment)",
+    "การรักษาด้วยเมโทรนิดาโซลลดความอุดมสมบูรณ์ของสื่อกลาง P. ในเนื้องอก และลดการเติบโตของเนื้องอก ขณะเดียวกันก็เพิ่มผลต้านเนื้องอกของการปิดล้อม PD-1 ในแบบจำลองเมาส์",
+    "การวิเคราะห์อิมมูโนฟลูออเรสเซนซ์เชิงพื้นที่แบบมัลติเพล็กซ์ของเนื้อเยื่อของมนุษย์ CRC แสดงให้เห็นเพิ่มเติมถึงความสัมพันธ์เชิงพื้นที่ระหว่าง STIP1 K277 succinylation, COX2 การแสดงออก และบริเวณเนื้องอกที่แยกออกจากภูมิคุ้มกัน",
+    "การศึกษานี้ระบุแกนซัคซิเนต-STIP1 ที่เกี่ยวข้องกับไมโครไบโอต้าซึ่งเชื่อมโยงแบคทีเรียที่เกี่ยวข้องกับซีอาร์ซีเข้ากับสภาวะสมดุลของโปรตีนในเซลล์เนื้องอกและการกดภูมิคุ้มกัน โดยให้เหตุผลสำหรับการตรวจสอบการแทรกแซงที่มุ่งเป้าไปที่ไมโครไบโอต้า ร่วมกับการบำบัดด้วยภูมิคุ้มกัน",
+    "ที่มา: Gut (PubMed), 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The gut microbiota influences colorectal cancer (CRC) progression and therapeutic response but how microbial metabolites reshape tumour-cell protein modifications and antitumour immunity remains unclear.",
+    "To determine whether gut microbiota-associated metabolites regulate tumour-cell protein modifications and shape CRC progression and antitumour immunity.",
+    "We integrated microbial profiling, transcriptomics, metabolomics, lysine succinyl-proteomics and single-cell transcriptomic analyses with functional studies using CRC models, patient-derived organoids, murine tumour models and human CRC cohorts.",
+    "Enhanced YAP1 activity was associated with increased COX2 expression and an immunosuppressive tumour microenvironment.",
+    "Metronidazole treatment reduced intratumoural P. intermedia abundance and attenuated tumour growth while enhancing the antitumour effect of PD-1 blockade in mouse models.",
+    "Spatial multiplex immunofluorescence analyses of human CRC tissues further demonstrated a spatial association among STIP1 K277 succinylation, COX2 expression and immune-excluded tumour regions.",
+    "This study identifies a microbiota-associated succinate-STIP1 succinylation axis linking a CRC-associated bacterium to tumour-cell protein homeostasis and immune suppression, providing a rationale for investigating microbiota-directed interventions in combination with immunotherapy.",
+    "Source: Gut (PubMed), 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "fourth-quarter-2026-fda-actions-in-eye-care",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "Ophthalmology Times",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdVdzMnBwaG9nY3VUMk1nRFl4ZTdmVEJTR0ZLQlk3eVhXSlNTd05TX05oNzNTYW1ralZvdVZhQzAtQXZ0bHpGenNuaVhwWnlNRlgxdERLOC02ODA0VDhTUlFDblhkQjNONElvZFFBVnNTdTNFRC1lY2ZrR29EbHJWQkM1LXRhNlRVUDhrWC1SZ3hqUEhuOGc?oc=5",
+   "title": "การดำเนินการในไตรมาสที่สี่ปี 2026 FDA ในการดูแลดวงตา: สรุป",
+   "title_en": "Fourth-quarter 2026 FDA actions in eye care: a recap",
+   "key": "การดำเนินการในไตรมาสที่สี่ปี 2026 FDA ในการดูแลดวงตา: สรุป",
+   "key_en": "Fourth-quarter 2026 FDA actions in eye care: a recap",
+   "tags": [
+    "biosim",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Ophthalmology Times, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Ophthalmology Times, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "the-top-multiple-myeloma-news-of-2026",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "Targeted Oncology",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NMV9IWm5jazc4QTRHX3EwVGRoakpxM19ERjAtcWFhRktWdlpSSEVFSkFXUktLdGRVQ1k2WnVPNlExUklCWHlXWDVVMnBNbTYtczB6UWx4U1gyWHpZTGNjRTRFeEpEd2wyM0dLQU8weW9pU3B1am8xak93?oc=5",
+   "title": "ข่าวเด่น มะเร็งไขกระดูกชนิด multiple myeloma ประจำปี 2569",
+   "title_en": "The Top Multiple Myeloma News of 2026",
+   "key": "ข่าวเด่น มะเร็งไขกระดูกชนิด multiple myeloma ประจำปี 2569",
+   "key_en": "The Top Multiple Myeloma News of 2026",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Targeted Oncology, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Targeted Oncology, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "fda-rejected-moderna-s-vaccine-application-then-blackstone",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "Todayville",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVUc2amRreG9Ob0xfamNGRXYzSV9MTVJ2cmxaV2JsUHA5UE9Qb29nNXYzam1WbkRybkNaV1ViQmg0ckJNcUd1QVlTN3RROEVrSFB1LUlyMG5ZQS05SGtFRUVTSzBrc2Y1Q0swY3laZ2M4STMxSUxQYjVyLXJMZlFrLXJNQ0dEY19RMnVRQzRaOVhfMnJsRWNNSEh5TUw0cHpYRGw5SGZZTEo0MkNN?oc=5",
+   "title": "FDA ปฏิเสธการสมัครรับวัคซีนของ Moderna จากนั้นแบล็กสโตนก็เรียกทำเนียบขาว",
+   "title_en": "FDA Rejected Moderna’s Vaccine Application. Then Blackstone Called The White House",
+   "key": "FDA ปฏิเสธการสมัครรับวัคซีนของ Moderna จากนั้นแบล็กสโตนก็เรียกทำเนียบขาว",
+   "key_en": "FDA Rejected Moderna’s Vaccine Application. Then Blackstone Called The White House",
+   "tags": [
+    "vaccine",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "สำนักงานคณะกรรมการอาหารและยาอนุมัติวัคซีนทดลอง หลังจากที่นักลงทุน แบล็กสโตน กรุ๊ป กดดันทำเนียบขาว อดีตเจ้าหน้าที่ฝ่ายบริหาร 2 คนบอกกับมูลนิธิเดลี่ คอลเลอร์ นิวส์",
+    "Moderna ยื่นคำขอต่อ FDA เพื่อขออนุมัติวัคซีนไข้หวัดใหญ่โดยใช้แพลตฟอร์ม mRNA เดียวกันในวัคซีน COVID-19 เมื่อวันที่ 1 ธันวาคม",
+    "หกวันต่อมา Blackstone CEO Stephen Schwarzman เขียนเช็คมูลค่า 5 ล้านดอลลาร์ให้กับ MAGA Inc. ซึ่งเป็นซุปเปอร์ PAC ที่เชื่อมโยงกับอดีตหัวหน้าเจ้าหน้าที่ Susie Wiles",
+    "Blackstone Life Sciences ซึ่งเป็นบริษัทด้านเทคโนโลยีชีวภาพของบริษัทลงทุนมูลค่า 1.4 ล้านล้านดอลลาร์ ได้ทุ่มเงิน 750 ล้านดอลลาร์เข้าสู่วัคซีน",
+    "ในฐานะองค์กรไม่แสวงผลกำไร เราต้องอาศัยความมีน้ำใจของผู้อ่าน",
+    "โปรดพิจารณาบริจาคเงินจำนวนเล็กน้อยที่นี่",
+    "ในเดือนกุมภาพันธ์ พ.ศ. 2569 FDA ได้ส่งคืนใบสมัครวัคซีนไปที่ Moderna และเรียกร้องให้มีการศึกษาที่เข้มงวดมากขึ้นในการดำเนินการด้านกฎระเบียบที่ไม่ค่อยมีใครรู้จักที่เรียกว่า \" การปฏิเสธการยื่นคำร้อง \" เจ้าหน้าที่ระดับสูง FDA กังวลว่าบริษัทได้ทำการทดลองทางคลินิกที่ผิดจรรยาบรรณเพื่อที่จะเกินจริงถึงคุณประโยชน์ของบริษัท",
+    "ที่มา: Todayville, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The Food and Drug Administration approved an experimental vaccine after investor Blackstone Group applied pressure to the White House, two former administration officials told the Daily Caller News Foundation.",
+    "Moderna filed an application to the FDA for approval of its flu vaccine using the same mRNA platform in its COVID-19 vaccine on Dec.",
+    "Six days later, Blackstone CEO Stephen Schwarzman wrote a $5 million check to MAGA Inc., a super PAC tied to former Chief of Staff Susie Wiles.",
+    "Blackstone Life Sciences, the biotech arm of the $1.4 trillion investment firm, had poured $750 million into the vaccine.",
+    "As a nonprofit, we are dependent on the generosity of our readers.",
+    "Please consider making a small donation of any amount here .",
+    "In February 2026, the FDA returned the vaccine application to Moderna and demanded a more rigorous study in little-known regulatory action called a “ refuse to file .” A top FDA official was concerned the company conducted an unethical clinical trial in order to exaggerate its benefits .",
+    "Source: Todayville, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "cuba-s-cecmed-approves-havana-developed-alzheimer-s",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "teleSUR English",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOHJhanpObUl2bHNJeXdibnItdm4weW0tN2VIX2dHOWxOM21ORVNCZTF6Z191MUxFRXlFdHBmWmhXUUlUd2VtOVNyRU5nazJOX3ZpM2p3eFpoWWJiTVRSbjQ5WHF6ZGI1UU9WMmRsR1MxZVdzRlphczlURkZaVUdxRjQ5aDA0RUQtOGtQbjR2ZlFoeHRyZUNpbTVhTnM?oc=5",
+   "title": "Cecmed ของคิวบาอนุมัติ NeuralCIM ยารักษาโรคอัลไซเมอร์ที่พัฒนาโดยฮาวานา",
+   "title_en": "Cuba’s Cecmed Approves Havana-Developed Alzheimer’s Drug NeuralCIM",
+   "key": "Cecmed ของคิวบาอนุมัติ NeuralCIM ยารักษาโรคอัลไซเมอร์ที่พัฒนาโดยฮาวานา",
+   "key_en": "Cuba’s Cecmed Approves Havana-Developed Alzheimer’s Drug NeuralCIM",
+   "tags": [
+    "neuro",
+    "reg"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: teleSUR English, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: teleSUR English, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "global-firms-set-to-vie-for-share-of",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVkxlLXJBcFM2bFlsZjFmdDJiOXJ0ajlBX2lFR0lLOFRUakpSaHlmQndfemVKVk5uS3k0VE9QekZKYmtlQ1A1elpXdG91b2tEbnh2QzFLYk1WczIwaWVmSFRVMnlmYXFaNDQyM0ZydllmSWN6ZzFtdVNoREpOZmkyRDc2OG9aYzFiTUktTExiTWVIOTlHUjh5UC1waVZNWGRaQUtEeGdNWUZJbDUydENIV1dlaVp1X2VDeEFpZVl4aDhpRWhS0gHEAUFVX3lxTE1NVjRkYlJ6MHdrcTQ0enZ5UExWU0s2U0lyREF3X3I2dkFvYXJEMWZpRklCbERBb1psSDVYT3RidTJBZDdCelRLRUcwdDlNdzl3aHBZTVBSd2lBUXNhdlRiZWNSN0RqU0NucTlTWFo1NUpYVHpIMmIwcjFqaERkd05vRzdiYkF2QU1seUVvMEZULVdMNWcwTkhRLXdGUEFidXFaZDJkQmMtOFZvYUFPZk9hR202M0wyNTlRN2poNTBOR0tQNTg?oc=5",
+   "title": "บริษัทระดับโลกพร้อมแย่งส่วนแบ่งตลาดยาลดน้ำหนักในจีน: รายงาน",
+   "title_en": "Global firms set to vie for share of Chinese weight-loss drug market: report",
+   "key": "บริษัทระดับโลกพร้อมแย่งส่วนแบ่งตลาดยาลดน้ำหนักในจีน: รายงาน",
+   "key_en": "Global firms set to vie for share of Chinese weight-loss drug market: report",
+   "tags": [
+    "glp1",
+    "asia"
+   ],
+   "points": [
+    "รายงานระบุว่าบริษัท Innovent Biologics ในประเทศกำลังไล่ตามคู่แข่งในต่างประเทศ",
+    "การแข่งขันเหนือ GLP-1 คาดว่าจะรุนแรงยิ่งขึ้นในปีหน้า Jialin Zhang หัวหน้าฝ่ายวิจัยด้านการดูแลสุขภาพของจีนที่ Nomura กล่าว",
+    "GLP-1 ตัวเร่งปฏิกิริยาตัวรับเป็นส่วนหนึ่งของกลุ่มยาที่ได้รับความนิยมมากขึ้นเรื่อยๆ ซึ่งใช้สำหรับควบคุมน้ำหนักและรักษาโรคเบาหวาน",
+    "ที่มา: South China Morning Post, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Domestic firm Innovent Biologics is catching up to overseas rivals, a report says",
+    "The rivalry over GLP-1 was set to grow even fiercer next year, said Jialin Zhang, head of China healthcare research at Nomura.",
+    "GLP-1 receptor agonists are part of an increasingly popular class of medications used for weight management and to treat diabetes.",
+    "Source: South China Morning Post, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "eli-lilly-revenue-rises-as-obesity-drug-margins",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "JournalArta",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaGRGazkycm1KbEVCRE1PUW0tOGhXcHdLdEtLaUZZUGZvTkEyNU1SbWNaYWduVmJjSmFuZXR4RXRZTU5saGdFWEgzOTkwdi1WRjNRQ2hzTU54MDJ6Y1hZREJKWWd5eE1Kb1lCc3NUUHR1UVBzM2tjU2ptb1NRdjVMTXlfMlF2a2gtNERoQ0JYNm9uT2lWSHF3dTRBOUQ5QWV6NEJJ?oc=5",
+   "title": "Eli Lilly รายได้เพิ่มขึ้นเนื่องจากอัตรากำไรของยาลดความอ้วนแคบลง",
+   "title_en": "Eli Lilly revenue rises as obesity drug margins narrow",
+   "key": "Eli Lilly รายได้เพิ่มขึ้นเนื่องจากอัตรากำไรของยาลดความอ้วนแคบลง",
+   "key_en": "Eli Lilly revenue rises as obesity drug margins narrow",
+   "tags": [
+    "glp1",
+    "lifesci"
+   ],
+   "points": [
+    "อัตรากำไรสุทธิของบริษัทลดลงแม้ว่ากำไรสุทธิจะสูงขึ้นก็ตาม",
+    "รายรับอยู่ที่ 24.397 พันล้านดอลลาร์ในไตรมาสที่สามของปี 2569 เพิ่มขึ้นจาก 17.601 พันล้านดอลลาร์ในปีก่อนหน้า",
+    "ความต้องการ Mounjaro และ Zepbound ควบคู่ไปกับการอนุมัติของ Foundayo และการเปิดตัวอย่างรวดเร็ว สนับสนุนกรณีที่ Lilly สามารถขยายปริมาณยาที่จำหน่ายได้",
+    "การแยกนั้นอธิบายสิ่งที่วัวทำถูกต้อง",
+    "อุปสงค์และการเติบโตของยอดขายเป็นไปตามทิศทางที่พวกเขาคาดหวัง",
+    "ผลลัพธ์ของอัตรากำไรขั้นต้นให้คำตอบที่เหมาะสมมากขึ้นสำหรับข้อโต้แย้งของพวกเขาที่ว่าธุรกิจโรคอ้วนขนาดใหญ่จะให้ผลกำไรที่แข็งแกร่งยิ่งขึ้นเช่นกัน",
+    "การวิเคราะห์ที่เกี่ยวข้อง: รายรับของบาร์เซโลนาสูงถึง 1 พันล้านยูโรเป็นครั้งแรก แต่ขาดทุน 18 ล้านยูโรตามมา",
+    "ที่มา: JournalArta, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Its net margin narrowed despite higher net income.",
+    "Revenue reached $24.397 billion in the third quarter of 2026, up from $17.601 billion a year earlier.",
+    "Demand for Mounjaro and Zepbound, alongside Foundayo’s approval and rapid rollout, supported the case that Lilly could expand the volume of medicines it sells.",
+    "That split explains what the bulls got right.",
+    "Demand and sales growth followed the direction they expected.",
+    "The margin result gave a more qualified answer to their argument that a larger obesity business would also deliver stronger profitability.",
+    "Related analysis: Barcelona revenue tops €1 billion for first time, but €18 million loss follows",
+    "Source: JournalArta, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "could-a-gut-bacteria-byproduct-boost-your-own",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "Dr. Axe",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT3JTTlZPNkR3N0VBYnZqY1l2U01yTHhLY3dWUTYxR3ZjOGwyZHNxY3RUOF9DNU5NQ29DTWVvV3FRUVlnNEp1NUdjN044Q3NzSVVTTDhKVVRuTm1yMUpSSXYwQ2ZtMEgtay1FOVFFajBQX0VEeThYY3E4QlNsOGcweTRqbGtZajhJQUpIVkxScmJCTndGTGdRVl9WYw?oc=5",
+   "title": "ผลพลอยได้จากแบคทีเรียในลำไส้สามารถช่วยเพิ่ม GLP-1 ของคุณเองได้หรือไม่?",
+   "title_en": "Could a Gut Bacteria Byproduct Boost Your Own GLP-1?",
+   "key": "ผลพลอยได้จากแบคทีเรียในลำไส้สามารถช่วยเพิ่ม GLP-1 ของคุณเองได้หรือไม่?",
+   "key_en": "Could a Gut Bacteria Byproduct Boost Your Own GLP-1?",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Dr. Axe, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Dr. Axe, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "lupus-drug-saphnelo-met-its-goal-in-a",
+   "kind": "trial",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "Medical Daily",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHVXVGFsbkhudGpoMFl2N0RaUzl2SjFRbmxUT3ZZZ2Z0bGJDUDU0djdzaktKOGZ5alRvcnIxZjNUdm9JbFBjZmhUa1EwaFhzYjQ4THI0OHFmc0dOYWg4Q1ZpYVlkTnUyUUxDM0lvN18tRXdjclhIVXlVY3ItTURsOHhsbDdLUks1dVptV1F1TENVUUxiUjlxNHpXNA?oc=5",
+   "title": "ยา Lupus Saphnelo บรรลุเป้าหมายในการทดลองโรคผิวหนัง แต่ AstraZeneca ไม่มีอัตราการตอบกลับร่วมกัน",
+   "title_en": "Lupus Drug Saphnelo Met Its Goal in a Skin Lupus Trial, but AstraZeneca Has Not Shared Response Rates",
+   "key": "ยา Lupus Saphnelo บรรลุเป้าหมายในการทดลองโรคผิวหนัง แต่ AstraZeneca ไม่มีอัตราการตอบกลับร่วมกัน",
+   "key_en": "Lupus Drug Saphnelo Met Its Goal in a Skin Lupus Trial, but AstraZeneca Has Not Shared Response Rates",
+   "tags": [
+    "autoimmune",
+    "lifesci"
+   ],
+   "points": [
+    "AstraZeneca กล่าวว่ายา Saphnelo ของบริษัทเอาชนะยาหลอกในการทดลองระยะสุดท้ายกับผู้ใหญ่ 339 คนที่เป็นโรคลูปัสผิวหนัง ซึ่งใช้ยาต้านมาเลเรียได้ไม่ดีพอหรือไม่สามารถทนต่อยาได้",
+    "บริษัทไม่ได้บอกว่ามีคนไข้กี่คนที่อาการดีขึ้น Fierce Pharma รายงานเมื่อวันที่ 1 ธ.ค.",
+    "หากไม่มีตัวเลขดังกล่าว ผู้ป่วยและแพทย์ก็ไม่สามารถบอกได้ว่ายานี้น่าจะช่วยได้อย่างไร",
+    "โรคนี้เรียกว่า lupus erythematosus ทางผิวหนัง อาจทำให้เกิดอาการคัน แผลที่ผิวหนังอย่างเจ็บปวด แผลเป็น และผมร่วงถาวร",
+    "AstraZeneca ประมาณการว่ามีผลกระทบต่อผู้คน 250,000 คนในสหรัฐอเมริกา",
+    "ไม่มีการบำบัดแบบกำหนดเป้าหมายที่ได้รับการอนุมัติโดยเฉพาะ",
+    "การทดลองระยะที่ 3 เรียกว่า LAVENDER ในผู้ใหญ่ที่ลงทะเบียนเป็นโรคลูปัสผิวหนังเรื้อรังหรือกึ่งเฉียบพลัน",
+    "ที่มา: Medical Daily, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "AstraZeneca says its lupus drug Saphnelo beat a placebo in a late-stage trial of 339 adults with skin lupus who had not done well enough on antimalarial medicine or could not tolerate it.",
+    "The company has not said how many patients improved, Fierce Pharma reported on Dec.",
+    "Without those numbers, patients and doctors cannot tell how likely the drug is to help.",
+    "The disease, called cutaneous lupus erythematosus, can cause itchy, painful skin lesions, scarring and permanent hair loss.",
+    "AstraZeneca estimates that it affects 250,000 people in the United States.",
+    "No targeted therapy is approved specifically for it.",
+    "The phase 3 trial, called LAVENDER, enrolled adults with chronic or subacute cutaneous lupus.",
+    "Source: Medical Daily, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "prisoners-in-britain-s-worst-jails-given-jabs",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "The Mirror",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNEV3MVBRWE9ZOEs0ZUlmczRZZ2NKR3ZOdGxLc01ZODQxZnZ6TVY1ZTJaTkdnUWR6MXZMU3VHXzJpTnNFS3VFb2hiYURLQWV4QXhGV24zZFpvYllNX3l3LUtBR205al9jaE9nclc2Zkt3ZU56bXJYZHBhNlpzencyUm5hSnRGYU56ZjZz0gGQAUFVX3lxTFBLdmQwTHh3MDA4cFZGT1ZPaEFaZHd5TXhMMGwwNzRNdGhtT0xqSlNhR1EyclE5VmRSTUlncGpOWGQ0VjBMb1d6QkdWc2ZaSVZJU1dod3RoeVgtbXY4Z092VGV4VmFwSlJqdHdrYWRoMWJJMFJuMzlMdVdmOGRNaDNSZ0ZDX3FmVlVTVkU2a3pudQ?oc=5",
+   "title": "นักโทษในเรือนจำที่เลวร้ายที่สุดของอังกฤษได้รับ jabs เช่น Mounjaro และ Tirzepatide ซึ่งมีราคาหลายพัน",
+   "title_en": "Prisoners in Britain’s worst jails given jabs such as Mounjaro and Tirzepatide jabs costing thousands",
+   "key": "นักโทษในเรือนจำที่เลวร้ายที่สุดของอังกฤษได้รับ jabs เช่น Mounjaro และ Tirzepatide ซึ่งมีราคาหลายพัน",
+   "key_en": "Prisoners in Britain’s worst jails given jabs such as Mounjaro and Tirzepatide jabs costing thousands",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "นักโทษสามคนที่มีการรักษาความปลอดภัยสูงสุดของเดอแรม HMP แฟรงแลนด์ได้รับการฉีดยา tirzepatide (ภาพ: PA)",
+    "และนักโทษคนหนึ่งที่ HMP Bronzefield ใน Surrey ซึ่งเป็นที่ที่ Lucy Letby วัย 36 ปี และ Rose West วัย 73 ปี ถูกคุมขังอยู่ ได้รับมอบ Mounjaro โดยแพทย์เนื้องอกแล้ว",
+    "การสืบสวนของเราโดยใช้พระราชบัญญัติเสรีภาพในการแสดงข้อมูล ยังเผยให้เห็นว่ามีการฉีดยาตัวรับตัวเอกจำนวน 31 GLP-1 ที่ HMP เวคฟิลด์ ซึ่งเป็นที่รู้จักในชื่อ \"แมนชั่นสัตว์ประหลาด\" และสถานที่ที่เอียน วัตคินส์ นักร้องวง Lost Prophets ถูกสังหารเมื่ออายุ 48 ปี - ตั้งแต่เดือนมีนาคม 2025",
+    "ที่เบลมาร์ช ซึ่งปัจจุบันเป็นที่ตั้งของ ฮาชิม อาเบดี มือวางระเบิดในแมนเชสเตอร์ อารีน่า มีการฉีดยาแล้ว 29-27 ครั้งตั้งแต่เดือนมีนาคม 2568",
+    "ผู้ให้บริการด้านการดูแลสุขภาพเอกชน Practice Plus Group ซึ่งดูแลด้านการดูแลสุขภาพในเบลมาร์ชและเวคฟิลด์ กล่าวว่าพวกเขาไม่สามารถบอกได้ว่ามีการฉีดยาลดน้ำหนักหรืออาการอื่นๆ เช่น โรคเบาหวาน หรือไม่",
+    "และ NHS England เน้นย้ำว่ายานี้จะ \"ช่วยให้ผู้ป่วยมีชีวิตที่มีสุขภาพดีขึ้น และลดความเสี่ยงของภาวะที่เกี่ยวข้องกับโรคอ้วนอย่างรุนแรง\"",
+    "อย่างไรก็ตาม การใช้ GLP-1 ตัวรับ agonist ในวงกว้างในหมู่ชาวอังกฤษได้กลายเป็นศูนย์กลางของการถกเถียงอย่างดุเดือด",
+    "ที่มา: The Mirror, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Three inmates at Durham's top security HMP Frankland were given the injection tirzepatide (Image: PA)",
+    "And a prisoner at HMP Bronzefield in Surrey - where Lucy Letby , 36, and Rose West , 73, are held - has been given Mounjaro by an oncologist.",
+    "Our investigation, using the Freedom of Information Act, also reveals that 31 GLP-1 receptor agonist jabs were given at HMP Wakefield - known as \"Monster Mansion\" and where Lost Prophets singer Ian Watkins was murdered aged 48 - since March 2025.",
+    "At Belmarsh - which currently houses Manchester Arena bombmaker Hashem Abedi, 29 - 27 of the injections have been administered since March 2025.",
+    "Private healthcare provider Practice Plus Group, which administers healthcare in Belmarsh and Wakefield, said they could not say if the injections were being given for weight loss or other conditions such as diabetes.",
+    "And NHS England stressed the medication would \"help patients live healthier lives and reduce the risk of serious obesity-related conditions\".",
+    "However the wider use of GLP-1 receptor agonist jabs among Brits has been at the centre of fierce debate.",
+    "Source: The Mirror, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "taking-glp-1-medications-what-you-need-to",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "The Dominion Post",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNHEyamtZcHA3UVZObUtuMGZWTlhvazA2VUdqbHo5NzdOeExZVlo2aXFFdUVtVGhHYVZHcHRkRHcwYkE5d1BSSlBxa1NKMlF1N1VOLWxleXJHaGl2QzhjOG9Id0NKeG10ZHlhdDRqelZ3ZGo3RC1oMzdITURfV2YtMVBPUnlENFlMSlBJUlYxRUdtUmQ4bEwtT2lRbzBIc1BuMnhBdDRWU2oxUXdNOXdYbWhR?oc=5",
+   "title": "ทานยา GLP-1 หรือไม่? สิ่งที่คุณต้องรู้ก่อนและหลังการผ่าตัด",
+   "title_en": "Taking GLP-1 medications? What you need to know before and after surgery",
+   "key": "ทานยา GLP-1 หรือไม่? สิ่งที่คุณต้องรู้ก่อนและหลังการผ่าตัด",
+   "key_en": "Taking GLP-1 medications? What you need to know before and after surgery",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "ยาต่างๆ เช่น Ozempic, Wegovy, Mounjaro และ Zepbound ได้เปลี่ยนแปลงการจัดการโรคเบาหวานและโรคอ้วน",
+    "เมื่อผู้คนได้รับประโยชน์จากยาเหล่านี้มากขึ้น คำถามสำคัญก็เกิดขึ้น: ควรจัดการก่อนและหลังการผ่าตัดอย่างไร?",
+    "GLP-1 และยาที่เกี่ยวข้องออกฤทธิ์ผ่านกลไกหลายอย่าง รวมถึงการควบคุมระดับน้ำตาลในเลือด ลดความอยากอาหาร เพิ่มความรู้สึกอิ่ม และทำให้ท้องว่างช้าลง",
+    "แม้ว่าผลกระทบเหล่านี้จะมีประสิทธิผล แต่การเทอาหารในกระเพาะอาหารล่าช้าทำให้เกิดข้อกังวลเป็นพิเศษในระหว่างการผ่าตัด",
+    "ตามเนื้อผ้า ผู้ป่วยจะได้รับคำแนะนำให้หยุดรับประทานอาหารและดื่มก่อนดมยาสลบ เพื่อลดความเสี่ยงที่กระเพาะอาหารจะเข้าสู่ปอด ซึ่งเป็นภาวะแทรกซ้อนร้ายแรงที่อาจเรียกว่าการสำลัก",
+    "อย่างไรก็ตาม ผู้ป่วยที่รับประทานยาเหล่านี้อาจยังมีอาหารเหลืออยู่ในกระเพาะแม้ว่าจะปฏิบัติตามคำแนะนำในการอดอาหารตามปกติก็ตาม",
+    "คำแนะนำเกี่ยวกับยาเหล่านี้ยังคงมีการพัฒนาต่อไป",
+    "ที่มา: The Dominion Post, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Medications such as Ozempic, Wegovy, Mounjaro and Zepbound have transformed the management of diabetes and obesity.",
+    "As more individuals benefit from these medications, an increasingly important question arises: How should they be managed before and after surgery?",
+    "GLP-1 and related medications work through several mechanisms, including regulating blood sugar, reducing appetite, increasing the feeling of fullness, and slowing stomach emptying.",
+    "While these effects contribute to their effectiveness, delayed stomach emptying presents a particular concern during surgery.",
+    "Traditionally, patients are instructed to stop eating and drinking before anesthesia to minimize the risk of stomach contents entering the lungs, a potentially serious complication known as aspiration.",
+    "However, patients taking these medications may still have food remaining in their stomach despite following routine fasting instructions.",
+    "Recommendations regarding these medications continue to evolve.",
+    "Source: The Dominion Post, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "trisha-paytas-shows-off-80-pound-weight-loss",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTTI0anhfeFFoNThjbk8tYlpUVndONHBXUS1OQ3FDNzZLdVo1RlZkVU1NTXNCRllMMVNTY2Z3a0tYWElId2o1X0l0Ty1LeVB4QzJkN1hXcmdad0U5NFU2a2djQWFBYkV4WnV4RmNvWURDMk5qS0loSnFFdTJjU1pMMDBlQ0JJeFo3Z1dVdXFvQTRBbDFPUDRPUWJUUEYtVjBOVHZ6bnFxalhqZ05RcWdzczdvV2pBNnc2SGl1ckVKQ2ZkaC1aOHoyX0pXdGE5Qm9kaXYzSDFYUC1Zdjh3SXpIQ044Wl8tcEE?oc=5",
+   "title": "Trisha Paytas โชว์การลดน้ำหนัก 80 ปอนด์ด้วยวิดีโอก่อนและหลังจากเวลาของเธอใน GLP-1",
+   "title_en": "Trisha Paytas Shows Off 80 Pound Weight Loss with Before & After Video From Her Time on GLP-1",
+   "key": "Trisha Paytas โชว์การลดน้ำหนัก 80 ปอนด์ด้วยวิดีโอก่อนและหลังจากเวลาของเธอใน GLP-1",
+   "key_en": "Trisha Paytas Shows Off 80 Pound Weight Loss with Before & After Video From Her Time on GLP-1",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "Just Jared เป็นแบรนด์ข่าวบันเทิงชั้นนำที่คอยติดตามข่าวสารของวัฒนธรรมป๊อปและพาดหัวข่าวด่วน",
+    "เป็นเวลากว่า 20 ปีแล้วที่แบรนด์เติบโตอย่างรวดเร็วเนื่องจากมีมุมมองใหม่ๆ ที่จะนำมาสู่โลกแห่งข่าวดาราที่มักจะรุนแรง",
+    "บุคลิกชาวอินเทอร์เน็ตวัย 38 ปีตัดวิดีโอสองรายการเข้าด้วยกันเพื่อแสดงความแตกต่างจากปีที่แล้วจนถึงปัจจุบัน และยังแชร์คำบรรยายเกี่ยวกับการเดินทางของเธอด้วย",
+    "“หนึ่งปีที่แตกต่างกันทำให้… 80 ปอนด์ใน 1 ปีและมันก็ไม่ได้ยากเลย” เธอบรรยายวิดีโอ",
+    "เธอกล่าวต่อว่า “ฉันใช้ [sic] เพื่อดิ้นรนและโมโห/หงุดหงิดมากเมื่อกินส้มโอและไข่เป็นมื้อเย็นทุกคืนและไม่เคยเสียเงินสักปอนด์เลย",
+    "คุณเห็นอาหารอร่อยทั้งหมดที่ฉันกินตอนนี้และน้ำหนักลดลงกว่า 1 ปอนด์ต่อสัปดาห์",
+    "ด้วย glp1 ฉันจะกินจนกว่าร่างกายจะบอกว่าอิ่มแล้ว",
+    "ที่มา: NewsBreak: Local News & Alerts, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Just Jared is a premier entertainment news brand keeping readers on the pulse of pop culture & breaking headlines.",
+    "For over 20 years, the brand has grown rapidly due to the fresh perspective it brings to the often harsh world of celebrity news.",
+    "The 38-year-old Internet personality clipped two videos together to show the difference from one year ago through to today, and also shared a caption about her journey.",
+    "“What a difference a year makes…80 lbs in 1 year and it wasn’t hard at all,” she captioned the video.",
+    "She continued, “I use [sic] to struggle and get so mad/irritable eating grapefruit and eggs for dinner every night and never lose a pound.",
+    "You see all the delicious foods I eat now and have been losing over 1 lb a week.",
+    "With the glp1, I eat til my body tells me I’m full.",
+    "Source: NewsBreak: Local News & Alerts, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "tr": "mt"
+  },
   {
    "id": "china-approves-amivantamab-injections-for-egfr-mutated-lung",
    "kind": "news",
@@ -63,6 +558,8 @@
     "fda"
    ],
    "points": [
+    "เมื่อวันที่ 26 ธันวาคม เพจ Facebook ของไก่ ไพริน ได้เผยแพร่โพสต์ 2 ส่วนในชื่อ \"Best to Soul, a Dangerous Game\" โพสต์ดังกล่าววิเคราะห์ความเสี่ยงทางกฎหมายที่บริษัท ไม้หมอ จำกัด ต้องเผชิญ โดยเบสคำสิงห์ ทำหน้าที่เป็น CEO เรื่องนี้เกิดขึ้นหลังจากทนายเดชายอมรับการท้าทายเพื่อแก้ไขปัญหา Best Kamsing หลังจากถูกแฟนๆ ท้าทายระหว่างการสตรีมแบบสด",
+    "ทนายเดชาโพสต์ข้อความบนเฟซบุ๊ก ฝันว่าปีหน้า คดีเบสคำสิงห์อาจกลายเป็นข่าวใหญ่เพราะหลายฝ่ายที่เกี่ยวข้องติดต่อมา และเหตุการณ์นี้อาจส่งผลกระทบทั้งวงการไลฟ์สด ทนายความเดชายังเน้นย้ำว่าการดำรงชีวิตและการถ่ายทอดสดของทุกคนจะต้องดำเนินการด้วยความซื่อสัตย์ไม่ละเมิดสิทธิของผู้อื่น เคารพลูกค้า และไม่นินทาหรือใส่ร้ายผู้อื่นลับหลัง",
     "เพจกาย ไพรินทร์ วิเคราะห์ความเสี่ยงทางกฎหมาย 3 ด้านของบริษัทไม่ได้โม้ของเบสท์ คำสิงห์ ทั้งใบอนุญาตขายออนไลน์ โฆษณาเกินจริง และยอดขายที่อาจปั่นกระแสwhile สคบ.และอย.จ้องตรวจสอบ",
     "เมื่อวันที่ 26 ธันวาคม เพจเฟซบุ๊ก กาย ไพรินทร์ ได้เผยแพร่โพสต์หัวข้อ เบสท์สู่โซลเกมอันตราย จำนวน 2 ตอนวิเคราะห์ประเด็นความเสี่ยงทางกฎหมายของ บริษัทไม่ได้โม้ จำกัด ซึ่ง เบสท์ คำสิงห์ เป็นซีอีโอ หลัง ทนายเดชา รับคำท้าเตรียมเปิดประเด็นเรื่อง เบสท์ คำสิงห์ ภายหลังถูกแฟนคลับท้าทายกลางการไลฟ์สด",
     "ประเด็นที่สองคือการใช้ถ้อยคำโฆษณาอ้างสรรพคุณสินค้า during ไลฟ์สด ที่อาจกล่าวเกินกว่าที่สำนักงานคณะกรรมการอาหารและยา (อย.) จะอนุมัติ หากพบการกระทำผิด เจ้าของผลิตภัณฑ์และผู้ร่วมไลฟ์สดอาจถูกดำเนินคดี และถ้ากระทำผิดซ้ำ โทษจะรุนแรงขึ้นกว่าเดิม",
@@ -71,19 +568,21 @@
     "ที่มา: Head Topics, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
-    "Page Kai Pirin analyzes three aspects of the company's legal risks. Best Kamsing's claims are not exaggerated, including online sales licenses, exaggerated advertising, and potentially inflated sales figures, while the Office of the Consumer Protection Board (OCPB) and the Food and Drug Administration (FDA) are closely monitoring the situation.",
     "On December 26, the Facebook page of Kai Pairin published a two-part post titled \"Best to Soul, a Dangerous Game.\" The post analyzed the legal risks faced by Mai Moe Co., Ltd., where Best Kamsing serves as CEO. This followed lawyer Decha accepting a challenge to address the issue of Best Kamsing after being challenged by fans during a live stream.",
-    "The second issue concerns the use of advertising language to claim product benefits during live streams, which may exceed what the Food and Drug Administration (FDA) would approve. If an offense is found, the product owner and the livestream participants may be prosecuted, and if the offense is repeated, the penalties will be more severe than before.",
-    "The third issue is to verify whether the reported sales figures of 45 million baht and 32 million baht represent genuine purchases and payments. If these figures are accurate, it is a commendable achievement. However, if the figures were generated by creating orders to inflate the numbers, subsequently canceling those orders, and then using these inflated figures in advertising to mislead consumers, it could be considered as deceiving the public.",
     "Lawyer Decha posted a message on Facebook stating that he dreamed that next year, the case of Best Kamsing might become big news because many parties involved have contacted him, and this incident could have repercussions throughout the live streaming industry. Lawyer Decha also emphasized that everyone's livelihood and live streaming activities must be conducted with integrity, without infringing on the rights of others, respecting clients, and refraining from gossiping or slandering others behind their backs.",
+    "Page Guy Phairin analyzes legal risks in 3 areas. The company does not boast of Best Khamsing, including online sales licenses. Exaggerated advertising and sales that may spin trends while The Office of the Consumer Protection Board and the FDA are investigating.",
+    "On December 26, Guy Pairin's Facebook page published a post titled Best to Soul, a dangerous game, 2 episodes analyzing legal risks of The company is not boasting Co., Ltd., of which Best Khamsing is the CEO after Lawyer Decha accepted the challenge to prepare to open the issue of Best Khamsing after being challenged by a fan in the middle of a live broadcast.",
+    "The second issue is the use of advertising words claiming product properties during live broadcasts that may say more than the Food and Drug Administration (FDA) will approve if wrongdoing is found. Product owners and live broadcast participants may be prosecuted. and if repeated offenses The punishment will be more severe than before.",
+    "The third issue is to check whether the stated sales amounts of 45 million baht and 32 million baht were actually purchases and payments or not. If it is truly outstanding, it is considered a proud achievement. But if it is creating an order to create a trend and then subsequently cancel the order. and use numbers in advertisements to the point of misunderstanding consumers It may be considered to be deceptive to the public.",
+    "Lawyer Decha posted a message via Facebook stating that He dreams that next year it will be about Best. Khamsingh may become big news. Because many people involved have contacted us. And this 事件 might shake up the whole live broadcast industry. Lawyer Decha also emphasized that Making a living and broadcasting live must be done with honesty. Do not violate the rights of others Honor customers and do not gossip or slander others behind their backs",
     "Source: Head Topics, 2026-12-26. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
-   "detail_try": "2026-12-26",
    "tv": 2,
    "head_lang": "th",
    "tr": "mt",
-   "src_lang": "th"
+   "src_lang": "th",
+   "detail_try": "2026-12-26"
   },
   {
    "id": "don-t-be-fooled-the-fda-warns-that",
@@ -103,16 +602,94 @@
     "fda"
    ],
    "points": [
-    "อย.เตือน ผลิตภัณฑ์ฉลากระบุ “SATTOCHI สารสกัดจากบอระเพ็ด” อ้างช่วยลดน้ำตาลในเลือด ลดความเสี่ยงภาวะแทรกซ้อนของโรคเบาหวาน” อย. ตรวจสอบแล้ว ” เป็นข้อความ โฆษณาคุณประโยชน์ คุณภาพของอาหารโดย ไม่ได้รับอนุญาต และแสดงข้อมูลอันเป็นเท็จหรือหลอกลวงให้เกิดความหลงเชื่อโดยไม่ สมควร",
-    "เตือนประชาชนอย่าหลงเชื่อ #oryor #FDAthai #FDAnews #อย #ผลิตภัณฑ์เสริมอาหาร #โฆษณาไม่ได้รับอนุญาต #SATTOCHI #สารสกัดจากบอระเพ็ด #ลดน้ำตาลในเลือด #ลดความเสี่ยงภาวะแทรกซ้อน #โรคเบาหวาน #ข้อมูลอันเป็นเท็จ #ลดอาการตาพร่า #ตามัว",
-    "พร้อมรับข่าวสารน่ารู้ สาระความรู้เกี่ยวกับผลิตภัณฑ์สุขภาพอัพเดททุกวัน “FDATHAI เพจ อย.ไทย เพื่อคนไทย” สามารถติดตามข้อมูลข่าวสารดี ๆ ต่อได้ที่ https://oryor.com/media/newsUpdate/media_news/2474",
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
     "ที่มา: มติชนออนไลน์, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
-    "The FDA warns about products labeled \"SATTOCHI Hedyotis corymbosa extract\" that claim to help lower blood sugar and reduce the risk of diabetes complications. The FDA has verified that this is an unauthorized advertisement claiming the benefits and quality of the food and presents false or misleading information to induce unwarranted belief.",
-    "Warning to the public not to be deceived #oryor #FDAthai #FDAnews #FDA #DietarySupplements #UnauthorizedAdvertising #SATTOCHI #TinosporaCoriaceaExtract #LowerBloodSugar #ReduceRiskofComplications #Diabetes #FalseInformation #ReduceBlurredVision #VisionImpairment",
-    "Get ready to receive informative news and updates on health products daily. \"FDATHAI - The Thai FDA Page for Thai People\" You can continue to follow useful information at https://oryor.com/media/newsUpdate/media_news/2474",
+    "Short item: the source gives only the headline here. Open the original to read the story.",
     "Source: มติชนออนไลน์, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "tv": 2,
+   "head_lang": "th",
+   "tr": "mt",
+   "src_lang": "th",
+   "detail_try": "2026-12-26"
+  },
+  {
+   "id": "expedite-the-drug-registration-process-and-process-pending",
+   "kind": "news",
+   "date": "2026-12-25",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeEtFV0lYRWQ5SGRzanBJZ3Q0c0ozRGliM3ZiSklTTXhnVU0zZ1JTbi1TTWNpREl0VjVjY21GbmJzWG1RSW9rSndjcVZFZVV0eThZQ3FWcDNYLVZ3RjBYVVRnSGVaVXpmNjFSaHYxRUdRd2R4WEt2NUZqOS0tVUNPR19B?oc=5",
+   "title": "เร่งรัดกระบวนการขึ้นทะเบียนยาและดำเนินการกับคำขอที่ค้างอยู่",
+   "title_en": "Expedite the drug registration process and process pending applications.",
+   "key": "เร่งรัดกระบวนการขึ้นทะเบียนยาและดำเนินการกับคำขอที่ค้างอยู่",
+   "key_en": "Expedite the drug registration process and process pending applications.",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "กระทรวงสาธารณสุขคาดการณ์ว่า ในปี 2026 มูลค่าของยาที่ผลิตในประเทศจะสูงถึง 3.8 พันล้านดอลลาร์สหรัฐ โดยมีมูลค่าการส่งออกประมาณ 320 ล้านดอลลาร์สหรัฐ จำนวนคำแนะนำทางธุรกิจลดลงจาก 331 รายการในปี 2024 เหลือ 130 รายการในปี 2026 ซึ่งแสดงให้เห็นถึงการเปลี่ยนแปลงในเชิงบวกของการปฏิรูปสถาบันและสภาพแวดล้อมทางธุรกิจ",
+    "ตามข้อมูลจากสำนักงานคณะกรรมการอาหารและยาแห่งเวียดนาม ( กระทรวงสาธารณสุข ) ในปี 2026 ทางหน่วยงานจะดำเนินการทบทวนและออกรายชื่อยาอย่างจริงจัง ในมติที่ 1057/QD-QLD ของสำนักงานคณะกรรมการอาหารและยาแห่งเวียดนาม (กระทรวงสาธารณสุข) ที่ออกเมื่อเดือนธันวาคม 2026 ได้มีการออกรายชื่อยาที่ผลิตในประเทศจำนวน 634 รายการ ที่ได้รับใบอนุญาตให้จำหน่ายในเวียดนาม ซึ่งเป็นรายชื่อยาครั้งที่ 222 แล้ว",
+    "ในจำนวนนี้ ยาที่ผลิตในประเทศ 633 ประเภท ได้รับอนุญาตให้จำหน่ายในเวียดนามเป็นเวลา 5 ปี และยาอีก 1 ประเภท มีอายุการอนุญาต 3 ปี",
+    "กระทรวงสาธารณสุขระบุว่า ณ สิ้นเดือนพฤศจิกายน พ.ศ.",
+    "2569 มีการประมูลจัดซื้อยาสำเร็จแล้ว 268 รายการ และเจรจาต่อรองราคายาได้สำเร็จ 65 รายการ และวัคซีน 1 รายการ มูลค่ารวมของการประมูลที่ประสบความสำเร็จตลอดทั้งปี พ.ศ.",
+    "2569 ส่งผลให้ประหยัดงบประมาณได้เกือบ 4,000 พันล้านดอง เมื่อเทียบกับราคาที่วางแผนไว้",
+    "ที่มา: Vietnam.vn, 25 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The Ministry of Public Health estimates that by 2026, the value of drugs produced in the country will reach US$3.8 billion. With an export value of approximately 320 million US dollars. The number of business recommendations decreased from 331 in 2024 to 130 in 2026, demonstrating the positive changes in institutional reform and the business environment.",
+    "According to information from the Vietnam Food and Drug Administration (Ministry of Health), in 2026 the agency will seriously review and issue a list of medicines in the Vietnam Food and Drug Administration's Resolution 1057/QD-QLD. (Ministry of Health) issued in December 2026 issued a list of 634 domestically produced medicines licensed for sale in Vietnam. This is the 222nd time on the drug list.",
+    "Of these, 633 types of domestically produced drugs are allowed to be sold in Vietnam for five years, and one type of drug has a three-year authorization.",
+    "The Ministry of Public Health stated that at the end of November 2018",
+    "In 2026, 268 drug procurement auctions were completed, and prices were successfully negotiated for 65 drugs and 1 vaccine. Total value of successful auctions throughout 2026.",
+    "2026, resulting in budget savings of nearly VND 4,000 billion compared to the planned price.",
+    "Source: Vietnam.vn, 2026-12-25. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-26",
+   "tv": 2,
+   "head_lang": "th",
+   "tr": "mt",
+   "src_lang": "th"
+  },
+  {
+   "id": "the-ministry-of-public-health-has-been-asked",
+   "kind": "news",
+   "date": "2026-12-25",
+   "added": "2026-12-26",
+   "added_time": "16:00",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVA3aE4zcGFoSk1FNWM5LTdFY05wejMxWWJGdVVfQmdsRkdXZmdIWUh4c09vYWNyZlJ2NVZaOUVEX29GVXRWQnBLTUc1eVVNcTFUcGtoRHh0ZHlJS1VaTWRQenNxQUhZQmloN055X0VyTlNuU09lT3ZCdGh5TWJ1Nk04SFo4dmZNTWtETjE2RTNOMDZmdm11VmZCVlg4am5VMGJfY0ZkQQ?oc=5",
+   "title": "กระทรวงสาธารณสุขขอให้ดูแลเรื่องการจัดหายาและควบคุมราคายาในช่วงวันหยุดตรุษจีนปี 2027",
+   "title_en": "The Ministry of Public Health has been asked to take care of drug procurement and drug price control during the 2027 Chinese New Year holiday.",
+   "key": "กระทรวงสาธารณสุขขอให้ดูแลเรื่องการจัดหายาและควบคุมราคายาในช่วงวันหยุดตรุษจีนปี 2027",
+   "key_en": "The Ministry of Public Health has been asked to take care of drug procurement and drug price control during the 2027 Chinese New Year holiday.",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "เมื่อวันที่ 25 ธันวาคม ข้อมูลจากกรมบริหารยา ( กระทรวงสาธารณสุข ) ระบุว่า หน่วยงานได้ออกเอกสารขอให้ท้องถิ่น สถานพยาบาล และหน่วยงานผลิตและจำหน่ายยา ดำเนินการตามแนวทางแก้ไขเพื่อให้มั่นใจได้ว่ามีการจัดหายาอย่างเพียงพอ เสริมสร้างการบริหารจัดการราคา และปรับปรุงคุณภาพยาในช่วงวันหยุดตรุษจีนปีแพะ 2027",
+    "ดังนั้น กรม อนามัย ในระดับจังหวัดและเมืองจึงมีหน้าที่รับผิดชอบในการสั่งการให้หน่วยงานในสังกัดประเมินความต้องการในการรักษา ระดับสินค้าคงคลัง และกำหนดศักยภาพของผู้จำหน่าย เพื่อวางแผนการจัดซื้อและสำรองยา ก่อน ระหว่าง และหลังเทศกาลตรุษจีน หน่วยงานท้องถิ่นควรให้ความสำคัญกับการจัดหายาสำหรับการดูแลฉุกเฉิน การล้างพิษ การให้สารน้ำทางหลอดเลือด การรักษาโรคเรื้อรัง การจัดการกับอาหารเป็นพิษ และการป้องกันและควบคุมโรคระบาดในฤดูหนาวและฤดูใบไม้ผลิ เช่น ไข้หวัดใหญ่ หัด ไข้เลือดออก และโรค มือ เท้า ปาก",
+    "กรมควบคุมและป้องกันโรคได้ขอให้หน่วยงานท้องถิ่นจัดตั้งเครือข่ายร้านขายยาเพื่อให้บริการประชาชนในช่วงวันหยุดยาวตั้งแต่วันที่ 4 ถึง 10 กุมภาพันธ์ พ.ศ.",
+    "2560 รวมถึงร้านขายยาที่เปิดให้บริการตลอด 24 ชั่วโมง ข้อมูลที่อยู่และหมายเลขโทรศัพท์ของร้านขายยาเหล่านี้จะต้องเปิดเผยต่อสาธารณะเพื่อให้ประชาชนเข้าถึงได้ง่าย",
+    "นอกจากการดูแลเรื่องการจัดหาแล้ว สำนักงานคณะกรรมการอาหารและยาของเวียดนามยังกำหนดให้หน่วยงานท้องถิ่นติดตามความเคลื่อนไหวในตลาดเวชภัณฑ์อย่างใกล้ชิด ตรวจสอบการประกาศราคาและการขึ้นราคา ประกาศราคาขายส่งที่คาดการณ์ไว้ และบังคับใช้กฎระเบียบเกี่ยวกับการกำหนดราคาขายปลีกในสถานพยาบาล การกระทำใดๆ ที่ฉวยโอกาสจากความต้องการของผู้บริโภคที่เพิ่มขึ้นในช่วงเทศกาลตรุษจีนหรือช่วงที่มีการระบาดของโรค เพื่อกักตุน สะสม หรือขึ้นราคายาอย่างไม่สมเหตุสมผล จะต้องถูกตรวจจับและลงโทษอย่างหนัก",
+    "สำนักงานคณะกรรมการอาหารและยาแห่งเวียดนามขอให้สมาคมเภสัชกรรมเวียดนาม สมาคมธุรกิจเภสัชกรรมเวียดนาม และบริษัทเภสัชกรรมเวียดนาม เผยแพร่และกระตุ้นให้หน่วยงานสมาชิกปฏิบัติตามข้อกำหนดข้างต้นอย่างเคร่งครัด ในกรณีที่อาจเกิดการขาดแคลนยา การหยุดชะงักของอุปทาน หรือความผันผวนของราคายาที่ผิดปกติ หน่วยงานเหล่านั้นต้องรายงานต่อหน่วยงานกำกับดูแลโดยทันที เพื่อการประสานงานในการแก้ไขปัญหา และเพื่อให้มั่นใจได้ว่าประชาชนจะได้รับสิทธิและได้รับการดูแลสุขภาพอย่างเพียงพอ",
+    "ที่มา: Vietnam.vn, 25 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "On December 25, information from the Department of Drug Administration (Ministry of Public Health) stated that the agency had issued a document requesting localities, medical facilities, and drug production and distribution agencies. Implement corrective actions to ensure adequate supply of medicines. Strengthen price management and improve medicine quality during the 2027 Chinese New Year holiday of the Year of the Goat.",
+    "Therefore, the provincial and city health departments are responsible for instructing their subordinate agencies to assess treatment needs. Inventory level and determine the potential of distributors To plan the purchasing and stocking of medicines before, during and after the Chinese New Year Festival. Local authorities should prioritize the provision of medicines for emergency care, detoxification, intravenous fluids. treatment of chronic diseases Dealing with food poisoning and prevention and control of epidemics in winter and spring, such as influenza, measles, dengue fever, and hand, foot, and mouth disease.",
+    "The Department of Disease Control and Prevention has asked local authorities to set up drugstore networks to serve the public during the long holiday from February 4 to 10.",
+    "2017 includes pharmacies that are open 24 hours a day. The addresses and telephone numbers of these pharmacies must be made public for easy access by the public.",
+    "In addition to taking care of procurement Vietnam's Food and Drug Administration also requires local authorities to closely monitor movements in the pharmaceutical market. Check out price announcements and price increases. Announcement of projected wholesale prices and enforce regulations regarding retail price setting in health care facilities. Any action that takes advantage of increased consumer demand during the Chinese New Year or epidemics to hoard, accumulate, or unreasonably increase drug prices. must be detected and severely punished",
+    "The Vietnam Food and Drug Administration requests that the Vietnam Pharmaceutical Association Vietnam Pharmaceutical Business Association and Vietnamese pharmaceutical companies Publish and encourage member agencies to strictly comply with the above requirements. In the event that there may be a shortage of medicines supply disruptions or unusual fluctuations in drug prices Those entities must report to regulatory authorities immediately. for coordination in solving problems and to ensure that people will receive their rights and receive adequate health care.",
+    "Source: Vietnam.vn, 2026-12-25. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
    "detail_try": "2026-12-26",
@@ -24137,5 +24714,5 @@
    "auto": true
   }
  ],
- "updated_time": "07:00"
+ "updated_time": "16:00"
 }
