@@ -1,7 +1,44 @@
 {
  "note": "Items older than 30 days (kept up to 45 days; dc/probio/patent up to 180, thaideal up to 365). Loaded by index.html after data.json.",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
+  {
+   "id": "amt130-huntington-priority-review",
+   "kind": "news",
+   "date": "2026-11-25",
+   "added": "2026-12-10",
+   "added_time": "07:00",
+   "source": "CGTLive",
+   "url": "https://www.cgtlive.com/view/fda-grants-priority-review-to-huntington-disease-gene-therapy-bla",
+   "title": "FDA รับพิจารณาแบบเร่งด่วนยีนบำบัด AMT-130 ของ uniQure สำหรับโรคฮันติงตัน",
+   "title_en": "FDA grants Priority Review to uniQure's Huntington gene therapy AMT-130",
+   "key": "FDA กำหนด PDUFA 1 พ.ค. 2027 สำหรับ AMT-130 ที่ชะลอ cUHDRS ได้ 75% ใน 36 เดือน",
+   "key_en": "FDA set a May 1, 2027 PDUFA for AMT-130, which slowed cUHDRS decline by 75% at 36 months",
+   "tags": [
+    "cgt",
+    "fda",
+    "reg",
+    "neuro"
+   ],
+   "points": [
+    "FDA รับ BLA ของ AMT-130 (ifezuntirgene inilparvovec) ผ่านเส้นทาง accelerated approval พร้อม Priority Review",
+    "วันตัดสิน PDUFA คือ 1 พ.ค. 2027 และ FDA มีแผนจัดประชุมที่ปรึกษา (ยังไม่กำหนดวัน)",
+    "ใช้แพลตฟอร์ม miQURE ส่ง microRNA ลดยีน huntingtin ฉีดครั้งเดียวเข้าสไตรเอตัมด้วยการผ่าตัดนำทางด้วย MRI",
+    "ข้อมูล 36 เดือนกลุ่มขนาดสูง: ชะลอ cUHDRS 75% เทียบกลุ่มควบคุมภายนอก (P=.003) และ TFC ต่าง 60%",
+    "CSF NfL เฉลี่ยต่ำกว่าค่าเริ่มต้น 8.2% ที่ 36 เดือน",
+    "FDA เคยกลับลำ (พ.ย. 2025) ว่าข้อมูลไม่พอ ก่อนยืนยัน (มิ.ย. 2026) ว่าใช้ข้อมูล 36 เดือนยื่นได้",
+    "การทดลองยืนยันราว 200 คน สุ่ม 2:1 เทียบการรักษามาตรฐาน endpoint หลักคือ TFC ที่ 36 เดือน"
+   ],
+   "points_en": [
+    "FDA accepted the BLA for AMT-130 (ifezuntirgene inilparvovec) under accelerated approval with Priority Review",
+    "The PDUFA date is May 1, 2027; an advisory committee is tentatively planned (no date)",
+    "uniQure's miQURE platform delivers a huntingtin-lowering microRNA in a one-time MRI-guided injection into the striatum",
+    "36-month high-dose data: 75% slowing on cUHDRS vs external control (P=.003) and a 60% TFC difference",
+    "Mean CSF NfL was 8.2% below baseline at 36 months",
+    "FDA reversed itself in Nov 2025, then confirmed in June 2026 that 36-month data could support a BLA",
+    "A ~200-patient confirmatory trial randomizes 2:1 vs standard of care with TFC at 36 months as primary endpoint"
+   ]
+  },
   {
    "id": "amgen-abp206-opdivo-settlement",
    "kind": "news",
