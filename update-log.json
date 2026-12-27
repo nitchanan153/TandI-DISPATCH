@@ -1,12 +1,11 @@
 {
- "run": "2026-12-27T09:32:28+07:00",
- "slot": "07:00",
- "since": "2026-12-26T04:00+07:00",
+ "run": "2026-12-27T22:19:23+07:00",
+ "slot": "16:00",
+ "since": "2026-12-26T19:00+07:00",
  "feeds": {
   "FDA": {
-   "ok": true,
-   "entries": 20,
-   "kept": 0
+   "ok": false,
+   "error": "HTTP Error 401: Unauthorized"
   },
   "EMA": {
    "ok": true,
@@ -35,13 +34,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 11,
+   "entries": 10,
    "kept": 0
   },
   "Google News: oncology": {
    "ok": true,
-   "entries": 70,
-   "kept": 8
+   "entries": 46,
+   "kept": 7
   },
   "Google News: CGT": {
    "ok": true,
@@ -51,7 +50,7 @@
   "Google News: manufacturing": {
    "ok": true,
    "entries": 3,
-   "kept": 1
+   "kept": 2
   },
   "Nature": {
    "ok": false,
@@ -92,58 +91,58 @@
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 11,
+   "entries": 5,
    "kept": 0
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 2,
-   "kept": 0
+   "entries": 3,
+   "kept": 1
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 1,
-   "kept": 1
+   "entries": 2,
+   "kept": 2
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 32,
-   "kept": 11
+   "entries": 23,
+   "kept": 10
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 25
+   "kept": 34
   },
   "Google News: AI drug discovery": {
    "ok": true,
-   "entries": 9,
-   "kept": 1
+   "entries": 4,
+   "kept": 0
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 40,
-   "kept": 5
+   "entries": 26,
+   "kept": 6
   },
   "Google News: neuro": {
    "ok": true,
-   "entries": 62,
-   "kept": 11
+   "entries": 56,
+   "kept": 14
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 24,
-   "kept": 6
+   "entries": 23,
+   "kept": 3
   },
   "Google News: Thai pharma": {
    "ok": true,
-   "entries": 1,
+   "entries": 0,
    "kept": 0
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 17,
-   "kept": 1
+   "entries": 8,
+   "kept": 2
   },
   "PharmaTimes": {
    "ok": true,
@@ -162,7 +161,7 @@
   },
   "Google News: European Pharmaceutical Review": {
    "ok": true,
-   "entries": 3,
+   "entries": 1,
    "kept": 0
   },
   "Google News: BioCentury China": {
@@ -172,27 +171,27 @@
   },
   "Google News: PharmaShots": {
    "ok": true,
-   "entries": 11,
+   "entries": 0,
    "kept": 0
   },
   "Google News: Yicai Global": {
    "ok": true,
-   "entries": 3,
+   "entries": 1,
    "kept": 0
   },
   "Google News: NMPA / CDE": {
    "ok": true,
-   "entries": 5,
-   "kept": 1
+   "entries": 7,
+   "kept": 0
   },
   "Google News: Nikkei Asia": {
    "ok": true,
-   "entries": 4,
+   "entries": 1,
    "kept": 0
   },
   "Google News: PMDA": {
    "ok": true,
-   "entries": 8,
+   "entries": 9,
    "kept": 0
   },
   "Korea Biomedical Review": {
@@ -202,23 +201,23 @@
   },
   "Google News: BioSpectrum Asia": {
    "ok": true,
-   "entries": 6,
+   "entries": 0,
    "kept": 0
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 72,
-   "kept": 2
+   "entries": 60,
+   "kept": 0
   },
   "Google News: Express Pharma": {
    "ok": true,
-   "entries": 12,
+   "entries": 9,
    "kept": 0
   },
   "Google News: Thai FDA": {
    "ok": true,
-   "entries": 36,
-   "kept": 3
+   "entries": 40,
+   "kept": 0
   },
   "Google News: NSTDA / BIOTEC": {
    "ok": true,
@@ -227,7 +226,7 @@
   },
   "Google News: Prachachat health": {
    "ok": true,
-   "entries": 43,
+   "entries": 70,
    "kept": 0
   },
   "Google News: Thai deals probiotic": {
@@ -247,33 +246,33 @@
   },
   "Google News: Thai deals (English)": {
    "ok": true,
-   "entries": 4,
+   "entries": 3,
    "kept": 0
   },
   "Google News: GlobeNewswire": {
    "ok": true,
    "entries": 100,
-   "kept": 0
+   "kept": 1
   },
   "Google News: Business Wire": {
    "ok": true,
-   "entries": 18,
+   "entries": 6,
    "kept": 0
   },
   "medRxiv: oncology": {
    "ok": true,
    "entries": 30,
-   "kept": 9
+   "kept": 5
   },
   "bioRxiv: immunology": {
    "ok": true,
    "entries": 30,
-   "kept": 14
+   "kept": 8
   },
   "bioRxiv: cancer biology": {
    "ok": true,
    "entries": 30,
-   "kept": 16
+   "kept": 9
   },
   "PubMed: car-t": {
    "ok": true,
@@ -302,8 +301,8 @@
   },
   "PubMed: gut and immunity": {
    "ok": true,
-   "entries": 5,
-   "kept": 5
+   "entries": 3,
+   "kept": 3
   },
   "PubMed: ageing and immunity": {
    "ok": true,
@@ -312,8 +311,8 @@
   },
   "PubMed: protein and immune engineering": {
    "ok": true,
-   "entries": 2,
-   "kept": 2
+   "entries": 1,
+   "kept": 1
   },
   "ClinicalTrials.gov: car-t": {
    "ok": true,
@@ -327,33 +326,35 @@
   }
  },
  "science": 0,
- "regions": {},
+ "regions": {
+  "cn": 1
+ },
  "backfilled": 0,
  "thin_left": 0,
  "thai_source_fixed": 0,
  "repaired": 0,
  "repair_left": 0,
  "translator": "machine",
- "candidates": 131,
+ "candidates": 118,
  "added": 16,
- "translation_failures": 0,
+ "translation_failures": 6,
  "new_ids": [
-  "elacestrant-targets-er-positive-uterine-sarcomas-in-phase",
-  "dietrich-highlights-improved-targeting-and-biomarkers-in-lung",
-  "taiwan-reviews-five-weight-loss-drug-ingredients-over",
-  "exploratory-hiv-analysis-finds-later-bacterial-acquisition-in",
-  "bowel-cancer-the-normal-symptom-hiding-monique-s",
-  "gmp-ai-in-2026-the-rulebook-started-to",
-  "glp-1s-linked-to-fewer-heart-failure-events",
-  "rare-chest-cancer-drug-hlx43-wins-fda-breakthrough",
-  "can-food-boost-glp-1-naturally-what-works",
-  "uk-patients-with-iih-describe-glp-1-benefits",
-  "d-az-canel-leverages-new-drug-announcement-to",
-  "68-deaths-reported-among-glp-1-users-with",
-  "crisps-shrug-off-glp-1-fears-as-shoppers",
-  "alzheimer-s-drug-slows-decline-in-subgroup",
-  "executive-insights-prolactin-beyond-hair-loss-from-acne",
-  "the-next-weight-loss-shot-is-two-drugs"
+  "the-2026-apac-biopharma-glossary-40-terms-everyone",
+  "glioblastoma-review-maps-immune-niches-across-shifting-tumor",
+  "managing-immune-related-adverse-events-in-advanced-cutaneous",
+  "the-top-leukemia-news-of-2026",
+  "jordan-enacts-updated-regulations-for-biosimilar-drug-registration",
+  "kentwood-teen-first-to-get-car-t-cell",
+  "the-future-of-glp-1s-and-fda-inspections",
+  "omantel-and-dyna-ai-sign-strategic-partnership-to",
+  "litifilimab-in-cutaneous-lupus-what-amethyst-could-change",
+  "new-study-this-change-in-behavior-may-be",
+  "us-measles-cases-pass-9-200-as-vaccination",
+  "cancer-treatments-leapt-forward-in-2026",
+  "glp-1s-are-changing-americans-eating-habits",
+  "cuban-state-newspaper-reports-registration-of-alzheimer-s",
+  "stanford-researchers-found-a-peptide-that-helped-mice",
+  "drinking-on-ozempic-or-wegovy-here-s-why"
  ],
  "removed_off_topic": []
 }

@@ -1,7 +1,529 @@
 {
  "updated": "2026-12-27",
- "next_update": "2026-12-27",
+ "next_update": "2026-12-28",
  "items": [
+  {
+   "id": "the-2026-apac-biopharma-glossary-40-terms-everyone",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "BioPharma APAC",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSS0xYnRiQnN5TVVrVnM4aVlVYkxiOGhIaTRTSUJFS09EOVVNZ2V0Qk1pWlZsUGhxaXU1VXAtZlZnR1IxZjZKTzlFQy1uZWFWRDBpbUFkeEdLRDdmUDNvR3UxX1dvRXZVLUl6bE5CSHh1Q2lYNmVlV1hRWlZSVnZuUk5MMmpEN1lFN3plbDBocy1ybTdqWG40Ukx1NzYzR1NXdlVqVTBZUGUtVm0tcnR3OEZwNlVEQWNYRjFQZ2xtZEk?oc=5",
+   "title": "The 2026 APAC Biopharma Glossary: 40 Terms Everyone Used This Year, Explained",
+   "title_en": "The 2026 APAC Biopharma Glossary: 40 Terms Everyone Used This Year, Explained",
+   "key": "The 2026 APAC Biopharma Glossary: 40 Terms Everyone Used This Year, Explained",
+   "key_en": "The 2026 APAC Biopharma Glossary: 40 Terms Everyone Used This Year, Explained",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "Each entry gives a short definition, one line on why the term mattered this year, and the BioPharma APAC story to read next.",
+    "Facts were checked to 27 December 2026.",
+    "An antibody-drug conjugate is a cancer medicine that joins an antibody to a cell-killing drug through a chemical linker.",
+    "The antibody finds a target on the tumour cell, and the linker releases the drug there, so that more of it reaches the cancer and less reaches healthy tissue.",
+    "In 2026: By 4 November, 21 ADCs of Asia-Pacific origin were in Phase 3 or registrational trials.",
+    "Read: APAC Antibody-Drug Conjugates Past Phase 2, and Who Owns Them Now",
+    "Annex III is the attachment to US Proclamation 11020 naming the drugmakers whose patented medicines faced the Section 232 tariff first.",
+    "ที่มา: BioPharma APAC, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Each entry gives a short definition, one line on why the term mattered this year, and the BioPharma APAC story to read next.",
+    "Facts were checked to 27 December 2026.",
+    "An antibody-drug conjugate is a cancer medicine that joins an antibody to a cell-killing drug through a chemical linker.",
+    "The antibody finds a target on the tumour cell, and the linker releases the drug there, so that more of it reaches the cancer and less reaches healthy tissue.",
+    "In 2026: By 4 November, 21 ADCs of Asia-Pacific origin were in Phase 3 or registrational trials.",
+    "Read: APAC Antibody-Drug Conjugates Past Phase 2, and Who Owns Them Now",
+    "Annex III is the attachment to US Proclamation 11020 naming the drugmakers whose patented medicines faced the Section 232 tariff first.",
+    "Source: BioPharma APAC, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "glioblastoma-review-maps-immune-niches-across-shifting-tumor",
+   "kind": "paper",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcnZnNWRrbG9jTmZpZmNFaWtSNVdpcDJBamF3enpJQl9YYV9NX3FvUDJGdnVtMXpoUVZNNmowcmRHTUdoYWlJeDZPc3ZPa0dOOHRoMkNra3RucjNtWmRaOE1BXzlfVXY2OXFvQTFVeEdTSTZ2YXpqaTV4UnpGYmwtaVRQWklXNEM2UDJYNVJnY21EYzJFQjVsRjZLd3JmZw?oc=5",
+   "title": "Glioblastoma Review Maps Immune Niches Across Shifting Tumor Cell States",
+   "title_en": "Glioblastoma Review Maps Immune Niches Across Shifting Tumor Cell States",
+   "key": "Glioblastoma Review Maps Immune Niches Across Shifting Tumor Cell States",
+   "key_en": "Glioblastoma Review Maps Immune Niches Across Shifting Tumor Cell States",
+   "tags": [
+    "dc",
+    "onc"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Bioengineer.org, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Bioengineer.org, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "managing-immune-related-adverse-events-in-advanced-cutaneous",
+   "kind": "paper",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "CancerNetwork",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQWxZT0lTZENhVnhEMDdFb09qNFlDWVk1aHRoR1ZZamhiWmVjT3ZORWlZZExYOXhrcjM0WG1aSEhpVHItTGtFVWIyQi1lc1dQZXU5TktaanM3MnF0cFJBQXJuamVscTIwbDhXTTR5UDl2d1lIS09xTFlYc2FDZXVUMEVySGlmcTQ3YWFDeTE3bTVCRjVDZi1qUm01ci1kVkZPeE9LUTA3dEF1YWlhMzlxd09UTjVJRUVJVGFn?oc=5",
+   "title": "Managing Immune-Related Adverse Events in Advanced Cutaneous Squamous Cell Carcinoma",
+   "title_en": "Managing Immune-Related Adverse Events in Advanced Cutaneous Squamous Cell Carcinoma",
+   "key": "Managing Immune-Related Adverse Events in Advanced Cutaneous Squamous Cell Carcinoma",
+   "key_en": "Managing Immune-Related Adverse Events in Advanced Cutaneous Squamous Cell Carcinoma",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: CancerNetwork, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: CancerNetwork, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "the-top-leukemia-news-of-2026",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "Targeted Oncology",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSVpkWno0Nk1ld0NYSmdCUnhLbldHX3hrRXNUUEV5SFNuY2otVVRWaGx0bUZ5YzQtdEVuWDFBaktCMmp2T2VxOV9LZDJXUWtNdXNxS3NwWWRQc0pwdHZyOWY1dXNJZw?oc=5",
+   "title": "The Top Leukemia News of 2026",
+   "title_en": "The Top Leukemia News of 2026",
+   "key": "The Top Leukemia News of 2026",
+   "key_en": "The Top Leukemia News of 2026",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Targeted Oncology, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Targeted Oncology, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "jordan-enacts-updated-regulations-for-biosimilar-drug-registration",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "وكالة الانباء الاردنية",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNU9sUHNKWUM3dTJzNWkzUFJ3WTJwdUpRS0dkRTVpTXRTZzNuRFcxZ2FMTnpoc2RTYU0ta3BEZFNUc0JvQUk0MDhteHNieWpiN0tVMFdmYzBYNHptSXVRRFVIX3ZBbElXb2pFQ29qTkFVYnZFRk5XZE9YR01vMDNnckxyM3E5aW9qQS1RUzNwY1hHWVZfaEFKQ2VmRGVHbXlqUTFLX0g5eWtPSkZBaV9hT0o0WQ?oc=5",
+   "title": "Jordan enacts updated regulations for biosimilar drug registration",
+   "title_en": "Jordan enacts updated regulations for biosimilar drug registration",
+   "key": "Jordan enacts updated regulations for biosimilar drug registration",
+   "key_en": "Jordan enacts updated regulations for biosimilar drug registration",
+   "tags": [
+    "biosim",
+    "lifesci"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: وكالة الانباء الاردنية, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: وكالة الانباء الاردنية, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "kentwood-teen-first-to-get-car-t-cell",
+   "kind": "paper",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "Hoodline",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3NTN3A1akJWY0dhTVhmcXh6dHF5U3RIWDBuQ0xTUkFSMFRoYjFseWkxWG5hbzBlQTVLMUdCY09Ed3lHbFZ6QTRRUzhQVm9ad3JmMFpJUHFVRzR5X2hlNDZqeDVFRUptVjdsY0Q4Z1hJMGJvNkY0Y2JuRmI5bExrVVplaXhHeXhGRm1XTkF6YkRhTEg4Zm1HSFVxMVhVS3kzZnZKT21qQkh6eXBxTVBkZQ?oc=5",
+   "title": "Kentwood Teen First to Get CAR T-Cell Lupus Therapy in LA",
+   "title_en": "Kentwood Teen First to Get CAR T-Cell Lupus Therapy in LA",
+   "key": "Kentwood Teen First to Get CAR T-Cell Lupus Therapy in LA",
+   "key_en": "Kentwood Teen First to Get CAR T-Cell Lupus Therapy in LA",
+   "tags": [
+    "car-t",
+    "cgt",
+    "autoimmune"
+   ],
+   "points": [
+    "The Kentwood native, now 18, had lupus that remained active despite standard treatments.",
+    "Her experience offers a view of how the experimental approach is being tested—and how much remains uncertain.",
+    "NOLA.com and Manning Family Children’s report that she received the infusion in September 2026.",
+    "The hospital, formerly Children’s Hospital New Orleans, says Winters met the study’s eligibility requirements because her lupus remained active after several treatments while she retained the organ function required for enrollment.",
+    "Her pediatric rheumatologist, Dr.",
+    "Anita Dhanrajani, leads the phase I trial with the hospital’s rheumatology and hematology-oncology teams.",
+    "Those details describe why Winters qualified for this study; they do not establish who else may benefit.",
+    "ที่มา: Hoodline, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The Kentwood native, now 18, had lupus that remained active despite standard treatments.",
+    "Her experience offers a view of how the experimental approach is being tested—and how much remains uncertain.",
+    "NOLA.com and Manning Family Children’s report that she received the infusion in September 2026.",
+    "The hospital, formerly Children’s Hospital New Orleans, says Winters met the study’s eligibility requirements because her lupus remained active after several treatments while she retained the organ function required for enrollment.",
+    "Her pediatric rheumatologist, Dr.",
+    "Anita Dhanrajani, leads the phase I trial with the hospital’s rheumatology and hematology-oncology teams.",
+    "Those details describe why Winters qualified for this study; they do not establish who else may benefit.",
+    "Source: Hoodline, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "the-future-of-glp-1s-and-fda-inspections",
+   "kind": "mfg",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "PharmTech.com",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2xEazNXYjV3ajVXazBVaDRDR1d3cW9tUUMxZXZqSUQzZDJPQXNoOHpJS0V2QVVuWHBvZm5mb2pTaWdpOUNrZllNbWVpc1cwTXpMTnlKMmJYdUljYUxkbGJoNHl2ZUlvVFZYVEMyWll1SkQ1eFo5XzRFenQ5NlRrcw?oc=5",
+   "title": "The Future of GLP-1s and FDA Inspections in 2027",
+   "title_en": "The Future of GLP-1s and FDA Inspections in 2027",
+   "key": "The Future of GLP-1s and FDA Inspections in 2027",
+   "key_en": "The Future of GLP-1s and FDA Inspections in 2027",
+   "tags": [
+    "mfg",
+    "glp1",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: PharmTech.com, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: PharmTech.com, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "omantel-and-dyna-ai-sign-strategic-partnership-to",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "GlobeNewswire",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONXp1QnQ3b3J0LUxlZGJ4amE2THo0WDVqTkplSmJ1M0NiSkNyenFCR3RSTklEd25aeEtrclc5SlRaSnBGOW51cUp2RFRBdmtRN3RPMlROZFNxS0IxbVJFdnBidkFVSnBUUmFKZTJtcE5rTFpueDBSem1lQVRkck5MVExSaUlQQXpaUnl2WjlFWmhzUEtkaGRWaHZaQ3dpVE9VUWE4NXFRVFBOdEhWZloweERoN1dfa1hHODBva3lsSzFWRjkwWmFuR2NvaUJBUG85TWI3ZE5lYk1KWURDNGVPYW9RSWNnT3hQdlJaLXpSUGt6UQ?oc=5",
+   "title": "Omantel and Dyna.Ai Sign Strategic Partnership to Expand Enterprise AI Solutions in Oman",
+   "title_en": "Omantel and Dyna.Ai Sign Strategic Partnership to Expand Enterprise AI Solutions in Oman",
+   "key": "Omantel and Dyna.Ai Sign Strategic Partnership to Expand Enterprise AI Solutions in Oman",
+   "key_en": "Omantel and Dyna.Ai Sign Strategic Partnership to Expand Enterprise AI Solutions in Oman",
+   "tags": [
+    "ai",
+    "deal"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: GlobeNewswire, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: GlobeNewswire, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "litifilimab-in-cutaneous-lupus-what-amethyst-could-change",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "HCP Live",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMnB1U1BVSmtoM1NSWkZEZjR5SWxfd0RpWFRpbmVYeFRHWXJRS2VYSEo5cTYtNUhlT3FvTXZsVlU5ZzRlRXJGUmJ3S3k0VXcwR0tXd3dCT09sLUFISFlneHpWNjl4TmpabEFKbjZ3dGpvQUowSkFWT3cxaWJyR01FNS0wb0MxQTBxaVBoalVpWDJ2UndsZjNR?oc=5",
+   "title": "Litifilimab in Cutaneous Lupus: What AMETHYST Could Change in Practice",
+   "title_en": "Litifilimab in Cutaneous Lupus: What AMETHYST Could Change in Practice",
+   "key": "Litifilimab in Cutaneous Lupus: What AMETHYST Could Change in Practice",
+   "key_en": "Litifilimab in Cutaneous Lupus: What AMETHYST Could Change in Practice",
+   "tags": [
+    "autoimmune",
+    "mab"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: HCP Live, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: HCP Live, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "new-study-this-change-in-behavior-may-be",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "The Healthy",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa21MZWtqUGt4NThSbm9VWjN5VHpURmVlN2N6cEFPM1VnQjhyQlBpbzVNTUdvR3dlU1RjdnJIaUFIa1ZIS1puMG5xT2tDU3YwVTBfSW41VlY4QnlfeG91aGwwOF95Skg5S1N2RjFSZ3V6dUg4WG05YWJxU3VKWm5zNTd5NDlBT1FlcnFIRDBLRS1FVXdfaGw5Sm9jbw?oc=5",
+   "title": "New Study: This Change in Behavior May Be an Early Dementia Sign",
+   "title_en": "New Study: This Change in Behavior May Be an Early Dementia Sign",
+   "key": "New Study: This Change in Behavior May Be an Early Dementia Sign",
+   "key_en": "New Study: This Change in Behavior May Be an Early Dementia Sign",
+   "tags": [
+    "probio",
+    "neuro",
+    "research"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: The Healthy, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: The Healthy, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "us-measles-cases-pass-9-200-as-vaccination",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "azat.tv",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84YUlBNlp4UGVnZHllbkZfdmxfWDFHdS1lQ3Z5TFhwS1AtVTQtV3ZEc3NLWHUtcGt5VVE3OWY5YlhnNVBQUmhzOFIxcmcxemtIdFpGX1pFWHc5UlZmU18xb0JQWHItUmpXdF9hbUhIckduMnhWOFE?oc=5",
+   "title": "US measles cases pass 9,200 as vaccination coverage falls",
+   "title_en": "US measles cases pass 9,200 as vaccination coverage falls",
+   "key": "US measles cases pass 9,200 as vaccination coverage falls",
+   "key_en": "US measles cases pass 9,200 as vaccination coverage falls",
+   "tags": [
+    "vaccine"
+   ],
+   "points": [
+    "Azat TV — The United States recorded 9,210 confirmed measles cases in 2026 through December 17, more than four times the 2,289 confirmed cases during all of 2025, according to data from the Centers for Disease Control and Prevention (CDC) .",
+    "The agency’s December 22 update says national case and death reporting will resume on December 29 after the holiday break.",
+    "The counts are provisional and may change.",
+    "The geography of the figures requires care: 9,191 cases were reported by 47 jurisdictions, which include states, the District of Columbia and New York City, while another 19 were among international visitors.",
+    "Of the national total, 96% were associated with outbreaks.",
+    "There had been 44 new outbreaks during 2026, compared with 48 during 2025; the two numbers count outbreaks, not individual cases or states.",
+    "The country lost its measles elimination status in 2026 for a separate reason.",
+    "ที่มา: azat.tv, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Azat TV — The United States recorded 9,210 confirmed measles cases in 2026 through December 17, more than four times the 2,289 confirmed cases during all of 2025, according to data from the Centers for Disease Control and Prevention (CDC) .",
+    "The agency’s December 22 update says national case and death reporting will resume on December 29 after the holiday break.",
+    "The counts are provisional and may change.",
+    "The geography of the figures requires care: 9,191 cases were reported by 47 jurisdictions, which include states, the District of Columbia and New York City, while another 19 were among international visitors.",
+    "Of the national total, 96% were associated with outbreaks.",
+    "There had been 44 new outbreaks during 2026, compared with 48 during 2025; the two numbers count outbreaks, not individual cases or states.",
+    "The country lost its measles elimination status in 2026 for a separate reason.",
+    "Source: azat.tv, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "cancer-treatments-leapt-forward-in-2026",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPTnFMRXZVNjlrNEJjZjl5d21yd3lFbVdEeDhtSFZicUFLajNjZ2xtOFkxTGcxQWk5WXhhMU5HZkNkUE9yMDlwTTdydWppZEpjeW83dzFDeHR4Wkw3NVVJVnVXTQ?oc=5",
+   "title": "Cancer treatments leapt forward in 2026",
+   "title_en": "Cancer treatments leapt forward in 2026",
+   "key": "Cancer treatments leapt forward in 2026",
+   "key_en": "Cancer treatments leapt forward in 2026",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Axios, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Axios, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "glp-1s-are-changing-americans-eating-habits",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "NewsNation",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOYkxNek02TGx4R3BWdzI4ckljMGtqRG9JeDRITXdja0FyUk9RZUV0VEl2dndzM1BjSUxkaTZTYXMxdzVla2h2RnZPdzd2N205bDlMMFc3djJ2OVBDaFN1dlBwbUNWTkEwVzMzMDQ4RdIBdEFVX3lxTE5nQ2k3ZHliazR1bWZXWUJWaFg1TldNdTBWd3lMNE1ZSVdyVXZoRkR0NjAwYlExLTVxOEFqRGJjWEN4b0l1TXd5dTAySWphM2RwNzRPQXhFcjNaYS1tNU42UHVSRnZVU3M4ejlTSWpfdE5NZ3NP?oc=5",
+   "title": "GLP-1s are changing Americans’ eating habits",
+   "title_en": "GLP-1s are changing Americans’ eating habits",
+   "key": "GLP-1s are changing Americans’ eating habits",
+   "key_en": "GLP-1s are changing Americans’ eating habits",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "( NewsNation ) — An estimated 40 million Americans take GLP-1 drugs like Ozempic and Wegovy.",
+    "The appetite-suppressant drugs have had an impact on how people choose where to eat and what food is appealing, which restaurants say is causing them to restructure their meals.",
+    "A U.K. study found that 45% of users on GLP-1 drugs ate smaller portions.",
+    "Alcohol consumption also declined by 32%.",
+    "In spite of this finding, all-you-can-eat-style buffets have thrived.",
+    "Since the restaurants allow people to sample dishes without the pressure of a large serving, they’ve changed their approach to focus on food quality instead of quantity.",
+    "Establishments are reportedly investing in high-quality proteins like sushi and prime rib, as GLP-1s require users to eat a higher portion of protein in order to maintain muscle mass while losing weight.",
+    "ที่มา: NewsNation, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "( NewsNation ) — An estimated 40 million Americans take GLP-1 drugs like Ozempic and Wegovy.",
+    "The appetite-suppressant drugs have had an impact on how people choose where to eat and what food is appealing, which restaurants say is causing them to restructure their meals.",
+    "A U.K. study found that 45% of users on GLP-1 drugs ate smaller portions.",
+    "Alcohol consumption also declined by 32%.",
+    "In spite of this finding, all-you-can-eat-style buffets have thrived.",
+    "Since the restaurants allow people to sample dishes without the pressure of a large serving, they’ve changed their approach to focus on food quality instead of quantity.",
+    "Establishments are reportedly investing in high-quality proteins like sushi and prime rib, as GLP-1s require users to eat a higher portion of protein in order to maintain muscle mass while losing weight.",
+    "Source: NewsNation, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "cuban-state-newspaper-reports-registration-of-alzheimer-s",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "azat.tv",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aOTdHZ3NoWmYtd0ZZd0d0Z2hWaS1SbGpOWW1KaGNrTV9iZEo4VWJBR05mWTdzcUx3Yzh0dDdtbFdMMldTTHMyc2pDY2RXdjA1V2J0QmNRRTRYdnJ1Wm5tcXNvM2JZOEw4dlN1dlVMNFlBb1FoSFl2TzBuTFFpdw?oc=5",
+   "title": "Cuban state newspaper reports registration of Alzheimer’s drug NeuralCIM",
+   "title_en": "Cuban state newspaper reports registration of Alzheimer’s drug NeuralCIM",
+   "key": "Cuban state newspaper reports registration of Alzheimer’s drug NeuralCIM",
+   "key_en": "Cuban state newspaper reports registration of Alzheimer’s drug NeuralCIM",
+   "tags": [
+    "neuro",
+    "lifesci"
+   ],
+   "points": [
+    "The report, citing BioCubaFarma, concerns patients with mild to moderate Alzheimer’s disease.",
+    "The exact date of the regulatory decision and its full documentation have not been independently verified.",
+    "The reported registration marks a regulatory step in Cuba, not a finding that Alzheimer’s disease can be cured.",
+    "The Cuban authorities described a gradual introduction into the country’s health system in coordination with the health ministry.",
+    "It remains unclear when and on what scale patients will have access in practice.",
+    "Registration in Cuba does not confer authorization elsewhere.",
+    "A 2023 clinical study indexed by the US National Library of Medicine provides published evidence about NeuralCIM, also known as neuroEPO plus.",
+    "ที่มา: azat.tv, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The report, citing BioCubaFarma, concerns patients with mild to moderate Alzheimer’s disease.",
+    "The exact date of the regulatory decision and its full documentation have not been independently verified.",
+    "The reported registration marks a regulatory step in Cuba, not a finding that Alzheimer’s disease can be cured.",
+    "The Cuban authorities described a gradual introduction into the country’s health system in coordination with the health ministry.",
+    "It remains unclear when and on what scale patients will have access in practice.",
+    "Registration in Cuba does not confer authorization elsewhere.",
+    "A 2023 clinical study indexed by the US National Library of Medicine provides published evidence about NeuralCIM, also known as neuroEPO plus.",
+    "Source: azat.tv, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "stanford-researchers-found-a-peptide-that-helped-mice",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "Inc.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVzBmdFhfS3I3alBOby1Yd3NEemczVzU0TG1MeVZlTHNQY3RPX2lGS3Ztd0ZxSl8xbkJoY21HeHpRdXhQalpjNWs4c3dHeFRpSk1IZjJMQ2xMY3ZQOXVrVEViak1vVzAyNXNGUmtKcU9WMWJGc1ZvQ05udVBxaGZSeDVJbUZCajdmcHB0dlh1Umx0amZnTzBNcER2Y2JEV2JncFFKakpKQ1ZBZG96bVE?oc=5",
+   "title": "Stanford Researchers Found a Peptide That Helped Mice Lose 10 Percent of Their Weight. It Works Differently From Ozempic",
+   "title_en": "Stanford Researchers Found a Peptide That Helped Mice Lose 10 Percent of Their Weight. It Works Differently From Ozempic",
+   "key": "Stanford Researchers Found a Peptide That Helped Mice Lose 10 Percent of Their Weight. It Works Differently From Ozempic",
+   "key_en": "Stanford Researchers Found a Peptide That Helped Mice Lose 10 Percent of Their Weight. It Works Differently From Ozempic",
+   "tags": [
+    "glp1",
+    "research"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Inc.com, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Inc.com, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "drinking-on-ozempic-or-wegovy-here-s-why",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "16:00",
+   "source": "AOL.com",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUxLbXJqM0V1cTBESXp2S0JmaGFtM2ZpYVppVF9menRnOXJMd3ZBckdjMnNDa0Y2S1NtMV9JYmtuWW1YakZoZzc4UTJ2Z2J0U09wX0ZLaklpaUdvMlFtTzlIaTdFVnV1bGJHOHEyb25XTmZLXzJsb0ZJTVVhQjNieDg4aw?oc=5",
+   "title": "Drinking on Ozempic or Wegovy? Here's why your regular glass of wine may hit differently",
+   "title_en": "Drinking on Ozempic or Wegovy? Here's why your regular glass of wine may hit differently",
+   "key": "Drinking on Ozempic or Wegovy? Here's why your regular glass of wine may hit differently",
+   "key_en": "Drinking on Ozempic or Wegovy? Here's why your regular glass of wine may hit differently",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: AOL.com, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: AOL.com, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
   {
    "id": "elacestrant-targets-er-positive-uterine-sarcomas-in-phase",
    "kind": "trial",
@@ -25194,5 +25716,5 @@
    "auto": true
   }
  ],
- "updated_time": "07:00"
+ "updated_time": "16:00"
 }
