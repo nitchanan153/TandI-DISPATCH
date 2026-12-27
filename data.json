@@ -1,7 +1,567 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "next_update": "2026-12-27",
  "items": [
+  {
+   "id": "elacestrant-targets-er-positive-uterine-sarcomas-in-phase",
+   "kind": "trial",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "CancerNetwork",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSWNSYzR4RjlRR2VNMlFreVBxOVFEMFdzR2ZrTXdXb08zeHhzcWRiWEdZaXpVdkU2R2xMeW9KYXhpM2NPWk5ISjZrdjg5bGFYT0xZX2FnRm85d1RHQUNiMGljMnJBS3FnQmRxbURGUm1PckNsNjlSdkh1UHJMWlNIa25JVkdGVFpGN3h6RW84VFU1ZFRyajZSaVNPemJGYTI1cFlfbDJnc3lRbHc?oc=5",
+   "title": "เป้าหมายของ Elacestrant ER-Positive มะเร็งมดลูกในระยะที่ 2 ELUSAR การทดลอง",
+   "title_en": "Elacestrant Targets ER-Positive Uterine Sarcomas in Phase 2 ELUSAR Trial",
+   "key": "เป้าหมายของ Elacestrant ER-Positive มะเร็งมดลูกในระยะที่ 2 ELUSAR การทดลอง",
+   "key_en": "Elacestrant Targets ER-Positive Uterine Sarcomas in Phase 2 ELUSAR Trial",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: CancerNetwork, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: CancerNetwork, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "taiwan-reviews-five-weight-loss-drug-ingredients-over",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "International Business Times",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OMTRuU2tCd3E3akExWkthQ1V3U2FyV2VUS3hKV0VPLUJ4TEZXWExMQnl1ZHpreTcxcld5a3o0TEpsVGlYTzFabGJZU2xRWFhfWmlFYjdpck1lTkVha2NNVFY1cWtSTnhyeUg0YTJLQ0NPakk?oc=5",
+   "title": "ไต้หวันทบทวนส่วนผสมยาลดน้ำหนัก 5 ชนิด เทียบกับความเสี่ยงโรคตาที่พบไม่บ่อย",
+   "title_en": "Taiwan reviews five weight-loss drug ingredients over rare eye disease risk",
+   "key": "ไต้หวันทบทวนส่วนผสมยาลดน้ำหนัก 5 ชนิด เทียบกับความเสี่ยงโรคตาที่พบไม่บ่อย",
+   "key_en": "Taiwan reviews five weight-loss drug ingredients over rare eye disease risk",
+   "tags": [
+    "glp1",
+    "asia"
+   ],
+   "points": [
+    "การตรวจสอบครอบคลุมใบอนุญาตยา 42 ฉบับ และคาดว่าจะแล้วเสร็จภายในสิ้นเดือนมีนาคม พ.ศ. 2570 หน่วยงานดังกล่าว ระบุ",
+    "ตามรายงานของ Focus Taiwan การทบทวนครอบคลุมถึง dulaglutide, liraglutide, lixisenatide, semaglutide และ tirzepatide",
+    "ยาเหล่านี้บางชนิดได้รับการพัฒนาในตอนแรกเพื่อรักษาโรคเบาหวานประเภท 2 แต่ยังมีการใช้กันอย่างแพร่หลายในการควบคุมน้ำหนักในช่วงไม่กี่ปีที่ผ่านมา",
+    "ผลิตภัณฑ์บางชนิดมักเรียกกันว่า “การฉีดลดความอ้วน”",
+    "หนึ่งในประเด็นหลักที่น่ากังวลคือโรคเส้นประสาทส่วนปลายตาขาดเลือดที่ไม่ใช่หลอดเลือดแดงหรือ NAION",
+    "หลังจากการประเมินในปี 2025 สำนักงานยาแห่งยุโรปกล่าวว่ายาที่มีเซมากลูไทด์อาจเกี่ยวข้องกับ NAION ในกรณีที่หายากมาก",
+    "ภาวะนี้อาจส่งผลต่อการไหลเวียนของเลือดไปยังเส้นประสาทตาและทำให้สูญเสียการมองเห็น",
+    "ที่มา: International Business Times, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The review covers 42 drug licenses and is expected to be completed by the end of March 2027, the agency said.",
+    "According to a Focus Taiwan report, the review covers dulaglutide, liraglutide, lixisenatide, semaglutide and tirzepatide.",
+    "Some of these medicines were initially developed to treat Type 2 diabetes but have also become widely used for weight management in recent years.",
+    "Some products are popularly known as “slimming injections.”",
+    "One of the main areas of concern is non-arteritic anterior ischemic optic neuropathy, or NAION.",
+    "After an assessment in 2025, the European Medicines Agency said medicines containing semaglutide may, in extremely rare cases, be associated with NAION.",
+    "The condition can affect blood flow to the optic nerve and cause vision loss.",
+    "Source: International Business Times, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "exploratory-hiv-analysis-finds-later-bacterial-acquisition-in",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeUFScVZnUW9Yem1NUmR2YjUya1hvLXUzOU5IN1hIWGNkNUVFNlpLcVExbVZCX3NrOHVKaWJ2MUxuaFo1Skl3UHg3OUFfMUxVNFR0UUk2V2hrbGJXajRmLXFYeVhKME4zMHJaTDNWcG5vV04zakpSeGYzQk9LanNpYWNMbF9SWTZTV0xZMlBDOVdfMVM0TU96dW94WW9KcXhhM1U1ag?oc=5",
+   "title": "การวิเคราะห์เชิงสำรวจ HIV ค้นหาการได้มาของแบคทีเรียในภายหลังในกลุ่มโปรไบโอติก",
+   "title_en": "Exploratory HIV Analysis Finds Later Bacterial Acquisition in Probiotic Group",
+   "key": "การวิเคราะห์เชิงสำรวจ HIV ค้นหาการได้มาของแบคทีเรียในภายหลังในกลุ่มโปรไบโอติก",
+   "key_en": "Exploratory HIV Analysis Finds Later Bacterial Acquisition in Probiotic Group",
+   "tags": [
+    "probio",
+    "deal"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Bioengineer.org, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Bioengineer.org, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "bowel-cancer-the-normal-symptom-hiding-monique-s",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "Nine.com.au",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaVRPTzlEbVVaZzBFV2xSbzNvWG5qcl95UGpDdnR6Vm5yaXlfUi1tMHN1eHM1TTZGX0Z3clpxdGtHYXI3VVRjY1FyQzFaa3NldFBadGpVZlhKMHVfSXpQYW96SmNXYkRscGtFZUljN1BleFczWC1JLWRDcmI4WEFfNjVfYjNyd1J4T2ZDSHVQMmZzTlVYbS1IcXU4b0lQSU92dVBLaElsaWFOYVpiQVYxaUV5eXNTb19NcDhndjZ6QQ?oc=5",
+   "title": "มะเร็งลำไส้: อาการ 'ปกติ' ที่ซ่อนโรคร้ายแรงของโมนิค",
+   "title_en": "Bowel Cancer: The ‘normal’ symptom hiding Monique’s deadly disease",
+   "key": "มะเร็งลำไส้: อาการ 'ปกติ' ที่ซ่อนโรคร้ายแรงของโมนิค",
+   "key_en": "Bowel Cancer: The ‘normal’ symptom hiding Monique’s deadly disease",
+   "tags": [
+    "probio",
+    "onc"
+   ],
+   "points": [
+    "โรงเรียนปิดเทอมแล้ว บ้านของ Monique Mahlstedt ก็ยุ่งวุ่นวายและเสียงดังในช่วงก่อนคริสต์มาส",
+    "ลูกๆ ของเธออายุ 12, 9 และ 5 ขวบ และไม่มีวันไหนที่เธอไม่นับพรของเธอ",
+    "มารดาของลูกทั้งสามได้รับการวินิจฉัยว่าเป็นมะเร็งที่อันตรายถึงชีวิตเป็นอันดับสองในออสเตรเลียเมื่อสองปีที่แล้ว ขณะอายุ 38 ปี",
+    "แต่อาการของเธออาจถูกมองข้ามไปได้ง่ายๆ เนื่องจากมีบางอย่างที่น่ากลัวน้อยกว่า",
+    "“ฉันท้องอืดตลอดเวลา เหนื่อยตลอดเวลา และนิสัยการขับถ่ายของฉันก็เปลี่ยนไป” เธอบอกกับ nine.com.au",
+    "เธอคิดว่าอาการท้องอืดนั้นเกิดจาก \"ของของผู้หญิง\" และความถี่ในการขับถ่ายของเธอที่เพิ่มขึ้นอาจเป็นอะไรบางอย่างที่เธอกินเข้าไป",
+    "“ฉันโชคดีที่มี GP ที่ดี” เธอกล่าว",
+    "ที่มา: Nine.com.au, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "School is out and Monique Mahlstedt’s house is busy and loud in the lead-up to Christmas.",
+    "Her children are 12, 9 and 5, and there isn’t a day that she doesn’t count her blessings .",
+    "The mother of three was diagnosed with the second deadliest cancer in Australia two years ago at age 38.",
+    "But her symptoms could have easily been dismissed for something less sinister.",
+    "“I was constantly bloated, I was tired all the time, and my bowel habits had changed,” she tells nine.com.au.",
+    "She thought the bloating was due to “female stuff” and the increased frequency of her bowel movements was perhaps something she’d eaten.",
+    "“I’m lucky I have a good GP,” she says.",
+    "Source: Nine.com.au, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "can-food-boost-glp-1-naturally-what-works",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "Yahoo Health",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUVZHX0o0ek50M0VkcE1FOVB2aHFYRk01TFVva1NPdzJmNVBBaEhqOFFxelJ2SDNRYm1SekdRVHNMNWUya19LQWE2OHhFdDRqbGw5VEZrS0FkNVhOaDZvNnZyQWlOT3RSY0U2TzMxQ0h5QzJFMDZMeDdmWENuekhpOGVQVW5YWTFaeFI2SzNpME9OeXUzZEwxV3VDeWFYX0ZXaFdKTDF5Sm5sSUIxN1VCS3FWZk1TZw?oc=5",
+   "title": "อาหารสามารถเพิ่ม GLP-1 ตามธรรมชาติได้หรือไม่? อะไรได้ผลและอะไรไม่ได้ผล",
+   "title_en": "Can food boost GLP-1 naturally? What works and what doesn’t",
+   "key": "อาหารสามารถเพิ่ม GLP-1 ตามธรรมชาติได้หรือไม่? อะไรได้ผลและอะไรไม่ได้ผล",
+   "key_en": "Can food boost GLP-1 naturally? What works and what doesn’t",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "(NewsNation) — อาหารมื้อถัดไปของคุณสามารถช่วยให้ร่างกายของคุณได้รับพลังงาน GLP-1 ตามธรรมชาติได้หรือไม่?",
+    "อาหาร เช่น ถั่ว ถั่วเปลือกแข็ง และผักอาจช่วยกระตุ้นฮอร์โมนควบคุมความอยากอาหารแบบเดียวกับที่มุ่งเป้าไปที่ยาลดน้ำหนักชื่อดัง",
+    "แต่ก่อนที่คุณจะก้าวไปสู่เทรนด์ \"Ozempic แบบธรรมชาติ\" นี่คือสิ่งที่วิทยาศาสตร์กล่าวไว้",
+    "อาหารที่มีเส้นใยสูงอาจมีประโยชน์อย่างยิ่ง",
+    "การศึกษาชิ้นหนึ่งพบว่าขนมปังที่ทำจากแป้งถั่วชิกพีมากถึง 60% ผลิต GLP-1 และเปปไทด์ YY ซึ่งเป็นฮอร์โมนในลำไส้ที่มีกรดอะมิโน 36 ในระดับที่สูงกว่าหลังจากรับประทานอาหารหลายชั่วโมงมากกว่าขนมปังขาว",
+    "รายงานการเสียชีวิต 68 รายในกลุ่มผู้ใช้ GLP-1 ที่เป็นโรคตับอ่อนอักเสบ การวิเคราะห์พบว่า",
+    "ความแตกต่างขึ้นอยู่กับระยะเวลาที่ฮอร์โมนยังคงทำงานอยู่",
+    "ที่มา: Yahoo Health, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "( NewsNation ) — Could your next meal give your body a natural GLP-1 boost?",
+    "Foods such as beans, nuts and vegetables may help trigger the same appetite-regulating hormone targeted by blockbuster weight-loss drugs.",
+    "But before you jump on the \"natural Ozempic\" trend, here's what the science says.",
+    "Fiber-rich foods may be particularly helpful.",
+    "One study found that bread made with up to 60% chickpea flour produced higher levels of GLP-1 and peptide YY, a 36-amino-acid gut hormone, several hours after eating than white bread.",
+    "68 deaths reported among GLP-1 users with pancreatitis, analysis finds",
+    "The difference comes down to how long the hormone stays active.",
+    "Source: Yahoo Health, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "uk-patients-with-iih-describe-glp-1-benefits",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaEl2WUpncUhfbEVZdFRSSTItbjBQREpGM1A0ZG8tQ2cyNzdoT2llX0J0YkhQZkFNR1ZmU1pIYXBOYVp3NjVxR3lieHBWa2huZlhCTGtxeDVHRWdQS0oxNHZzUjZackRhZGN6ekU3TERnMFc0QlpfSG82cTRwc0ZaXzNfS1VGSUIyVU9RNlp1aG4ycnhqMDZkUkpGUQ?oc=5",
+   "title": "UK ผู้ป่วยที่มี IIH อธิบายสิทธิประโยชน์ของ GLP-1 ควบคู่ไปกับอุปสรรคในการเข้าถึง",
+   "title_en": "UK Patients With IIH Describe GLP-1 Benefits Alongside Access Barriers",
+   "key": "UK ผู้ป่วยที่มี IIH อธิบายสิทธิประโยชน์ของ GLP-1 ควบคู่ไปกับอุปสรรคในการเข้าถึง",
+   "key_en": "UK Patients With IIH Describe GLP-1 Benefits Alongside Access Barriers",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Bioengineer.org, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Bioengineer.org, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "d-az-canel-leverages-new-drug-announcement-to",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "CubaHeadlines",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3S0FKUXNDRDhTalpVeDhaMEtFRnp3UnRkelZfNXhGd3ktXzVKWUZqQmxIaDhDTVBtOHgxRG4tYTVsZ1otUTZTUWktRTk4RGFMTHhTTHgzaVk?oc=5",
+   "title": "Díaz-Canel ใช้ประโยชน์จากการประกาศยาตัวใหม่เพื่อเน้นย้ำถึงศักยภาพในการทำงานร่วมกัน US-Cuba",
+   "title_en": "Díaz-Canel Leverages New Drug Announcement to Highlight Potential US-Cuba Collaboration",
+   "key": "Díaz-Canel ใช้ประโยชน์จากการประกาศยาตัวใหม่เพื่อเน้นย้ำถึงศักยภาพในการทำงานร่วมกัน US-Cuba",
+   "key_en": "Díaz-Canel Leverages New Drug Announcement to Highlight Potential US-Cuba Collaboration",
+   "tags": [
+    "deal",
+    "lifesci"
+   ],
+   "points": [
+    "เมื่อวันเสาร์ที่ผ่านมา ประธานาธิบดี Miguel Díaz-Canel คว้าโอกาสในการประกาศการอนุมัติตามกฎระเบียบเต็มรูปแบบของ NeuralCIM ซึ่งเป็นยารักษาโรคอัลไซเมอร์ที่พัฒนาโดยคิวบาโดยศูนย์ภูมิคุ้มกันวิทยาระดับโมเลกุล เพื่อส่งข้อความทางการเมืองเกี่ยวกับความสัมพันธ์ US-Cuba",
+    "เขาระบุว่ายา \"พิสูจน์สิ่งที่คิวบาและสหรัฐอเมริกาสามารถบรรลุได้เมื่อมีความเคารพและความร่วมมือทางวิทยาศาสตร์มีชัย\"",
+    "Center for State Control of Medicines, Equipment, and Medical Devices (CECMED) ได้ให้ NeuralCIM ได้รับการจดทะเบียนครั้งสุดท้ายระหว่างวันที่ 23 ถึง 25 ธันวาคม ซึ่งถือเป็นการสิ้นสุดการดำเนินการตามกฎระเบียบอันยาวนานซึ่งเริ่มขึ้นในเดือนมีนาคม 2022",
+    "ในขั้นต้น มีการจดทะเบียนแบบมีเงื่อนไขซึ่งมีผลใช้ได้สามปี โดยขึ้นอยู่กับผลการทดลองทางคลินิกระยะ III",
+    "ยานี้เป็นที่รู้จักในเชิงพาณิชย์ในชื่อ NeuralCIM ซึ่งเป็นสูตรผสมในจมูกของอีริโธรปัวอิตินของมนุษย์ชนิดรีคอมบิแนนท์ที่มีปริมาณกรดเซียลิกต่ำ ออกแบบมาเพื่อให้ผลในการปกป้องระบบประสาทโดยไม่ต้องกระตุ้นการผลิตเซลล์เม็ดเลือดแดง",
+    "ยานี้ฉีดทางจมูกและมีจุดมุ่งหมายเพื่อชะลอการเสื่อมถอยของการรับรู้และปรับปรุงคุณภาพชีวิตของผู้ป่วย แม้ว่าจะไม่สามารถรักษาหรือป้องกันโรคอัลไซเมอร์ได้ก็ตาม",
+    "ในโพสต์บน Facebook Díaz-Canel ชื่นชมผลงานของดร.",
+    "ที่มา: CubaHeadlines, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "On Saturday, President Miguel Díaz-Canel seized the opportunity of announcing the full regulatory approval of NeuralCIM—a Cuban-developed Alzheimer's drug by the Center for Molecular Immunology—to deliver a political message on US-Cuba relations.",
+    "He stated that the medication \"proves what Cuba and the United States can achieve when respect and scientific collaboration prevail.\"",
+    "The Center for State Control of Medicines, Equipment, and Medical Devices (CECMED) granted NeuralCIM its Final Registration between December 23 and 25, concluding a lengthy regulatory journey that began in March 2022.",
+    "Initially, a conditional registration valid for three years was issued, contingent on Phase III clinical trial results.",
+    "Commercially known as NeuralCIM, the drug is an intranasal formulation of recombinant human erythropoietin with low sialic acid content, designed to provide neuroprotective effects without stimulating red blood cell production.",
+    "It is administered nasally and aims to slow cognitive decline and improve patients' quality of life, although it does not cure or prevent Alzheimer's disease.",
+    "In a Facebook post, Díaz-Canel praised the work of Dr.",
+    "Source: CubaHeadlines, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "68-deaths-reported-among-glp-1-users-with",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "NewsNation",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRm5LTnZLVS1fUVMwVUxpeGt4VExuV0ItbEU1VG1lRUxaSTEzYXF6SFlrOWtXdG5vN3FFbXB5M2hxemNoNUY3S2gyeTRPSWJVNFk0Sy1EU2pUOFBjOWViTGx6RWVuTHpuMl9WSWxKSHVEbW1FNE1hM2lTWmtuZ2xaRWZuNXJ4czAzMHJpdTYtTdIBlAFBVV95cUxQMWxtTTVnbEVwU0NiSnZkNDg1RndNLUxUTXV0ek9OOUlqNk9iellIOW5NUVIwX2tUejV4MjQ2OHVZalhyT0VWMDJxRWNZOWVBODRsWEV1aHFrMVhON3IxcDc3N0x3VHJiLTVVcVgxYmtsSmlRUnk3RjRvNF92Vl8teVc2WXh6STAwVW9YcWtzcTliekxK?oc=5",
+   "title": "รายงานการเสียชีวิต 68 รายในกลุ่มผู้ใช้ GLP-1 ที่เป็นโรคตับอ่อนอักเสบ การวิเคราะห์พบว่า",
+   "title_en": "68 deaths reported among GLP-1 users with pancreatitis, analysis finds",
+   "key": "รายงานการเสียชีวิต 68 รายในกลุ่มผู้ใช้ GLP-1 ที่เป็นโรคตับอ่อนอักเสบ การวิเคราะห์พบว่า",
+   "key_en": "68 deaths reported among GLP-1 users with pancreatitis, analysis finds",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "(NewsNation) — เนื่องจากจำนวนชาวอเมริกันที่ใช้ยาลดน้ำหนักยังคงเพิ่มขึ้น การวิเคราะห์ของสหรัฐอเมริกา",
+    "ข้อมูลสำนักงานคณะกรรมการอาหารและยาระบุรายงานการเสียชีวิต 68 ฉบับที่เกี่ยวข้องกับผู้ป่วยที่พัฒนาผลข้างเคียงที่อาจเป็นอันตรายถึงชีวิตขณะรับประทานยา ตามรายงานหลายฉบับ",
+    "Semaglutide เป็นสารออกฤทธิ์ใน Ozempic และ Wegovy ในขณะที่ tirzepatide เป็นสารออกฤทธิ์ใน Zepbound และ Mounjaro",
+    "จากการวิเคราะห์ ผู้เสียชีวิตตามรายงาน 38 รายเกี่ยวข้องกับผู้ที่รับประทานเซมากลูไทด์ ในขณะที่อีก 30 รายเกี่ยวข้องกับผู้ที่รับประทาน tirzepatide",
+    "อย่างไรก็ตาม รายงานดังกล่าวไม่ได้พิสูจน์ว่ายาดังกล่าวทำให้เกิดตับอ่อนอักเสบหรือเสียชีวิตได้",
+    "ตับอ่อนอักเสบซึ่งเป็นผลข้างเคียงที่อาจเกิดขึ้นจากยาเหล่านี้คือการอักเสบของตับอ่อนซึ่งอาจถึงแก่ชีวิตได้ในกรณีที่รุนแรงตามรายงาน",
+    "ตับอ่อนเป็นอวัยวะที่ผลิตเอนไซม์ย่อยอาหารและช่วยควบคุมระดับน้ำตาลในเลือด",
+    "ที่มา: NewsNation, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "( NewsNation ) — As the number of Americans using weight-loss medications continues to grow, an analysis of U.S.",
+    "Food and Drug Administration data has identified 68 reports of deaths involving patients who developed a potentially deadly side effect while taking the medications, according to multiple reports.",
+    "Semaglutide is the active ingredient in Ozempic and Wegovy, while tirzepatide is the active ingredient in Zepbound and Mounjaro.",
+    "According to the analysis, 38 of the reported deaths involved people taking semaglutide, while the other 30 involved people taking tirzepatide.",
+    "The reports, however, do not prove the medications caused pancreatitis or the deaths.",
+    "Pancreatitis, a recognized potential side effect of these medications, is inflammation of the pancreas, which can be deadly in severe cases, according to reports.",
+    "The pancreas is an organ that produces digestive enzymes and helps regulate blood sugar.",
+    "Source: NewsNation, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "crisps-shrug-off-glp-1-fears-as-shoppers",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "The Grocer",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMElUUFp5TElzQklDbXlMcEEwalk3bFNWZk9ZSm9qeHBSQ0diRVhpdkJ4aWhOM0pJYlR3V3NFd2J6cFY4MU5LRjNFNU1seTUxREU1MWEtTlFEYVROUVdVVjIzQ0Zndi1TYmN1U0phS3Z1a2ZmdE5wUG42aVZvUmNaV3hLN0pZYmJqUDN5U09FZzkwMC0yblJjUkZUaXR5TG5GX0FXV1FybVh4ZkVVYU9Vcy1GVWZXUQ?oc=5",
+   "title": "มันฝรั่งทอดขจัดความกลัว GLP-1 ขณะที่ผู้ซื้อยังคงกินของว่างต่อไป",
+   "title_en": "Crisps shrug off GLP-1 fears as shoppers keep snacking",
+   "key": "มันฝรั่งทอดขจัดความกลัว GLP-1 ขณะที่ผู้ซื้อยังคงกินของว่างต่อไป",
+   "key_en": "Crisps shrug off GLP-1 fears as shoppers keep snacking",
+   "tags": [
+    "glp1"
+   ],
+   "points": [
+    "ผลกระทบร้ายแรงต่อการขายขนมรสเค็มของยา GLP-1 และความใส่ใจด้านสุขภาพโดยทั่วไปมีสาเหตุหลายประการ",
+    "แต่สำหรับตอนนี้ ขนมกรุบกรอบและถุงยังทรงตัวอยู่",
+    "มูลค่าการขายของพวกเขาเพิ่มขึ้น 2.8% จากปริมาณที่เพิ่มขึ้น 1.1% ซึ่งเป็นการปรับปรุงตัวเลขที่รายงานในครั้งนี้เมื่อปีที่แล้วอย่างเห็นได้ชัด",
+    "“หมวดหมู่นี้ยังคงเติบโตอย่างต่อเนื่อง เนื่องจากของว่างกำลังกลายเป็นส่วนสำคัญของวิธีที่ผู้คนรับประทานอาหารตลอดทั้งวัน แทนที่จะเป็นเพียงพฤติกรรมระหว่างมื้อ” Tom Carne ผู้อำนวยการของ Canny Snacks ผู้จัดจำหน่าย Burts Snacks กล่าว",
+    "ที่มา: The Grocer's Top Products 2026 ร่วมกับ NIQ: 52 สัปดาห์ถึง 5 กันยายน 2026",
+    "ในทางกลับกันปี 2025 แบรนด์เอกชนกำลังขับเคลื่อนการเติบโต",
+    "มูลค่าการขายมันฝรั่งทอดกรอบที่มีฉลากของตัวเองเพิ่มขึ้น 7.4% จากปริมาณเพิ่มขึ้น 3.1% เมื่อเทียบกับการเติบโตของมูลค่าของแบรนด์ 1.5% จากปริมาณที่เพิ่มขึ้น 0.2%",
+    "ที่มา: The Grocer, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Much is made of the deleterious impact on sales of salty snacks of GLP-1 drugs and general health-consciousness.",
+    "For now, though, crisps & bagged snacks are holding firm.",
+    "Their value sales have grown 2.8% on volumes up 1.1% – a marked improvement on the figures reported this time last year.",
+    "“The category continues to grow because snacking is becoming a bigger part of how people eat throughout the day, rather than simply a between-meals habit,” insists Tom Carne, director at Burts Snacks distributor Canny Snacks.",
+    "Source: The Grocer’s Top Products 2026 in association with NIQ: 52 weeks to 5 September 2026",
+    "In a reverse of 2025, it’s private label that’s driving growth.",
+    "Value sales of own-label crisps have risen 7.4% on volumes up 3.1%, compared with brands’ 1.5% value growth on volumes up 0.2%.",
+    "Source: The Grocer, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "alzheimer-s-drug-slows-decline-in-subgroup",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "Denkstrom",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTzV0QUc2Q1UzSkhpZklEOHJ6LUphenFReWVoTk9za3FVVXIxeTF5cXBsU0ZuSzFBUDFKWUdqa001N3ZXNnV0TVpuYklqYzlpcE1QUENVTmVMYkpCLUE2SWtRUmNKaTcwaXpCNGdON0RGQS0zbk5wQURnbzBoVDZzRQ?oc=5",
+   "title": "ยาอัลไซเมอร์ชะลอการลดลงในกลุ่มย่อย",
+   "title_en": "Alzheimer's drug slows decline in subgroup",
+   "key": "ยาอัลไซเมอร์ชะลอการลดลงในกลุ่มย่อย",
+   "key_en": "Alzheimer's drug slows decline in subgroup",
+   "tags": [
+    "neuro",
+    "lifesci"
+   ],
+   "points": [
+    "ผลกระทบไม่มีนัยสำคัญทางสถิติในกลุ่มโดยรวม และผลลัพธ์เป็นเพียงผลเบื้องต้น",
+    "Sha หัวหน้าแผนกความจำผิดปกติของมหาวิทยาลัยสแตนฟอร์ดและผู้วิจัยหลักระดับโลกของการศึกษาวิจัยนี้ ได้ประกาศผลเมื่อวันที่ 16 พฤศจิกายน 2569 ในการประชุม CTAD 2569 ที่เมืองบอสตัน",
+    "ในบรรดาผู้เข้าร่วม 604 รายที่ไม่ได้รับสารยับยั้งอะเซทิลโคลีนเอสเตอเรสหรือเมแมนทีนในช่วงเริ่มต้นของการศึกษา ความแตกต่างในการรักษาเมื่อเทียบกับยาหลอกตามระดับ Clinical Dementia Rating-Sum of Boxes หรือ CDR-SB ซึ่งเป็นตัวชี้วัดความเสื่อมถอยด้านการรับรู้และการทำงานอยู่ที่ -0.44 คะแนน ซึ่ง AriBio กล่าวว่าสอดคล้องกับการลดลงที่ช้าลง 31 เปอร์เซ็นต์",
+    "การทดลองระดับโลก แบบสุ่ม ปกปิดทั้งสองด้าน และควบคุมด้วยยาหลอก POLARIS-AD ได้ลงทะเบียนผู้ป่วยโรคอัลไซเมอร์ระยะเริ่มต้นจำนวน 1,535 รายที่ศูนย์คลินิกประมาณ 230 แห่งใน 13 ประเทศ",
+    "ผู้เข้าร่วมได้รับยาเม็ดขนาด 30 มิลลิกรัม AR1001 หรือยาหลอกวันละครั้งเป็นเวลา 52 สัปดาห์",
+    "ตัวชี้วัดหลัก (primary endpoint) คือการเปลี่ยนแปลงของคะแนน CDR-SB จนถึงสัปดาห์ที่ 52 ซึ่งประเมินแยกกันสำหรับผู้เข้าร่วมทั้งหมด 1,535 คน และสำหรับกลุ่มย่อยจำนวน 604 คนที่ไม่ได้รับยายับยั้งโคลิเนสเตอเรสหรือเมแมนไทน์ในช่วงเริ่มต้นของการศึกษา",
+    "ภายใต้กฎที่กำหนดไว้ล่วงหน้าสำหรับการแก้ไขการทดสอบหลายรายการ Fosun Pharma กล่าวว่าการแสดงให้เห็นถึงการชะลอการลุกลามของโรคในทั้งสองกลุ่มนั้นเพียงพอที่จะบรรลุวัตถุประสงค์ของการศึกษา",
+    "ที่มา: Denkstrom, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The effect was not statistically significant in the overall group, and the results are preliminary.",
+    "Sha, head of Stanford University's Memory Disorders Division and global principal investigator of the study, announced the results on November 16, 2026, at the CTAD 2026 conference in Boston.",
+    "Among the 604 participants who were not taking acetylcholinesterase inhibitors or memantine at the start of the study, the treatment difference compared with placebo on the Clinical Dementia Rating-Sum of Boxes scale , or CDR-SB, a measure of cognitive and functional decline, was −0.44 points, which AriBio said corresponded to a 31 percent slowing of decline.",
+    "The global, randomized, double-blind and placebo-controlled POLARIS-AD trial enrolled 1,535 people with early Alzheimer's disease at around 230 clinical centers in 13 countries.",
+    "Participants received either a 30-milligram AR1001 tablet or a placebo once daily for 52 weeks.",
+    "The primary endpoint was the change in CDR-SB score through week 52, assessed separately for all 1,535 participants and for the subgroup of 604 people who were not taking a cholinesterase inhibitor or memantine at the start of the study.",
+    "Under prespecified rules for multiple testing correction , Fosun Pharma said demonstrating a slowing of disease progression in either of the two groups was sufficient to meet the study objective.",
+    "Source: Denkstrom, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "executive-insights-prolactin-beyond-hair-loss-from-acne",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "Dermatology Times",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1N2MkEzdzV3SGFyZHZKbFJuUHg1UzAwejd1Z29XM2RSZHp2LTZfT2toV2tBREU0Wk42YjZSR19RVVlKRXprc0pJTEJLWDkzUm1yWjlhOVBHOWNwY2t2OTdJTjk1aW5YWS13TXJhUkFVblZqMEd6TDExalpiTDVMeU1pai1seGxBX2E2bHBITTB3ZElDMzJYbzJSdlpPS2pyQjctWnhRX1VKQQ?oc=5",
+   "title": "ข้อมูลเชิงลึกสำหรับผู้บริหาร: โปรแลกตินที่เหนือกว่าผมร่วง ตั้งแต่สิวไปจนถึงภูมิต้านทานตนเอง",
+   "title_en": "Executive Insights: Prolactin Beyond Hair Loss, From Acne to Autoimmunity",
+   "key": "ข้อมูลเชิงลึกสำหรับผู้บริหาร: โปรแลกตินที่เหนือกว่าผมร่วง ตั้งแต่สิวไปจนถึงภูมิต้านทานตนเอง",
+   "key_en": "Executive Insights: Prolactin Beyond Hair Loss, From Acne to Autoimmunity",
+   "tags": [
+    "autoimmune"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Dermatology Times, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Dermatology Times, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "the-next-weight-loss-shot-is-two-drugs",
+   "kind": "news",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "The Eastern Herald",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaDkxZnpIcHM4N0syczBJQjNEYVh5Y1RUc2ZEeVdQRXRaRURiR3NsdTZMV1lXOGlHcmt2M2FHOG90VEpzLXZzSUFjVzZONVZPdHZPaTlJUm1YN0JpOGxVTzM4NW02WWZXdzF6ZWtJeWFRY0ZKVWl1ZlFpSkx0THZXTnR2M0RVTEQtNUc0aWhOX1dmY2FZNFE?oc=5",
+   "title": "ยาลดน้ำหนักครั้งต่อไปคือยาสองชนิดในหนึ่งเดียว และ FDA เพิ่งอนุมัติ",
+   "title_en": "The Next Weight-Loss Shot Is Two Drugs in One, and the FDA Just Approved It",
+   "key": "ยาลดน้ำหนักครั้งต่อไปคือยาสองชนิดในหนึ่งเดียว และ FDA เพิ่งอนุมัติ",
+   "key_en": "The Next Weight-Loss Shot Is Two Drugs in One, and the FDA Just Approved It",
+   "tags": [
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: The Eastern Herald, 27 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: The Eastern Herald, 2026-12-27. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "dietrich-highlights-improved-targeting-and-biomarkers-in-lung",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "Targeted Oncology",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNmxnTWFIMjZrb3FqNU1WdU5ZRmU0Yk1MYmhHclNtLWZiQS1MMWNvMXkxR3RtRVVYaVNpdm1tMXhLUXk1WUprUEhPMEJyZzl1Rmx2WFlYN29JSHpZZmVuRmMyeEhLbjBpeDVieEYzQjlxcktDWnJEaEw0Tkt3cGdoYXdSODkydw?oc=5",
+   "title": "ดีทริชเน้นย้ำการกำหนดเป้าหมายและตัวชี้วัดทางชีวภาพที่ดีขึ้นในมะเร็งปอด",
+   "title_en": "Dietrich Highlights Improved Targeting and Biomarkers in Lung Cancer",
+   "key": "ดีทริชเน้นย้ำการกำหนดเป้าหมายและตัวชี้วัดทางชีวภาพที่ดีขึ้นในมะเร็งปอด",
+   "key_en": "Dietrich Highlights Improved Targeting and Biomarkers in Lung Cancer",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Targeted Oncology, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Targeted Oncology, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "gmp-ai-in-2026-the-rulebook-started-to",
+   "kind": "mfg",
+   "date": "2026-12-26",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "PharmTech.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcjR1VEc4LXozbnVVT2dtTzBUOXhZd2pHWE9ZQllhNHE3REVKc0l6RXlyM1djYU01RmJnQk9tZldjU3lmMXFXSHE4X3BvRWNPMVBVNGg5enAyWEMtdkJTdjFnM1NpeVVmVDZ4U2ZFNlNfaUVhdU1sYk9TanRsZVgwUF8wVDdEVzk2WktHQ0hSelRVMG8xWUdaZVRFMHZ1aUdnT1FNVGNTS2xLLThpRFE?oc=5",
+   "title": "GMP AI ในปี 2569: หนังสือกฎเริ่มมาถึงและการบังคับใช้ครั้งแรกก็มาถึง",
+   "title_en": "GMP AI in 2026: The Rulebook Started to Arrive and the First Enforcement Landed",
+   "key": "GMP AI ในปี 2569: หนังสือกฎเริ่มมาถึงและการบังคับใช้ครั้งแรกก็มาถึง",
+   "key_en": "GMP AI in 2026: The Rulebook Started to Arrive and the First Enforcement Landed",
+   "tags": [
+    "mfg",
+    "ai"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: PharmTech.com, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: PharmTech.com, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "glp-1s-linked-to-fewer-heart-failure-events",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "Diabetes In Control",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWdEblFscjUzd3BsTFNSVUVlWGxXQlJOcDhTYmJCRGVQN1Q5Z1dadWh6WE5kNnlLdENnM0gxZTJaaTlHSi13Y2dMR004Z1JCNlU0V3d0WlF6Vi1sYmVKUWdxVklvRDZBeGZRcGJQTU9OaXB0RElCMVByWXpLU0dxZGwxZmdteHVVWTlrSGhjeEQ4dw?oc=5",
+   "title": "GLP-1s เชื่อมโยงกับเหตุการณ์ภาวะหัวใจล้มเหลวน้อยลงในผู้รอดชีวิตจากโรคมะเร็ง",
+   "title_en": "GLP-1s Linked to Fewer Heart Failure Events in Cancer Survivors",
+   "key": "GLP-1s เชื่อมโยงกับเหตุการณ์ภาวะหัวใจล้มเหลวน้อยลงในผู้รอดชีวิตจากโรคมะเร็ง",
+   "key_en": "GLP-1s Linked to Fewer Heart Failure Events in Cancer Survivors",
+   "tags": [
+    "glp1",
+    "onc"
+   ],
+   "points": [
+    "ผลลัพธ์ A1C ไม่ได้บอกคุณว่าการทำงานของหัวใจของผู้ป่วยลดลงระหว่างการทำเคมีบำบัด",
+    "การตรวจคลื่นไฟฟ้าหัวใจแบบเก่าอาจเกิดขึ้นได้",
+    "หากผู้ป่วยรายนี้มีชีวิตอยู่ด้วยภาวะหัวใจล้มเหลว การเลือกใช้ยารักษาโรคเบาหวานจะส่งผลต่อโอกาสที่จะเกิดอาการกำเริบอีกครั้งหรือไม่?",
+    "การศึกษาตามกลุ่มประชากรตามแนวโน้มใหม่ที่ตรวจสอบการบำบัด GLP-1 ในผู้ป่วยที่รอดชีวิตจากโรคมะเร็งที่เป็นโรคเบาหวาน เปรียบเทียบผู้ใหญ่ 12,530 คู่ที่เป็นโรคเบาหวานประเภท 2",
+    "แต่ละคนเริ่มการรักษาหนึ่งในสองครั้งอย่างน้อยหนึ่งปีหลังจากการวินิจฉัยโรคมะเร็ง",
+    "ในการติดตามผลมัธยฐานประมาณสามปี ผู้ที่เริ่มตัวรับตัวรับที่มีลักษณะคล้ายกลูคากอน เปปไทด์-1 (GLP-1) มีโอกาสเสี่ยงที่จะเกิดภาวะหัวใจล้มเหลวลดลง 17% เมื่อเทียบกับผู้ที่เริ่มตัวยับยั้ง dipeptidyl peptidase-4 (DPP-4)",
+    "ความแตกต่างในภาวะหัวใจวายไม่มีนัยสำคัญทางสถิติ [1] การศึกษาเชิงสังเกตทิ้งคำถามสำคัญไว้",
+    "ที่มา: Diabetes In Control, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "An A1C result won’t tell you that a patient’s heart function declined during chemotherapy.",
+    "An old echocardiogram might.",
+    "If that patient now lives with heart failure, could the choice of diabetes medication affect the chances of another flare-up?",
+    "A new propensity-matched cohort study examining GLP-1 therapy in cancer survivors with diabetes compared 12,530 matched pairs of adults with type 2 diabetes.",
+    "Each person started one of two treatments at least a year after a cancer diagnosis.",
+    "Over a median follow-up of about three years, people who started a glucagon-like peptide-1 (GLP-1) receptor agonist had a 17% lower hazard of a heart failure flare-up than those who started a dipeptidyl peptidase-4 (DPP-4) inhibitor.",
+    "The difference in heart attacks was not statistically significant. [1] The observational study leaves an important question open.",
+    "Source: Diabetes In Control, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "rare-chest-cancer-drug-hlx43-wins-fda-breakthrough",
+   "kind": "news",
+   "date": "2026-12-26",
+   "added": "2026-12-27",
+   "added_time": "07:00",
+   "source": "inkl",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb09Pekt2WlBFT3ZzUnhLa0EzNk4tOGw3RUxYTGtVWHlfekxRc1RseTVRd2duRUpFd3RpTlF0MlF4RkZZVW1objVzcmFoZ2xtRTlEcGxpVFZkUzdWZ1VtbGlFY3FCWlhxNmNoZUV3M09qS0JoVXBwMUkyNEFFVTNlc2xGUnRMSmg1TUJhMzNqOWxsSFlLaGxOMml2UEU4MkdwNU9OdFliM3lGZk1SWnl1TWc2enBHN0tUcVRrOVB2ZXFnZw?oc=5",
+   "title": "ยารักษามะเร็งทรวงอกที่หายาก HLX43 ชนะ FDA สถานะการพัฒนาหลังจากเนื้องอกหดตัวในผู้ป่วย 15 รายจาก 33 ราย",
+   "title_en": "Rare Chest Cancer Drug HLX43 Wins FDA Breakthrough Status After Tumors Shrank in 15 of 33 Patients",
+   "key": "ยารักษามะเร็งทรวงอกที่หายาก HLX43 ชนะ FDA สถานะการพัฒนาหลังจากเนื้องอกหดตัวในผู้ป่วย 15 รายจาก 33 ราย",
+   "key_en": "Rare Chest Cancer Drug HLX43 Wins FDA Breakthrough Status After Tumors Shrank in 15 of 33 Patients",
+   "tags": [
+    "fda",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "ซึ่งเท่ากับ 15 คนจากทั้งหมด 33 คนที่สามารถประเมินผลลัพธ์ได้ Targeted Oncology รายงานเมื่อวันที่ 1 ธันวาคม",
+    "ยา HLX43 ไม่ได้รับการอนุมัติ",
+    "การกำหนดสามารถเร่งการพัฒนาได้ แต่ไม่ได้หมายความว่า FDA พบว่ายาปลอดภัยและมีประสิทธิภาพ",
+    "กลุ่มทดลองมีขนาดเล็กและไม่มีการเปรียบเทียบการรักษา",
+    "ที่มา: inkl, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "That equals 15 of the 33 people whose results could be evaluated, Targeted Oncology reported on Dec.",
+    "The drug, HLX43, is not approved.",
+    "The designation can speed its development, but it does not mean the FDA has found the medicine safe and effective.",
+    "The trial group was small and had no comparison treatment.",
+    "Source: inkl, 2026-12-26. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-27",
+   "tv": 2,
+   "tr": "mt"
+  },
   {
    "id": "revealing-the-facts-viagra-helps-stop-the-spread",
    "kind": "news",
@@ -560,20 +1120,14 @@
    "points": [
     "เมื่อวันที่ 26 ธันวาคม เพจ Facebook ของไก่ ไพริน ได้เผยแพร่โพสต์ 2 ส่วนในชื่อ \"Best to Soul, a Dangerous Game\" โพสต์ดังกล่าววิเคราะห์ความเสี่ยงทางกฎหมายที่บริษัท ไม้หมอ จำกัด ต้องเผชิญ โดยเบสคำสิงห์ ทำหน้าที่เป็น CEO เรื่องนี้เกิดขึ้นหลังจากทนายเดชายอมรับการท้าทายเพื่อแก้ไขปัญหา Best Kamsing หลังจากถูกแฟนๆ ท้าทายระหว่างการสตรีมแบบสด",
     "ทนายเดชาโพสต์ข้อความบนเฟซบุ๊ก ฝันว่าปีหน้า คดีเบสคำสิงห์อาจกลายเป็นข่าวใหญ่เพราะหลายฝ่ายที่เกี่ยวข้องติดต่อมา และเหตุการณ์นี้อาจส่งผลกระทบทั้งวงการไลฟ์สด ทนายความเดชายังเน้นย้ำว่าการดำรงชีวิตและการถ่ายทอดสดของทุกคนจะต้องดำเนินการด้วยความซื่อสัตย์ไม่ละเมิดสิทธิของผู้อื่น เคารพลูกค้า และไม่นินทาหรือใส่ร้ายผู้อื่นลับหลัง",
-    "เพจกาย ไพรินทร์ วิเคราะห์ความเสี่ยงทางกฎหมาย 3 ด้านของบริษัทไม่ได้โม้ของเบสท์ คำสิงห์ ทั้งใบอนุญาตขายออนไลน์ โฆษณาเกินจริง และยอดขายที่อาจปั่นกระแสwhile สคบ.และอย.จ้องตรวจสอบ",
     "เมื่อวันที่ 26 ธันวาคม เพจเฟซบุ๊ก กาย ไพรินทร์ ได้เผยแพร่โพสต์หัวข้อ เบสท์สู่โซลเกมอันตราย จำนวน 2 ตอนวิเคราะห์ประเด็นความเสี่ยงทางกฎหมายของ บริษัทไม่ได้โม้ จำกัด ซึ่ง เบสท์ คำสิงห์ เป็นซีอีโอ หลัง ทนายเดชา รับคำท้าเตรียมเปิดประเด็นเรื่อง เบสท์ คำสิงห์ ภายหลังถูกแฟนคลับท้าทายกลางการไลฟ์สด",
-    "ประเด็นที่สองคือการใช้ถ้อยคำโฆษณาอ้างสรรพคุณสินค้า during ไลฟ์สด ที่อาจกล่าวเกินกว่าที่สำนักงานคณะกรรมการอาหารและยา (อย.) จะอนุมัติ หากพบการกระทำผิด เจ้าของผลิตภัณฑ์และผู้ร่วมไลฟ์สดอาจถูกดำเนินคดี และถ้ากระทำผิดซ้ำ โทษจะรุนแรงขึ้นกว่าเดิม",
-    "ประเด็นที่สามเป็นการตรวจสอบยอดจำหน่ายที่ระบุไว้ที่ 45 ล้านบาทและ 32 ล้านบาทว่า เป็นการซื้อและชำระเงินจริงหรือไม่ ถ้าเป็นยอดจริงก็ถือเป็นผลงานอันน่าภูมิใจ แต่หากเป็นการสร้างยอดสั่งซื้อเพื่อปั่นกระแสแล้ว subsequently ยกเลิกคำสั่งซื้อ และนำตัวเลขไปใช้โฆษณาจนผู้บริโภคเข้าใจผิด อาจเข้าข่ายหลอกลวงประชาชนได้",
     "ด้านทนายเดชา ได้โพสต์ข้อความผ่านเฟซบุ๊กระบุว่า เขาฝันว่าปีหน้าเรื่องของเบสท์ คำสิงห์อาจกลายเป็นข่าวใหญ่ เนื่องจากมีผู้เกี่ยวข้องติดต่อเข้ามาหลายราย และ事件นี้อาจสะเทือนวงการไลฟ์สดทั้งวงการ ทนายเดชายังย้ำว่า การทำมาหากินและการไลฟ์สดทุกคนต้องดำเนินการด้วยความสุจริต ไม่ละเมิดสิทธิผู้อื่น ให้เกียรติลูกค้า และไม่นินทาหรือให้ร้ายผู้อื่นลับหลัง",
     "ที่มา: Head Topics, 26 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
     "On December 26, the Facebook page of Kai Pairin published a two-part post titled \"Best to Soul, a Dangerous Game.\" The post analyzed the legal risks faced by Mai Moe Co., Ltd., where Best Kamsing serves as CEO. This followed lawyer Decha accepting a challenge to address the issue of Best Kamsing after being challenged by fans during a live stream.",
     "Lawyer Decha posted a message on Facebook stating that he dreamed that next year, the case of Best Kamsing might become big news because many parties involved have contacted him, and this incident could have repercussions throughout the live streaming industry. Lawyer Decha also emphasized that everyone's livelihood and live streaming activities must be conducted with integrity, without infringing on the rights of others, respecting clients, and refraining from gossiping or slandering others behind their backs.",
-    "Page Guy Phairin analyzes legal risks in 3 areas. The company does not boast of Best Khamsing, including online sales licenses. Exaggerated advertising and sales that may spin trends while The Office of the Consumer Protection Board and the FDA are investigating.",
     "On December 26, Guy Pairin's Facebook page published a post titled Best to Soul, a dangerous game, 2 episodes analyzing legal risks of The company is not boasting Co., Ltd., of which Best Khamsing is the CEO after Lawyer Decha accepted the challenge to prepare to open the issue of Best Khamsing after being challenged by a fan in the middle of a live broadcast.",
-    "The second issue is the use of advertising words claiming product properties during live broadcasts that may say more than the Food and Drug Administration (FDA) will approve if wrongdoing is found. Product owners and live broadcast participants may be prosecuted. and if repeated offenses The punishment will be more severe than before.",
-    "The third issue is to check whether the stated sales amounts of 45 million baht and 32 million baht were actually purchases and payments or not. If it is truly outstanding, it is considered a proud achievement. But if it is creating an order to create a trend and then subsequently cancel the order. and use numbers in advertisements to the point of misunderstanding consumers It may be considered to be deceptive to the public.",
     "Lawyer Decha posted a message via Facebook stating that He dreams that next year it will be about Best. Khamsingh may become big news. Because many people involved have contacted us. And this 事件 might shake up the whole live broadcast industry. Lawyer Decha also emphasized that Making a living and broadcasting live must be done with honesty. Do not violate the rights of others Honor customers and do not gossip or slander others behind their backs",
     "Source: Head Topics, 2026-12-26. Summary taken from the source's own text; open the original for full details."
    ],
@@ -24353,80 +24907,6 @@
     "Thailand sees about 30,000 new blood cancer cases a year, ~40% of them chemo-resistant; no launch date yet and coverage by the universal scheme or insurers is undecided"
    ],
    "added": "2026-12-08"
-  },
-  {
-   "id": "cart-mfg-consensus",
-   "kind": "mfg",
-   "date": "2026-11-26",
-   "source": "Nature Reviews Bioengineering (ผ่าน Scienmag)",
-   "url": "https://scienmag.com/global-expert-panel-establishes-first-manufacturing-consensus-for-car-t-cell-therapies/",
-   "title": "ฉันทามติผู้เชี่ยวชาญทั่วโลกฉบับแรกด้านการผลิต CAR-T",
-   "title_en": "Global expert panel establishes first manufacturing consensus for CAR-T",
-   "key": "ผู้เชี่ยวชาญ 97.9% แนะใช้ IL-7/IL-15 แทน IL-2 เพื่อให้ CAR-T อยู่ในร่างกายนานขึ้น",
-   "key_en": "97.9% of experts back IL-7/IL-15 over IL-2 to make CAR-T cells persist longer",
-   "tags": [
-    "mfg",
-    "car-t",
-    "research",
-    "cgt",
-    "io"
-   ],
-   "points": [
-    "กลุ่ม CART ATLAS ตีพิมพ์ฉันทามติระดับนานาชาติครั้งแรกเรื่องการผลิต CAR-T ใน Nature Reviews Bioengineering (2026)",
-    "ใช้วิธี modified Delphi กับผู้เชี่ยวชาญ cell therapy 49 คน รอบแรก 51 ข้อใน 12 หมวด รอบสอง 33 ข้อ ถึงฉันทามติ 32 ข้อ เห็นด้วยเฉลี่ย 85%",
-    "หลักการ: ทำให้คุณภาพผลิตภัณฑ์สอดคล้องกันที่ผลลัพธ์เชิงหน้าที่ ไม่จำเป็นต้องใช้เครื่องมือหรือแพลตฟอร์มเดียวกัน",
-    "วัตถุดิบตั้งต้น: 87.2% เห็นว่าคุณภาพ leukapheresis สำคัญมาก 89.4% ยอมรับ apheresis แช่แข็ง และ 91.5% สนับสนุนการคัดแยก lymphocyte ก่อนกระตุ้น",
-    "ไซโตไคน์ IL-7/IL-15 (บางครั้งร่วม IL-21) ได้รับการรับรอง 97.9% แทนการใช้ IL-2 อย่างเดียว ส่วนการขยายเซลล์ ≤6 วันช่วยรักษาความ \"อ่อนวัย\" ของเซลล์",
-    "เรื่องเดียวที่ไม่ถึงฉันทามติคือจังหวะใส่ไวรัสเวกเตอร์ (61.7%) โดยผู้มีประสบการณ์ส่วนใหญ่ใส่ที่ 24–48 ชม. หลังกระตุ้น",
-    "การปล่อยผลิตภัณฑ์: 93.6% เห็นว่าการทดสอบความปลอดเชื้อหลายสัปดาห์ทำให้ล่าช้า และ 78.7% สนับสนุนการปล่อยแบบมีเงื่อนไข",
-    "95.7% เห็นว่าการทดสอบ potency ในหลอดทดลองสัมพันธ์กับผลในร่างกายได้ไม่ดี และเสนอ checklist ขั้นต่ำพร้อม registry นานาชาติ"
-   ],
-   "points_en": [
-    "The CART ATLAS consortium published the first international consensus on CAR-T manufacturing in Nature Reviews Bioengineering (2026)",
-    "Modified Delphi with 49 specialists: 51 items in 12 domains, 33 in round two; 32 reached consensus, mean agreement 85%",
-    "Principle: harmonize functional product outcomes, not identical equipment or platforms",
-    "Starting material: 87.2% see leukapheresis quality as a major variable; 89.4% accept cryopreserved apheresis; 91.5% back lymphocyte selection before stimulation",
-    "IL-7/IL-15 (sometimes with IL-21) endorsed at 97.9% over IL-2 alone; expansion of ≤6 days preserves younger phenotypes",
-    "The only item without consensus was transduction timing (61.7%); most experienced operators add vector 24–48 h after activation",
-    "Release: 93.6% say multi-week sterility tests cause delays; 78.7% support conditional release",
-    "95.7% say in vitro potency assays correlate poorly with in vivo efficacy; a minimum reporting checklist and international registries are proposed"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "thai-siriraj-celltac-sirigevity",
-   "kind": "news",
-   "date": "2026-11-26",
-   "added": "2026-11-26",
-   "added_time": "16:00",
-   "source": "ThaiPR.net",
-   "url": "https://www.thaipr.net/health/3782543",
-   "title": "ศิริราช–มหิดล ให้สิทธิ Celltac และ Edencolors บริการเซลล์ไฟโบรบลาสต์ SiRiGevity",
-   "title_en": "Siriraj and Mahidol appoint Celltac and Edencolors to provide SiRiGevity fibroblast cell services",
-   "key": "งานวิจัยเซลล์ไฟโบรบลาสต์ของศิริราชออกสู่บริการจริงผ่านเอกชนไทย 2 ราย",
-   "key_en": "Siriraj's fibroblast cell research moves into real-world service through two Thai companies",
-   "tags": [
-    "thaideal",
-    "asia",
-    "cgt",
-    "deal"
-   ],
-   "points": [
-    "ลงนามเมื่อ 24 พ.ย. 2569 เป็นสัญญาแต่งตั้งผู้ให้บริการควบคู่กับการให้สิทธิใช้เทคโนโลยี",
-    "ฝ่ายวิจัยคือคณะแพทยศาสตร์ศิริราชพยาบาล โดยสถาบัน iNT ของมหิดลดูแลเรื่องสิทธิ",
-    "Celltac เป็นผู้ให้บริการเซลล์ ส่วน Edencolors (Thailand) พัฒนาแบรนด์และเครือข่ายบริการ",
-    "ใช้เซลล์ไฟโบรบลาสต์ของผู้รับบริการเอง (autologous)",
-    "เทคโนโลยีเลี้ยงเซลล์รุ่นแรกได้สิทธิบัตรในปี 2566 ส่วนรุ่นที่ 2 ยื่นคำขอแล้ว",
-    "ข้อควรระวัง: แหล่งข่าวระบุว่าผลระดับเซลล์ในห้องแล็บยังใช้แทนหลักฐานประสิทธิผลในคนไม่ได้ และการใช้เซลล์นี้มีความเสี่ยง"
-   ],
-   "points_en": [
-    "Signed on Nov 24, 2026: a service-provider appointment combined with a technology license",
-    "The research comes from the Faculty of Medicine Siriraj Hospital; Mahidol's iNT institute handles licensing",
-    "Celltac provides the cell service, while Edencolors (Thailand) builds the brand and service network",
-    "It uses the client's own (autologous) fibroblasts",
-    "The first-generation culture technology was patented in 2023; a patent application is filed for the second generation",
-    "Caution: the source says lab results in cells cannot replace proof of effectiveness in people, and the procedure carries risks"
-   ]
   }
  ],
  "calendar": [
@@ -24714,5 +25194,5 @@
    "auto": true
   }
  ],
- "updated_time": "16:00"
+ "updated_time": "07:00"
 }

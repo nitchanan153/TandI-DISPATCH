@@ -1,7 +1,81 @@
 {
  "note": "Items older than 30 days (kept up to 45 days; dc/probio/patent up to 180, thaideal up to 365). Loaded by index.html after data.json.",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
+  {
+   "id": "cart-mfg-consensus",
+   "kind": "mfg",
+   "date": "2026-11-26",
+   "source": "Nature Reviews Bioengineering (ผ่าน Scienmag)",
+   "url": "https://scienmag.com/global-expert-panel-establishes-first-manufacturing-consensus-for-car-t-cell-therapies/",
+   "title": "ฉันทามติผู้เชี่ยวชาญทั่วโลกฉบับแรกด้านการผลิต CAR-T",
+   "title_en": "Global expert panel establishes first manufacturing consensus for CAR-T",
+   "key": "ผู้เชี่ยวชาญ 97.9% แนะใช้ IL-7/IL-15 แทน IL-2 เพื่อให้ CAR-T อยู่ในร่างกายนานขึ้น",
+   "key_en": "97.9% of experts back IL-7/IL-15 over IL-2 to make CAR-T cells persist longer",
+   "tags": [
+    "mfg",
+    "car-t",
+    "research",
+    "cgt",
+    "io"
+   ],
+   "points": [
+    "กลุ่ม CART ATLAS ตีพิมพ์ฉันทามติระดับนานาชาติครั้งแรกเรื่องการผลิต CAR-T ใน Nature Reviews Bioengineering (2026)",
+    "ใช้วิธี modified Delphi กับผู้เชี่ยวชาญ cell therapy 49 คน รอบแรก 51 ข้อใน 12 หมวด รอบสอง 33 ข้อ ถึงฉันทามติ 32 ข้อ เห็นด้วยเฉลี่ย 85%",
+    "หลักการ: ทำให้คุณภาพผลิตภัณฑ์สอดคล้องกันที่ผลลัพธ์เชิงหน้าที่ ไม่จำเป็นต้องใช้เครื่องมือหรือแพลตฟอร์มเดียวกัน",
+    "วัตถุดิบตั้งต้น: 87.2% เห็นว่าคุณภาพ leukapheresis สำคัญมาก 89.4% ยอมรับ apheresis แช่แข็ง และ 91.5% สนับสนุนการคัดแยก lymphocyte ก่อนกระตุ้น",
+    "ไซโตไคน์ IL-7/IL-15 (บางครั้งร่วม IL-21) ได้รับการรับรอง 97.9% แทนการใช้ IL-2 อย่างเดียว ส่วนการขยายเซลล์ ≤6 วันช่วยรักษาความ \"อ่อนวัย\" ของเซลล์",
+    "เรื่องเดียวที่ไม่ถึงฉันทามติคือจังหวะใส่ไวรัสเวกเตอร์ (61.7%) โดยผู้มีประสบการณ์ส่วนใหญ่ใส่ที่ 24–48 ชม. หลังกระตุ้น",
+    "การปล่อยผลิตภัณฑ์: 93.6% เห็นว่าการทดสอบความปลอดเชื้อหลายสัปดาห์ทำให้ล่าช้า และ 78.7% สนับสนุนการปล่อยแบบมีเงื่อนไข",
+    "95.7% เห็นว่าการทดสอบ potency ในหลอดทดลองสัมพันธ์กับผลในร่างกายได้ไม่ดี และเสนอ checklist ขั้นต่ำพร้อม registry นานาชาติ"
+   ],
+   "points_en": [
+    "The CART ATLAS consortium published the first international consensus on CAR-T manufacturing in Nature Reviews Bioengineering (2026)",
+    "Modified Delphi with 49 specialists: 51 items in 12 domains, 33 in round two; 32 reached consensus, mean agreement 85%",
+    "Principle: harmonize functional product outcomes, not identical equipment or platforms",
+    "Starting material: 87.2% see leukapheresis quality as a major variable; 89.4% accept cryopreserved apheresis; 91.5% back lymphocyte selection before stimulation",
+    "IL-7/IL-15 (sometimes with IL-21) endorsed at 97.9% over IL-2 alone; expansion of ≤6 days preserves younger phenotypes",
+    "The only item without consensus was transduction timing (61.7%); most experienced operators add vector 24–48 h after activation",
+    "Release: 93.6% say multi-week sterility tests cause delays; 78.7% support conditional release",
+    "95.7% say in vitro potency assays correlate poorly with in vivo efficacy; a minimum reporting checklist and international registries are proposed"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "thai-siriraj-celltac-sirigevity",
+   "kind": "news",
+   "date": "2026-11-26",
+   "added": "2026-11-26",
+   "added_time": "16:00",
+   "source": "ThaiPR.net",
+   "url": "https://www.thaipr.net/health/3782543",
+   "title": "ศิริราช–มหิดล ให้สิทธิ Celltac และ Edencolors บริการเซลล์ไฟโบรบลาสต์ SiRiGevity",
+   "title_en": "Siriraj and Mahidol appoint Celltac and Edencolors to provide SiRiGevity fibroblast cell services",
+   "key": "งานวิจัยเซลล์ไฟโบรบลาสต์ของศิริราชออกสู่บริการจริงผ่านเอกชนไทย 2 ราย",
+   "key_en": "Siriraj's fibroblast cell research moves into real-world service through two Thai companies",
+   "tags": [
+    "thaideal",
+    "asia",
+    "cgt",
+    "deal"
+   ],
+   "points": [
+    "ลงนามเมื่อ 24 พ.ย. 2569 เป็นสัญญาแต่งตั้งผู้ให้บริการควบคู่กับการให้สิทธิใช้เทคโนโลยี",
+    "ฝ่ายวิจัยคือคณะแพทยศาสตร์ศิริราชพยาบาล โดยสถาบัน iNT ของมหิดลดูแลเรื่องสิทธิ",
+    "Celltac เป็นผู้ให้บริการเซลล์ ส่วน Edencolors (Thailand) พัฒนาแบรนด์และเครือข่ายบริการ",
+    "ใช้เซลล์ไฟโบรบลาสต์ของผู้รับบริการเอง (autologous)",
+    "เทคโนโลยีเลี้ยงเซลล์รุ่นแรกได้สิทธิบัตรในปี 2566 ส่วนรุ่นที่ 2 ยื่นคำขอแล้ว",
+    "ข้อควรระวัง: แหล่งข่าวระบุว่าผลระดับเซลล์ในห้องแล็บยังใช้แทนหลักฐานประสิทธิผลในคนไม่ได้ และการใช้เซลล์นี้มีความเสี่ยง"
+   ],
+   "points_en": [
+    "Signed on Nov 24, 2026: a service-provider appointment combined with a technology license",
+    "The research comes from the Faculty of Medicine Siriraj Hospital; Mahidol's iNT institute handles licensing",
+    "Celltac provides the cell service, while Edencolors (Thailand) builds the brand and service network",
+    "It uses the client's own (autologous) fibroblasts",
+    "The first-generation culture technology was patented in 2023; a patent application is filed for the second generation",
+    "Caution: the source says lab results in cells cannot replace proof of effectiveness in people, and the procedure carries risks"
+   ]
+  },
   {
    "id": "amt130-huntington-priority-review",
    "kind": "news",
