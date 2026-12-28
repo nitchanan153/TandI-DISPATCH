@@ -13,7 +13,8 @@ import urllib.error
 import urllib.request
 
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-MODELS = [m for m in os.environ.get("GEMINI_MODELS", "gemini-3.6-flash,gemini-3.8-flash,gemini-3.5-flash-lite").split(",") if m]
+# The lighter flash-lite models answered with broken Thai words in the pilot, so they are not used.
+MODELS = [m for m in os.environ.get("GEMINI_MODELS", "gemini-3.6-flash,gemini-3.8-flash").split(",") if m]
 PAUSE = float(os.environ.get("GEMINI_PAUSE", "8"))  # seconds between calls, to stay under per-minute limits
 TIMEOUT = float(os.environ.get("GEMINI_TIMEOUT", "75"))  # seconds to wait for one answer
 SECONDS = float(os.environ.get("STORY_SECONDS", "480"))  # total time for stories in one run
@@ -37,6 +38,7 @@ RULES = """คุณคือนักสื่อสารวิทยาศา
 - บอกว่าที่ผ่านมาติดตรงไหน แล้วทีมวิจัยหรือบริษัททำอะไรต่างออกไป
 - เล่าผลและกลไกเป็นเหตุเป็นผลทีละขั้น ใช้คำเปรียบเทียบสั้นๆ อย่างน้อยหนึ่งครั้งเมื่อเรื่องยาก
 - ใช้คำที่คนใช้จริงก่อนศัพท์ ประโยคสั้น หนึ่งประโยคหนึ่งความคิด ไม่ไล่ชื่อโมเลกุลหรือวิธีทดลองเรียงกันยาวๆ เก็บเฉพาะชื่อที่จำเป็นต่อเรื่อง
+- เขียนให้นักเรียนมัธยมปลายอ่านรู้เรื่อง ชื่อโมเลกุลในเนื้อเรื่องไม่เกิน 4 ชื่อ และบอกว่าแต่ละตัวทำหน้าที่อะไรเมื่อกล่าวถึงครั้งแรก
 - ย่อหน้าละ 2 ถึง 4 ประโยค อ่านทวนคำสะกดและคำซ้ำก่อนตอบ
 - ปิดด้วยความหมายต่อการรักษาหรือวงการ และข้อจำกัดของข้อมูล
 - ใช้ประโยคภาษาไทยที่เป็นธรรมชาติ ลื่นไหล สุภาพ ไม่ใช้คำโฆษณา ไม่ลงท้ายด้วยครับหรือค่ะ
@@ -72,7 +74,7 @@ def _post(model, payload, as_json=True):
         out = json.loads(r.read().decode())
     parts = ((out.get("candidates") or [{}])[0].get("content") or {}).get("parts") or []
     text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
-    return json.loads(text[text.index("{"): text.rindex("}") + 1])
+    return json.loads(text[text.index("{"): text.rindex("}") + 1], strict=False)
 
 
 def _note(text):
@@ -103,7 +105,7 @@ def _generate(payload):
                 _note(f"{model} answered in {time.time() - t0:.0f} s")
                 return out, model
             except urllib.error.HTTPError as e:
-                detail = re.sub(r"\s+", " ", e.read().decode("utf-8", "ignore"))[:300]
+                detail = re.sub(r"\s+", " ", e.read().decode("utf-8", "ignore"))[:700]
                 last_error = f"{model}: HTTP {e.code} {detail}"
                 _note(last_error)
                 if e.code in (401, 403) or "API key not valid" in detail:
@@ -203,6 +205,11 @@ def problems(s, source):
     unknown = sorted(w for w in names if _flat(w) not in flat and _flat(w).rstrip("s") not in flat and w.upper() not in {"DNA", "RNA", "AI"})
     if unknown:
         out.append("names not in source: " + ", ".join(unknown[:6]))
+    foreign = sorted({w for w in re.findall(r"[A-Za-z]{5,}", thai) if w.lower()[:5] not in source.lower()})
+    if foreign:
+        out.append("English or foreign words not in source: " + ", ".join(foreign[:6]))
+    if re.search(r"[ก-๙][A-Za-z][ก-๙]|[ก-๙] \d$", " \n".join([s["title"], s["summary"], s["limits"], *paras, *[p["th"] for p in points]]), re.M):
+        out.append("broken words")
     if s["evidence"] == "human" and not re.search(r"patient|participant|volunteer|human|people|adult|children|cohort|ผู้ป่วย|อาสาสมัคร", source, re.I):
         out.append("claims a human study")
     if s["evidence"] in ("cells", "animal", "mixed") and not (_LAB_RX.search(s["summary"]) and _LAB_RX.search(" ".join(paras))):
