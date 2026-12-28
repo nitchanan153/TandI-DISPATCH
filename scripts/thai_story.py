@@ -3,6 +3,7 @@
 Used by update_news.py when STORIES=on and the GEMINI_API_KEY secret is set. Any failure returns None and the item
 keeps its machine translation. The writing rules below describe a way of explaining; no example posts are stored or sent.
 """
+import http.client
 import json
 import os
 import re
@@ -12,14 +13,19 @@ import urllib.error
 import urllib.request
 
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-MODELS = [m for m in os.environ.get("GEMINI_MODELS", "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").split(",") if m]
+MODELS = [m for m in os.environ.get("GEMINI_MODELS", "gemini-3.6-flash,gemini-3.8-flash,gemini-3.5-flash-lite").split(",") if m]
 PAUSE = float(os.environ.get("GEMINI_PAUSE", "8"))  # seconds between calls, to stay under per-minute limits
+TIMEOUT = float(os.environ.get("GEMINI_TIMEOUT", "75"))  # seconds to wait for one answer
+SECONDS = float(os.environ.get("STORY_SECONDS", "480"))  # total time for stories in one run
+MAX_FAILS = 2        # busy or silent answers before a model is dropped for this run
 MIN_SOURCE = 600     # characters of source text needed before a story is attempted
 MAX_SOURCE = 14000
 EVIDENCE = {"cells": "ทดลองในเซลล์หรือห้องปฏิบัติการ", "animal": "ทดลองในสัตว์", "human": "ศึกษาในคน",
             "review": "บทความทบทวนหรือรวมหลายการศึกษา", "news": "รายงานข่าว"}
 stopped = ""         # set when the quota is used up or the key is refused; no more calls this run
 last_error = ""
+_fails = {}
+_started = None
 
 RULES = """คุณคือนักสื่อสารวิทยาศาสตร์และผู้แปลเฉพาะทางด้านไบโอเทค การแพทย์ กฎหมาย และการลงทุน
 งาน: อ่านต้นฉบับในช่อง source แล้วเรียบเรียงใหม่เป็นภาษาไทยให้คนทั่วไปที่สนใจวงการอ่านเข้าใจและได้เนื้อหาครบ ไม่ใช่แปลทีละประโยค
@@ -55,27 +61,47 @@ def _post(model, payload, as_json=True):
     body = {"systemInstruction": {"parts": [{"text": RULES}]},
             "contents": [{"role": "user", "parts": [{"text": json.dumps(payload, ensure_ascii=False)}]}]}
     if as_json:
-        body["generationConfig"] = {"responseMimeType": "application/json"}
+        body["generationConfig"] = {"responseMimeType": "application/json", "thinkingConfig": {"thinkingLevel": "low"}}
     req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                                  data=json.dumps(body).encode(), headers={"x-goog-api-key": KEY, "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
         out = json.loads(r.read().decode())
     parts = ((out.get("candidates") or [{}])[0].get("content") or {}).get("parts") or []
     text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
     return json.loads(text[text.index("{"): text.rindex("}") + 1])
 
 
+def _note(text):
+    print(f"Gemini: {text}", file=sys.stderr, flush=True)
+
+
+def _failed(model):
+    """Count a busy or silent answer; a model that keeps failing is not asked again this run."""
+    _fails[model] = _fails.get(model, 0) + 1
+    if _fails[model] >= MAX_FAILS:
+        MODELS.remove(model)
+
+
 def _generate(payload):
-    """Ask the first model that answers. Moves on when a model is missing, busy or out of quota."""
-    global stopped, last_error
+    """Ask the first model that answers. Moves on when a model is missing, busy, silent or out of quota."""
+    global stopped, last_error, _started
+    _started = _started or time.time()
     for model in list(MODELS):
         for as_json in (True, False):
+            if time.time() - _started > SECONDS:
+                stopped = "time limit for this run"
+                return None, ""
+            t0 = time.time()
             try:
                 time.sleep(PAUSE)
-                return _post(model, payload, as_json), model
+                out = _post(model, payload, as_json)
+                _fails[model] = 0
+                _note(f"{model} answered in {time.time() - t0:.0f} s")
+                return out, model
             except urllib.error.HTTPError as e:
-                detail = e.read().decode("utf-8", "ignore")[:200].replace("\n", " ")
+                detail = re.sub(r"\s+", " ", e.read().decode("utf-8", "ignore"))[:300]
                 last_error = f"{model}: HTTP {e.code} {detail}"
+                _note(last_error)
                 if e.code in (401, 403) or "API key not valid" in detail:
                     stopped = f"key refused (HTTP {e.code})"
                     return None, ""
@@ -83,15 +109,20 @@ def _generate(payload):
                     continue
                 if e.code in (404, 429):
                     MODELS.remove(model)  # not offered to this key, or quota used up
+                elif e.code >= 500:
+                    _failed(model)
                 break
             except (ValueError, KeyError, AttributeError, TypeError) as e:
                 last_error = f"{model}: unreadable answer ({e})"[:200]
+                _note(last_error)
                 return None, ""
-            except OSError as e:
-                last_error = f"{model}: {e}"[:200]
+            except (OSError, http.client.HTTPException) as e:
+                last_error = f"{model}: {e} after {time.time() - t0:.0f} s"[:200]
+                _note(last_error)
+                _failed(model)
                 break
     if not MODELS:
-        stopped = "no model left (quota or access)"
+        stopped = "no model left (busy, quota or access)"
     return None, ""
 
 
