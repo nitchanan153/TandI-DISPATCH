@@ -1,6 +1,6 @@
 {
  "note": "Items older than 30 days (kept up to 45 days; dc/probio/patent up to 180, thaideal up to 365). Loaded by index.html after data.json.",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
   {
    "id": "bayer-beijing-500m-plant",
@@ -522,45 +522,6 @@
     "Summit cites five positive Phase 3 studies and will keep developing the drug; it is not approved in the US or Europe",
     "Rival PD-1×VEGF programs include Pfizer’s tivunatamig (from 3SBio), so the FDA’s OS bar matters for the whole class"
    ]
-  },
-  {
-   "id": "ema-chmp-nov",
-   "kind": "news",
-   "date": "2026-11-13",
-   "source": "EMA",
-   "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026",
-   "title": "EMA (CHMP) แนะนำอนุมัติยาใหม่ 7 ตัว รวมยามะเร็งปอดจากจีน 2 ตัว",
-   "title_en": "EMA CHMP recommends 7 new medicines, including two Chinese lung cancer drugs",
-   "key": "ยามะเร็งปอดจากจีน aumolertinib และ sintilimab ได้ไฟเขียวจาก EMA",
-   "key_en": "Chinese lung cancer drugs aumolertinib and sintilimab win EMA backing",
-   "tags": [
-    "reg",
-    "onc",
-    "asia",
-    "biosim",
-    "mab"
-   ],
-   "points": [
-    "การประชุม CHMP วันที่ 9–12 พ.ย. 2026 แนะนำยาใหม่ 7 ตัว และขยายข้อบ่งใช้ 11 รายการ ไม่มีความเห็นเชิงลบต่อยาใหม่ในเดือนนี้",
-    "Aumseqa (aumolertinib ยา EGFR TKI ของ Hansoh) สำหรับมะเร็งปอดชนิด NSCLC ในผู้ใหญ่",
-    "Zybrivo (sintilimab ยา PD-1 ของ Innovent ยื่นผ่าน Fortvita Biologics) สำหรับ NSCLC ชนิด non-squamous",
-    "Baxfendy (baxdrostat ของ AstraZeneca) สำหรับความดันโลหิตสูงในผู้ใหญ่",
-    "ไบโอซิมิลาร์ insulin aspart 2 ตัว (Garzulys และ Donrafylix) สำหรับเบาหวานตั้งแต่อายุ 1 ปี และยาสามัญ fondaparinux กับ ruxolitinib (Krka)",
-    "ขยายข้อบ่งใช้ที่น่าสนใจ: Gazyvaro (obinutuzumab) สำหรับโรคพุ่มพวง SLE และ Isturisa สำหรับ Cushing’s ในเด็กอายุ 6 ปีขึ้นไป รวมถึง Welireg, Talzenna, Sunlenca และ Enflonsia",
-    "ยืนยันการปฏิเสธหลังพิจารณาใหม่ 2 ตัว คือ KemSu (sufentanil/ketamine) และ Meplyffa (arimoclomol สำหรับ Niemann-Pick type C)",
-    "ถอนคำขอ 2 ตัว คือ Amlypave (anselamimab สำหรับ AL amyloidosis ของ Alexion) และ Qezzaqar (catequentinib สำหรับ sarcoma)"
-   ],
-   "points_en": [
-    "CHMP meeting of Nov 9–12, 2026 recommended 7 new medicines and 11 indication extensions, with no negative opinions on new medicines this month",
-    "Aumseqa (aumolertinib, Hansoh’s EGFR TKI) for adult non-small cell lung cancer",
-    "Zybrivo (sintilimab, Innovent’s PD-1, filed via Fortvita Biologics) for non-squamous NSCLC",
-    "Baxfendy (AstraZeneca’s baxdrostat) for adult hypertension",
-    "Two insulin aspart biosimilars (Garzulys, Donrafylix) for diabetes from age 1, plus generic fondaparinux and ruxolitinib (Krka)",
-    "Notable extensions: Gazyvaro (obinutuzumab) for SLE and Isturisa for Cushing’s in children 6+, plus Welireg, Talzenna, Sunlenca and Enflonsia",
-    "Refusals confirmed on re-examination: KemSu (sufentanil/ketamine) and Meplyffa (arimoclomol for Niemann-Pick type C)",
-    "Two withdrawals: Amlypave (Alexion’s anselamimab for AL amyloidosis) and Qezzaqar (catequentinib for sarcoma)"
-   ],
-   "added": "2026-12-08"
   },
   {
    "id": "thai-bdms-siam-biocell-cart",
