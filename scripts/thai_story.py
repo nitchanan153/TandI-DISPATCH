@@ -19,7 +19,7 @@ PAUSE = float(os.environ.get("GEMINI_PAUSE", "8"))  # seconds between calls, to 
 TIMEOUT = float(os.environ.get("GEMINI_TIMEOUT", "75"))  # seconds to wait for one answer
 SECONDS = float(os.environ.get("STORY_SECONDS", "480"))  # total time for stories in one run
 MAX_CALLS = int(os.environ.get("GEMINI_CALLS", "9"))  # per run, so the morning run leaves free quota for the afternoon
-MAX_FAILS = 2        # busy or silent answers before a model is dropped for this run
+MAX_FAILS = 4        # busy or silent answers before a model is dropped for this run
 MIN_SOURCE = 600     # characters of source text needed before a story is attempted
 MAX_SOURCE = 14000
 EVIDENCE = {"cells": "ทดลองในเซลล์หรือห้องปฏิบัติการ", "animal": "ทดลองในสัตว์",
@@ -133,7 +133,9 @@ def _generate(payload):
                 if e.code in (404, 429):
                     MODELS.remove(model)  # not offered to this key, or quota used up
                 elif e.code >= 500:
+                    _calls -= 1  # a busy answer does not use up the quota
                     _failed(model)
+                    time.sleep(PAUSE)
                 break
             except (ValueError, KeyError, AttributeError, TypeError) as e:
                 last_error = f"{model}: unreadable answer ({e})"[:200]
