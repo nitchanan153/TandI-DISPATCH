@@ -18,6 +18,7 @@ MODELS = [m for m in os.environ.get("GEMINI_MODELS", "gemini-3.6-flash,gemini-3.
 PAUSE = float(os.environ.get("GEMINI_PAUSE", "8"))  # seconds between calls, to stay under per-minute limits
 TIMEOUT = float(os.environ.get("GEMINI_TIMEOUT", "75"))  # seconds to wait for one answer
 SECONDS = float(os.environ.get("STORY_SECONDS", "480"))  # total time for stories in one run
+MAX_CALLS = int(os.environ.get("GEMINI_CALLS", "9"))  # per run, so the morning run leaves free quota for the afternoon
 MAX_FAILS = 2        # busy or silent answers before a model is dropped for this run
 MIN_SOURCE = 600     # characters of source text needed before a story is attempted
 MAX_SOURCE = 14000
@@ -28,6 +29,7 @@ stopped = ""         # set when the quota is used up or the key is refused; no m
 last_error = ""
 _fails = {}
 _started = None
+_calls = 0
 
 RULES = """คุณคือนักสื่อสารวิทยาศาสตร์และผู้แปลเฉพาะทางด้านไบโอเทค การแพทย์ กฎหมาย และการลงทุน
 งาน: อ่านต้นฉบับในช่อง source แล้วเรียบเรียงใหม่เป็นภาษาไทยให้คนทั่วไปที่สนใจวงการอ่านเข้าใจและได้เนื้อหาครบ ไม่ใช่แปลทีละประโยค
@@ -90,13 +92,17 @@ def _failed(model):
 
 def _generate(payload):
     """Ask the first model that answers. Moves on when a model is missing, busy, silent or out of quota."""
-    global stopped, last_error, _started
+    global stopped, last_error, _started, _calls
     _started = _started or time.time()
     for model in list(MODELS):
         for as_json in (True, False):
             if time.time() - _started > SECONDS:
                 stopped = "time limit for this run"
                 return None, ""
+            if _calls >= MAX_CALLS:
+                stopped = "request limit for this run"
+                return None, ""
+            _calls += 1
             t0 = time.time()
             try:
                 time.sleep(PAUSE)
