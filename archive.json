@@ -1,7 +1,84 @@
 {
  "note": "Items older than 30 days (kept up to 45 days; dc/probio/patent up to 180, thaideal up to 365). Loaded by index.html after data.json.",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
+  {
+   "id": "bayer-beijing-500m-plant",
+   "kind": "mfg",
+   "date": "2026-11-27",
+   "source": "pharmaphorum",
+   "url": "https://pharmaphorum.com/news/bayer-deepens-china-commitment-eu500m-beijing-manufacturing-expansion",
+   "title": "Bayer ลงทุนสูงสุด 500 ล้านยูโร ขยายโรงงานยาปักกิ่ง รองรับยามะเร็ง high-potency",
+   "title_en": "Bayer invests up to €500M in Beijing plant, adding high-potency oncology production",
+   "key": "โรงงาน 18,000 ตร.ม. 3 โมดูล ลงทุนยาครั้งใหญ่สุดของ Bayer ในจีน เริ่มผลิตได้เร็วสุดปี 2032",
+   "key_en": "18,000 m², three-module plant is Bayer's largest pharma investment in China, operational as early as 2032",
+   "tags": [
+    "mfg",
+    "asia",
+    "onc"
+   ],
+   "points": [
+    "Bayer ลงทุนสูงสุด 500 ล้านยูโร (ราว 550 ล้านดอลลาร์) ขยาย Pharmaceuticals Product Supply Center ที่ปักกิ่ง เป็นการลงทุนด้านยาครั้งใหญ่สุดในจีน",
+    "โรงงานใหม่ขนาด 18,000 ตร.ม. สร้างในพื้นที่เดิม มี 3 โมดูลการผลิตที่ทำงานแยกอิสระเพื่อความยืดหยุ่น",
+    "เริ่มด้วยยาหัวใจและหลอดเลือด แล้วค่อยเพิ่มยามะเร็งกลุ่ม high-potency เป็นระยะ",
+    "สร้างงานได้สูงสุด 300 ตำแหน่ง และอาจเริ่มเดินเครื่องได้เร็วสุดปี 2032",
+    "ถึงปี 2030 Bayer วางแผนลงทุนในจีนราว 1 พันล้านยูโร ครอบคลุมการแพทย์ ดิจิทัล การผลิต และซัพพลายเชน",
+    "Bayer เพิ่งได้อนุมัติแรกของโลกสำหรับ asundexian (Sunharbo) จาก NMPA ซึ่งลดความเสี่ยงสโตรกซ้ำ 26% ใน OCEANIC-STROKE แต่ไม่ได้เชื่อมโยงกับการลงทุนนี้โดยตรง",
+    "ก่อนหน้านี้ใน ต.ค. Bayer ประกาศสร้างแคมปัสผลิตยามูลค่า 2.2 พันล้านดอลลาร์ที่ New Albany รัฐโอไฮโอ"
+   ],
+   "points_en": [
+    "Bayer will invest up to €500M (about $550M) to expand its Pharmaceuticals Product Supply Center in Beijing, its largest single pharma investment in China.",
+    "The 18,000 m² plant at the existing site will have three independently operated production modules for flexibility.",
+    "It starts with cardiovascular medicines and later adds high-potency oncology products in phases.",
+    "Up to 300 jobs, with operations as early as 2032.",
+    "Through 2030 Bayer plans about €1B of China investment across medical, digital, manufacturing and supply chain.",
+    "Bayer recently won the first global approval of asundexian (Sunharbo) from NMPA (26% fewer recurrent strokes in OCEANIC-STROKE), though it did not link the plant to it.",
+    "In October Bayer announced a $2.2B manufacturing campus in New Albany, Ohio."
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "thai-protacar",
+   "kind": "news",
+   "date": "2026-11-27",
+   "source": "Asia Daily",
+   "url": "https://asiadaily.org/news/22006/",
+   "title": "อย. ไทยอนุมัติ PROTACAR ยา CAR-T ตัวแรกที่พัฒนาในประเทศไทย",
+   "title_en": "Thailand approves PROTACAR, its first homegrown CAR-T therapy",
+   "key": "อย. ขึ้นทะเบียน CAR-T ฝีมือคนไทยครั้งแรก คาดราคาถูกลง 3–4 เท่าจากยานำเข้า",
+   "key_en": "Thai FDA registers the first Thai-made CAR-T, expected to cost a third to a quarter of imports",
+   "tags": [
+    "reg",
+    "car-t",
+    "asia",
+    "onc",
+    "cgt",
+    "io",
+    "modality",
+    "fda"
+   ],
+   "points": [
+    "อย. ไทยขึ้นทะเบียน PROTACAR แบบมีเงื่อนไข ลงวันที่ 12 พ.ย. 2026 เป็น CAR-T ตัวแรกที่วิจัยและพัฒนาในประเทศ และ รมว.สาธารณสุขมอบใบทะเบียนเมื่อ 27 พ.ย.",
+    "พัฒนาโดย Genepeutic Bio ร่วมกับมหาวิทยาลัยมหิดล รพ.รามาธิบดี และ TILSNA (เดิมคือ TCELS) มี ศ.สุรเดช หงส์อิง เป็นหัวหน้าทีมวิจัย และทรัพย์สินทางปัญญาเป็นของมหิดลกับ TILSNA",
+    "ข้อบ่งใช้คือผู้ป่วยอายุ 4–24 ปีที่เป็น B-ALL ชนิด CD19+ ซึ่งดื้อยาหรือกลับเป็นซ้ำก่อนปลูกถ่ายสเต็มเซลล์",
+    "ข้อมูลระยะที่ 2 ตอบสนอง \"เกือบ 100% ภายใน 28 วัน\" แต่บทความไม่ระบุจำนวนผู้ป่วยหรือความคงทนของการตอบสนอง และบริษัทต้องติดตามผู้ป่วยทุกรายนาน 15 ปี",
+    "ใช้เซลล์จากผู้บริจาคแทนเซลล์ของผู้ป่วย จึงเตรียมไว้ล่วงหน้าได้ และเป็นโครงสร้าง CAR-T รุ่นที่สอง",
+    "CAR-T นำเข้าราคา 10–20 ล้านบาทต่อราย ผลิตในประเทศคาดว่าถูกลงเหลือ 1/3 ถึง 1/4 แต่ยังไม่ประกาศราคาจริง",
+    "BDMS ลงทุน 170 ล้านบาท เพิ่มสัดส่วนถือหุ้นจาก 19.9% เป็น 55% และขยายกำลังผลิตที่อุทยานวิทยาศาสตร์ ปทุมธานี จาก 40 เป็น 200 รายต่อปี",
+    "ไทยมีผู้ป่วยมะเร็งเม็ดเลือดใหม่ราว 30,000 รายต่อปี ราว 40% ไม่ตอบสนองต่อเคมีบำบัด ขณะที่ยังไม่กำหนดวันจำหน่ายและยังไม่ชัดว่าบัตรทองหรือประกันจะจ่ายหรือไม่"
+   ],
+   "points_en": [
+    "Thailand’s regulator conditionally registered PROTACAR on Nov 12, 2026 as the first CAR-T researched and developed in the country; the health minister handed over the certificate on Nov 27",
+    "Developed by Genepeutic Bio with Mahidol University, Ramathibodi Hospital and TILSNA (formerly TCELS); lead researcher Prof. Suradej Hongeng; IP held by Mahidol and TILSNA",
+    "Indicated for patients aged 4–24 with CD19+ B-ALL that is refractory or relapsed before stem cell transplant",
+    "Phase 2 response was “nearly 100% within 28 days”, but patient numbers and durability were not reported; every patient must be followed for 15 years",
+    "Uses donor cells rather than the patient’s own, so doses can be made in advance; a second-generation CAR construct",
+    "Imported CAR-T costs 10–20M baht per patient; local production is expected to cost a third to a quarter of that, but no price has been announced",
+    "BDMS is investing 170M baht, raising its stake from 19.9% to 55%, and capacity at Thailand Science Park (Pathum Thani) is scaling from 40 to 200 cases a year",
+    "Thailand sees about 30,000 new blood cancer cases a year, ~40% of them chemo-resistant; no launch date yet and coverage by the universal scheme or insurers is undecided"
+   ],
+   "added": "2026-12-08"
+  },
   {
    "id": "cart-mfg-consensus",
    "kind": "mfg",
