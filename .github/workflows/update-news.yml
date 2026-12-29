@@ -44,6 +44,7 @@ jobs:
       - name: Write sample stories (nothing is saved to the site)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_CALLS: "10"
         run: python3 scripts/story_pilot.py
 
   update:

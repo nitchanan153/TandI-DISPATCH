@@ -18,7 +18,7 @@ lines = []
 
 
 def say(text=""):
-    print(text)
+    print(text, flush=True)
     lines.append(text)
 
 

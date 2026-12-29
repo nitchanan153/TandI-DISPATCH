@@ -61,8 +61,8 @@ BACKFILL_SECONDS = int(os.environ.get("BACKFILL_SECONDS", "540"))  # ...and at m
 
 SCIENCE_MIN = 2     # slots per run kept for the broader science topics (SCIENCE_QUERIES and SCIENCE_FEEDS)
 STORIES = os.environ.get("STORIES", "off").lower() == "on"
-STORY_NEW = int(os.environ.get("STORY_NEW", "5"))            # Thai explainers for new items, per run
-STORY_BACKFILL = int(os.environ.get("STORY_BACKFILL", "5"))  # ...and for research already on the site
+STORY_NEW = int(os.environ.get("STORY_NEW", "4"))            # Thai explainers for new items, per run
+STORY_BACKFILL = int(os.environ.get("STORY_BACKFILL", "2"))  # ...and for research already on the site
 REPAIR_SECONDS = int(os.environ.get("REPAIR_SECONDS", "420"))  # time per run for redoing earlier machine translations
 TEXT_VERSION = 2    # items translated under older rules are redone
 
