@@ -1,7 +1,512 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "next_update": "2026-12-30",
  "items": [
+  {
+   "id": "moderna-federal-circuit-section-1498-arbutus-genevant",
+   "kind": "news",
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "added_time": "07:00",
+   "source": "Arbutus / Genevant (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428231/14025/en/arbutus-biopharma-and-genevant-sciences-provide-update-on-federal-circuit-decision-in-moderna-litigation.html",
+   "title": "ศาลอุทธรณ์สหรัฐฯ ตัดสินให้ Moderna ชนะประเด็นสิทธิบัตร LNP ของวัคซีนโควิดที่ขายให้รัฐบาล",
+   "title_en": "Moderna wins US appeal over LNP patent claims on COVID vaccine doses sold to the government",
+   "key": "คำตัดสินอาจทำให้ Moderna ไม่ต้องจ่ายเพิ่มสูงสุด 1.3 พันล้านดอลลาร์ แต่คู่ความยังอาจขอให้ศาลทบทวน",
+   "key_en": "The ruling could spare Moderna up to $1.3 billion more, though the patent holders may seek further review",
+   "tags": [
+    "patent",
+    "lifesci"
+   ],
+   "points": [
+    "ศาลอุทธรณ์ Federal Circuit กลับคำตัดสินของศาลชั้นต้นเมื่อ 29 ธ.ค. ในคดีที่ Arbutus และ Genevant ฟ้อง Moderna",
+    "ศาลชี้ว่ากฎหมาย 28 U.S.C. § 1498 ซึ่งคุ้มครองผู้รับจ้างของรัฐ ใช้กับวัคซีนที่ Moderna ผลิตและขายให้รัฐบาลสหรัฐฯ ภายใต้สัญญา C-100",
+    "การคุ้มครองนี้ครอบคลุมทั้งข้อกล่าวหาละเมิดโดยตรงและโดยอ้อม",
+    "ข้อพิพาทเกี่ยวกับเทคโนโลยี lipid nanoparticle (LNP) ที่ใช้นำส่ง mRNA",
+    "Moderna จ่ายเงินตามข้อตกลงยอมความแล้ว 950 ล้านดอลลาร์ในเดือน ก.ค. 2026 ซึ่งไม่ต้องคืนและไม่ได้รับผลจากคำตัดสินนี้",
+    "เงินส่วนเพิ่มสูงสุด 1.3 พันล้านดอลลาร์ขึ้นกับผลสุดท้ายของประเด็นมาตรา 1498",
+    "Arbutus และ Genevant อาจขอให้ศาลเต็มคณะหรือศาลฎีกาทบทวน และจะเดินหน้าคดีที่ยื่นไว้ใน U.S. Court of Federal Claims เมื่อ มี.ค. 2026",
+    "คดีที่ฟ้อง Pfizer และ BioNTech แยกต่างหาก ยังดำเนินต่อและไม่ได้รับผลกระทบ"
+   ],
+   "points_en": [
+    "On Dec 29 the Federal Circuit reversed the district court in the case brought by Arbutus and Genevant against Moderna.",
+    "The court held that 28 U.S.C. § 1498, the government contractor defense, applies to doses Moderna made and sold to the US government under the C-100 contract.",
+    "The defense covers both direct and indirect infringement claims.",
+    "The dispute concerns lipid nanoparticle (LNP) technology used to deliver mRNA.",
+    "Moderna already paid a nonrefundable $950 million settlement in July 2026, which this ruling does not affect.",
+    "A further payment of up to $1.3 billion depends on the final outcome of the Section 1498 issue.",
+    "Arbutus and Genevant may seek full-court or Supreme Court review, and plan to pursue the case they filed in the US Court of Federal Claims in March 2026.",
+    "Their separate case against Pfizer and BioNTech continues and is not affected."
+   ]
+  },
+  {
+   "id": "prestige-hd204-bevacizumab-biosimilar-fda-application",
+   "kind": "news",
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "added_time": "07:00",
+   "source": "TipRanks / Prestige BioPharma",
+   "url": "https://tipranks.com/news/company-announcements/prestige-biopharma-submits-dec-29-2026-u-s-fda-application-for-hd204-avastin-biosimilar-approval",
+   "title": "Prestige BioPharma ยื่น FDA ขออนุมัติ HD204 ซึ่งเป็น biosimilar ของ Avastin",
+   "title_en": "Prestige BioPharma files HD204, an Avastin biosimilar, with the US FDA",
+   "key": "HD204 มีอัตราตอบสนอง 48.7% เทียบกับ 46.5% ของ Avastin ในการทดลองเฟส 3",
+   "key_en": "HD204 had a 48.7% response rate versus 46.5% for Avastin in Phase 3",
+   "tags": [
+    "biosim",
+    "mab",
+    "reg",
+    "fda",
+    "asia",
+    "onc"
+   ],
+   "points": [
+    "Prestige BioPharma ซึ่งจดทะเบียนในตลาดหุ้นเกาหลี แจ้งเมื่อ 29 ธ.ค. ว่ายื่นขออนุมัติ HD204 ต่อ FDA แล้ว",
+    "HD204 เป็น biosimilar ของ bevacizumab (Avastin) และขอใช้ในข้อบ่งใช้มะเร็งในสหรัฐฯ ตามที่ระบุในคำขอ",
+    "คำขอรวมการรับรองว่าใช้แทน Avastin ได้ (interchangeable)",
+    "การทดลองเฟส 1 ในชายสุขภาพดี 119 คน พบว่าเภสัชจลนศาสตร์เทียบเท่า Avastin ที่ขายในสหรัฐฯ และยุโรป",
+    "กลุ่มที่ได้ HD204 ในเฟส 1 ไม่พบเหตุการณ์ไม่พึงประสงค์รุนแรงหรือแอนติบอดีต้านยา",
+    "การทดลองเฟส 3 ในมะเร็งปอดชนิด non-squamous NSCLC ระยะลุกลาม ผ่านเกณฑ์ความเทียบเท่าที่กำหนดไว้",
+    "คำขออ้างอิงข้อมูลเชิงวิเคราะห์ เภสัชจลนศาสตร์ ความปลอดภัย และภูมิคุ้มกัน ไม่ได้อ้างผลเปรียบเทียบประสิทธิผลเป็นหลัก",
+    "ข่าวไม่ได้ระบุวันที่ FDA จะตัดสิน"
+   ],
+   "points_en": [
+    "Korea-listed Prestige BioPharma disclosed on Dec 29 that it has applied to the FDA for approval of HD204.",
+    "HD204 is a biosimilar candidate to bevacizumab (Avastin), for the US cancer indications covered by the application.",
+    "The filing also asks for interchangeability with US-approved Avastin.",
+    "A Phase 1 study in 119 healthy men showed pharmacokinetic equivalence with US and European Avastin.",
+    "No severe adverse events or anti-drug antibodies were seen in the Phase 1 HD204 group.",
+    "The Phase 3 trial in advanced non-squamous NSCLC met its predefined equivalence criteria.",
+    "The application relies on analytical, pharmacokinetic, safety and immunogenicity data, not on comparative efficacy data.",
+    "No expected FDA decision date was given."
+   ]
+  },
+  {
+   "id": "ucla-car-nkt-macrophage-crs-gm-csf",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "added": "2026-12-30",
+   "added_time": "07:00",
+   "source": "Nature Progress Oncology / UCLA Health",
+   "url": "https://www.uclahealth.org/news/release/scientists-uncover-natural-safety-mechanism-cancer-fighting",
+   "title": "UCLA พบว่าเซลล์ CAR-NKT กำจัดแมโครฟาจที่ก่อ CRS ได้เอง ในการทดลองกับหนู",
+   "title_en": "UCLA: CAR-NKT cells clear the macrophages that drive CRS in mouse models",
+   "key": "CAR-NKT ต้านมะเร็งได้ใกล้เคียง CAR-T แต่ก่อการอักเสบน้อยกว่ามาก ผลยังอยู่ในขั้นก่อนคลินิก",
+   "key_en": "CAR-NKT cells matched CAR-T against cancer with far less inflammation; results are preclinical",
+   "tags": [
+    "cgt",
+    "io",
+    "modality",
+    "research",
+    "onc"
+   ],
+   "points": [
+    "งานวิจัยของ UCLA ตีพิมพ์ใน Nature Progress Oncology เมื่อ 28 ธ.ค. 2026 (DOI 10.1038/s44560-026-00007-8)",
+    "CRS (cytokine release syndrome) เป็นการอักเสบที่อาจอันตรายถึงชีวิต ซึ่งมีแมโครฟาจที่ทำงานเกินเป็นตัวขับเคลื่อน",
+    "CAR-NKT จดจำแมโครฟาจเหล่านี้ผ่านโปรตีนผิวเซลล์ CD1d แล้วกำจัดได้",
+    "ทีมเปรียบเทียบ CAR-NKT กับ CAR-T ของมนุษย์ทั้งในห้องปฏิบัติการและในหนูที่มีมะเร็งต่อมน้ำเหลืองของมนุษย์",
+    "ใช้ single-cell RNA sequencing ดูการทำงานของยีนในเซลล์ภูมิคุ้มกันจาก 6 บริเวณของร่างกาย",
+    "CAR-NKT ต้านมะเร็งได้เท่ากับ CAR-T และบางครั้งดีกว่า โดยก่อการอักเสบน้อยกว่ามาก",
+    "การเพิ่มแอนติบอดีที่ยับยั้ง GM-CSF ลดผลข้างเคียงได้อีก โดยไม่ลดฤทธิ์ต้านมะเร็ง",
+    "ทุนส่วนหนึ่งมาจาก California Institute for Regenerative Medicine"
+   ],
+   "points_en": [
+    "The UCLA study was published in Nature Progress Oncology on Dec 28, 2026 (DOI 10.1038/s44560-026-00007-8).",
+    "Cytokine release syndrome (CRS) is a potentially life-threatening inflammatory response driven by overactive macrophages.",
+    "CAR-NKT cells recognize these macrophages through the surface protein CD1d and eliminate them.",
+    "The team compared human CAR-NKT and CAR-T cells in the lab and in mouse models of human lymphoma.",
+    "Single-cell RNA sequencing tracked immune-cell gene activity across six body areas.",
+    "CAR-NKT cells fought cancer as well as CAR-T, sometimes better, with substantially less inflammation.",
+    "Adding an antibody that blocks GM-CSF cut side effects further without weakening the anticancer effect.",
+    "Funding came in part from the California Institute for Regenerative Medicine."
+   ]
+  },
+  {
+   "id": "immix-nxc-201-al-amyloidosis-bla-mid-2027",
+   "kind": "trial",
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "added_time": "07:00",
+   "source": "BioPharm International",
+   "url": "https://www.biopharminternational.com/view/jp-morgan-2027-immix-al-amyloidosis-bla-nxc-201",
+   "title": "Immix เตรียมยื่นขออนุมัติ NXC-201 ซึ่งเป็น CAR-T สำหรับ AL amyloidosis กลางปี 2027",
+   "title_en": "Immix plans a mid-2027 filing for its AL amyloidosis CAR-T NXC-201",
+   "key": "ผู้ป่วย 89% (40 จาก 45 คน) ตอบสนองสมบูรณ์ในการทดลองเฟส 2 NEXICART-2",
+   "key_en": "89% of patients (40 of 45) had a complete response in the Phase 2 NEXICART-2 trial",
+   "tags": [
+    "car-t",
+    "cgt",
+    "fda",
+    "reg",
+    "modality"
+   ],
+   "points": [
+    "NXC-201 เป็น CAR-T มุ่งเป้า BCMA ผลิตจากเซลล์ของผู้ป่วยแต่ละคน สำหรับ AL amyloidosis ที่กลับเป็นซ้ำหรือดื้อยา",
+    "NEXICART-2 (NCT06097832) เป็นการทดลองเฟส 2 หลายศูนย์ในสหรัฐฯ ที่อาจใช้ยื่นขออนุมัติได้",
+    "ผลที่ ASH 2026 นับข้อมูลถึง 4 ส.ค. 2026 พบการตอบสนองสมบูรณ์ 40 จาก 45 คน ตามการประเมินของคณะกรรมการอิสระ",
+    "ผู้ป่วยที่เหลือ 4 จาก 5 คนตรวจไม่พบโรคหลงเหลือ (MRD) ในไขกระดูก บริษัทจึงคาดว่าอัตราอาจเพิ่มเป็น 98%",
+    "ไม่พบพิษต่อระบบประสาท และ CRS อยู่ที่ระดับ 1–2 โดยมีค่ากลาง 1 วัน",
+    "ผลข้างเคียงระดับ 3 ขึ้นไปที่พบบ่อยคือเม็ดเลือดขาวนิวโทรฟิลต่ำ โลหิตจาง และเกล็ดเลือดต่ำ",
+    "ยานี้ได้สถานะ breakthrough therapy และ RMAT จาก FDA บริษัทจะยื่น BLA หลังติดตามผลครบ 12 เดือน",
+    "บริษัทจะนำเสนอที่ J.P. Morgan วันที่ 11 ม.ค. 2027 และเริ่ม NEXICART-3 สำหรับการรักษาแรกในครึ่งแรกของปี"
+   ],
+   "points_en": [
+    "NXC-201 is a BCMA-targeted CAR-T made from each patient's own cells, for relapsed or refractory AL amyloidosis.",
+    "NEXICART-2 (NCT06097832) is a multi-site US Phase 2 trial with a potentially registrational design.",
+    "ASH 2026 data, with an Aug 4, 2026 cutoff, showed complete responses in 40 of 45 patients by independent review.",
+    "Four of the other five were MRD-negative in bone marrow, so the company says the rate could rise to 98%.",
+    "No neurotoxicity was seen, and CRS was limited to grades 1–2 with a median duration of one day.",
+    "The most common grade 3 or higher events were neutropenia, anemia and thrombocytopenia.",
+    "It holds FDA breakthrough therapy and RMAT designations; the BLA will follow 12 months of follow-up.",
+    "Immix presents at J.P. Morgan on Jan 11, 2027, and plans to start the frontline NEXICART-3 study in the first half of the year."
+   ]
+  },
+  {
+   "id": "mhra-individualised-mrna-cancer-immunotherapy-guidance",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2026-12-30",
+   "added_time": "07:00",
+   "source": "Europe Pharma Today",
+   "url": "https://europepharmatoday.com/news/mhra-individualised-mrna-cancer-guidance-december-2026",
+   "title": "MHRA ออกแนวทางพัฒนายา mRNA รักษามะเร็งเฉพาะบุคคล",
+   "title_en": "MHRA publishes guidance on individualised mRNA cancer immunotherapies",
+   "key": "ทะเบียนยาเดียวครอบคลุมยาที่ปรับลำดับ mRNA ตามผู้ป่วยแต่ละคนได้ ตามแนวทาง 47 หน้า",
+   "key_en": "One marketing authorisation can cover a product tailored to each patient, says the 47-page guidance",
+   "tags": [
+    "reg",
+    "io",
+    "mfg",
+    "onc"
+   ],
+   "points": [
+    "MHRA ของสหราชอาณาจักรเผยแพร่แนวทางสำหรับผู้พัฒนาเมื่อ 14 ธ.ค. 2026 โดยไม่ใช่การอนุมัติยาตัวใด",
+    "ขอบเขตแรกคือ mRNA ใน lipid nanoparticle ที่ลำดับส่วนหนึ่งคงที่ และอีกส่วนปรับตามแอนติเจนของเนื้องอกผู้ป่วย",
+    "MHRA จัดเป็นยา ไม่ใช่วัคซีน จึงเลี่ยงคำว่า “วัคซีนมะเร็ง”",
+    "ใช้ทะเบียนเดียวได้หากการผลิต ความแรง รูปแบบยา และวิธีให้ยาเหมือนกัน",
+    "การเก็บตัวอย่าง การถอดรหัสพันธุกรรม ชีวสารสนเทศ และการเลือกแอนติเจนต้องเป็นไปตาม GMP และตรวจสอบย้อนกลับได้ตั้งแต่ตัวอย่างถึงยา",
+    "ใช้ AI เลือกแอนติเจนได้ แต่ต้องกำหนดการใช้งาน มีข้อมูลทดสอบ มีคนกำกับ และควบคุมเวอร์ชัน",
+    "วิธีเลือกแอนติเจนควรคงเดิมตลอดการทดลองหลัก และคาดว่าต้องศึกษาความปลอดภัยหลังอนุมัติ",
+    "แนวทางนี้ใช้ในสหราชอาณาจักรและไม่ผูกพัน EMA แต่หลักการอาจขยายไปยังยาเฉพาะบุคคลอื่น รวมถึงโรคหายาก"
+   ],
+   "points_en": [
+    "The UK's MHRA published the developer guidance on Dec 14, 2026; it does not authorise any product.",
+    "It first covers mRNA in lipid nanoparticles, with part of the sequence fixed and part tailored to the patient's tumour antigens.",
+    "MHRA regulates these as medicines rather than vaccines, so it avoids the term “cancer vaccine”.",
+    "A single authorisation is possible if production, strength, form and route are otherwise the same.",
+    "Sampling, sequencing, bioinformatics and antigen selection must meet GMP, with traceability from sample to dose.",
+    "AI may be used to select antigens, with a defined use, test data, human oversight and version control.",
+    "Antigen selection should stay fixed during pivotal trials, and post-authorisation safety studies are expected.",
+    "The guidance applies in the UK and does not bind EMA; its principles may later extend to other individualised medicines, including for rare diseases."
+   ]
+  },
+  {
+   "id": "aimed-bio-amb303-ror1-adc-fda-ind",
+   "kind": "trial",
+   "date": "2026-12-18",
+   "added": "2026-12-30",
+   "added_time": "07:00",
+   "source": "Edaily",
+   "url": "https://en.edaily.co.kr/news/eda202612185302/",
+   "title": "FDA อนุญาตให้ Aimed Bio เริ่มทดลองเฟส 1 ของ AMB303 ซึ่งเป็น ADC มุ่งเป้า ROR1",
+   "title_en": "FDA clears Aimed Bio's ROR1-targeting ADC AMB303 for Phase 1",
+   "key": "การทดลองครั้งแรกในมนุษย์จะรับผู้ป่วยมะเร็งระยะลุกลาม 146 คนใน 2 ประเทศ",
+   "key_en": "The first-in-human trial will enrol 146 patients with advanced cancer in two countries",
+   "tags": [
+    "modality",
+    "asia",
+    "onc",
+    "mab",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "Aimed Bio ของเกาหลีใต้ประกาศเมื่อ 18 ธ.ค. 2026 ว่า FDA อนุมัติ IND ที่ยื่นไว้เมื่อ 21 พ.ย.",
+    "AMB303 เป็น ADC มุ่งเป้า ROR1 ซึ่งพบมากเกินปกติในมะเร็งชนิดก้อนและมะเร็งเลือดหลายชนิด",
+    "ประกอบด้วยแอนติบอดีที่ Aimed Bio พัฒนาเอง และสารออกฤทธิ์ AMB402 ซึ่งยับยั้ง topoisomerase 1",
+    "AMB402 พัฒนาร่วมกับ Samsung Biologics ซึ่งลงทุนใน Aimed Bio ผ่าน Samsung Life Sciences Fund เมื่อ ก.ย. 2023",
+    "การทดลองเพิ่มขนาดยาและขยายกลุ่มนี้รับผู้ป่วย 146 คนที่มีมะเร็งชนิดก้อนหรือมะเร็งต่อมน้ำเหลืองระยะลุกลาม ใน 5 สถาบัน",
+    "เป้าหมายหลักคือความปลอดภัย ขนาดยาสูงสุดที่ทนได้ และขนาดยาสำหรับเฟส 2",
+    "การทดลองใช้เวลาราว 36 เดือน คาดเสร็จ ธ.ค. 2029",
+    "SK Plasma ร่วมพัฒนาและดูแลการทดลองกับการขาย ส่วนมูลค่าสัญญาไม่เปิดเผย"
+   ],
+   "points_en": [
+    "South Korea's Aimed Bio said on Dec 18, 2026 that the FDA approved the IND it filed on Nov 21.",
+    "AMB303 is an ADC targeting ROR1, a protein overexpressed in various solid tumours and blood cancers.",
+    "It joins Aimed Bio's own antibody to AMB402, a topoisomerase 1 inhibitor payload.",
+    "AMB402 was co-developed with Samsung Biologics, which invested in Aimed Bio in September 2023 through the Samsung Life Sciences Fund.",
+    "The dose-escalation and expansion trial takes 146 adults with advanced solid tumours or lymphoma at five institutions.",
+    "The main goals are safety, the maximum tolerated dose and the recommended Phase 2 dose.",
+    "The trial is expected to take 36 months and finish in December 2029.",
+    "SK Plasma is co-developing the drug and leads clinical and commercial work; contract terms are confidential."
+   ]
+  },
+  {
+   "id": "juventas-yorwida-cd19-car-t-saudi-approval",
+   "kind": "news",
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "added_time": "07:00",
+   "source": "Juventas (Media OutReach)",
+   "url": "https://alvinology.com/media-outreach/2026/12/29/510141/juventas-inaticabtagene-autoleucel-yorwida-receives-marketing-authorization-approval-from-the-saudi-food-and-drug-authority-sfda-marking-a-key-milestone-in-global-commercialization/",
+   "title": "ซาอุดีอาระเบียอนุมัติ YORWIDA ซึ่งเป็น CAR-T มุ่งเป้า CD19 ของ Juventas จากจีน",
+   "title_en": "Saudi Arabia approves Juventas' CD19 CAR-T YORWIDA from China",
+   "key": "YORWIDA ได้อนุมัติในตะวันออกกลางครั้งแรก สำหรับผู้ใหญ่ที่เป็น B-ALL กลับเป็นซ้ำหรือดื้อยา",
+   "key_en": "YORWIDA wins its first Middle East approval, for adults with relapsed or refractory B-ALL",
+   "tags": [
+    "car-t",
+    "cgt",
+    "reg",
+    "asia",
+    "onc"
+   ],
+   "points": [
+    "Juventas ประกาศเมื่อ 28 ธ.ค. 2026 ว่า SFDA ของซาอุดีอาระเบียอนุมัติ inaticabtagene autoleucel (YORWIDA)",
+    "ข้อบ่งใช้คือผู้ใหญ่ที่เป็นมะเร็งเม็ดเลือดขาวเฉียบพลันชนิดบีเซลล์ (B-ALL) ที่กลับเป็นซ้ำหรือดื้อยา",
+    "ยานี้เป็น CAR-T มุ่งเป้า CD19 ที่ใช้ส่วนจับชื่อ HI19a",
+    "บริษัทระบุว่าเป็น CAR-T จากจีนตัวแรกที่ได้ทะเบียนในซาอุดีอาระเบีย",
+    "SFDA ให้สถานะ Priority Review และ Breakthrough Medicine ระหว่างพิจารณา",
+    "โรงงานของบริษัทผ่านการตรวจ GMP ตามมาตรฐาน PIC/S ของ SFDA ก่อนได้อนุมัติ",
+    "ในจีน ยานี้ได้อนุมัติแล้ว 3 ข้อบ่งใช้ ได้แก่ B-ALL ในผู้ใหญ่ B-ALL ในเด็ก และมะเร็งต่อมน้ำเหลือง LBCL",
+    "ประกาศไม่ได้ให้ตัวเลขผลการทดลอง ราคา หรือวันวางจำหน่าย"
+   ],
+   "points_en": [
+    "Juventas announced on Dec 28, 2026 that Saudi Arabia's SFDA approved inaticabtagene autoleucel (YORWIDA).",
+    "It is for adults with relapsed or refractory B-cell acute lymphoblastic leukemia (B-ALL).",
+    "The product is a CD19-targeted CAR-T built on the HI19a binder.",
+    "The company says it is the first China-originated CAR-T authorized in Saudi Arabia.",
+    "SFDA granted Priority Review and Breakthrough Medicine Designation during its review.",
+    "The company's plant passed an SFDA PIC/S GMP inspection before approval.",
+    "It already has three approved uses in China: adult B-ALL, pediatric B-ALL and large B-cell lymphoma.",
+    "The release gives no trial figures, price or launch date."
+   ]
+  },
+  {
+   "id": "iaso-fucaso-bcma-car-t-saudi-approval",
+   "kind": "news",
+   "date": "2026-12-28",
+   "added": "2026-12-30",
+   "added_time": "07:00",
+   "source": "IASO Bio (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/iaso-bios-global-expansion-saudi-arabia--saudi-food-and-drug-authority-sfda-approves-equecabtagene-autoleucel-injection-fucaso-302975612.html",
+   "title": "ซาอุดีอาระเบียอนุมัติ FUCASO ซึ่งเป็น CAR-T มุ่งเป้า BCMA ของ IASO Bio",
+   "title_en": "Saudi Arabia approves IASO Bio's BCMA CAR-T FUCASO",
+   "key": "FUCASO ใช้ได้ในผู้ใหญ่ที่เป็น multiple myeloma หลังรักษามาแล้วอย่างน้อย 3 สูตร",
+   "key_en": "FUCASO is approved for adults with multiple myeloma after at least three prior lines of therapy",
+   "tags": [
+    "car-t",
+    "cgt",
+    "reg",
+    "asia",
+    "onc"
+   ],
+   "points": [
+    "IASO Bio ประกาศเมื่อ 28 ธ.ค. 2026 ว่า SFDA ให้ทะเบียนแก่ equecabtagene autoleucel (FUCASO)",
+    "บริษัทระบุว่าเป็น CAR-T มุ่งเป้า BCMA ตัวแรกของโลกที่ใช้โครงสร้างแอนติบอดีมนุษย์ทั้งหมด",
+    "ใช้ในผู้ใหญ่ที่เป็น multiple myeloma ซึ่งโรคลุกลามหลังได้ยากลุ่ม proteasome inhibitor และยาปรับภูมิคุ้มกันแล้ว",
+    "ซาอุดีอาระเบียให้สถานะยากำพร้าแก่ยานี้ในปี 2025",
+    "ก่อนหน้านี้ได้อนุมัติแล้วในจีนแผ่นดินใหญ่ มาเก๊า ฮ่องกง และสิงคโปร์",
+    "บริษัทผลิตในจีนและส่งไปทั่วโลกผ่านระบบขนส่งแบบควบคุมความเย็น",
+    "บริษัทยื่นขออนุมัติในอีกหลายประเทศ แต่ประกาศนี้ไม่ได้ให้ข้อมูลผลการทดลอง"
+   ],
+   "points_en": [
+    "IASO Bio announced on Dec 28, 2026 that the SFDA authorized equecabtagene autoleucel (FUCASO).",
+    "The company calls it the world's first fully human BCMA-targeted CAR-T.",
+    "It is for adults with multiple myeloma that progressed after treatment including a proteasome inhibitor and an immunomodulatory drug.",
+    "Saudi Arabia granted it orphan drug designation in 2025.",
+    "It was already approved in mainland China, Macao, Hong Kong and Singapore.",
+    "It is made in China for global supply through a cold-chain logistics network.",
+    "The company has filed in several other countries; this release gives no trial data."
+   ]
+  },
+  {
+   "id": "jw-therapeutics-jwlv011-lentiviral-vector-relma-cel",
+   "kind": "mfg",
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "added_time": "07:00",
+   "source": "FineLine Cube",
+   "url": "https://flcube.com/nmpa-approves-jw-therapeutics-in-house-lentiviral-vector-jwlv011-for-relma-cel-china-car-t-supply-chain-localised/",
+   "title": "จีนอนุมัติให้ JW Therapeutics ใช้เวกเตอร์ lentivirus ที่ผลิตเองกับ CAR-T relma-cel",
+   "title_en": "China clears JW Therapeutics' in-house lentiviral vector for its CAR-T relma-cel",
+   "key": "เวกเตอร์ JWLV011 หนึ่งรุ่นการผลิตใช้รักษาผู้ป่วยได้มากกว่า 1,200 คน",
+   "key_en": "One batch of the JWLV011 vector can support dosing of more than 1,200 patients",
+   "tags": [
+    "mfg",
+    "cgt",
+    "car-t",
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "NMPA อนุมัติคำขอเพิ่มเติมหลังวางตลาด ให้ใช้เวกเตอร์ JWLV011 เป็นวัตถุดิบตั้งต้นของ BeiNuoDa (relma-cel)",
+    "relma-cel เป็น CAR-T มุ่งเป้า CD19 จากเซลล์ผู้ป่วยเอง ใช้ในมะเร็งต่อมน้ำเหลือง 3 ชนิด",
+    "หลักฐานมาจาก 2 การทดลองแบบกลุ่มเดียว ในผู้ป่วย LBCL 22 คนที่ได้ยาซึ่งผลิตด้วยเวกเตอร์ใหม่",
+    "เมื่อจับคู่ 13 คู่กับการศึกษา RELIANCE อัตราตอบสนองดีที่สุดอยู่ที่ราว 69% ทั้งสองกลุ่ม",
+    "อัตรารอดชีวิตที่ 12 เดือนอยู่ที่ราว 77% ทั้งสองกลุ่ม แต่จำนวนผู้ป่วยยังน้อย",
+    "บริษัทคาดว่าต้นทุนวัตถุดิบหลักจะลดลง และห่วงโซ่อุปทานจะมั่นคงขึ้น",
+    "JW ให้สิทธิ์กระบวนการผลิตเวกเตอร์แบบไม่ผูกขาดแก่ Juno ในเครือ Bristol Myers Squibb และให้สิทธิ์เลือกแก่ Regeneron",
+    "เงื่อนไขเบิกจ่ายของ BeiNuoDa ในบัญชียาประกันสุขภาพของจีน (NRDL) เริ่ม 1 ม.ค. 2027"
+   ],
+   "points_en": [
+    "The NMPA approved a post-market application adding the JWLV011 vector as a starting material for BeiNuoDa (relma-cel).",
+    "Relma-cel is an autologous CD19 CAR-T approved for three types of lymphoma.",
+    "The evidence came from two single-arm studies with 22 large B-cell lymphoma patients given product made with the new vector.",
+    "In 13 pairs matched against the RELIANCE study, the best response rate was about 69% in both arms.",
+    "Twelve-month survival was about 77% in both arms, though patient numbers are small.",
+    "The company expects lower raw-material costs and a more resilient supply chain.",
+    "JW granted Juno, part of Bristol Myers Squibb, a non-exclusive licence to the vector process, and gave Regeneron an option.",
+    "China's national reimbursement terms for BeiNuoDa take effect on Jan 1, 2027."
+   ]
+  },
+  {
+   "id": "beone-bon-c1393-b7h3-itgb6-bispecific-adc-china-ind",
+   "kind": "trial",
+   "date": "2026-12-26",
+   "added": "2026-12-30",
+   "added_time": "07:00",
+   "source": "FineLine Cube",
+   "url": "https://flcube.com/beones-bon-c1393-ind-accepted-for-review-by-chinas-nmpa-b7h3-itgb6-bispecific-adc-with-a-top1i-payload-already-in-a-phase-1-australian-study-since-november-2026/",
+   "title": "จีนรับพิจารณาคำขอทดลอง BON-C1393 ซึ่งเป็น ADC สองเป้าหมายของ BeOne",
+   "title_en": "China accepts BeOne's trial application for bispecific ADC BON-C1393",
+   "key": "BON-C1393 จับทั้ง B7H3 และ ITGB6 และเริ่มทดลองเฟส 1 ในออสเตรเลียแล้วเมื่อ พ.ย. 2026",
+   "key_en": "BON-C1393 hits both B7H3 and ITGB6 and began Phase 1 in Australia in November 2026",
+   "tags": [
+    "modality",
+    "asia",
+    "mab",
+    "onc",
+    "reg"
+   ],
+   "points": [
+    "BeOne Medicines แจ้งเมื่อ 25 ธ.ค. 2026 ว่า NMPA รับคำขอทดลองทางคลินิกของ BON-C1393 ไว้พิจารณา",
+    "ยานี้เป็น ADC แบบ bispecific ที่จับ B7H3 และ ITGB6 พร้อมสารออกฤทธิ์ยับยั้ง topoisomerase I",
+    "บริษัทศึกษาในมะเร็งปอดและมะเร็งทางเดินอาหาร",
+    "การรับคำขอยังไม่ใช่การอนุญาตให้ทดลอง และยังให้ยาผู้ป่วยในจีนไม่ได้",
+    "ADC มุ่งเป้า ITGB6 ของ Pfizer เคยไม่สำเร็จในเฟส 3 ตามรายงานข่าว และยารุ่นหลังหันมาใช้สารกลุ่ม TOP1",
+    "ผู้พัฒนารายอื่นในกลุ่มนี้มี Kelun-Biotech, CStone และ Alphamab",
+    "บริษัทยังไม่เปิดเผยขนาดยา จำนวนผู้ป่วย หรือผลทางคลินิก"
+   ],
+   "points_en": [
+    "BeOne Medicines said on Dec 25, 2026 that the NMPA accepted its clinical trial application for BON-C1393 for review.",
+    "It is a bispecific ADC that binds B7H3 and ITGB6 and carries a topoisomerase I inhibitor payload.",
+    "The company is exploring it in lung and gastrointestinal cancers.",
+    "Acceptance is not trial clearance, and patients in China cannot be dosed yet.",
+    "The article says Pfizer's ITGB6 ADC failed in Phase 3, and later candidates have moved to TOP1 payloads.",
+    "Other developers in the field include Kelun-Biotech, CStone and Alphamab.",
+    "Dose, enrolment size and clinical results have not been disclosed."
+   ]
+  },
+  {
+   "id": "gut-microbiome-2026-review-akkermansia-weight-regain-tacito",
+   "kind": "paper",
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "added_time": "07:00",
+   "source": "Scienmag / Nature Reviews Gastroenterology & Hepatology",
+   "url": "https://scienmag.com/pasteurized-akkermansia-reduced-weight-regain-in-a-24-week-controlled-trial/",
+   "title": "บทความทบทวนไมโครไบโอมปี 2026 ชี้ Akkermansia แบบพาสเจอไรซ์ช่วยลดน้ำหนักที่กลับมา",
+   "title_en": "2026 microbiome review highlights pasteurized Akkermansia for limiting weight regain",
+   "key": "หลัง 24 สัปดาห์ น้ำหนักกลับมา 1.2 กก. ในกลุ่ม Akkermansia เทียบกับ 3.2 กก. ในกลุ่มยาหลอก",
+   "key_en": "Over 24 weeks, regain was 1.2 kg with Akkermansia versus 3.2 kg with placebo",
+   "tags": [
+    "probio",
+    "research",
+    "io"
+   ],
+   "points": [
+    "บทความของ Segata และ Ianiro ใน Nature Reviews Gastroenterology & Hepatology สรุปงานวิจัยไมโครไบโอมเด่นของปี 2026 (DOI 10.1038/s41575-026-01301-w)",
+    "การทดลองแบบสุ่มเทียบยาหลอกรับผู้ใหญ่ที่น้ำหนักเกินหรืออ้วน 90 คน หลังคุมอาหารพลังงานต่ำ 8 สัปดาห์",
+    "ผู้เข้าร่วมได้ A. muciniphila MucT แบบพาสเจอไรซ์หรือยาหลอกทุกวัน 24 สัปดาห์ ผลต่างมีนัยสำคัญ (P = 0.012)",
+    "ไม่พบเหตุการณ์ไม่พึงประสงค์ร้ายแรงจากผลิตภัณฑ์ แต่ต้องติดตามผลนานขึ้น",
+    "ในการทดลอง TACITO ผู้ป่วยมะเร็งไตระยะแพร่กระจาย 45 คน กลุ่มที่ได้ปลูกถ่ายจุลินทรีย์จากอุจจาระมี PFS ที่ 12 เดือน 70% เทียบกับ 41%",
+    "TACITO ไม่ผ่านเป้าหมายหลัก (P = 0.053) แม้ค่ากลาง PFS อยู่ที่ 24 เดือน เทียบกับ 9 เดือน",
+    "FMT-LUMINate รายงานอัตราตอบสนอง 80% ในมะเร็งปอด NSCLC และ 75% ในเมลาโนมา แต่ไม่มีกลุ่มควบคุม"
+   ],
+   "points_en": [
+    "A review by Segata and Ianiro in Nature Reviews Gastroenterology & Hepatology covers notable 2026 microbiome studies (DOI 10.1038/s41575-026-01301-w).",
+    "One randomized, placebo-controlled trial took 90 adults with overweight or obesity after an 8-week low-energy diet.",
+    "They took pasteurized A. muciniphila MucT or placebo daily for 24 weeks; the difference was significant (P = 0.012).",
+    "No treatment-related serious adverse events were reported, but longer follow-up is needed.",
+    "In TACITO, with 45 metastatic kidney cancer patients, 12-month progression-free survival was 70% with faecal transplant versus 41% with placebo.",
+    "TACITO missed its primary endpoint (P = 0.053), although median progression-free survival was 24 versus 9 months.",
+    "FMT-LUMINate reported response rates of 80% in NSCLC and 75% in melanoma, but had no control group."
+   ]
+  },
+  {
+   "id": "engineered-ev-vaccine-platforms-dendritic-cell-review",
+   "kind": "paper",
+   "date": "2026-12-17",
+   "added": "2026-12-30",
+   "added_time": "07:00",
+   "source": "EMBO Molecular Medicine (PubMed)",
+   "url": "https://doi.org/10.1038/s44321-026-00582-7",
+   "title": "บทความทบทวนการใช้ถุงนอกเซลล์ดัดแปลงฟื้นการทำงานของ dendritic cell ในมะเร็ง",
+   "title_en": "Review: engineered extracellular vesicles to restore dendritic cells in cancer",
+   "key": "ถุงนอกเซลล์จาก dendritic cell อาจส่งแอนติเจน สารกระตุ้นภูมิ และ RNA ได้พร้อมกัน",
+   "key_en": "Dendritic cell-derived vesicles could deliver antigens, immune stimulants and nucleic acids together",
+   "tags": [
+    "dc",
+    "io",
+    "research",
+    "onc"
+   ],
+   "points": [
+    "ทีมจาก Sun Yat-sen University ตีพิมพ์บทความทบทวนใน EMBO Molecular Medicine เมื่อ 17 ธ.ค. 2026 (PMID 43206530)",
+    "dendritic cell เป็นตัวเริ่มภูมิคุ้มกันต้านมะเร็ง แต่มักทำงานบกพร่องในสภาพแวดล้อมของเนื้องอก",
+    "สาเหตุมีทั้งการเคลื่อนที่และการนำเสนอแอนติเจนที่บกพร่อง เมแทบอลิซึมที่เปลี่ยนไป หลอดเลือดเนื้องอกผิดปกติ และสัญญาณยับยั้ง",
+    "ผู้เขียนเห็นว่าปัจจัยเหล่านี้มีส่วนทำให้วัคซีน dendritic cell ที่มีอยู่ได้ผลจำกัด",
+    "ถุงนอกเซลล์ (EV) ดัดแปลงให้ส่งแอนติเจน โมเลกุลกระตุ้นภูมิ และกรดนิวคลีอิกได้",
+    "บทความเสนอให้ฟื้นภูมิคุ้มกันควบคู่กับการปรับหลอดเลือดและสภาพแวดล้อมของเนื้องอก",
+    "บทความนี้เป็นการทบทวนวรรณกรรม ไม่มีผลทดลองใหม่ในผู้ป่วย สรุปนี้อ่านจากบทคัดย่อ"
+   ],
+   "points_en": [
+    "A Sun Yat-sen University team published this review in EMBO Molecular Medicine on Dec 17, 2026 (PMID 43206530).",
+    "Dendritic cells start antitumour immunity but are often impaired in the tumour microenvironment.",
+    "Causes include poor migration and antigen presentation, altered metabolism, disorganized tumour vessels and inhibitory signals.",
+    "The authors say these factors contribute to the modest efficacy of current dendritic cell vaccines.",
+    "Extracellular vesicles (EVs) can be engineered to deliver tumour antigens, immunostimulatory molecules and nucleic acids.",
+    "The review proposes combining immune restoration with changes to tumour vessels and the microenvironment.",
+    "This is a literature review with no new patient data; this summary is based on the abstract."
+   ]
+  },
+  {
+   "id": "december-2026-fda-biosimilars-simponi-injunction-nylaspeg",
+   "kind": "news",
+   "date": "2026-12-25",
+   "added": "2026-12-30",
+   "added_time": "07:00",
+   "source": "Karmactive",
+   "url": "https://www.karmactive.com/december-2026-biosimilar-approvals-eylea-prolia-simponi-neulasta/",
+   "title": "FDA อนุมัติ biosimilar 6 รายการในเดือน ธ.ค. แต่ยังไม่มีรายการใดประกาศวันขาย",
+   "title_en": "FDA approved six biosimilars in December, but none has a US launch date",
+   "key": "รายชื่อ biosimilar ของ FDA มี 95 รายการแล้ว แต่ศาลยังห้ามขายคู่แข่งของ Simponi",
+   "key_en": "FDA's biosimilar list has reached 95, but a court is blocking the Simponi rivals",
+   "tags": [
+    "biosim",
+    "fda",
+    "reg",
+    "patent",
+    "mab"
+   ],
+   "points": [
+    "FDA ประกาศอนุมัติ 5 รายการเมื่อ 4 ธ.ค. และอนุมัติ Nylaspeg ซึ่งเป็น biosimilar ของ Neulasta เมื่อ 15 ธ.ค.",
+    "Jyelei เป็น biosimilar ของ Eylea ขนาด 2 มก. และเป็นรายการเดียวของเดือนที่ประกาศว่าใช้แทนยาต้นแบบได้",
+    "ข้อตกลงระหว่าง Alvotech กับ Regeneron เปิดให้ Jyelei เข้าตลาดสหรัฐฯ ได้ในไตรมาส 4 ปี 2026 แต่ Teva ยังไม่กำหนดวัน",
+    "Gomosdi และ Gomosdi Vici เป็น biosimilar ของ Simponi และ Simponi Aria",
+    "ศาลรัฐบาลกลางในเวอร์จิเนียสั่งห้ามขาย Gomosdi ชั่วคราวเมื่อ 25 พ.ย. ตามคดีของ Johnson & Johnson และ Alvotech กับ Teva อุทธรณ์แล้ว",
+    "Immgolis ของ Accord ก็ถูกห้ามขายจนถึงการพิจารณาคดีใน มี.ค. 2028",
+    "Sybdensi และ Fidoncy เป็น biosimilar ของ Prolia และ Xgeva โดย Dr. Reddy's ถือสิทธิ์ในสหรัฐฯ และยังไม่แจ้งวันขายหรือราคา"
+   ],
+   "points_en": [
+    "Five approvals were announced on Dec 4, and Nylaspeg, a Neulasta biosimilar, was approved on Dec 15.",
+    "Jyelei is a biosimilar of Eylea 2 mg and the only December approval announced as interchangeable.",
+    "Alvotech's settlement with Regeneron allows US entry in Q4 2026, but Teva has not set a date.",
+    "Gomosdi and Gomosdi Vici are biosimilars of Simponi and Simponi Aria.",
+    "A Virginia federal court barred Gomosdi sales on Nov 25 in a Johnson & Johnson case; Alvotech and Teva have appealed.",
+    "Accord's Immgolis is also blocked until a trial in March 2028.",
+    "Sybdensi and Fidoncy are biosimilars of Prolia and Xgeva; Dr. Reddy's holds US rights and has given no launch date or price."
+   ]
+  },
   {
    "id": "don-t-let-weight-loss-quick-fixes-be",
    "kind": "news",
@@ -2153,32 +2658,38 @@
   {
    "id": "abbvie-licenses-long-acting-glp-1-gip-agonists",
    "kind": "news",
-   "date": "2026-12-28",
+   "date": "2026-12-21",
    "added": "2026-12-29",
    "added_time": "07:00",
-   "source": "AllSci",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVdqLWl5bW5acXZoUzN4azc2SlFYckhOTVcxcmN1MWxId1lmUlZIY2ZwX0ZQeTc3V1hQQU5zSkQ3eGVfWlZYRnpVZndTVkdWY2UwTUQyUjBFWlZZajBzVF83NWFXMVRqNW9FLUYyODZFd0YtRFVhMjNsbjZUWVhMMnBkVWlGR3ZUUDN2N2tMbHRBQUcwR2ZWbi1n?oc=5",
-   "title": "AbbVie ได้รับสิทธิ์ในการใช้ยา GLP-1/GIP ชนิดออกฤทธิ์ยาวจาก Raynovent ในดีลมูลค่า USD 2.2 พันล้าน",
+   "source": "BioSpace",
+   "url": "https://www.biospace.com/deals/obesity-latecomer-abbvie-snags-phase-3-glp-1-gip-asset-with-up-to-2b-china-deal",
+   "title": "AbbVie ซื้อสิทธิ์ยาลดน้ำหนัก GLP-1/GIP จาก Raynovent ของจีน มูลค่าสูงสุด 2.2 พันล้านดอลลาร์",
    "title_en": "AbbVie licenses long-acting GLP-1/GIP agonists from Raynovent in USD 2.2bn deal",
-   "key": "AbbVie ได้รับสิทธิ์ในการใช้ยา GLP-1/GIP ชนิดออกฤทธิ์ยาวจาก Raynovent ในดีลมูลค่า USD 2.2 พันล้าน",
-   "key_en": "AbbVie licenses long-acting GLP-1/GIP agonists from Raynovent in USD 2.2bn deal",
+   "key": "RAY1225 ลดน้ำหนักได้ 13–22% ที่ 52 สัปดาห์ในการทดลองเฟส 3 ที่จีน",
+   "key_en": "RAY1225 cut weight by 13–22% at 52 weeks in a Phase 3 trial in China",
    "tags": [
     "asia",
     "deal",
     "glp1"
    ],
    "points": [
-    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
-    "ที่มา: AllSci, 28 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "AbbVie ได้สิทธิ์ยากลุ่ม GLP-1/GIP ของ Raynovent Biotech จากจีน โดยมี RAY1225 เป็นตัวหลัก",
+    "จ่ายล่วงหน้า 150 ล้านดอลลาร์ และเงินตามเป้าหมายสูงสุด 2.05 พันล้านดอลลาร์ บวกค่าสิทธิจากยอดขาย",
+    "AbbVie ได้สิทธิ์ทั่วโลก ยกเว้นจีนแผ่นดินใหญ่",
+    "RAY1225 กระตุ้นตัวรับ GLP-1 และ GIP และอาจฉีดทุก 2 สัปดาห์ได้",
+    "ในการทดลองเฟส 3 REBUILDING-2 ที่จีน น้ำหนักลดลง 13–22% ที่ 52 สัปดาห์ตามขนาดยา เทียบกับไม่ถึง 2% ในกลุ่มยาหลอก",
+    "ผลข้างเคียงมีคลื่นไส้และอาเจียน ส่วนใหญ่ระดับเล็กน้อยถึงปานกลาง",
+    "AbbVie มียาลดน้ำหนักกลุ่ม amylin อยู่แล้ว คือ ABBV-295 จากดีลกับ Gubra ในเดือน มี.ค. 2025"
    ],
    "points_en": [
-    "Short item: the source gives only the headline here. Open the original to read the story.",
-    "Source: AllSci, 2026-12-28. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "detail_try": "2026-12-29",
-   "tv": 2,
-   "tr": "mt"
+    "AbbVie licensed GLP-1/GIP drugs from China's Raynovent Biotech, led by RAY1225.",
+    "Terms are $150 million upfront, up to $2.05 billion in milestones, plus royalties.",
+    "AbbVie gets worldwide rights outside mainland China.",
+    "RAY1225 activates the GLP-1 and GIP receptors and may allow dosing every two weeks.",
+    "In the Phase 3 REBUILDING-2 trial in China, weight loss at 52 weeks was 13–22% depending on dose, versus just under 2% on placebo.",
+    "Side effects included nausea and vomiting, mostly mild to moderate.",
+    "AbbVie already has the amylin drug ABBV-295 from its March 2025 deal with Gubra."
+   ]
   },
   {
    "id": "incyte-japan-receives-japan-s-mhlw-approval-for",
@@ -11399,33 +11910,40 @@
   },
   {
    "id": "macrogenics-cuts-midstage-cancer-bispecific-following-serious-side",
-   "kind": "news",
+   "kind": "trial",
    "date": "2026-12-22",
    "added": "2026-12-23",
    "added_time": "07:00",
    "source": "Fierce Biotech",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3lVdDZVQ1RiLVhTd3Z1dzgtOHdKQ0FvUG1Hek0xSEdVTVozSTRHaU1OSTMyYWxKMWFlUXh5blBpcDc2ZVVHUk85a2xTdlV3QWZJazlrb25nUXMzeENYQ3lMNExsTFVfSTRPSWdhZzRhMGVYcnpsdGxXOFI5ODJRRl9LV1A2QzJoZmRHMVp0c1pQVzhwakppYWEtMG85ZXR6UURsVGh4d1NtSmdrbTNlOUhSaw?oc=5",
-   "title": "MacroGenics ลดการเกิดมะเร็งที่มีความจำเพาะแบบคู่ในวัยกลางคนหลังเกิดผลข้างเคียงที่ร้ายแรง",
+   "url": "https://www.fiercebiotech.com/biotech/macrogenics-cuts-mid-stage-cancer-bispecific-following-serious-side-effects",
+   "title": "MacroGenics หยุดทดลองแอนติบอดี bispecific รักษามะเร็งในเฟส 2 หลังพบผลข้างเคียงร้ายแรง",
    "title_en": "MacroGenics cuts midstage cancer bispecific following serious side effects",
-   "key": "MacroGenics ลดการเกิดมะเร็งที่มีความจำเพาะแบบคู่ในวัยกลางคนหลังเกิดผลข้างเคียงที่ร้ายแรง",
-   "key_en": "MacroGenics cuts midstage cancer bispecific following serious side effects",
+   "key": "lorigerlimab ก่อผลข้างเคียงจากภูมิคุ้มกันระดับ 4 จำนวน 2 ครั้ง ในผู้ป่วย 17 คน",
+   "key_en": "Lorigerlimab caused two Grade 4 immune-mediated events among 17 patients",
    "tags": [
     "mab",
     "modality",
+    "io",
     "onc"
    ],
    "points": [
-    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
-    "ที่มา: Fierce Biotech, 22 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "MacroGenics หยุดการทดลองเฟส 2 ของ lorigerlimab ตามประกาศวันที่ 21 ธ.ค. 2026",
+    "ยานี้เป็นแอนติบอดี bispecific ที่จับทั้ง PD-1 และ CTLA-4",
+    "การทดลองรับผู้ป่วยมะเร็งรังไข่ที่ดื้อต่อยากลุ่มแพลทินัม และมะเร็งนรีเวชชนิด clear cell",
+    "พบผลข้างเคียงร้ายแรง รวมถึงเหตุการณ์จากภูมิคุ้มกันระดับ 4 จำนวน 2 ครั้ง ขณะรับผู้ป่วยแล้ว 17 จาก 20 คนตามแผน",
+    "การทดลองเคยหยุดรับผู้ป่วยในเดือน ก.พ. หลังพบผลข้างเคียงรุนแรงและมีผู้เสียชีวิต 1 คน",
+    "ผู้ป่วยที่ต้องการรักษาต่อยังรับยาได้ และบริษัทจะหาพันธมิตรสำหรับยานี้",
+    "บริษัทยังมี ADC เฟส 1 สองตัวคือ MGC026 และ MGC028 และ bispecific มะเร็งเลือด MGD024"
    ],
    "points_en": [
-    "Short item: the source gives only the headline here. Open the original to read the story.",
-    "Source: Fierce Biotech, 2026-12-22. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-23",
-   "tv": 2
+    "MacroGenics halted a Phase 2 trial of lorigerlimab, according to its Dec 21, 2026 release.",
+    "The drug is a bispecific antibody that targets both PD-1 and CTLA-4.",
+    "The trial covered platinum-resistant ovarian cancer and clear cell gynecologic cancer.",
+    "Serious side effects included two Grade 4 immune-mediated events, with 17 of 20 planned patients treated.",
+    "Enrolment had been paused in February after severe side effects and one patient death.",
+    "Patients who wish to continue may stay on treatment, and the company will explore partnering.",
+    "MacroGenics still has two Phase 1 ADCs, MGC026 and MGC028, and the blood cancer bispecific MGD024."
+   ]
   },
   {
    "id": "medigen-biotechnology-corporation-2026-12-22-earnings-call",
@@ -11896,35 +12414,40 @@
   },
   {
    "id": "veraxa-biotech-enters-into-a-strategic-t-cell",
-   "kind": "paper",
-   "date": "2026-12-22",
+   "kind": "news",
+   "date": "2026-12-21",
    "added": "2026-12-22",
    "added_time": "16:00",
-   "source": "PharmaShots",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVnJ5R01sdU5nRk9VZGlGWEFzbFk1Vi0yOUtPblV0cTdPSWwwVEpPOTU5TjM1VjFaOVRnb2RaY0lYOWpPTlY3UlFvWkZidFlsSUpMd1dXTEFGQ3FQdTBlV2VpQXQ0bEU4aDRQcVF6QXk3RWsySXNLX2NENFpRNTdtUy14Nks3VWU4QWtCeDFyQ3dZdDB4b2hOVWRwa0lvSkRmeEwyZVBOVkRGRmJlZXRQOWhZekN5NnN0SFY1Z2VJdk1rZDlaVVRYVmVQWTBPeHFxbnc?oc=5",
-   "title": "VERAXA เทคโนโลยีชีวภาพเข้าสู่ความร่วมมือเชิงกลยุทธ์กับ T-Cell Engager กับ Johnson & Johnson มูลค่าสูงถึง 1.1 พันล้านดอลลาร์",
+   "source": "BioSpace",
+   "url": "https://www.biospace.com/deals/j-j-veraxa-chase-new-cancer-therapies-with-1b-deal",
+   "title": "J&J จับมือ Veraxa พัฒนา T-cell engager รักษามะเร็ง มูลค่าสูงสุด 1.1 พันล้านดอลลาร์",
    "title_en": "VERAXA Biotech Enters into a Strategic T-Cell Engager Collaboration with Johnson & Johnson Worth up to $1.1B",
-   "key": "VERAXA เทคโนโลยีชีวภาพเข้าสู่ความร่วมมือเชิงกลยุทธ์กับ T-Cell Engager กับ Johnson & Johnson มูลค่าสูงถึง 1.1 พันล้านดอลลาร์",
-   "key_en": "VERAXA Biotech Enters into a Strategic T-Cell Engager Collaboration with Johnson & Johnson Worth up to $1.1B",
+   "key": "J&J จ่ายล่วงหน้า 35 ล้านดอลลาร์ เพื่อพัฒนา T-cell engager หลายตัวกับ Veraxa",
+   "key_en": "J&J pays $35 million upfront to develop several T-cell engagers with Veraxa",
    "tags": [
     "io",
     "modality",
-    "deal"
+    "deal",
+    "onc"
    ],
    "points": [
-    "Ref: VERAXA ไบโอเทค | ภาพ: VERAXA เทคโนโลยีชีวภาพและ Johnson & Johnson | ข่าวประชาสัมพันธ์",
-    "เขามีความสามารถพิเศษในการเขียนเนื้อหาที่ครอบคลุมภาคเทคโนโลยีชีวภาพ เทคโนโลยีการแพทย์ เภสัชกรรม และการดูแลสุขภาพ",
-    "ที่มา: PharmaShots, 22 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "Janssen Biotech ในเครือ J&J ทำสัญญากับ Veraxa Biotech ของสวิตเซอร์แลนด์ เพื่อพัฒนา T-cell engager หลายตัว",
+    "J&J จ่ายล่วงหน้า 35 ล้านดอลลาร์ มูลค่ารวมสูงสุด 1.1 พันล้านดอลลาร์ บวกค่าสิทธิจากยอดขาย",
+    "ความร่วมมือครอบคลุมตั้งแต่ค้นหายาจนถึงวางขาย",
+    "แพลตฟอร์ม BiTAC-TCE แยกส่วนจับ CD3 ไว้ในสองโมเลกุล และทำงานเมื่อพบทั้งสองเป้าหมาย",
+    "นี่เป็นดีล T-cell engager แรกของ Veraxa และเป็นครั้งแรกที่ร่วมงานกับบริษัทยาใหญ่",
+    "Veraxa มียาในการทดลองทางคลินิกตัวเดียว คือ VXA-901 สำหรับมะเร็งเม็ดเลือดขาว AML",
+    "J&J มี T-cell engager ที่ขายอยู่แล้วสองตัวสำหรับ multiple myeloma คือ Tecvayli และ Talvey"
    ],
    "points_en": [
-    "Ref: VERAXA Biotech | Image: VERAXA Biotech and Johnson & Johnson | Press Release",
-    "He has a knack for writing content that covers the Biotech, MedTech, Pharmaceutical, and Healthcare sectors.",
-    "Source: PharmaShots, 2026-12-22. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-23",
-   "tv": 2
+    "J&J's Janssen Biotech signed a deal with Swiss biotech Veraxa to develop multiple T-cell engagers.",
+    "J&J pays $35 million upfront, with a total value of up to $1.1 billion plus royalties.",
+    "The deal spans drug discovery through commercialization.",
+    "The BiTAC-TCE platform splits the CD3 binder across two molecules and acts only when both targets are present.",
+    "It is Veraxa's first T-cell engager deal and its first big pharma partnership.",
+    "Veraxa's only clinical asset is VXA-901, an antibody for acute myeloid leukemia.",
+    "J&J already sells two T-cell engagers for multiple myeloma, Tecvayli and Talvey."
+   ]
   },
   {
    "id": "japan-s-alfresa-acquires-tanabe-pharma-units-to",
@@ -12356,31 +12879,38 @@
    "date": "2026-12-22",
    "added": "2026-12-22",
    "added_time": "07:00",
-   "source": "Endpoints News",
-   "url": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/",
-   "title": "GSK หยุดการลงทะเบียนคีย์ใหม่ ADC เพื่อตรวจสอบความกังวลเกี่ยวกับภาวะติดเชื้อ",
+   "source": "Endpoints News / BioSpace",
+   "url": "https://www.biospace.com/drug-development/gsk-halts-enrollment-for-5-adc-trials-amid-safety-review",
+   "title": "GSK หยุดรับผู้ป่วยใหม่ในการทดลอง ADC มุ่งเป้า B7-H4 เพื่อทบทวนความปลอดภัย",
    "title_en": "GSK stops new enrollment of key ADC to probe sepsis concern",
-   "key": "โฆษกของบริษัทกล่าวในแถลงการณ์ถึง Endpoints News เมื่อวันจันทร์ ...",
-   "key_en": "A spokesperson for the company said in a statement to Endpoints News Monday ...",
+   "key": "การหยุดรับผู้ป่วยกระทบการทดลองเฟส 3 จำนวน 5 การทดลอง ในมะเร็งรังไข่และเยื่อบุโพรงมดลูก",
+   "key_en": "The pause affects five Phase 3 trials in ovarian and endometrial cancer",
    "tags": [
     "mab",
     "modality",
-    "deal"
+    "onc",
+    "asia"
    ],
    "points": [
-    "โฆษกของบริษัทกล่าวในแถลงการณ์ถึง Endpoints News เมื่อวันจันทร์ ...",
-    "GSK กำลังหยุดการลงทะเบียนในการศึกษาทั้งหมดชั่วคราวเพื่อทดสอบคอนจูเกตแอนติบอดี-ยาที่ได้รับใบอนุญาตของ Hansoh ในขณะที่กำลังตรวจสอบข้อกังวลด้านความปลอดภัยที่เกี่ยวข้องกับกรณีการติดเชื้อที่ร้ายแรง",
-    "ที่มา: Endpoints News, 22 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "GSK หยุดรับผู้ป่วยใหม่ในทุกการทดลองของ mocertatug rezetecan (mo-rez) เพื่อทบทวนขนาดยา",
+    "ยานี้เป็น ADC มุ่งเป้า B7-H4 ซึ่งอยู่ในการทดลองเฟส 3 จำนวน 5 การทดลอง สำหรับมะเร็งรังไข่และเยื่อบุโพรงมดลูก",
+    "Endpoints รายงานว่ากำลังตรวจสอบกรณีติดเชื้อในกระแสเลือดที่มีผู้เสียชีวิต ส่วน GSK อ้างข้อมูลความปลอดภัยโดยรวมและความเห็นของหน่วยงานกำกับดูแล",
+    "ผู้ป่วยที่ได้ยาอยู่แล้วอาจรับต่อได้หลังแพทย์ผู้วิจัยประเมิน",
+    "ในเฟส 1b มะเร็งรังไข่ที่ดื้อต่อยากลุ่มแพลทินัม อัตราตอบสนองอยู่ที่ 62% และค่ากลางระยะเวลาตอบสนอง 12.2 เดือน",
+    "ผู้ป่วย 32 จาก 45 คน (71%) มีผลข้างเคียงจากยาระดับ 3 ขึ้นไป",
+    "GSK ได้สิทธิ์จาก Hansoh ในเดือน ต.ค. 2023 โดยจ่ายล่วงหน้า 85 ล้านดอลลาร์ และเงินตามเป้าหมายสูงสุด 1.49 พันล้านดอลลาร์",
+    "GSK กำลังหารือกับหน่วยงานกำกับดูแลเพื่อกลับมารับผู้ป่วย"
    ],
    "points_en": [
-    "A spokesperson for the company said in a statement to Endpoints News Monday ...",
-    "GSK is paus­ing en­roll­ment in all stud­ies test­ing its Han­soh-li­censed an­ti­body-drug con­ju­gate as it in­ves­ti­gates safe­ty con­cerns re­lat­ed to fa­tal sep­sis cas­es.",
-    "Source: Endpoints News, 2026-12-22. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-23",
-   "tv": 2
+    "GSK paused enrolment in all trials of mocertatug rezetecan (mo-rez) to reassess dosing.",
+    "The B7-H4-targeting ADC is in five Phase 3 trials in ovarian and endometrial cancer.",
+    "Endpoints reported a probe into fatal sepsis cases; GSK cited collective safety data and feedback from health authorities.",
+    "Patients already on the drug may continue after assessment by their investigator.",
+    "In a Phase 1b trial in platinum-resistant ovarian cancer, the response rate was 62% with a median duration of 12.2 months.",
+    "Treatment-related side effects of Grade 3 or higher occurred in 32 of 45 patients (71%).",
+    "GSK licensed it from Hansoh in October 2023 for $85 million upfront and up to $1.49 billion in milestones.",
+    "GSK is in discussions with regulators to resume enrolment."
+   ]
   },
   {
    "id": "amgen-wagers-more-than-500m-on-a-startup",
@@ -29024,5 +29554,5 @@
    "auto": true
   }
  ],
- "updated_time": "16:00"
+ "updated_time": "07:00"
 }
