@@ -1,7 +1,7 @@
 {
- "run": "2026-12-29T11:38:11+07:00",
- "slot": "07:00",
- "since": "2026-12-28T11:38+07:00",
+ "run": "2026-12-29T23:31:01+07:00",
+ "slot": "16:00",
+ "since": "2026-12-28T19:00+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 7,
-   "kept": 0
+   "entries": 9,
+   "kept": 1
   },
   "Google News: oncology": {
    "ok": true,
-   "entries": 55,
-   "kept": 8
+   "entries": 57,
+   "kept": 17
   },
   "Google News: CGT": {
    "ok": true,
@@ -55,35 +55,35 @@
   },
   "Nature": {
    "ok": false,
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "error": "HTTP Error 404: Not Found"
   },
   "Nature Biotechnology": {
    "ok": false,
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "error": "HTTP Error 404: Not Found"
   },
   "Nature Medicine": {
    "ok": false,
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "error": "HTTP Error 404: Not Found"
   },
   "Nature Reviews Drug Discovery": {
    "ok": false,
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "error": "HTTP Error 404: Not Found"
   },
   "Nature Cancer": {
    "ok": false,
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "error": "HTTP Error 404: Not Found"
   },
   "Nature Immunology": {
    "ok": false,
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "error": "HTTP Error 404: Not Found"
   },
   "Nature Aging": {
    "ok": false,
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "error": "HTTP Error 404: Not Found"
   },
   "Nature Reviews Bioengineering": {
    "ok": false,
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "error": "HTTP Error 404: Not Found"
   },
   "NutraIngredients": {
    "ok": true,
@@ -92,48 +92,47 @@
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 8,
-   "kept": 3
+   "entries": 44,
+   "kept": 18
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 10,
+   "entries": 11,
    "kept": 5
   },
   "Google News: dendritic cell": {
    "ok": true,
-   "entries": 2,
-   "kept": 2
+   "entries": 1,
+   "kept": 1
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 20,
+   "entries": 18,
    "kept": 10
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 76
+   "kept": 77
   },
   "Google News: AI drug discovery": {
    "ok": true,
    "entries": 7,
-   "kept": 3
+   "kept": 2
   },
   "Google News: autoimmune": {
-   "ok": true,
-   "entries": 51,
-   "kept": 17
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Google News: neuro": {
    "ok": true,
    "entries": 53,
-   "kept": 30
+   "kept": 31
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 28,
-   "kept": 9
+   "entries": 29,
+   "kept": 11
   },
   "Google News: Thai pharma": {
    "ok": true,
@@ -143,7 +142,7 @@
   "Google News: biosimilar": {
    "ok": true,
    "entries": 15,
-   "kept": 5
+   "kept": 3
   },
   "PharmaTimes": {
    "ok": true,
@@ -158,12 +157,11 @@
   "MHRA": {
    "ok": true,
    "entries": 20,
-   "kept": 0
+   "kept": 1
   },
   "Google News: European Pharmaceutical Review": {
-   "ok": true,
-   "entries": 1,
-   "kept": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   "Google News: BioCentury China": {
    "ok": true,
@@ -172,63 +170,63 @@
   },
   "Google News: PharmaShots": {
    "ok": true,
-   "entries": 12,
+   "entries": 21,
    "kept": 10
   },
   "Google News: Yicai Global": {
    "ok": true,
-   "entries": 1,
+   "entries": 3,
    "kept": 0
   },
   "Google News: NMPA / CDE": {
    "ok": true,
-   "entries": 9,
-   "kept": 4
+   "entries": 6,
+   "kept": 3
   },
   "Google News: Nikkei Asia": {
    "ok": true,
-   "entries": 6,
+   "entries": 7,
    "kept": 2
   },
   "Google News: PMDA": {
    "ok": true,
    "entries": 10,
-   "kept": 5
+   "kept": 4
   },
   "Korea Biomedical Review": {
    "ok": true,
    "entries": 50,
-   "kept": 12
+   "kept": 16
   },
   "Google News: BioSpectrum Asia": {
    "ok": true,
    "entries": 5,
-   "kept": 3
+   "kept": 0
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 37,
+   "entries": 44,
    "kept": 3
   },
   "Google News: Express Pharma": {
    "ok": true,
-   "entries": 4,
+   "entries": 10,
    "kept": 2
   },
   "Google News: Thai FDA": {
    "ok": true,
-   "entries": 34,
-   "kept": 0
+   "entries": 36,
+   "kept": 6
   },
   "Google News: NSTDA / BIOTEC": {
    "ok": true,
-   "entries": 1,
-   "kept": 0
+   "entries": 3,
+   "kept": 1
   },
   "Google News: Prachachat health": {
    "ok": true,
-   "entries": 40,
-   "kept": 0
+   "entries": 100,
+   "kept": 2
   },
   "Google News: Thai deals probiotic": {
    "ok": true,
@@ -242,12 +240,12 @@
   },
   "Google News: Thai deals medicines": {
    "ok": true,
-   "entries": 11,
+   "entries": 12,
    "kept": 0
   },
   "Google News: Thai deals (English)": {
    "ok": true,
-   "entries": 2,
+   "entries": 13,
    "kept": 1
   },
   "Google News: GlobeNewswire": {
@@ -257,8 +255,8 @@
   },
   "Google News: Business Wire": {
    "ok": true,
-   "entries": 20,
-   "kept": 3
+   "entries": 22,
+   "kept": 2
   },
   "medRxiv: oncology": {
    "ok": true,
@@ -268,12 +266,12 @@
   "bioRxiv: immunology": {
    "ok": true,
    "entries": 30,
-   "kept": 13
+   "kept": 16
   },
   "bioRxiv: cancer biology": {
    "ok": true,
    "entries": 30,
-   "kept": 12
+   "kept": 18
   },
   "PubMed: car-t": {
    "ok": true,
@@ -302,8 +300,8 @@
   },
   "PubMed: gut and immunity": {
    "ok": true,
-   "entries": 1,
-   "kept": 1
+   "entries": 0,
+   "kept": 0
   },
   "PubMed: ageing and immunity": {
    "ok": true,
@@ -312,8 +310,8 @@
   },
   "PubMed: protein and immune engineering": {
    "ok": true,
-   "entries": 1,
-   "kept": 1
+   "entries": 0,
+   "kept": 0
   },
   "ClinicalTrials.gov: car-t": {
    "ok": true,
@@ -328,10 +326,10 @@
  },
  "science": 0,
  "regions": {
+  "eu": 1,
+  "jpkr": 2,
+  "th": 2,
   "cn": 2,
-  "thdeal": 1,
-  "jpkr": 1,
-  "th": 1,
   "in": 1
  },
  "backfilled": 0,
@@ -339,32 +337,34 @@
  "thai_source_fixed": 0,
  "stories": {
   "added": [],
-  "stopped": "no model left (busy, quota or access)",
-  "last_error": "gemini-3.8-flash: HTTP 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } "
+  "stopped": "time limit for this run",
+  "last_error": "gemini-3.6-flash: The read operation timed out after 83 s"
  },
  "repaired": 0,
  "repair_left": 0,
  "translator": "machine",
- "candidates": 284,
+ "candidates": 305,
  "added": 16,
  "translation_failures": 0,
  "new_ids": [
-  "curvebeam-ai-receives-second-milestone-payment-for-nmpa",
-  "gl-pharmtech-signs-16-7-billion-won-supply",
+  "don-t-let-weight-loss-quick-fixes-be",
+  "eisai-wins-japan-orphan-drug-designation-for-lupus",
+  "xtalpi-reports-preliminary-signs-of-activity-against-ovarian",
+  "alpha-tau-receives-israel-s-marketing-approval-for",
+  "global-drugmakers-turn-to-china-for-new-medicines",
+  "the-fda-has-ordered-legal-action-against-a",
+  "bdr-pharmaceuticals-launches-generic-ibrutinib-in-india-after",
   "sri-lankan-navy-confirms-island-s-rise-as",
-  "iran-s-zahravi-pharmaceutical-triples-monthly-sales-to",
-  "what-2026-taught-india-s-pharma-industry-and",
-  "junshi-biosciences-publishes-six-year-follow-up-results",
-  "wahlenbergia-sex-hormones-and-the-gut-microbiota-in",
-  "tertiary-lymphoid-structures-as-spatial-immune-functional-units",
-  "the-il-21-response-niche-in-colorectal-cancer",
-  "synergistic-effects-of-oncolytic-virus-ohsv2-il7-ccl19",
-  "t-cell-fitness-tumor-burden-and-second-primary",
-  "prescribing-benzodiazepines-appropriately-in-cancer-care",
-  "cspc-wins-nmpa-trial-clearance-for-in-vivo",
-  "virus-specific-t-cells-to-augment-bispecific-therapy",
-  "cancer-vaccine-moves-closer-to-fda-decision-after",
-  "the-five-innovations-to-watch-out-for-in"
+  "ikaros-dosage-lineage-plasticity-and-antigen-escape-after",
+  "emerging-biomarkers-for-t-cell-engagers-and-antibody",
+  "clinical-scenario-treatment-selection-after-bcma-directed-therapy",
+  "merck-co-stock-fda-accepts-rival-keytruda-biosimilar",
+  "new-hope-for-patients-bacteria-found-in-tumors",
+  "fda-joins-forces-with-provincial-public-health-office",
+  "drugmakers-agree-record-162bn-in-potential-licensing-deals",
+  "korean-biotech-quratis-joins-african-trial-of-qtp101"
  ],
- "removed_off_topic": []
+ "removed_off_topic": [
+  "sri-lankan-navy-confirms-island-s-rise-as"
+ ]
 }
