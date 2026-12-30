@@ -1,7 +1,573 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "next_update": "2026-12-31",
  "items": [
+  {
+   "id": "zydus-formycon-fyb206-pembrolizumab-europe-license",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "Zydus / Formycon (PR Newswire)",
+   "url": "https://prnewswire.com/news-releases/zydus-and-formycon-sign-exclusive-licensing-agreement-for-pembrolizumab-biosimilar-fyb206-for-european-market-302976473.html",
+   "title": "Zydus ได้สิทธิ์ขาย FYB206 ซึ่งเป็น biosimilar ของ Keytruda ใน 21 ตลาดยุโรป",
+   "title_en": "Zydus licenses Formycon's Keytruda biosimilar FYB206 for 21 European markets",
+   "key": "ตลาด Keytruda ใน 21 ประเทศนี้มียอดขายราว 10.6 พันล้านดอลลาร์ต่อปี และจะเริ่มยื่นขออนุมัติในยุโรปไตรมาสแรกปี 2027",
+   "key_en": "Keytruda sells about $10.6 billion a year in these 21 markets; European filings are planned from Q1 2027",
+   "tags": [
+    "biosim",
+    "mab",
+    "io",
+    "asia",
+    "deal",
+    "onc"
+   ],
+   "points": [
+    "Zydus Lifesciences จากอินเดียและ Formycon จากเยอรมนีลงนามข้อตกลงสิทธิ์และจัดหายาแบบเอกสิทธิ์สำหรับ FYB206 เมื่อ 30 ธ.ค. 2026",
+    "FYB206 เป็นยาที่พัฒนาให้เป็น biosimilar ของ Keytruda (pembrolizumab) ซึ่งยับยั้งตัวรับ PD-1",
+    "ข้อตกลงครอบคลุม 21 ตลาดหลักในยุโรป รวมถึงเยอรมนี ฝรั่งเศส อิตาลี สเปน สหราชอาณาจักร และสวิตเซอร์แลนด์",
+    "Formycon จะพัฒนาและจัดหายา ส่วน Zydus จะทำตลาดหลังได้รับอนุมัติ โดยขึ้นกับการหมดอายุหรือการยุติข้อพิพาทของสิทธิบัตรยาต้นแบบ ไม่เปิดเผยมูลค่าข้อตกลง",
+    "Keytruda มียอดขายราว 10.6 พันล้านดอลลาร์ต่อปีใน 21 ตลาดนี้ (IQVIA, มิ.ย. 2026) และ 31.7 พันล้านดอลลาร์ทั่วโลกในปี 2025",
+    "ทั้งสองบริษัทมีข้อตกลงสำหรับสหรัฐฯ และแคนาดาอยู่แล้วตั้งแต่ ธ.ค. 2025",
+    "FDA รับคำขออนุมัติไว้พิจารณาเมื่อ ต.ค. 2026 คาดทราบผลไตรมาส 3 ปี 2027 ส่วนแคนาดารับคำขอเมื่อ ธ.ค. 2026 และอาจทราบผลไตรมาส 4 ปี 2027",
+    "FYB206 ยังไม่ได้รับอนุมัติในประเทศใด และข่าวนี้ไม่ได้ให้ผลการทดลองทางคลินิก"
+   ],
+   "points_en": [
+    "Zydus Lifesciences (India) and Formycon (Germany) signed an exclusive licensing and supply agreement for FYB206, announced Dec 30, 2026.",
+    "FYB206 is a proposed biosimilar of Keytruda (pembrolizumab), which blocks the PD-1 receptor.",
+    "The deal covers 21 major European markets, including Germany, France, Italy, Spain, the UK and Switzerland.",
+    "Formycon will develop and supply the drug and Zydus will sell it after approval, subject to the originator's patents expiring or being resolved. Financial terms were not disclosed.",
+    "Keytruda sells about $10.6 billion a year in these markets (IQVIA, June 2026) and made $31.7 billion worldwide in 2025.",
+    "The two companies already had a US and Canada agreement, signed in December 2025.",
+    "The FDA accepted the US application in October 2026, with a decision expected in Q3 2027. Canada accepted its filing in December 2026 and could decide in Q4 2027.",
+    "FYB206 is not approved in any country, and the release gives no clinical trial results."
+   ]
+  },
+  {
+   "id": "curocell-limcato-first-commercial-patient-korea",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2026/12/30/curocell-treats-first-patient-with-koreas-first-car-t",
+   "title": "Curocell ให้ CAR-T ตัวแรกที่พัฒนาในเกาหลีแก่ผู้ป่วยเชิงพาณิชย์รายแรก",
+   "title_en": "Curocell treats first commercial patient with Korea's first homegrown CAR-T",
+   "key": "ผู้ป่วยรายแรกได้รับ Limcato เมื่อ 29 ธ.ค. ไม่ถึงหนึ่งเดือนหลังประกันสุขภาพเกาหลีเริ่มให้ความคุ้มครอง",
+   "key_en": "The first patient received Limcato on Dec 29, less than a month after Korean insurance coverage began",
+   "tags": [
+    "car-t",
+    "cgt",
+    "asia",
+    "onc"
+   ],
+   "points": [
+    "Curocell ให้ Limcato แก่ผู้ป่วยเชิงพาณิชย์รายแรกเมื่อ 29 ธ.ค. 2026 และประกาศในวันถัดมา",
+    "Limcato เป็น CAR-T ตัวแรกที่บริษัทเกาหลีทำเองครบตั้งแต่วิจัย ทดลอง ผลิต ขออนุมัติ จนถึงใช้รักษาผู้ป่วย",
+    "กระทรวงความปลอดภัยอาหารและยาของเกาหลีอนุมัติยานี้ในครึ่งแรกของปี 2026",
+    "ประกันสุขภาพแห่งชาติเริ่มคุ้มครองเมื่อ 1 ธ.ค. โดยกำหนดเพดานราคา 280,016,050 วอนต่อโดส หรือราว 191,000 ดอลลาร์",
+    "ผู้มีสิทธิ์คือผู้ใหญ่ที่เป็น DLBCL หรือ primary mediastinal B-cell lymphoma ซึ่งโรคกลับมาหลังรักษาอย่างน้อยสองแนวทาง หรือไม่ตอบสนองต่อการรักษา",
+    "บริษัทเตรียมทำการทดลองระยะที่ 3 เพื่อขยายไปใช้เป็นการรักษาแนวทางที่สอง และตั้งเป้าเริ่มในครึ่งแรกของปี 2027",
+    "Curocell จะใช้ข้อมูลจากการรักษาจริงเพื่อขยายข้อบ่งใช้และเข้าสู่ตลาดต่างประเทศ",
+    "ข่าวต้นทางไม่ได้ให้อัตราการตอบสนองหรือผลของผู้ป่วยรายแรก"
+   ],
+   "points_en": [
+    "Curocell gave the first commercial dose of Limcato on Dec 29, 2026 and announced it the next day.",
+    "Limcato is described as the first CAR-T a Korean company has taken from research through trials, manufacturing, approval and patient treatment.",
+    "Korea's Ministry of Food and Drug Safety approved it in the first half of 2026.",
+    "National insurance coverage began Dec 1, with a ceiling price of 280,016,050 won per dose (about $191,000).",
+    "It covers adults with DLBCL or primary mediastinal B-cell lymphoma who relapsed after two or more lines of therapy or did not respond.",
+    "The company plans a Phase 3 trial to move the therapy to second-line use and aims to start it in the first half of 2027.",
+    "Curocell plans to use real-world data to widen its indications and enter overseas markets.",
+    "The source reports give no response rate or outcome for the first patient."
+   ]
+  },
+  {
+   "id": "fda-extends-bezuclastinib-review-march-30-2027",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "Investing.com",
+   "url": "https://investing.com/news/sec-filings/fda-extends-review-period-for-cogent-biosciences-drug-application-to-march-2027-93CH-5107388",
+   "title": "FDA เลื่อนวันตัดสิน bezuclastinib ของ Cogent เป็น 30 มี.ค. 2027",
+   "title_en": "FDA extends review of Cogent's bezuclastinib to March 30, 2027",
+   "key": "FDA ขยายเวลา 3 เดือนเพื่อจัดทำโครงการจัดการความเสี่ยง REMS สำหรับยาโรค systemic mastocytosis",
+   "key_en": "The FDA added three months to set up a REMS safety program for the systemic mastocytosis drug",
+   "tags": [
+    "reg",
+    "fda",
+    "onc"
+   ],
+   "points": [
+    "FDA เลื่อนวันตัดสินคำขออนุมัติ bezuclastinib จาก 30 ธ.ค. 2026 เป็น 30 มี.ค. 2027",
+    "คำขอนี้เป็นข้อบ่งใช้สำหรับ systemic mastocytosis ชนิดไม่ลุกลาม",
+    "Cogent Biosciences ระบุว่าต้องใช้เวลาเพิ่มเพื่อจัดทำโครงการประเมินและลดความเสี่ยง (REMS) ร่วมกับ FDA",
+    "ยาตัวเดียวกันในชื่อการค้า Ekitna ได้รับอนุมัติแล้วสำหรับใช้ร่วมกับ sunitinib ในผู้ใหญ่ที่เป็น GIST ระยะลุกลาม",
+    "Raymond James เตือนเรื่องความเสี่ยงพิษต่อตับ แต่ยังคงคำแนะนำ Strong Buy",
+    "Stifel ลดคำแนะนำเป็น Hold เพราะคาดว่าฉลากยาสำหรับข้อบ่งใช้นี้จะเข้มงวดขึ้น",
+    "หุ้น Cogent ซื้อขายใกล้จุดต่ำสุดในรอบ 52 สัปดาห์ที่ 24.58 ดอลลาร์ และลดลงราว 30% ในรอบปี"
+   ],
+   "points_en": [
+    "The FDA moved its decision date for bezuclastinib from Dec 30, 2026 to March 30, 2027.",
+    "The application covers nonadvanced systemic mastocytosis.",
+    "Cogent Biosciences says the extra time is needed to set up a Risk Evaluation and Mitigation Strategy (REMS) with the FDA.",
+    "The same drug, sold as Ekitna, is already approved with sunitinib for adults with advanced gastrointestinal stromal tumors (GIST).",
+    "Raymond James flagged liver toxicity risk but kept its Strong Buy rating.",
+    "Stifel downgraded the stock to Hold, expecting a more restrictive label for this use.",
+    "Cogent shares traded near their 52-week low of $24.58, down about 30% over the past year."
+   ]
+  },
+  {
+   "id": "car-t-lymphoma-one-year-cognition-journal-neurology",
+   "kind": "paper",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "Journal of Neurology (via Scienmag)",
+   "url": "https://scienmag.com/car-t-survivors-show-stable-cognition-with-changes-in-memory-and-attention/",
+   "title": "การรับรู้ของผู้ป่วยมะเร็งต่อมน้ำเหลืองโดยรวมคงที่ตลอดหนึ่งปีหลังรักษาด้วย CAR-T",
+   "title_en": "Lymphoma patients' cognition stays broadly stable for a year after CAR-T",
+   "key": "ความชุกของความบกพร่องด้านการรับรู้ไม่เปลี่ยนอย่างมีนัยสำคัญใน 1 ปี แม้สมาธิจดจ่อลดลงเล็กน้อย",
+   "key_en": "Rates of cognitive impairment did not change significantly over a year, despite a small drop in selective attention",
+   "tags": [
+    "car-t",
+    "cgt",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "การศึกษาแบบติดตามไปข้างหน้าที่ศูนย์แห่งเดียวในอิตาลี ประเมินผู้ใหญ่ที่เป็น B-cell lymphoma ดื้อการรักษาและได้รับ CAR-T ต่อ CD19",
+    "มีผู้ป่วย 117 คนก่อนรักษา เหลือ 98 คนที่ 90 วัน และ 60 คนที่หนึ่งปี",
+    "ผู้ป่วยมากกว่าครึ่งมีความบกพร่องอย่างน้อยหนึ่งด้านตั้งแต่ก่อนได้รับ CAR-T",
+    "ในกลุ่มที่ไม่มีพิษต่อระบบประสาท (ICANS) ความบกพร่องอยู่ที่ 56.8% ก่อนรักษา และ 50.0% ที่หนึ่งปี",
+    "คะแนนความจำด้านคำพูดและภาพดีขึ้นตามเวลา แต่คะแนนสมาธิจดจ่อลดลงอย่างมีนัยสำคัญ (p = 0.025)",
+    "ICANS เกิดในผู้ป่วย 24 จาก 98 คน (24.5%) และสัมพันธ์กับความจำด้านภาพที่ต่ำกว่า",
+    "การศึกษาไม่มีกลุ่มควบคุมและมีผู้ป่วยหลุดจากการติดตาม จึงสรุปไม่ได้ว่า CAR-T เป็นสาเหตุของการเปลี่ยนแปลง",
+    "บทความวิจัยตีพิมพ์ใน Journal of Neurology (DOI 10.1007/s00415-026-14310-1) โดยสรุปนี้อ้างอิงรายงานของ Scienmag"
+   ],
+   "points_en": [
+    "This prospective study at one Italian center assessed adults with refractory B-cell lymphoma given anti-CD19 CAR-T.",
+    "It tested 117 patients before treatment, 98 at 90 days and 60 at one year.",
+    "More than half already had impairment in at least one domain before CAR-T.",
+    "Among patients without neurotoxicity (ICANS), impairment was 56.8% at baseline and 50.0% at one year.",
+    "Verbal and visual memory scores rose over time, while selective attention fell significantly (p = 0.025).",
+    "ICANS occurred in 24 of 98 patients (24.5%) and was linked to lower visual memory scores.",
+    "There was no control group and some patients were lost to follow-up, so the study cannot show that CAR-T caused the changes.",
+    "The paper is in the Journal of Neurology (DOI 10.1007/s00415-026-14310-1); this summary is based on Scienmag's report."
+   ]
+  },
+  {
+   "id": "genmab-everett-former-pfizer-seagen-plant-lease",
+   "kind": "mfg",
+   "date": "2026-12-29",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "The Everett Herald",
+   "url": "https://heraldnet.com/2026/12/29/danish-biotech-company-leases-former-everett-pfizer-facility",
+   "title": "Genmab เช่าโรงงานเดิมของ Pfizer/Seagen ในสหรัฐฯ เพื่อผลิตยาแอนติบอดีเชิงพาณิชย์เอง",
+   "title_en": "Genmab leases former Pfizer/Seagen plant near Seattle for in-house commercial manufacturing",
+   "key": "โรงงานขนาด 270,000 ตารางฟุตพร้อมสัญญาเช่า 21 ปี จะเป็นฐานผลิตเชิงพาณิชย์ของ Genmab เอง",
+   "key_en": "The 270,000-square-foot site, on a 21-year lease, will house Genmab's own commercial manufacturing",
+   "tags": [
+    "mfg",
+    "mab",
+    "lifesci"
+   ],
+   "points": [
+    "Genmab ยืนยันว่าเป็นผู้เช่าโรงงานที่ 215 Shuksan Way ในเมือง Everett รัฐวอชิงตัน",
+    "โฆษกบริษัทระบุว่าโรงงานนี้จะใช้ผลิตเชิงพาณิชย์ภายในบริษัทเอง Genmab พัฒนายาแอนติบอดีสำหรับมะเร็งและโรคอื่น",
+    "Breakthrough Properties ซื้ออาคารขนาด 270,000 ตารางฟุตนี้ในราคา 78 ล้านดอลลาร์ ตามประกาศเมื่อ 14 ส.ค. 2026",
+    "สัญญาเช่ามีอายุ 21 ปี และรายงานระหว่างกาลของ Genmab ระบุว่าต่อได้อีก 10 ปี",
+    "Seagen ลงทุนราว 350 ล้านดอลลาร์กับโรงงานนี้แต่ไม่เคยย้ายเข้าใช้",
+    "Pfizer ซื้อ Seagen ในปี 2023 และยุติการก่อสร้างในปี 2024",
+    "โรงงานรองรับการผลิตครบวงจร มีห้องปฏิบัติการควบคุมคุณภาพ คลังสินค้า และพื้นที่กระจายสินค้า",
+    "Genmab ระบุว่ายังเร็วเกินไปที่จะบอกวันเปิดโรงงานหรือแผนการจ้างงาน"
+   ],
+   "points_en": [
+    "Genmab confirmed it is the tenant of the plant at 215 Shuksan Way in Everett, Washington.",
+    "A spokesperson said the site will house internal commercial manufacturing. Genmab develops antibody medicines for cancer and other diseases.",
+    "Breakthrough Properties bought the 270,000-square-foot building for $78 million, announced Aug 14, 2026.",
+    "The lease runs 21 years, and Genmab's interim report describes an option to extend for 10 more.",
+    "Seagen invested about $350 million in the plant but never moved in.",
+    "Pfizer acquired Seagen in 2023 and wound down construction in 2024.",
+    "The site can handle end-to-end manufacturing, with quality control labs, warehouse and distribution space.",
+    "Genmab says it is too early to give an opening date or hiring plans."
+   ]
+  },
+  {
+   "id": "mkras-vax-pancreatic-cancer-interception-phase-1",
+   "kind": "trial",
+   "date": "2026-12-29",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "AACR / Cancer Discovery",
+   "url": "https://aacr.org/blog/2026/12/29/editors-picks-december-2026-a-vaccine-for-pancreatic-cancer-a-fungus-that-may-drive-cancer-development-and-more",
+   "title": "วัคซีนต่อ KRAS กลายพันธุ์กระตุ้นภูมิคุ้มกันได้ 90% ในผู้ที่เสี่ยงมะเร็งตับอ่อนทางพันธุกรรม",
+   "title_en": "Mutant KRAS vaccine triggers T-cell responses in 90% of people at inherited pancreatic cancer risk",
+   "key": "ผู้เข้าร่วม 18 จาก 20 คนมี T cell ตอบสนองต่อ KRAS กลายพันธุ์ แต่ยังพิสูจน์ไม่ได้ว่าป้องกันมะเร็งได้",
+   "key_en": "18 of 20 participants had mutant KRAS T-cell responses, but prevention is not yet proven",
+   "tags": [
+    "io",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "mKRAS-VAX เป็นวัคซีนเปปไทด์ที่มุ่งเป้าการกลายพันธุ์ของ KRAS 6 แบบ",
+    "การทดลองระยะที่ 1 ครั้งแรกในคน (NCT05013216) มีผู้ที่เสี่ยงมะเร็งตับอ่อนทางพันธุกรรมเข้าร่วม 20 คน",
+    "ผู้เข้าร่วม 18 จาก 20 คน (90%) มี T cell ที่จำเพาะต่อ KRAS กลายพันธุ์",
+    "การตอบสนองของภูมิคุ้มกันอยู่ได้นานถึง 2 ปี",
+    "ไม่พบมะเร็งตับอ่อนในช่วงติดตามค่ามัธยฐาน 16.5 เดือน",
+    "เหตุการณ์ไม่พึงประสงค์อยู่ในระดับ 1-2",
+    "กลุ่มตัวอย่างเล็กและติดตามไม่นาน จึงยังสรุปไม่ได้ว่าวัคซีนลดความเสี่ยงมะเร็งได้",
+    "งานวิจัยตีพิมพ์ใน Cancer Discovery และได้รับเลือกเป็นบทความเด่นเดือน ธ.ค. ของ AACR"
+   ],
+   "points_en": [
+    "mKRAS-VAX is a peptide vaccine that targets six KRAS mutations.",
+    "The first-in-human Phase 1 trial (NCT05013216) enrolled 20 people with an inherited predisposition to pancreatic cancer.",
+    "18 of 20 participants (90%) had T-cell responses specific to mutant KRAS.",
+    "The immune responses lasted up to 2 years.",
+    "No pancreatic cancers were seen over a median follow-up of 16.5 months.",
+    "Adverse events were grade 1 or 2.",
+    "The group was small and follow-up short, so the trial cannot show that the vaccine lowers cancer risk.",
+    "The study appeared in Cancer Discovery and was an AACR editors' pick for December."
+   ]
+  },
+  {
+   "id": "fda-record-61-novel-drug-approvals-2026",
+   "kind": "news",
+   "date": "2026-12-28",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "Becker's Hospital Review",
+   "url": "https://www.beckershospitalreview.com/pharmacy/fda-approves-record-number-of-new-drugs-in-2026/",
+   "title": "FDA อนุมัติยาใหม่ 61 รายการในปี 2026 สูงสุดเป็นประวัติการณ์",
+   "title_en": "FDA approves a record 61 novel drugs in 2026",
+   "key": "ยาใหม่ 61 รายการทำลายสถิติเดิม 59 รายการของปี 2018 และมากกว่าปี 2025 ราวหนึ่งในสาม",
+   "key_en": "The 61 approvals beat the previous record of 59 in 2018 and are about a third more than in 2025",
+   "tags": [
+    "reg",
+    "fda",
+    "lifesci"
+   ],
+   "points": [
+    "ศูนย์ยา CDER ของ FDA อนุมัติยาใหม่ 61 รายการในปี 2026 นับถึง 18 ธ.ค.",
+    "สถิติเดิมคือ 59 รายการในปี 2018",
+    "จำนวนลดลงต่อเนื่องก่อนหน้านี้ คือ 55 รายการในปี 2023, 50 ในปี 2024 และ 46 ในปี 2025",
+    "ยาเด่น ได้แก่ GLP-1 ชนิดเม็ดของ Eli Lilly และยาผสม GLP-1 กับ amylin ของ Novo Nordisk",
+    "ยังมียาความดันกลุ่มใหม่ 2 ตัว ยาปฏิชีวนะ carbapenem ชนิดรับประทานตัวแรก และยาป้องกันโรคหลอดเลือดสมองกลุ่มใหม่",
+    "ยอด 61 ไม่รวมวัคซีน เซลล์บำบัด และยีนบำบัด ซึ่งอยู่ในความดูแลของศูนย์ CBER",
+    "ฝั่ง CBER อนุมัติยีนบำบัดตัวแรกสำหรับการสูญเสียการได้ยินทางพันธุกรรม วัคซีนไข้หวัดใหญ่ mRNA ตัวแรก และ CAR-T สำหรับ multiple myeloma",
+    "ยอดรวมอาจเปลี่ยนได้หากมีการอนุมัติเพิ่มในช่วงวันสุดท้ายของเดือน ธ.ค. ตามรายงานของ Medical Daily"
+   ],
+   "points_en": [
+    "The FDA's drug center, CDER, approved 61 novel drugs in 2026, counted through Dec 18.",
+    "The previous single-year record was 59, set in 2018.",
+    "Numbers had been falling: 55 in 2023, 50 in 2024 and 46 in 2025.",
+    "Notable approvals include Eli Lilly's GLP-1 pill and Novo Nordisk's GLP-1 and amylin combination.",
+    "Others were two drugs in a new blood pressure class, the first oral carbapenem antibiotic and a first-in-class stroke prevention drug.",
+    "The 61 excludes vaccines and cell and gene therapies, which are handled by a separate center, CBER.",
+    "CBER approved the first gene therapy for genetic hearing loss, the first mRNA flu vaccine and a CAR-T for multiple myeloma.",
+    "The total could still change if approvals from the last days of December are added, according to Medical Daily."
+   ]
+  },
+  {
+   "id": "dainyor-dy-01-lactobacillus-lbp-bacterial-vaginosis-china",
+   "kind": "trial",
+   "date": "2026-12-26",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "Fineline Cube",
+   "url": "https://flcube.com/dainyor-microbiomes-dy-01-wins-clinical-trial-clearance-in-china-lactobacillus-live-biotherapeutic-capsules-cleared-for-bacterial-vaginosis/",
+   "title": "จีนอนุญาตให้ทดลองแคปซูล Lactobacillus มีชีวิต DY-01 รักษาภาวะช่องคลอดอักเสบจากแบคทีเรีย",
+   "title_en": "China clears trial of live Lactobacillus capsules DY-01 for bacterial vaginosis",
+   "key": "DY-01 เป็นยาชีวภาพจากจุลินทรีย์มีชีวิตที่ได้รับอนุญาตให้ทดลองในคน แต่ยังไม่เปิดเผยสายพันธุ์หรือขนาดยา",
+   "key_en": "DY-01 is a live biotherapeutic cleared for human trials, though its strain and dose are undisclosed",
+   "tags": [
+    "probio",
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "Dainyor Microbiome และ Nantong Weishu Biotechnology ได้รับอนุญาตในจีนให้ทดลองทางคลินิกแคปซูล DY-01",
+    "DY-01 เป็น live biotherapeutic ที่ใช้เชื้อ Lactobacillus มีชีวิตเป็นสารออกฤทธิ์",
+    "ข้อบ่งใช้คือรักษาภาวะช่องคลอดอักเสบจากแบคทีเรีย โดยมุ่งปรับสภาพแวดล้อมจุลชีพในช่องคลอด",
+    "การอนุญาตนี้ให้เริ่มศึกษาในคนเท่านั้น ไม่ใช่การอนุมัติขาย",
+    "ข่าวไม่ได้เปิดเผยระยะการทดลอง สายพันธุ์ จำนวนเชื้อ (CFU) ขนาดยา หรือจำนวนผู้เข้าร่วม และยังไม่มีผลทางคลินิก"
+   ],
+   "points_en": [
+    "Dainyor Microbiome and Nantong Weishu Biotechnology received clinical trial clearance in China for DY-01 capsules.",
+    "DY-01 is a live biotherapeutic whose active substance is living Lactobacillus bacteria.",
+    "It targets bacterial vaginosis by aiming to improve the vaginal microenvironment.",
+    "The clearance allows human study only and is not a marketing approval.",
+    "The report does not disclose the trial phase, strain, CFU count, dose or enrollment, and there are no clinical results yet."
+   ]
+  },
+  {
+   "id": "boan-ba1304-egfr-b7h3-bispecific-adc-china-ind",
+   "kind": "trial",
+   "date": "2026-12-25",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "Fineline Cube",
+   "url": "https://flcube.com/boan-biotechnologys-ba1304-ind-accepted-for-review-by-chinas-cde-first-bispecific-adc-at-clinical-filing-stage-egfr-b7-h3-dual-target-dar4-design/",
+   "title": "จีนรับคำขอทดลองทางคลินิกของ BA1304 ซึ่งเป็น bispecific ADC ต่อ EGFR/B7-H3 ของ Boan",
+   "title_en": "China accepts trial application for Boan's EGFR/B7-H3 bispecific ADC BA1304",
+   "key": "BA1304 เป็น bispecific ADC ตัวแรกของ Boan ที่ถึงขั้นยื่นขอทดลองในคน แต่ยังมีเพียงข้อมูลก่อนคลินิก",
+   "key_en": "BA1304 is Boan's first bispecific ADC to reach clinical filing, with only preclinical data so far",
+   "tags": [
+    "modality",
+    "mab",
+    "asia",
+    "onc",
+    "reg"
+   ],
+   "points": [
+    "Shandong Boan Biotechnology ประกาศเมื่อ 24 ธ.ค. 2026 ว่าศูนย์ประเมินยา CDE ของจีนรับคำขอ IND ของ BA1304 ไว้พิจารณา",
+    "ขั้นตอนนี้ยังไม่ใช่การอนุญาตให้เริ่มทดลองหรือการอนุมัติขาย",
+    "BA1304 เป็น antibody-drug conjugate ที่จับ EGFR และ B7-H3 พร้อมกัน สำหรับมะเร็งชนิดก้อนหลายชนิด",
+    "ยาใช้โครงสร้าง 1+1 แบบสายเบาร่วม บรรทุก exatecan ด้วยอัตรายาต่อแอนติบอดี (DAR) เท่ากับ 4",
+    "ในเซลล์ที่มีทั้งสองเป้าหมาย ยาเข้าสู่เซลล์ได้ดีกว่าแอนติบอดีเป้าหมายเดียว",
+    "ในแบบจำลองมะเร็งศีรษะและลำคอ ยาออกฤทธิ์เหนือกว่า ADC เป้าหมายเดียว และยังมีฤทธิ์ในแบบจำลองมะเร็งปอดและลำไส้ใหญ่ที่ดื้อยาหลายชนิด",
+    "ลิงแสมทนยาได้ดีและมีตัวยาอิสระในเลือดต่ำ",
+    "บริษัทไม่ได้เปิดเผยขนาดยา จำนวนผู้ป่วย หรือกำหนดเวลาการทดลอง และยังไม่มีข้อมูลในคน"
+   ],
+   "points_en": [
+    "Shandong Boan Biotechnology said on Dec 24, 2026 that China's Center for Drug Evaluation accepted the IND for BA1304 for review.",
+    "This is neither clearance to start a trial nor marketing approval.",
+    "BA1304 is an antibody-drug conjugate that binds both EGFR and B7-H3, aimed at several solid tumors.",
+    "It uses a 1+1 shared-light-chain format and carries exatecan at a drug-to-antibody ratio of 4.",
+    "In cells carrying both targets, it was taken up better than single-target antibodies.",
+    "It beat a single-target ADC in a head and neck cancer model and stayed active in multidrug-resistant lung and colorectal models.",
+    "It was well tolerated in cynomolgus monkeys, with low free payload in blood.",
+    "No dose, patient number or trial timeline was disclosed, and there are no human data yet."
+   ]
+  },
+  {
+   "id": "genemagic-gm101-parkinsons-aav-fda-hold-lifted",
+   "kind": "trial",
+   "date": "2026-12-25",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "Fineline Cube",
+   "url": "https://flcube.com/fda-lifts-clinical-hold-on-genemagics-gm101-worlds-first-clinical-stage-parkinsons-therapy-based-on-in-situ-cell-reprogramming-cleared-to-proceed/",
+   "title": "FDA ยกเลิกคำสั่งระงับการทดลอง GM101 ยีนบำบัดโรคพาร์กินสันของ Genemagic",
+   "title_en": "FDA lifts clinical hold on Genemagic's Parkinson's gene therapy GM101",
+   "key": "GM101 เปลี่ยนเซลล์ astrocyte ในสมองให้เป็นเซลล์ประสาทที่สร้างโดปามีน และเดินหน้าทดลองในคนได้แล้ว",
+   "key_en": "GM101 aims to turn astrocytes in the brain into dopamine neurons and can now proceed in clinical trials",
+   "tags": [
+    "cgt",
+    "fda",
+    "reg",
+    "asia"
+   ],
+   "points": [
+    "Genemagic Biosciences ประกาศเมื่อ 23 ธ.ค. 2026 ว่า FDA ยกเลิกคำสั่งระงับการทดลองทางคลินิกของ GM101",
+    "GM101 เป็นยีนบำบัดที่ใช้ไวรัส AAV สำหรับโรคพาร์กินสันชนิดไม่ทราบสาเหตุ",
+    "ไวรัสนำส่งยีนควบคุมการถอดรหัส เพื่อเปลี่ยน astrocyte ให้เป็นเซลล์ประสาทโดปามีนในตำแหน่งเดิม",
+    "ยาให้โดยฉีดแบบ stereotactic เข้าสมองส่วน putamen ทั้งสองข้าง",
+    "บริษัทอ้างว่าเป็นการรักษาพาร์กินสันด้วยการเปลี่ยนชนิดเซลล์ในตำแหน่งเดิมตัวแรกของโลกที่เข้าสู่ระยะคลินิก",
+    "ข่าวไม่ได้ระบุสาเหตุหรือช่วงเวลาที่ถูกระงับ รวมถึงระยะและขนาดของการทดลอง",
+    "ยังไม่มีการเปิดเผยผลด้านประสิทธิภาพหรือความปลอดภัยในคน และการยกเลิกคำสั่งนี้ไม่ใช่การอนุมัติขาย"
+   ],
+   "points_en": [
+    "Genemagic Biosciences said on Dec 23, 2026 that the FDA lifted the clinical hold on GM101.",
+    "GM101 is an AAV gene therapy for idiopathic Parkinson's disease.",
+    "The virus delivers transcriptional regulators meant to reprogram astrocytes into dopamine neurons in place.",
+    "It is given by stereotactic injection into the putamen on both sides of the brain.",
+    "The company calls it the world's first clinical-stage Parkinson's therapy based on in situ cell reprogramming.",
+    "The report does not say when or why the hold was imposed, or give the trial phase or size.",
+    "No human efficacy or safety results were disclosed, and lifting the hold is not a marketing approval."
+   ]
+  },
+  {
+   "id": "precision-pbgene-dmd-dsmb-clears-more-dosing",
+   "kind": "trial",
+   "date": "2026-12-23",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "CGTLive",
+   "url": "https://www.cgtlive.com/view/dsmb-clears-additional-pbgene-dmd-dosing-duchenne-gene-editing-trial",
+   "title": "คณะกรรมการความปลอดภัยไม่พบปัญหาในผู้ป่วยรายแรกของการแก้ไขยีนโรค Duchenne",
+   "title_en": "Safety board finds no concerns in first patient of Duchenne gene-editing trial",
+   "key": "ไม่พบเหตุการณ์ไม่พึงประสงค์ร้ายแรงใน 8 สัปดาห์แรก แต่ข้อมูลมาจากผู้ป่วยเพียงรายเดียว",
+   "key_en": "No serious adverse events were seen through 8 weeks, but the data come from only one patient",
+   "tags": [
+    "cgt"
+   ],
+   "points": [
+    "คณะกรรมการอิสระ DSMB ทบทวนข้อมูลผู้ป่วยรายแรกที่ได้รับ PBGENE-DMD ของ Precision BioSciences และไม่พบข้อกังวลด้านความปลอดภัย",
+    "ไม่มีเหตุการณ์ไม่พึงประสงค์ร้ายแรงหรือเหตุการณ์ที่ต้องเฝ้าระวังเป็นพิเศษจนถึงสัปดาห์ที่ 8",
+    "PBGENE-DMD ใช้เอนไซม์ ARCUS สองตัวในไวรัส AAV เดียว เพื่อตัดเอ็กซอน 45-55 ของยีน dystrophin ในร่างกาย",
+    "เป้าหมายคือให้ร่างกายสร้าง dystrophin ที่เกือบเต็มความยาว แทน microdystrophin แบบย่อ",
+    "การทดลองระยะที่ 1/2 FUNCTION-DMD (NCT07429240) รับเด็กอายุ 2-7 ปีที่ยังเดินได้",
+    "บริษัทระบุว่าการกลายพันธุ์บริเวณนี้พบได้ถึง 60% ของเด็กชายที่เป็น Duchenne",
+    "FDA ให้สถานะ orphan drug เมื่อ ก.ค. 2025 และ fast track เมื่อ ก.พ. 2026",
+    "บริษัทจะรายงานความปลอดภัยและประสิทธิภาพเพิ่มเติมตลอดปี 2027"
+   ],
+   "points_en": [
+    "An independent safety board reviewed the first patient given Precision BioSciences' PBGENE-DMD and found no safety concerns.",
+    "No serious adverse events or events of special interest were reported through week 8.",
+    "PBGENE-DMD uses two ARCUS nucleases in a single AAV to cut out dystrophin exons 45 to 55 inside the body.",
+    "The goal is near full-length dystrophin rather than a shortened microdystrophin.",
+    "The Phase 1/2 FUNCTION-DMD trial (NCT07429240) enrolls children aged 2 to 7 who can still walk.",
+    "The company says mutations in this region affect up to 60% of boys with Duchenne.",
+    "The FDA granted orphan drug status in July 2025 and fast track in February 2026.",
+    "The company plans further safety and efficacy updates throughout 2027."
+   ]
+  },
+  {
+   "id": "cd62l-enriched-bcma-car-t-early-memory-nature-communications",
+   "kind": "paper",
+   "date": "2026-12-18",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "Nature Communications (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212310/",
+   "title": "การคัดเซลล์ CD62L ช่วยผลิต CAR-T ต่อ BCMA ที่อยู่ได้นานขึ้นในแบบจำลองหนู",
+   "title_en": "CD62L enrichment yields longer-lasting BCMA CAR-T cells in mouse models",
+   "key": "CAR-T ที่ผลิตจากเซลล์คัด CD62L ควบคุม myeloma และคงอยู่ได้ดีกว่าวิธีผลิตเดิมในแบบจำลองหนู",
+   "key_en": "CAR-T made from CD62L-selected cells controlled myeloma and persisted better than standard products in mouse models",
+   "tags": [
+    "car-t",
+    "cgt",
+    "mfg",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "ทีม Hadassah Medical Center ในอิสราเอลพัฒนากระบวนการผลิต CAR-T ต่อ BCMA ที่เริ่มด้วยการคัดเซลล์ซึ่งมี CD62L",
+    "ปัญหาที่ต้องการแก้คือ CAR-T อยู่ในร่างกายได้ไม่นานและเสื่อมหน้าที่ ซึ่งเป็นสาเหตุสำคัญของการกลับเป็นซ้ำใน multiple myeloma",
+    "ผู้ป่วยที่ผ่านการรักษามามากมักมี T cell ชนิด early-memory เหลือน้อยในเซลล์ตั้งต้น",
+    "กระบวนการนี้เข้ากับมาตรฐาน GMP และทดสอบกับเซลล์ที่เก็บจากผู้ป่วย myeloma จริง",
+    "เซลล์ที่ได้แบ่งตัวดีขึ้น อ่อนล้าน้อยลง และยังทำงานได้หลายหน้าที่เมื่อเจอแอนติเจนซ้ำ",
+    "ในหนูที่ปลูกถ่าย myeloma ทั้งแบบกระจายและแบบนอกไขกระดูก เซลล์นี้ควบคุมเนื้องอกได้ดีกว่าผลิตภัณฑ์จากวิธีเดิม",
+    "ผลยังจำกัดอยู่ในห้องปฏิบัติการและหนู ผู้วิจัยเสนอให้ทดสอบต่อในผู้ป่วย myeloma ที่กลับเป็นซ้ำหรือดื้อยา"
+   ],
+   "points_en": [
+    "A team at Hadassah Medical Center in Israel developed a BCMA CAR-T process that enriches for CD62L-positive cells.",
+    "It addresses limited CAR-T persistence and functional decline, major causes of relapse in multiple myeloma.",
+    "Starting cells from heavily pretreated patients are depleted of early-memory T cells.",
+    "The process is GMP-compatible and was tested on cells collected from myeloma patients.",
+    "The resulting cells grew better, showed less exhaustion and kept multiple functions after repeated antigen exposure.",
+    "In mice with disseminated and extramedullary myeloma, the cells controlled tumors better than conventionally made products.",
+    "Results are limited to lab and mouse work; the authors support testing in relapsed or refractory myeloma patients."
+   ]
+  },
+  {
+   "id": "aktis-aky-2519-b7h3-actinium-radioconjugate-fast-track",
+   "kind": "trial",
+   "date": "2026-12-16",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "BioPharm International",
+   "url": "https://www.biopharminternational.com/view/b7-h3-radioconjugate-aky-2519-fda-fast-track-aktis-mcrpc",
+   "title": "FDA ให้ fast track แก่ AKY-2519 ยาเภสัชรังสี actinium-225 ต่อ B7-H3 สำหรับมะเร็งต่อมลูกหมาก",
+   "title_en": "FDA fast-tracks AKY-2519, an actinium-225 radioconjugate for prostate cancer",
+   "key": "AKY-2519 มุ่งช่วยผู้ป่วยมะเร็งต่อมลูกหมากระยะแพร่กระจายที่เคยใช้ Pluvicto แล้ว โดยคาดมีข้อมูลเบื้องต้นปี 2027",
+   "key_en": "AKY-2519 targets metastatic prostate cancer previously treated with Pluvicto, with first data expected in 2027",
+   "tags": [
+    "modality",
+    "fda",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "Aktis Oncology ประกาศเมื่อ 16 ธ.ค. 2026 ว่า FDA ให้สถานะ fast track แก่ AKY-2519",
+    "สถานะนี้ครอบคลุมผู้ใหญ่ที่เป็น mCRPC ซึ่งเคยได้รับยายับยั้ง androgen receptor, taxane และ Pluvicto แล้ว",
+    "AKY-2519 เป็น miniprotein ที่นำ actinium-225 ซึ่งปล่อยรังสีแอลฟา ไปยังเนื้องอกที่มี B7-H3",
+    "งานวิจัยปี 2022 พบว่า B7-H3 แสดงออกโดยไม่ขึ้นกับ PSMA และยังสูงในเนื้องอกที่มี PSMA ต่ำ",
+    "การทดลองระยะ 1b BActinium-1 (NCT07581184) คาดรับผู้ป่วย 138 คน และศึกษายาไม่เกิน 3 ระดับขนาด",
+    "ผู้เข้าร่วมจะได้รับสารติดฉลาก copper-64 เพื่อถ่ายภาพก่อนได้รับยาที่ใช้รักษา",
+    "บริษัทอ้างว่าผู้ป่วย mCRPC กว่า 90% มี B7-H3 แต่ไม่ได้ให้แหล่งอ้างอิงหรือเกณฑ์วัด",
+    "ยังไม่มีรายงานผลด้านประสิทธิภาพหรือความปลอดภัยในคน คาดมีข้อมูลเบื้องต้นในปี 2027"
+   ],
+   "points_en": [
+    "Aktis Oncology announced on Dec 16, 2026 that the FDA granted fast track status to AKY-2519.",
+    "It covers adults with metastatic castration-resistant prostate cancer who have had an androgen receptor inhibitor, a taxane and Pluvicto.",
+    "AKY-2519 is a miniprotein that carries alpha-emitting actinium-225 to tumors bearing B7-H3.",
+    "A 2022 study found B7-H3 expression is independent of PSMA and stays strong in PSMA-low tumors.",
+    "The Phase 1b BActinium-1 trial (NCT07581184) plans about 138 patients and up to three dose levels.",
+    "Participants first get a copper-64-labeled imaging dose, then the therapeutic dose.",
+    "The company says over 90% of these patients are B7-H3-positive, but gave no source or threshold.",
+    "No clinical efficacy or safety data have been reported; preliminary data are expected in 2027."
+   ]
+  },
+  {
+   "id": "riken-wo2026255853-rorgt-dendritic-cells-runx1-patent",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "WIPO (via Patsnap Eureka)",
+   "url": "https://eureka.patsnap.com/patent/WO2026255853A1",
+   "title": "RIKEN ยื่นสิทธิบัตรวิธีผลิต dendritic cell ชนิด RORγt-positive เพื่อสร้างความทนทานของภูมิคุ้มกัน",
+   "title_en": "RIKEN files patent on making RORγt-positive dendritic cells to induce immune tolerance",
+   "key": "คำขอเสนอใช้ Runx1 ผลิต dendritic cell ที่กดภูมิคุ้มกัน สำหรับโรคลำไส้อักเสบและทางเดินหายใจอักเสบ",
+   "key_en": "The application uses Runx1 to make tolerance-inducing dendritic cells for bowel and airway inflammation",
+   "tags": [
+    "dc",
+    "patent",
+    "cgt",
+    "asia"
+   ],
+   "points": [
+    "คำขอสิทธิบัตรระหว่างประเทศ WO2026255853A1 ของ RIKEN ประเทศญี่ปุ่น เผยแพร่เมื่อ 10 ธ.ค. 2026",
+    "ผู้ประดิษฐ์คือ Ichiro Taniuchi โดยยื่นคำขอเมื่อ 4 มิ.ย. 2026 และมีวัน priority 5 มิ.ย. 2025",
+    "วิธีหลักคือเพิ่มการแสดงออกของ Runx1 ในเซลล์ต้นกำเนิดเม็ดเลือด เซลล์ตั้งต้น หรือ dendritic cell ที่ยังไม่เจริญเต็มที่",
+    "เซลล์ตั้งต้นอาจมาจากไขกระดูกหรือเซลล์ pluripotent",
+    "ต่างจากวัคซีน dendritic cell สำหรับมะเร็ง เพราะมุ่งชักนำ regulatory T cell เพื่อสร้างความทนทานของภูมิคุ้มกัน",
+    "ข้อถือสิทธิครอบคลุม ulcerative colitis, Crohn's disease, การแพ้อาหาร, หอบหืด และ COPD โดยให้ทางหลอดเลือดดำ",
+    "เอกสารนี้เป็นคำขอที่เผยแพร่ ไม่ใช่สิทธิบัตรที่ได้รับอนุมัติแล้ว"
+   ],
+   "points_en": [
+    "International patent application WO2026255853A1 from RIKEN in Japan was published on Dec 10, 2026.",
+    "The inventor is Ichiro Taniuchi. It was filed June 4, 2026, with a priority date of June 5, 2025.",
+    "The core method overexpresses Runx1 in blood stem or progenitor cells, or in immature dendritic cells.",
+    "The starting cells can come from bone marrow or pluripotent stem cells.",
+    "Unlike dendritic cell cancer vaccines, the aim is to induce regulatory T cells and immune tolerance.",
+    "The claims cover ulcerative colitis, Crohn's disease, food allergy, asthma and COPD, given intravenously.",
+    "This is a published application, not a granted patent."
+   ]
+  },
+  {
+   "id": "lactobacillus-crispatus-heat-stable-formulation-mit",
+   "kind": "paper",
+   "date": "2026-12-02",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "Science Translational Medicine (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43124243/",
+   "title": "MIT พัฒนาสูตรที่ทำให้ L. crispatus ยังมีชีวิตหลังเก็บที่ 60°C นานกว่า 2 เดือน",
+   "title_en": "MIT formulation keeps L. crispatus alive for over 2 months at 60°C",
+   "key": "สูตรสารช่วยสองชนิดอาจทำให้ยาจุลินทรีย์มีชีวิตสำหรับช่องคลอดไม่ต้องพึ่งการแช่เย็น",
+   "key_en": "A two-ingredient formulation could free vaginal live biotherapeutics from the cold chain",
+   "tags": [
+    "probio",
+    "mfg",
+    "research"
+   ],
+   "points": [
+    "ทีม MIT และ Broad Institute พัฒนาสูตรที่ใช้สารช่วยสองชนิดเพื่อรักษา Lactobacillus crispatus ให้มีชีวิตระหว่างทำแห้งแบบเยือกแข็ง",
+    "ยังตรวจพบเชื้อมีชีวิตหลังเก็บที่ 60°C นานกว่า 2 เดือน",
+    "ภาวะช่องคลอดอักเสบจากแบคทีเรียเกี่ยวข้องกับการสูญเสีย L. crispatus ซึ่งเป็นเชื้อป้องกันในช่องคลอด",
+    "อุปสรรคสำคัญของการใช้เชื้อนี้เป็นยาคือเชื้อตายระหว่างผลิต ขนส่ง และจัดเก็บ โดยเฉพาะในพื้นที่ที่ไม่มีระบบความเย็น",
+    "ทีมค้นหาสูตรด้วยการคัดกรองแบบ high-throughput และเชื้อที่ได้ทนต่อกระบวนการผลิตทั่วไป",
+    "สูตรนี้ใช้ได้กับแคปซูล ยาเม็ด oleogel และวงแหวนสอดช่องคลอด",
+    "ในแกะเพศเมีย เชื้อคงอยู่ในช่องคลอดได้นานและปลอดภัย",
+    "ยังไม่มีการทดสอบสูตรนี้ในคนในงานวิจัยนี้ ผู้วิจัยระบุว่าต้องศึกษาประสิทธิภาพทางคลินิกต่อ"
+   ],
+   "points_en": [
+    "Researchers at MIT and the Broad Institute developed a two-excipient formulation that protects Lactobacillus crispatus during freeze-drying.",
+    "Live bacteria were still detectable after more than 2 months of storage at 60°C.",
+    "Bacterial vaginosis is driven by loss of protective L. crispatus in the vaginal microbiome.",
+    "A key barrier to using it as a medicine is poor survival during manufacturing, transport and storage, especially without a cold chain.",
+    "The team used high-throughput screening, and the stabilized bacteria withstood conventional manufacturing stresses.",
+    "The formulation worked in capsules, tablets, oleogels and an intravaginal ring.",
+    "In ewes, the bacteria stayed in the vagina for a prolonged period and were safe.",
+    "The study did not test the formulation in people; the authors point to clinical efficacy studies as a next step."
+   ]
+  },
   {
    "id": "india-approves-third-car-t-therapy-for-blood",
    "kind": "news",
@@ -11763,27 +12329,33 @@
    "added_time": "07:00",
    "source": "BioPharma Dive",
    "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
-   "title": "AstraZeneca แกนยามะเร็งที่มีความจำเพาะแบบคู่ในการวิจัยที่พ่ายแพ้",
+   "title": "AstraZeneca ยุติการพัฒนา volrustomig ยามะเร็งแบบ bispecific",
    "title_en": "AstraZeneca axes bispecific cancer drug in research setback",
-   "key": "การตัดสินใจของผู้ผลิตยาชาวอังกฤษรายนี้ที่จะระงับ volrustomig ซึ่งสิ่งหนึ่งที่คาดว่าจะเป็นภาพยนตร์บล็อกบัสเตอร์ในอนาคต ช่วยเพิ่มแรงกดดันต่อการลงทุนอื่น ๆ ของบริษัทในการรักษาโรคมะเร็งรุ่นต่อไป นักวิเคราะห์กล่าว",
-   "key_en": "The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said.",
+   "key": "AstraZeneca หยุดการทดลอง volrustomig ทั้งหมด แม้เคยคาดยอดขายสูงสุดเกิน 5 พันล้านดอลลาร์ต่อปี",
+   "key_en": "AstraZeneca is stopping all volrustomig trials, a drug it once projected could exceed $5 billion in peak annual sales",
    "tags": [
     "mab",
     "modality",
     "onc"
    ],
    "points": [
-    "การตัดสินใจของผู้ผลิตยาชาวอังกฤษรายนี้ที่จะระงับ volrustomig ซึ่งสิ่งหนึ่งที่คาดว่าจะเป็นภาพยนตร์บล็อกบัสเตอร์ในอนาคต ช่วยเพิ่มแรงกดดันต่อการลงทุนอื่น ๆ ของบริษัทในการรักษาโรคมะเร็งรุ่นต่อไป นักวิเคราะห์กล่าว",
-    "ที่มา: BioPharma Dive, 23 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "AstraZeneca จะหยุดการทดลอง volrustomig ที่ดำเนินอยู่ทั้งหมด ซึ่งอยู่ในระยะท้ายในมะเร็งชนิดก้อนหลายชนิด",
+    "ยานี้รวมการยับยั้ง PD-1 และ CTLA-4 ไว้ในแอนติบอดีตัวเดียว",
+    "บริษัทอ้างอิงข้อมูลจากทั้งโครงการ รวมถึงความล้มเหลวล่าสุดในการทดลองระยะที่ 3 ในมะเร็งปอด",
+    "การทดลองในมะเร็งศีรษะและลำคอ มะเร็งปากมดลูก และ mesothelioma จะทยอยปิด",
+    "ต้นปี 2026 บริษัทเคยคาดว่ายานี้อาจมียอดขายสูงสุดเกิน 5 พันล้านดอลลาร์ต่อปี",
+    "นักวิเคราะห์ RBC มองว่าผลกระทบจริงต่อบริษัทอาจจำกัด แต่ความร่วมมือกับ Summit Therapeutics มีความสำคัญเชิงกลยุทธ์มากขึ้น",
+    "MacroGenics ก็ประกาศหยุดพัฒนา bispecific ต่อ PD-1 และ CTLA-4 ในวันเดียวกัน"
    ],
    "points_en": [
-    "The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said.",
-    "Source: BioPharma Dive, 2026-12-23. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-23",
-   "tv": 2
+    "AstraZeneca will stop all ongoing trials of volrustomig, which were in late-stage testing in several solid tumors.",
+    "The drug combined PD-1 and CTLA-4 blockade in a single antibody.",
+    "The company cited data across the program, including a recent failed Phase 3 lung cancer study.",
+    "Trials in head and neck cancer, cervical cancer and mesothelioma will be wound down.",
+    "Earlier in 2026 the company projected peak yearly sales above $5 billion.",
+    "An RBC analyst said the actual impact could be limited, but that the Summit Therapeutics alliance is now more strategically important.",
+    "MacroGenics also halted a PD-1 and CTLA-4 bispecific the same day."
+   ]
   },
   {
    "id": "fda-acting-chief-of-staff-to-resign-next",
@@ -13544,26 +14116,34 @@
    "added_time": "16:00",
    "source": "BioPharma Dive",
    "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
-   "title": "ตัวเลข 3 ตัวแสดงว่ามีอะไรเป็นเดิมพันหากข้อตกลงด้านเทคโนโลยีชีวภาพของจีนถูกระงับ",
+   "title": "3 ตัวเลขที่สะท้อนผลกระทบหากสหรัฐฯ จำกัดดีลไบโอเทคจีน",
    "title_en": "3 numbers showing what’s at stake if China biotech deals are stifled",
-   "key": "เนื่องจากบริษัทในสหรัฐฯ อนุญาตให้ใช้ยาที่มีแนวโน้มดีจากเทคโนโลยีชีวภาพของจีน เจ้าหน้าที่รัฐบาลกลางกำลังชั่งน้ำหนักข้อจำกัดด้านการลงทุนใหม่ๆ ที่อาจปรับเปลี่ยนหรือหดตัว ซึ่งมูลค่าการทำข้อตกลงที่บูมมูลค่านับพันล้าน",
-   "key_en": "As U.S. companies license promising drugs from Chinese biotechs, federal officials are weighing new investment restrictions that could reshape — or shrink — a deal-making boom worth billions.",
+   "key": "51% ของดีลซื้อสิทธิ์ยาขนาดใหญ่ที่จ่ายล่วงหน้าตั้งแต่ 50 ล้านดอลลาร์มาจากจีน",
+   "key_en": "China was the source of 51% of big pharma licensing deals with at least $50 million upfront",
    "tags": [
     "asia",
     "deal"
    ],
    "points": [
-    "เนื่องจากบริษัทในสหรัฐฯ อนุญาตให้ใช้ยาที่มีแนวโน้มดีจากเทคโนโลยีชีวภาพของจีน เจ้าหน้าที่รัฐบาลกลางกำลังชั่งน้ำหนักข้อจำกัดด้านการลงทุนใหม่ๆ ที่อาจปรับเปลี่ยนหรือหดตัว ซึ่งมูลค่าการทำข้อตกลงที่บูมมูลค่านับพันล้าน",
-    "ที่มา: BioPharma Dive, 22 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "กระทรวงการคลังสหรัฐฯ เสนอข้อจำกัดการลงทุน การร่วมทุน และการให้เงินทุนบางประเภทแก่ไบโอเทคจีน แต่ยังไม่ชัดว่าจะกระทบดีลขายสิทธิ์อย่างไร",
+    "ถึงไตรมาส 3 ปี 2026 ดีลซื้อสิทธิ์ของบริษัทยารายใหญ่ที่จ่ายล่วงหน้าตั้งแต่ 50 ล้านดอลลาร์มาจากจีน 51% ตามข้อมูล J.P. Morgan",
+    "รายงานของ Incubate ศึกษา 7 บริษัทที่สร้างจากยาที่ซื้อสิทธิ์จากจีน และเข้าตลาดหุ้นหรือถูกซื้อในช่วงปี 2024-2026",
+    "ทั้ง 7 บริษัทมีมูลค่ารวม 9.53 พันล้านดอลลาร์ หรือราว 29 เท่าของเงินล่วงหน้า 325 ล้านดอลลาร์ที่จ่ายให้บริษัทจีน",
+    "ตัวอย่างคือ Candid จ่าย 60 ล้านดอลลาร์ซื้อสิทธิ์ T-cell engager จากจีน ก่อน UCB ซื้อบริษัทด้วยเงินล่วงหน้า 2 พันล้านดอลลาร์",
+    "ดีล 56% ในรายงานทำโดยบริษัทยาที่มีสำนักงานใหญ่นอกสหรัฐฯ",
+    "รายงานประเมินมูลค่าการซื้อกิจการและ IPO ในสิบปีข้างหน้าที่ 1.3-2.1 ล้านล้านดอลลาร์ หากแนวโน้มปัจจุบันดำเนินต่อ",
+    "Incubate คัดค้านการจำกัดในวงกว้าง โดยเห็นว่าดีลจะย้ายไปประเทศอื่นและไม่หยุดนวัตกรรมของจีน"
    ],
    "points_en": [
-    "As U.S. companies license promising drugs from Chinese biotechs, federal officials are weighing new investment restrictions that could reshape — or shrink — a deal-making boom worth billions.",
-    "Source: BioPharma Dive, 2026-12-22. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-23",
-   "tv": 2
+    "The US Treasury has proposed limits on some investments, joint ventures and financing involving Chinese biotechs. The effect on licensing deals is unclear.",
+    "Through Q3 2026, 51% of big pharma in-licensing deals with $50 million or more upfront came from China, per J.P. Morgan.",
+    "A report by Incubate studied seven companies built on China-licensed drugs that went public or were acquired in 2024 to 2026.",
+    "The seven were worth a combined $9.53 billion, about 29 times the $325 million paid upfront to Chinese biotechs.",
+    "Candid, for example, paid $60 million for Chinese T-cell engagers before UCB bought it for $2 billion upfront.",
+    "Drugmakers based outside the US made 56% of the deals tracked in the report.",
+    "The report projects $1.3 trillion to $2.1 trillion in acquisition and IPO value over ten years if current trends continue.",
+    "Incubate opposes broad limits, arguing that deals would move to other countries without stopping Chinese innovation."
+   ]
   },
   {
    "id": "gilead-acquires-a-tentarix-drug-and-formation-does",
@@ -13876,26 +14456,32 @@
    "added_time": "07:00",
    "source": "BioPharma Dive",
    "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
-   "title": "Amgen เดิมพันมากกว่า $500M กับยา RNAi ของสตาร์ทอัพ",
+   "title": "Amgen ทุ่มกว่า 500 ล้านดอลลาร์พัฒนายา siRNA กับ Soufflé",
    "title_en": "Amgen wagers more than $500M on a startup’s RNAi drugs",
-   "key": "ด้วยข้อตกลงอย่างกว้างขวางกับSoufflé Therapeutics ซึ่งอาจมีมูลค่ามากกว่า 6 พันล้านดอลลาร์ Amgen ตั้งเป้าที่จะพัฒนา RNA ยารักษาโรคที่สามารถเข้าถึงเป้าหมายนอกตับ ซึ่งเป็นข้อจำกัดที่มีมายาวนาน",
-   "key_en": "Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation.",
+   "key": "Amgen จ่ายล่วงหน้า 500 ล้านดอลลาร์ เพื่อพัฒนา siRNA ที่ไปถึงเซลล์นอกตับ",
+   "key_en": "Amgen is paying $500 million upfront for siRNA drugs that can reach cells beyond the liver",
    "tags": [
     "deal",
     "lifesci"
    ],
    "points": [
-    "ด้วยข้อตกลงอย่างกว้างขวางกับSoufflé Therapeutics ซึ่งอาจมีมูลค่ามากกว่า 6 พันล้านดอลลาร์ Amgen ตั้งเป้าที่จะพัฒนา RNA ยารักษาโรคที่สามารถเข้าถึงเป้าหมายนอกตับ ซึ่งเป็นข้อจำกัดที่มีมายาวนาน",
-    "ที่มา: BioPharma Dive, 22 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "Amgen และ Soufflé Therapeutics ประกาศความร่วมมือหลายปีเพื่อพัฒนายา siRNA เมื่อ 21 ธ.ค. 2026",
+    "Amgen จ่ายเงินสดที่รับประกัน 500 ล้านดอลลาร์ และจะลงทุนในหุ้นอีก 150-200 ล้านดอลลาร์",
+    "Soufflé อาจได้รับเงินตามเป้าหมายในอนาคตสูงสุด 6.35 พันล้านดอลลาร์",
+    "ยาในโครงการครอบคลุมเซลล์หลายชนิด แต่ไม่รวมหัวใจและกล้ามเนื้อลาย ซึ่ง Soufflé พัฒนาเอง",
+    "ที่ผ่านมายา RNAi ได้ผลดีกับเป้าหมายในตับเป็นหลัก ข้อตกลงนี้มุ่งแก้ข้อจำกัดดังกล่าว",
+    "ยานำของ Soufflé คือ SFL-0821 สำหรับโรคกล้ามเนื้อเสื่อม FSHD เพิ่งเริ่มให้ยาในการทดลองระยะ 1/2",
+    "Soufflé ระดมทุน Series B ได้ 135 ล้านดอลลาร์เมื่อ ต.ค. โดยมีหน่วยลงทุนของ Amgen ร่วมด้วย"
    ],
    "points_en": [
-    "Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation.",
-    "Source: BioPharma Dive, 2026-12-22. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-23",
-   "tv": 2
+    "Amgen and Soufflé Therapeutics announced a multiyear siRNA collaboration on Dec 21, 2026.",
+    "Amgen will pay $500 million in guaranteed cash and invest another $150 million to $200 million in equity.",
+    "Soufflé could earn up to $6.35 billion in future milestone payments.",
+    "The work covers many cell types but excludes heart and skeletal muscle, which Soufflé pursues itself.",
+    "RNAi drugs have mainly worked against liver targets, a limit this deal aims to overcome.",
+    "Soufflé's lead drug, SFL-0821 for the muscular dystrophy FSHD, has just begun dosing in a Phase 1/2 study.",
+    "Soufflé raised a $135 million Series B in October that included Amgen's venture arm."
+   ]
   },
   {
    "id": "novartis-immune-drug-inherited-in-buyout-deal-stumbles",
@@ -13905,27 +14491,35 @@
    "added_time": "07:00",
    "source": "BioPharma Dive",
    "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
-   "title": "Novartis ยาภูมิคุ้มกันที่สืบทอดมาจากข้อตกลงการซื้อกิจการสะดุดในการทดสอบหลักครั้งล่าสุด",
+   "title": "ianalumab ของ Novartis ไม่ผ่านการทดลองแนวทางแรกในโรคเกล็ดเลือดต่ำ ITP",
    "title_en": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
-   "key": "แม้ว่าการบำบัดด้วย ianalumab เพิ่งออกสู่ตลาดสำหรับโรคSjögren แต่นักวิเคราะห์เชื่อว่าความล้มเหลวของภาวะเกล็ดเลือดต่ำในระบบภูมิคุ้มกันเมื่อวันจันทร์สามารถลดข้อดีของมันได้",
-   "key_en": "Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside.",
+   "key": "ianalumab ร่วมกับสเตียรอยด์ไม่ดีกว่าสเตียรอยด์อย่างเดียวในการรักษา ITP แนวทางแรก",
+   "key_en": "Ianalumab plus steroids was not superior to steroids alone in first-line ITP",
    "tags": [
     "autoimmune",
     "mab",
     "deal"
    ],
    "points": [
-    "แม้ว่าการบำบัดด้วย ianalumab เพิ่งออกสู่ตลาดสำหรับโรคSjögren แต่นักวิเคราะห์เชื่อว่าความล้มเหลวของภาวะเกล็ดเลือดต่ำในระบบภูมิคุ้มกันเมื่อวันจันทร์สามารถลดข้อดีของมันได้",
-    "ที่มา: BioPharma Dive, 22 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "ในโรคเกล็ดเลือดต่ำจากภูมิคุ้มกัน (ITP) ianalumab รายเดือน 4 โดสร่วมกับสเตียรอยด์ไม่เหนือกว่าสเตียรอยด์อย่างเดียว",
+    "เกณฑ์วัดคือการรักษาจำนวนเกล็ดเลือดให้คงที่เป็นเวลาหนึ่งปีหลังการรักษา",
+    "Novartis ระบุว่าตัวเลขเอนเอียงไปทาง ianalumab แต่ไม่มีนัยสำคัญทางสถิติ",
+    "ianalumab ทำลาย B cell และยับยั้งตัวรับที่จำเป็นต่อการสร้าง B cell ใหม่",
+    "FDA เพิ่งอนุมัติยานี้สำหรับโรค Sjögren ในสัปดาห์ก่อนหน้า แต่กลุ่มผู้ป่วยแคบกว่าที่นักวิเคราะห์คาด",
+    "ยานี้เคยได้ผลในการรักษา ITP แนวทางที่สอง ซึ่งตีพิมพ์ใน NEJM ปี 2025",
+    "นักวิเคราะห์ RBC มองว่าประมาณการยอดขาย ITP สูงสุด 4 พันล้านดอลลาร์ต่อปีเป็นไปได้ยากขึ้น แต่ความปลอดภัยดูดี",
+    "Novartis ได้ยานี้มาจากการซื้อ MorphoSys ในปี 2024"
    ],
    "points_en": [
-    "Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside.",
-    "Source: BioPharma Dive, 2026-12-22. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-23",
-   "tv": 2
+    "In immune thrombocytopenia (ITP), four monthly doses of ianalumab plus steroids were not superior to steroids alone.",
+    "The measure was keeping platelet counts stable for one year after treatment.",
+    "Novartis said results numerically favored ianalumab but were not statistically significant.",
+    "Ianalumab destroys B cells and blocks a receptor needed to make new ones.",
+    "The FDA approved it for Sjögren's disease the week before, in a narrower group than analysts expected.",
+    "It had succeeded in second-line ITP, published in NEJM in 2025.",
+    "An RBC analyst now sees his $4 billion peak ITP sales forecast as stretched, though safety looked clean.",
+    "Novartis gained the drug through its 2024 purchase of MorphoSys."
+   ]
   },
   {
    "id": "abbvie-licenses-long-acting-glp-1-gip-agonists",
@@ -30440,6 +31034,17 @@
    "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/"
   },
   {
+   "date": "2027-03-30",
+   "type": "pdufa",
+   "tag": "onc",
+   "label": "PDUFA: bezuclastinib ใน systemic mastocytosis ชนิดไม่ลุกลาม",
+   "label_en": "PDUFA: bezuclastinib in nonadvanced systemic mastocytosis",
+   "why": "FDA เลื่อนจาก 30 ธ.ค. 2026 ออกไป 3 เดือนเพื่อจัดทำโครงการ REMS",
+   "why_en": "The FDA moved the date three months from Dec 30, 2026 to set up a REMS program",
+   "source": "Investing.com",
+   "url": "https://investing.com/news/sec-filings/fda-extends-review-period-for-cogent-biosciences-drug-application-to-march-2027-93CH-5107388"
+  },
+  {
    "date": "2027-04-02",
    "type": "conf",
    "tag": "research",
@@ -30700,5 +31305,5 @@
    "auto": true
   }
  ],
- "updated_time": "16:00"
+ "updated_time": "07:00"
 }
