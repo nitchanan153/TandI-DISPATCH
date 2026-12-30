@@ -71,9 +71,10 @@ EDITOR = """คุณคือบรรณาธิการต้นฉบั�
 - ถ้า source บอกแค่ความสัมพันธ์ ห้ามเขียนเป็นเหตุและผล
 - แก้คำสะกดผิด คำซ้ำ คำที่ไม่มีความหมายในภาษาไทย และประโยคที่คนไทยไม่พูดกัน ถ้าไม่แน่ใจคำไทยของชื่อหน่วยงาน ให้ใช้ชื่อภาษาอังกฤษตาม source
 - หัวข้อต้องอ่านครั้งเดียวเข้าใจ ไม่เกิน 110 ตัวอักษร
-- evidence ใช้ mixed เฉพาะเมื่อมีการตรวจตัวอย่างจากผู้ป่วยจริง ถ้ามีแค่เซลล์กับสัตว์ ใช้ animal
+- evidence ใช้ mixed เฉพาะเมื่อมีการตรวจตัวอย่างจากผู้ป่วยจริง ถ้ามีแค่เซลล์กับสัตว์ ใช้ animal ถ้า source เป็นบทความที่รวบรวมงานของคนอื่นโดยไม่มีการทดลองของตัวเอง ใช้ review
 - ถ้าเป็นผลในเซลล์หรือสัตว์ ทั้ง summary และเนื้อเรื่องต้องบอกไว้ชัด เช่น "ในหนูทดลอง" หรือ "ในเซลล์" ห้ามตัดส่วนนี้ออก
 - summary_en และ points ภาษาอังกฤษต้องใช้ถ้อยคำใหม่ ห้ามมีคำเรียงเหมือน source ติดกันเกิน 8 คำ
+- คนไม่ได้เรียนชีววิทยาต้องอ่านเข้าใจ ถ้า draft มีชื่อโมเลกุลเกิน 4 ชื่อ หรือเรียงศัพท์ติดกัน ให้ตัดเหลือเฉพาะที่จำเป็นและอธิบายด้วยคำธรรมดา ห้ามเปลี่ยนคำง่ายให้เป็นคำวิชาการ
 - ถ้ามีช่อง fix ให้แก้ทุกข้อที่ระบุในนั้นก่อน
 - คงโครง JSON จำนวนย่อหน้า และความยาวใกล้เคียงเดิม ห้ามเพิ่มข้อเท็จจริงใหม่ ห้ามยกประโยคจาก source มาทั้งประโยค
 ตอบเป็น JSON อย่างเดียวด้วยโครงเดียวกับ draft"""
@@ -164,6 +165,7 @@ _CODE_RX = re.compile(r"[A-Za-z0-9α-ωΑ-Ω]+(?:[-/][A-Za-z0-9α-ωΑ-Ω]+)*")
 _DRUG_RX = re.compile(r"(mab|nib|tide|cel|gene|parvovec|stat|ciclib|platin|taxel|rubicin|limus|vir|cept)$", re.I)
 
 _SUFFIX_RX = re.compile(r"-(targeted|targeting|based|positive|negative|driven|specific|dependent|directed|mediated|related|like|induced)$", re.I)
+_REVIEW_RX = re.compile(r"\b(this|we|our|throughout the|present|narrative|systematic|scoping|mini)[ -]?review|meta-analysis", re.I)
 _LAB_RX = re.compile(r"ในเซลล์|สัตว์|หนู|ห้องปฏิบัติการ|ห้องทดลอง|ห้องแล็บ|ลิง|ออร์แกนอยด์")
 
 
@@ -177,7 +179,10 @@ def _numbers(t):
 
 
 def _flat(t):
-    return re.sub(r"[^a-z0-9α-ω]", "", t.lower())
+    t = t.lower()
+    for letter, name in (("α", "alpha"), ("β", "beta"), ("γ", "gamma"), ("δ", "delta"), ("κ", "kappa")):
+        t = t.replace(letter, name)  # TGF-β and TGF-beta are the same name
+    return re.sub(r"[^a-z0-9α-ω]", "", t)
 
 
 def _copied_words(text, source, run=11):
@@ -262,6 +267,8 @@ def write(title_en, source_name, kind, source, preprint=False):
             return None
         if kind == "news" and isinstance(s, dict):
             s["evidence"] = "news"
+        elif isinstance(s, dict) and _REVIEW_RX.search(checked):
+            s["evidence"] = "review"
         bad = problems(s, checked)
         if step and not bad:  # only an edited version may be used, never the first draft
             tidy = lambda v: re.sub(r"\s+", " ", re.sub(r"<[^>]+>|\*\*", "", v)).strip()
