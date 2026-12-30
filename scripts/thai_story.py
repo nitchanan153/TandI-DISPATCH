@@ -16,8 +16,8 @@ KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 # The lighter flash-lite models answered with broken Thai words in the pilot, so they are not used.
 MODELS = [m for m in os.environ.get("GEMINI_MODELS", "gemini-3.6-flash,gemini-3.8-flash").split(",") if m]
 PAUSE = float(os.environ.get("GEMINI_PAUSE", "8"))  # seconds between calls, to stay under per-minute limits
-TIMEOUT = float(os.environ.get("GEMINI_TIMEOUT", "75"))  # seconds to wait for one answer
-SECONDS = float(os.environ.get("STORY_SECONDS", "480"))  # total time for stories in one run
+TIMEOUT = float(os.environ.get("GEMINI_TIMEOUT", "120"))  # seconds to wait for one answer
+SECONDS = float(os.environ.get("STORY_SECONDS", "900"))  # total time for stories in one run
 MAX_CALLS = int(os.environ.get("GEMINI_CALLS", "9"))  # per run, so the morning run leaves free quota for the afternoon
 MAX_FAILS = 4        # busy or silent answers before a model is dropped for this run
 MIN_SOURCE = 600     # characters of source text needed before a story is attempted
@@ -72,6 +72,9 @@ EDITOR = """คุณคือบรรณาธิการต้นฉบั�
 - แก้คำสะกดผิด คำซ้ำ คำที่ไม่มีความหมายในภาษาไทย และประโยคที่คนไทยไม่พูดกัน ถ้าไม่แน่ใจคำไทยของชื่อหน่วยงาน ให้ใช้ชื่อภาษาอังกฤษตาม source
 - หัวข้อต้องอ่านครั้งเดียวเข้าใจ ไม่เกิน 110 ตัวอักษร
 - evidence ใช้ mixed เฉพาะเมื่อมีการตรวจตัวอย่างจากผู้ป่วยจริง ถ้ามีแค่เซลล์กับสัตว์ ใช้ animal
+- ถ้าเป็นผลในเซลล์หรือสัตว์ ทั้ง summary และเนื้อเรื่องต้องบอกไว้ชัด เช่น "ในหนูทดลอง" หรือ "ในเซลล์" ห้ามตัดส่วนนี้ออก
+- summary_en และ points ภาษาอังกฤษต้องใช้ถ้อยคำใหม่ ห้ามมีคำเรียงเหมือน source ติดกันเกิน 8 คำ
+- ถ้ามีช่อง fix ให้แก้ทุกข้อที่ระบุในนั้นก่อน
 - คงโครง JSON จำนวนย่อหน้า และความยาวใกล้เคียงเดิม ห้ามเพิ่มข้อเท็จจริงใหม่ ห้ามยกประโยคจาก source มาทั้งประโยค
 ตอบเป็น JSON อย่างเดียวด้วยโครงเดียวกับ draft"""
 
@@ -178,10 +181,10 @@ def _flat(t):
 
 
 def _copied_words(text, source, run=11):
-    """True when `run` English words in a row also stand in the source."""
+    """The first `run` English words in a row that also stand in the source, or an empty string."""
     a = re.findall(r"[a-z0-9]+", text.lower())
     b = " " + " ".join(re.findall(r"[a-z0-9]+", source.lower())) + " "
-    return any(" " + " ".join(a[i:i + run]) + " " in b for i in range(len(a) - run + 1))
+    return next((" ".join(a[i:i + run]) for i in range(len(a) - run + 1) if " " + " ".join(a[i:i + run]) + " " in b), "")
 
 
 def _copied_thai(text, source, run=60):
@@ -224,7 +227,9 @@ def problems(s, source):
     unknown = sorted(w for w in names if _flat(w) not in flat and _flat(w).rstrip("s") not in flat and w.upper() not in {"DNA", "RNA", "AI"})
     if unknown:
         out.append("names not in source: " + ", ".join(unknown[:6]))
-    foreign = sorted({w for w in re.findall(r"[A-Za-z]{5,}", thai) if w.lower()[:5] not in source.lower()})
+    # The rules ask for the English term in brackets after a Thai one, so lower-case words there are allowed: โดเมน (domain).
+    unglossed = re.sub(r"(?<=[ก-๙]) ?\([a-z][a-z -]*\)", " ", thai)
+    foreign = sorted({w for w in re.findall(r"[A-Za-z]{5,}", unglossed) if w.lower()[:5] not in source.lower()})
     if foreign:
         out.append("English or foreign words not in source: " + ", ".join(foreign[:6]))
     if re.search(r"[ก-๙][A-Za-z][ก-๙]|[ก-๙] \d$", " \n".join([s["title"], s["summary"], s["limits"], *paras, *[p["th"] for p in points]]), re.M):
@@ -235,40 +240,39 @@ def problems(s, source):
         out.append("summary and story must both say it is a lab or animal result")
     if s["evidence"] == "human" and re.search(r"\b(mice|mouse|murine|knockout|in vitro)\b", source, re.I) and not _LAB_RX.search(s["summary"]):
         out.append("source also reports lab or animal work: use mixed, or say in the summary which result is from people")
-    if _copied_words(everything, source) or _copied_thai(thai, source):
-        out.append("copies the source")
+    copied = _copied_words(everything, source)
+    if copied or _copied_thai(thai, source):
+        out.append("copies the source" + (f': "{copied}"' if copied else ""))
     return out
 
 
 def write(title_en, source_name, kind, source, preprint=False):
-    """Return a checked story dict, or None. One retry with the list of problems."""
+    """Return a checked story dict, or None. A draft, then an editing pass told what the checks found, then one more if needed."""
     global last_error
     source = re.sub(r"\s+", " ", source).strip()[:MAX_SOURCE]
     if not KEY or stopped or len(source) < MIN_SOURCE:
         return None
     payload = {"title": title_en, "publisher": source_name, "kind": kind, "peer_reviewed": not preprint, "source": source}
     checked = title_en + " " + source_name + " " + source
-    draft_ok = False
-    for _ in range(3):  # write, one rewrite if a check fails, then a separate editing pass that must also pass the checks
+    for step in range(3):
         s, model = _generate(payload)
+        if s is None and not stopped:
+            s, model = _generate(payload)  # every model was busy or silent: ask once more, so a finished draft is not lost
         if s is None:
             return None
         if kind == "news" and isinstance(s, dict):
             s["evidence"] = "news"
         bad = problems(s, checked)
-        if not bad and not draft_ok:
-            draft_ok = True
-            payload = {"title": title_en, "source": source, "draft": s}
-            continue
-        if not bad:
+        if step and not bad:  # only an edited version may be used, never the first draft
             tidy = lambda v: re.sub(r"\s+", " ", re.sub(r"<[^>]+>|\*\*", "", v)).strip()
             return {"title": tidy(s["title"]), "summary": tidy(s["summary"]), "summary_en": tidy(s["summary_en"]),
                     "paras": [tidy(p) for p in s["paragraphs"]], "limits": tidy(s["limits"]),
                     "terms": [{"term": tidy(t["term"]), "meaning": tidy(t["meaning"])} for t in s["terms"]],
                     "points": [(tidy(p["th"]), tidy(p["en"])) for p in s["points"]], "evidence": s["evidence"], "model": model}
-        last_error = "failed checks: " + "; ".join(bad)
-        if draft_ok:
-            break  # the edited version is not good enough, and the unedited one is not used
-        payload["fix"] = "คำตอบก่อนหน้าไม่ผ่านการตรวจ: " + "; ".join(bad) + " กรุณาเขียนใหม่ทั้งหมดให้ผ่าน"
+        payload = {"title": title_en, "source": source, "draft": s}
+        if bad:
+            last_error = "failed checks: " + "; ".join(bad)
+            _note(f"{'edit' if step else 'draft'} of {title_en[:50]}: {last_error}")
+            payload["fix"] = "ฉบับนี้ไม่ผ่านการตรวจ: " + "; ".join(bad)
     print(f"Story rejected ({title_en[:60]}): {last_error}", file=sys.stderr)
     return None
