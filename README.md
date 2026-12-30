@@ -23,6 +23,7 @@ A bilingual (Thai/English) dashboard of biopharma news, published research and c
 - Topic tabs: regulatory & approvals (FDA, EMA, Thai FDA, CMC), biosimilars & patent expiries, new modalities, Thailand & Asia, Thai partnerships & licensing (`#thai-partnerships`)
 - Save items to read later (stored in your browser)
 - Summary button next to the alerts bell: today, this week, this month or a custom date range, with the AI-written weekly summary (Fridays) and an optional Claude-written summary
+- Top stories button next to the alerts bell: up to 10 stories from the last 3, 7 or 30 days, ranked in the browser by the event in the headline (approval, rejection, key trial result, major deal and so on), source, recency and how many outlets covered it. The rules are `HOTR`, `HOT_SKIP` and `HOT_SRC` in `index.html`
 - One-line key takeaway per item, with details on demand (headline-only items say so instead of being padded)
 - Pop-up alert for items added since your last visit
 - Watch calendar (PDUFA dates and conferences such as ASCO, AACR, ESMO, ASH, BIO) with source links
