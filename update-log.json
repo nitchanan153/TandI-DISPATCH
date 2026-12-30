@@ -1,7 +1,7 @@
 {
- "run": "2026-12-30T10:29:43+07:00",
- "slot": "07:00",
- "since": "2026-12-29T10:29+07:00",
+ "run": "2026-12-30T23:04:03+07:00",
+ "slot": "16:00",
+ "since": "2026-12-29T19:00+07:00",
  "feeds": {
   "FDA": {
    "ok": true,
@@ -26,7 +26,7 @@
   "STAT": {
    "ok": true,
    "entries": 20,
-   "kept": 0
+   "kept": 1
   },
   "BioSpace": {
    "ok": true,
@@ -35,13 +35,13 @@
   },
   "Google News: Fierce": {
    "ok": true,
-   "entries": 8,
-   "kept": 1
+   "entries": 11,
+   "kept": 2
   },
   "Google News: oncology": {
    "ok": true,
-   "entries": 62,
-   "kept": 12
+   "entries": 64,
+   "kept": 16
   },
   "Google News: CGT": {
    "ok": true,
@@ -50,7 +50,7 @@
   },
   "Google News: manufacturing": {
    "ok": true,
-   "entries": 0,
+   "entries": 2,
    "kept": 0
   },
   "Nature": {
@@ -100,13 +100,13 @@
   },
   "Google News: Thailand": {
    "ok": true,
-   "entries": 47,
-   "kept": 4
+   "entries": 40,
+   "kept": 1
   },
   "Google News: China licensing": {
    "ok": true,
-   "entries": 12,
-   "kept": 8
+   "entries": 13,
+   "kept": 7
   },
   "Google News: dendritic cell": {
    "ok": true,
@@ -115,33 +115,33 @@
   },
   "Google News: probiotics": {
    "ok": true,
-   "entries": 23,
-   "kept": 14
+   "entries": 49,
+   "kept": 23
   },
   "Google News: GLP-1 / obesity": {
    "ok": true,
    "entries": 100,
-   "kept": 40
+   "kept": 43
   },
   "Google News: AI drug discovery": {
    "ok": true,
-   "entries": 7,
-   "kept": 1
+   "entries": 10,
+   "kept": 3
   },
   "Google News: autoimmune": {
    "ok": true,
-   "entries": 55,
-   "kept": 9
+   "entries": 54,
+   "kept": 6
   },
   "Google News: neuro": {
    "ok": true,
    "entries": 54,
-   "kept": 16
+   "kept": 14
   },
   "Google News: vaccines": {
    "ok": true,
-   "entries": 35,
-   "kept": 7
+   "entries": 32,
+   "kept": 11
   },
   "Google News: Thai pharma": {
    "ok": true,
@@ -150,8 +150,8 @@
   },
   "Google News: biosimilar": {
    "ok": true,
-   "entries": 19,
-   "kept": 7
+   "entries": 30,
+   "kept": 13
   },
   "PharmaTimes": {
    "ok": true,
@@ -180,52 +180,52 @@
   },
   "Google News: PharmaShots": {
    "ok": true,
-   "entries": 13,
+   "entries": 17,
    "kept": 7
   },
   "Google News: Yicai Global": {
    "ok": true,
-   "entries": 3,
-   "kept": 0
+   "entries": 5,
+   "kept": 2
   },
   "Google News: NMPA / CDE": {
    "ok": true,
-   "entries": 6,
+   "entries": 7,
    "kept": 0
   },
   "Google News: Nikkei Asia": {
    "ok": true,
-   "entries": 6,
+   "entries": 5,
    "kept": 0
   },
   "Google News: PMDA": {
    "ok": true,
-   "entries": 9,
-   "kept": 3
+   "entries": 10,
+   "kept": 4
   },
   "Korea Biomedical Review": {
    "ok": true,
    "entries": 50,
-   "kept": 13
+   "kept": 19
   },
   "Google News: BioSpectrum Asia": {
    "ok": true,
-   "entries": 9,
+   "entries": 11,
    "kept": 2
   },
   "Google News: ETPharma": {
    "ok": true,
-   "entries": 44,
-   "kept": 4
+   "entries": 100,
+   "kept": 12
   },
   "Google News: Express Pharma": {
    "ok": true,
-   "entries": 18,
-   "kept": 1
+   "entries": 27,
+   "kept": 2
   },
   "Google News: Thai FDA": {
    "ok": true,
-   "entries": 47,
+   "entries": 44,
    "kept": 8
   },
   "Google News: NSTDA / BIOTEC": {
@@ -235,53 +235,53 @@
   },
   "Google News: Prachachat health": {
    "ok": true,
-   "entries": 84,
-   "kept": 2
+   "entries": 66,
+   "kept": 1
   },
   "Google News: Thai deals probiotic": {
    "ok": true,
-   "entries": 0,
+   "entries": 1,
    "kept": 0
   },
   "Google News: Thai deals cell therapy": {
    "ok": true,
-   "entries": 3,
+   "entries": 2,
    "kept": 0
   },
   "Google News: Thai deals medicines": {
    "ok": true,
-   "entries": 13,
+   "entries": 14,
    "kept": 0
   },
   "Google News: Thai deals (English)": {
    "ok": true,
-   "entries": 14,
+   "entries": 12,
    "kept": 1
   },
   "Google News: GlobeNewswire": {
    "ok": true,
    "entries": 100,
-   "kept": 6
+   "kept": 10
   },
   "Google News: Business Wire": {
    "ok": true,
-   "entries": 23,
-   "kept": 1
+   "entries": 75,
+   "kept": 5
   },
   "medRxiv: oncology": {
    "ok": true,
    "entries": 30,
-   "kept": 5
+   "kept": 7
   },
   "bioRxiv: immunology": {
    "ok": true,
    "entries": 30,
-   "kept": 16
+   "kept": 17
   },
   "bioRxiv: cancer biology": {
    "ok": true,
    "entries": 30,
-   "kept": 20
+   "kept": 23
   },
   "PubMed: car-t": {
    "ok": true,
@@ -300,8 +300,8 @@
   },
   "PubMed: probio": {
    "ok": true,
-   "entries": 1,
-   "kept": 1
+   "entries": 2,
+   "kept": 2
   },
   "PubMed: tissue repair": {
    "ok": true,
@@ -310,8 +310,8 @@
   },
   "PubMed: gut and immunity": {
    "ok": true,
-   "entries": 1,
-   "kept": 0
+   "entries": 2,
+   "kept": 1
   },
   "PubMed: ageing and immunity": {
    "ok": true,
@@ -320,8 +320,8 @@
   },
   "PubMed: protein and immune engineering": {
    "ok": true,
-   "entries": 0,
-   "kept": 0
+   "entries": 2,
+   "kept": 2
   },
   "ClinicalTrials.gov: car-t": {
    "ok": true,
@@ -334,46 +334,43 @@
    "kept": 2
   }
  },
- "science": 0,
+ "science": 2,
  "regions": {
-  "cn": 2,
-  "jpkr": 1,
   "in": 2,
-  "th": 2
+  "th": 2,
+  "cn": 2
  },
  "backfilled": 0,
  "thin_left": 0,
  "thai_source_fixed": 0,
  "stories": {
   "added": [],
-  "stopped": "request limit for this run",
-  "last_error": "failed checks: English or foreign words not in source: domain, mucin"
+  "stopped": "no model left (busy, quota or access)",
+  "last_error": "gemini-3.8-flash: HTTP 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } "
  },
  "repaired": 0,
  "repair_left": 0,
  "translator": "machine",
- "candidates": 228,
+ "candidates": 286,
  "added": 16,
  "translation_failures": 0,
  "new_ids": [
-  "hotgen-biotech-s-affiliate-yaojing-gene-licenses-heart",
-  "japan-s-nippon-chemiphar-out-licenses-oncology-drug",
-  "gland-pharma-to-acquire-19-9-stake-in",
-  "the-pharmaceutical-market-is-valued-at-us-8",
-  "big-pharma-is-making-a-162-billion-bet",
-  "semaglutide-generic-versions",
-  "initiated-by-acrobiosystems-the-2026-aidd-drug-discovery",
-  "bone-marrow-microenvironment-driven-resistance-to-immunotherapy-in",
-  "tim-3-targeted-vaccination-broadens-tumor-antigen-cross",
-  "innate-immune-priming-for-therapeutic-vaccination-in-adult",
-  "organoids-as-immune-competent-patient-avatars-for-cancer",
-  "cancer-ev-roadmap-maps-barriers-to-therapeutic-translation",
-  "biosimilar-notice-may-be-given-prior-to-fda",
-  "weighing-t-dxd-efficacy-and-toxicity-across-the",
-  "how-will-mezigdomide-and-celmods-impact-the-future",
-  "biosimilars-deals-explode-in-2026-as-industry-leaders"
+  "india-approves-third-car-t-therapy-for-blood",
+  "mycart-01-car-t-therapy",
+  "improving-management-efficiency-in-the-pharmaceutical-and-cosmetic",
+  "fda-warns-about-online-products-no-delivery-source",
+  "caliway-initiates-enrollment-in-cbl-0102-china-study",
+  "evolus-receives-the-us-fda-s-approval-for",
+  "vps34-loss-disrupts-prostaglandin-e2-metabolism-to-destabilize",
+  "extracellular-to-intracellular-signaling-by-peptostreptococcus-anaerobius-drives",
+  "stat-3-key-issues-to-watch-at-the",
+  "biotech-stocks-in-focus-as-blood-cancer-treatment",
+  "biosimilar-switching-studies",
+  "the-fda-warns-of-parcels-that-do-not",
+  "fda-adjusts-393-manuals-for-citizens-to-reduce",
+  "micro-crispr",
+  "u-s-law-grants-biosimilars-interchangeability-status-without",
+  "cabinet-approves-2-916-million-baht-to-push"
  ],
- "removed_off_topic": [
-  "sri-lankan-navy-confirms-island-s-rise-as"
- ]
+ "removed_off_topic": []
 }

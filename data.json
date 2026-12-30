@@ -1,7 +1,579 @@
 {
  "updated": "2026-12-30",
- "next_update": "2026-12-30",
+ "next_update": "2026-12-31",
  "items": [
+  {
+   "id": "india-approves-third-car-t-therapy-for-blood",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Z9IB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5",
+   "title": "อินเดียอนุมัติการรักษา CAR-T ครั้งที่สามสำหรับโรคมะเร็งเลือด",
+   "title_en": "India approves third CAR-T therapy for blood cancer",
+   "key": "อินเดียอนุมัติการรักษา CAR-T ครั้งที่สามสำหรับโรคมะเร็งเลือด",
+   "key_en": "India approves third CAR-T therapy for blood cancer",
+   "tags": [
+    "asia",
+    "car-t",
+    "cgt",
+    "reg",
+    "onc"
+   ],
+   "points": [
+    "เราจะไม่ขายหรือแบ่งปันข้อมูลส่วนบุคคลของคุณเพื่อแจ้งโฆษณาที่คุณเห็น",
+    "การบำบัดรุ่นที่สาม ได้แก่ naricabtagene autoleucel ซึ่งมีตราสินค้า MyCART-01 ได้รับ การอนุมัติแบบเร่งรัด (accelerated approval) จาก CDSCO ในเดือนกันยายน และรักษามะเร็งเม็ดเลือดสองรูปแบบ: มะเร็งเม็ดเลือดขาวชนิดเฉียบพลันชนิดลิมโฟบลาสติกชนิดบีเซลล์ (B-ALL) และมะเร็งต่อมน้ำเหลืองชนิดนอนฮอดจ์กิน (NHL)",
+    "รับข้อมูลเชิงลึกและการวิเคราะห์อุตสาหกรรมในเชิงลึกผ่านเนื้อหา \"พิเศษ\" ของเรา นำเสนอให้คุณโดยคณะนักเขียนที่นับถือของเรา ฟรี",
+    "ที่มา: ETPharma, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "We won't sell or share your personal information to inform the ads you see.",
+    "The third-generation therapy, naricabtagene autoleucel, branded as MyCART-01, received accelerated approval from the CDSCO in September and treats two forms of blood cancer: B-cell acute lymphoblastic leukaemia (B-ALL) and non-Hodgkin lymphoma (NHL).",
+    "Get in-depth Industry Insights and Analysis through our “Exclusive” content, presented to you by our esteemed panel of writers, for free",
+    "Source: ETPharma, 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "mycart-01-car-t-therapy",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfVmNTbFM4MXNZNXkzRzVWc0lBRWg1UDhqbGNtUzJZWkZFN0lSTjdUd1BjdWxybFhHTXF4M3BIZTBzdGg3a2w2WnNEblc2SzFYc18ya0xxaHV0NE5odHNZLWUtWDVzRlpTNHlRLU5SYWpjS0szdWFWMGxKWQ?oc=5",
+   "title": "Mycart 01+คาร์ที+เทอราพี",
+   "title_en": "Mycart 01+car t+therapy",
+   "key": "Mycart 01+คาร์ที+เทอราพี",
+   "key_en": "Mycart 01+car t+therapy",
+   "tags": [
+    "asia",
+    "car-t",
+    "cgt"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: ETPharma, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: ETPharma, 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "improving-management-efficiency-in-the-pharmaceutical-and-cosmetic",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRGtOWVk5U3R1M2FPT2lTaHdlRkpkX0tObVM2TnFiN1pGcUxpa1g3cFJ2MHJ3ek1MSnQwT0tBUWExNEZpSjJnQmJSZWpJd1F4enpDWkl6WExfTEZ5bXdybmRqQk95YkFZWDlJdW1CbW9ESHJRamhwVmxlVXFib1laSjhB?oc=5",
+   "title": "การพัฒนาประสิทธิภาพการบริหารจัดการในอุตสาหกรรมยาและเครื่องสำอาง",
+   "title_en": "Improving management efficiency in the pharmaceutical and cosmetic industries",
+   "key": "การพัฒนาประสิทธิภาพการบริหารจัดการในอุตสาหกรรมยาและเครื่องสำอาง",
+   "key_en": "Improving management efficiency in the pharmaceutical and cosmetic industries",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "ในการประชุมด้านเภสัชกรรมและเครื่องสำอางประจำปี 2026 ที่จัดโดยกระทรวงสาธารณสุขเมื่อเร็วๆ นี้ กรมบริหารยาได้ระบุว่า เพื่อลดขั้นตอนและเพิ่มประสิทธิภาพในการบริหารจัดการภาคเภสัชกรรมและเครื่องสำอาง กระทรวงสาธารณสุขได้เร่งดำเนินการปฏิรูปการบริหารและ เปลี่ยนผ่านสู่ระบบดิจิทัล ส่งผลให้จำนวนขั้นตอนการบริหารในภาคเภสัชกรรมและเครื่องสำอางได้รับการทบทวนและลดจาก 124 ขั้นตอน เหลือ 70 ขั้นตอน คิดเป็นลดลง 43.5% นอกจากนี้ ยังได้เสริมสร้างการกระจายอำนาจและการมอบอำนาจให้แก่ท้องถิ่น เพื่อลดขั้นตอน ประหยัดเวลา และค่าใช้จ่ายสำหรับธุรกิจต่างๆ",
+    "จากรายงานระบุว่า ในด้านการเปลี่ยนแปลงทางดิจิทัล มีการให้บริการสาธารณะออนไลน์ 47 รายการ ระบบฐานข้อมูลยาแห่งชาติเชื่อมต่อกับสถานประกอบการค้าปลีกยามากกว่า 43,000 แห่ง และสถานประกอบการค้าส่งยา 2,212 แห่ง บันทึกข้อมูลการแลกเปลี่ยนมากกว่า 1.6 ล้านรายการ การตรวจสอบและติดตามคุณภาพยายังคงดำเนินการอย่างกว้างขวาง ระบบการทดสอบของรัฐได้เก็บตัวอย่างยามากกว่า 30,000 ตัวอย่างเพื่อทำการทดสอบ โดยมีอัตราความล้มเหลว 0.2% และอัตรายาปลอม 0.02% วัคซีนและผลิตภัณฑ์ชีวภาพทุกชุดได้รับการตรวจสอบก่อนวางจำหน่ายในตลาด และไม่พบชุดใดที่ไม่ได้มาตรฐาน",
+    "ในการตรวจสอบและติดตามผลหลังการตรวจสอบ สำนักงานคณะกรรมการอาหารและยาแห่งเวียดนาม ร่วมกับกรม อนามัย จังหวัดและเมืองต่างๆ ได้ปรับเงินสถานประกอบการที่ฝ่าฝืนกฎระเบียบในภาคเภสัชกรรมและเครื่องสำอางไปแล้วหลายพันแห่ง รวมเป็นเงินกว่า 25,000 ล้านดอง และเพิกถอนการขึ้นทะเบียนผลิตภัณฑ์เครื่องสำอางที่ไม่เป็นไปตามข้อกำหนดจำนวน 9,475 รายการ แม้จะประสบความสำเร็จดังกล่าว การบริหารจัดการด้านเภสัชกรรมและเครื่องสำอางยังคงเผชิญกับความท้าทายอยู่บ้าง การกระจายตัวของเภสัชกรที่จบการศึกษาจากมหาวิทยาลัยยังไม่เท่าเทียมกันระหว่างเมืองใหญ่และพื้นที่ภูเขา และศักยภาพในการตรวจวิเคราะห์ในบางพื้นที่ยังคงมีจำกัด",
+    "โดยเฉพาะอย่างยิ่ง สถานการณ์เกี่ยวกับการค้าและการโฆษณาเครื่องสำอางอย่างผิดกฎหมายบนสื่อสังคมออนไลน์และแพลตฟอร์มอีคอมเมิร์ซยังคงมีความซับซ้อน จึงจำเป็นต้องมีการตรวจสอบ กำกับดูแล และติดตามผลอย่างเข้มงวดมากขึ้น นอกจากนี้ ยังมีการปรับปรุงบทบัญญัติทางกฎหมายใหม่ๆ มากมายที่เกี่ยวข้องกับการจัดการยาและวัตถุดิบยาที่ต้องมีการควบคุมเป็นพิเศษ การขึ้นทะเบียนยา การทดสอบความเท่าเทียมทางชีวภาพ หลักปฏิบัติที่ดีในการผลิต (GMP) และการจัดการเครื่องสำอาง",
+    "ที่มา: Vietnam.vn, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "At the 2026 Annual Pharmacy and Cosmetics Conference organized by the Ministry of Public Health recently, the Department of Drug Administration stated that To reduce steps and increase efficiency in the management of the pharmaceutical and cosmetics sectors. The Ministry of Public Health has accelerated the implementation of administrative reforms and Digital transformation As a result, the number of administrative procedures in the pharmaceutical and cosmetics sector has been reviewed and reduced from 124 to 70, representing a decrease of 43.5%. In addition, decentralization and delegation of authority to localities have been strengthened. To reduce steps, save time and costs for various businesses.",
+    "From the report it is stated that In the field of digital transformation There are 47 online public services. The National Drug Database System connects more than 43,000 drug retail establishments and 2,212 drug wholesale establishments, recording more than 1.6 million exchange data. Drug quality inspection and monitoring continue to be extensive. The state testing system has collected more than 30,000 drug samples for testing. It has a failure rate of 0.2% and a counterfeit drug rate of 0.02%. Every batch of vaccines and biological products is inspected before being released on the market. and did not find any set that was not up to standard",
+    "In checking and following up after inspection Vietnam Food and Drug Administration together with the Department of Health, provinces and cities It has fined thousands of establishments that violate regulations in the pharmaceutical and cosmetics sectors. totaling more than 25 billion dong and revoked the registration of 9,475 non-conforming cosmetic products. Pharmaceutical and cosmetics management still faces some challenges. The distribution of university-educated pharmacists remains uneven between large cities and mountainous areas. and the potential for analysis in some areas is still limited.",
+    "especially The situation regarding the illegal trade and advertising of cosmetics on social media and e-commerce platforms remains complex. Therefore, stricter inspection, supervision and follow-up are required. In addition, new legal provisions are being developed. There are many matters related to the management of medicines and pharmaceutical raw materials that require special control. drug registration Bioequivalence Test Good Manufacturing Practices (GMP) and Cosmetic Handling",
+    "Source: Vietnam.vn, 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "head_lang": "th",
+   "tr": "mt",
+   "src_lang": "th"
+  },
+  {
+   "id": "fda-warns-about-online-products-no-delivery-source",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "thansettakij",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsZ0JrZDhGQVdiS29tMllLTUE5QlNFMjkwUzczcTFEczVDWGdGVnE4emUtZ0xoQUs4S0FIeV9SNXoxdzAySEFoRGlCMmlUNF95dXZPMHBEUV9NNzg3OWI4WQ?oc=5",
+   "title": "อย. เตือนภัยสินค้าออนไลน์ ไร้ต้นทางจัดส่ง หลอกขายแบบสุ่ม เก็บเงินปลายทาง",
+   "title_en": "FDA warns about online products No delivery source Randomly tricked into selling Cash on delivery",
+   "key": "อย. เตือนภัยสินค้าออนไลน์ ไร้ต้นทางจัดส่ง หลอกขายแบบสุ่ม เก็บเงินปลายทาง",
+   "key_en": "FDA warns about online products No delivery source Randomly tricked into selling Cash on delivery",
+   "tags": [
+    "asia",
+    "reg",
+    "fda"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: thansettakij, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: thansettakij, 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "head_lang": "th",
+   "tr": "mt"
+  },
+  {
+   "id": "caliway-initiates-enrollment-in-cbl-0102-china-study",
+   "kind": "trial",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "PharmaShots",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSXAxeFIxS2RLNUFrTEpoWkhEbVZodGJKNlNhM2t1ajl0OW9SaGlzR09lZU9LbXV0UGxyN3k1blNhTlRiNUZGRDJQMUVUR2ZzSlV1ZmdHMDBFR2x1VjY2TmZQRC0yd19md3lCSU0tWUtKRE5Ya3BnYjVuSXg2UUNxT3pRTVByMW9QNUZ0dW9UOGFBNEhxNVpqYkNSRmFwM1FXcmdtMA?oc=5",
+   "title": "Caliway เริ่มการลงทะเบียนในการศึกษา CBL-0102 ของจีนเรื่อง CBL-514 สำหรับการลดไขมันเฉพาะจุด",
+   "title_en": "Caliway Initiates Enrollment in CBL-0102 China Study of CBL-514 for Localized Fat Reduction",
+   "key": "Caliway เริ่มการลงทะเบียนในการศึกษา CBL-0102 ของจีนเรื่อง CBL-514 สำหรับการลดไขมันเฉพาะจุด",
+   "key_en": "Caliway Initiates Enrollment in CBL-0102 China Study of CBL-514 for Localized Fat Reduction",
+   "tags": [
+    "asia",
+    "research"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: PharmaShots, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: PharmaShots, 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "evolus-receives-the-us-fda-s-approval-for",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "PharmaShots",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PT2R1SFpremttQW1ZZTFiaFpVZHJ6cXNLYkdCczl4cGxtX0VXc0tjbVB3SVdid1RsazVMWjBUdDV3T1RJR09GVVVVS29aRVhwbWMzd2dFYmlmZVdBaDhNU21ONGNOeEZaV09tS2VkT2NZeDht?oc=5",
+   "title": "Evolus ได้รับการอนุมัติจาก US FDA สำหรับเจลกรดไฮยาลูโรนิกแบบฉีด Evolysse Sculpt สำหรับการเสริมแก้ม",
+   "title_en": "Evolus Receives the US FDA’s Approval for Evolysse Sculpt Injectable Hyaluronic Acid Gel for Cheek Augmentation",
+   "key": "Evolus ได้รับการอนุมัติจาก US FDA สำหรับเจลกรดไฮยาลูโรนิกแบบฉีด Evolysse Sculpt สำหรับการเสริมแก้ม",
+   "key_en": "Evolus Receives the US FDA’s Approval for Evolysse Sculpt Injectable Hyaluronic Acid Gel for Cheek Augmentation",
+   "tags": [
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: PharmaShots, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: PharmaShots, 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "vps34-loss-disrupts-prostaglandin-e2-metabolism-to-destabilize",
+   "kind": "paper",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "Gastroenterology (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43254322/",
+   "title": "VPS34 การสูญเสียขัดขวางการเผาผลาญของ Prostaglandin-E2 เพื่อทำให้ไม่เสถียร ATG16L1 และขับเคลื่อนโรค Crohn เช่นเดียวกับพยาธิวิทยา",
+   "title_en": "VPS34 Loss Disrupts Prostaglandin-E2 Metabolism to Destabilize ATG16L1 and Drives Crohn's Disease Like Pathology",
+   "key": "นอกจากนี้ ข้อมูลของเรายังได้เพิ่มข้อควรพิจารณาด้านความปลอดภัยที่สำคัญเกี่ยวกับการยับยั้งอย่างเป็นระบบ VPS34 ในฐานะกลยุทธ์การรักษาโรคมะเร็งลำไส้ใหญ่และทวารหนัก",
+   "key_en": "Moreover, our data raise important safety considerations regarding systemic VPS34 inhibition as a treatment strategy for colorectal cancer.",
+   "tags": [
+    "research",
+    "probio",
+    "autoimmune",
+    "onc"
+   ],
+   "points": [
+    "ไคเนสที่เริ่มต้นการกินอัตโนมัติ VPS34 กำลังได้รับการสำรวจอย่างแข็งขันในฐานะเป้าหมายในการรักษามะเร็งลำไส้ใหญ่และทวารหนัก อย่างไรก็ตามบทบาททางสรีรวิทยาของมันในสภาวะสมดุลของลำไส้ยังคงไม่ชัดเจน",
+    "ที่นี่ เราระบุการทำงานที่สำคัญสำหรับ VPS34 ในการรักษาความสมบูรณ์ของเยื่อเมือกในลำไส้ และป้องกันโรคโครห์น (CD) เช่นเดียวกับพยาธิวิทยา",
+    "วิเคราะห์การตัดชิ้นเนื้อลำไส้ของมนุษย์และชุดข้อมูลซิลิโกจากผู้ป่วยโรคลำไส้อักเสบ (IBD)",
+    "การสูญเสียเยื่อบุผิวในลำไส้ VPS34 ส่งผลให้เยื่อบุผิวเปราะบางมากขึ้น การป้องกันด้วยยาต้านจุลชีพบกพร่อง และการพัฒนาของพยาธิวิทยาที่คล้ายซีดี",
+    "การเสริมทางเภสัชวิทยาด้วย 15-Keto-PGE2 ช่วยคืนความสมดุล PGE2 ปรับปรุงความสมบูรณ์ของสิ่งกีดขวางเยื่อบุผิว และยับยั้งการอักเสบในลำไส้",
+    "การค้นพบนี้เผยให้เห็นวงจรการกำกับดูแล VPS34-PGE2 ที่ไม่รู้จักก่อนหน้านี้ ซึ่งจำเป็นต่อสุขภาพของเยื่อบุผิวในลำไส้ และระบุว่าวิถีทางนี้เป็นเป้าหมายในการรักษาโรคโครห์น",
+    "นอกจากนี้ ข้อมูลของเรายังได้เพิ่มข้อควรพิจารณาด้านความปลอดภัยที่สำคัญเกี่ยวกับการยับยั้งอย่างเป็นระบบ VPS34 ในฐานะกลยุทธ์การรักษาโรคมะเร็งลำไส้ใหญ่และทวารหนัก",
+    "ที่มา: Gastroenterology (PubMed), 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The autophagy-initiating kinase VPS34 is being actively explored as a therapeutic target in colorectal cancer; however, its physiological role in intestinal homeostasis remains poorly defined.",
+    "Here, we identify a critical function for VPS34 in maintaining gut mucosal integrity and preventing Crohn's disease (CD) like pathology.",
+    "Human intestinal biopsies and in silico datasets from patients with inflammatory bowel disease (IBD) were analyzed.",
+    "Loss of intestinal epithelial VPS34 resulted in increased epithelial fragility, impaired antimicrobial defense, and the development of CD-like pathology.",
+    "Pharmacologic supplementation with 15-Keto-PGE2 restored PGE2 balance, improved epithelial barrier integrity, and suppressed intestinal inflammation.",
+    "These findings uncover a previously unrecognized VPS34-PGE2 regulatory circuit essential for intestinal epithelial health and identify this pathway as a potential therapeutic target in Crohn's disease.",
+    "Moreover, our data raise important safety considerations regarding systemic VPS34 inhibition as a treatment strategy for colorectal cancer.",
+    "Source: Gastroenterology (PubMed), 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "tr": "mt",
+   "story_try": 1
+  },
+  {
+   "id": "extracellular-to-intracellular-signaling-by-peptostreptococcus-anaerobius-drives",
+   "kind": "paper",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "Cell Host Microbe (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43254023/",
+   "title": "การส่งสัญญาณนอกเซลล์สู่ภายในเซลล์โดย Peptostreptococcus anaerobius กระตุ้นให้เกิดการควบคุมตัวของมะเร็งลำไส้ใหญ่และความต้านทานต่อสารเคมี",
+   "title_en": "Extracellular-to-intracellular signaling by Peptostreptococcus anaerobius drives colorectal cancer stemness and chemoresistance",
+   "key": "การค้นพบนี้สร้างแกนที่ขับเคลื่อนด้วย P. anaerobius ANXA2-YAP ซึ่งส่งเสริมความคงรูปและความต้านทานต่อเคมีบำบัด",
+   "key_en": "These findings establish a P. anaerobius-driven ANXA2-YAP axis that promotes stemness and chemoresistance.",
+   "tags": [
+    "research",
+    "onc"
+   ],
+   "points": [
+    "เซลล์ต้นกำเนิดมะเร็ง (CSCs) คือกลุ่มย่อยของเซลล์เนื้องอกที่แสดงออก CD133 และ Lgr5 และมีส่วนทำให้เกิดเนื้องอกและการดื้อยา",
+    "จุลินทรีย์ในเนื้องอกทำให้เกิดการพัฒนาของมะเร็งลำไส้ใหญ่และทวารหนัก (CRC) แต่ไม่ชัดเจนว่า CSCs จะได้รับผลกระทบหรือไม่นั้นยังไม่ชัดเจน",
+    "P. anaerobius ในเนื้องอกมีความสัมพันธ์กับการแสดงออกของ CD133/LGR5 ในผู้ป่วย CRC",
+    "P. anaerobius ส่งเสริมการขยายตัวของ Cd133+Lgr5+ CSC ในหนูและคุณสมบัติการควบคุมตัวในสารอินทรีย์และลำไส้ใหญ่ที่ได้รับจากผู้ป่วย CSCs ส่งผลให้การตอบสนองต่อ 5-ฟลูออโรยูราซิลและออกซาลิพลาตินลดลง",
+    "ตามกลไกแล้ว P. anaerobius ที่อยู่นอกเซลล์จะเข้าสู่ CSCs ผ่านการจับของโปรตีนบนพื้นผิว NlpC/P60 กับ Annexin A2 (ANXA2) ซึ่งกระตุ้น ANXA2 การทำให้เป็นภายนอก ในขณะที่ P. anaerobius ในเซลล์ทำให้สารเชิงซ้อน ANXA2-YAP ไม่เสถียร",
+    "การปิดเสียง NlpC/P60 หรือการยับยั้ง ANXA2 จะยกเลิกการกระตุ้น YAP และฟื้นฟูความไวต่อสารเคมี",
+    "การค้นพบนี้สร้างแกนที่ขับเคลื่อนด้วย P. anaerobius ANXA2-YAP ซึ่งส่งเสริมความคงรูปและความต้านทานต่อเคมีบำบัด",
+    "ที่มา: Cell Host Microbe (PubMed), 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Cancer stem cells (CSCs) are a tumor cell subpopulation that express CD133 and Lgr5 and contribute to tumorigenesis and drug resistance.",
+    "Intratumoral microbes drive colorectal cancer (CRC) development, but whether CSCs are impacted remains unclear.",
+    "Intratumoral P. anaerobius correlates with CD133/LGR5 expression in CRC patients.",
+    "P. anaerobius promotes Cd133+Lgr5+ CSC expansion in mice and stemness properties in patient-derived organoids and colon CSCs, causing impaired responses to 5-fluorouracil and oxaliplatin.",
+    "Mechanistically, extracellular P. anaerobius enters CSCs via binding of surface protein NlpC/P60 to Annexin A2 (ANXA2), triggering ANXA2 externalization, while intracellular P. anaerobius destabilizes the ANXA2-YAP complex.",
+    "Silencing NlpC/P60 or inhibiting ANXA2 abrogates YAP activation and restores chemosensitivity.",
+    "These findings establish a P. anaerobius-driven ANXA2-YAP axis that promotes stemness and chemoresistance.",
+    "Source: Cell Host Microbe (PubMed), 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "tr": "mt",
+   "story_try": 1
+  },
+  {
+   "id": "stat-3-key-issues-to-watch-at-the",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
+   "title": "STAT+: 3 ประเด็นสำคัญที่น่าจับตามองที่ FDA ในปี 2570",
+   "title_en": "STAT+: 3 key issues to watch at the FDA in 2027",
+   "key": "สำนักงานคณะกรรมการอาหารและยายังคงมีจุดยืนที่ไม่เท่าเทียมกันในการมุ่งสู่สิ่งที่สัญญาว่าจะเป็นเหตุการณ์สำคัญในปี 2570",
+   "key_en": "The Food and Drug Administration remains on uneven footing heading into what promises to be an eventful 2027.",
+   "tags": [
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "สำนักงานคณะกรรมการอาหารและยายังคงมีจุดยืนที่ไม่เท่าเทียมกันในการมุ่งสู่สิ่งที่สัญญาว่าจะเป็นเหตุการณ์สำคัญในปี 2570",
+    "ในปี 2026 การออกจากตำแหน่งผู้นำ การลาออกของพนักงาน และการระบาดของ Cyclospora ที่สร้างสถิติใหม่ ทำให้หน่วยงานได้รับความสนใจจากอาฟเตอร์ช็อกที่ดำเนินอยู่อย่างต่อเนื่องของการลดจำนวนบุคลากรที่นำโดย DOGE ในปี 2025",
+    "ผู้ตรวจสอบ FDA คนหนึ่งบอก STAT ว่าพวกเขากังวลเกี่ยวกับความเสียหายที่เกิดจากความวุ่นวายในช่วงสองปีที่ผ่านมาต่อชื่อเสียงระดับนานาชาติของหน่วยงานในฐานะมาตรฐานทองคำด้านกฎระเบียบ",
+    "ไปที่ STAT+ เพื่ออ่านเรื่องเต็ม...",
+    "มาร์กาเร็ตเป็นนักข่าววอชิงตันซึ่งครอบคลุมสำนักงานคณะกรรมการอาหารและยาและหน่วยงานด้านสุขภาพของรัฐบาลกลางอื่นๆ",
+    "ติดต่อเธอทาง Signal ที่ margaretmanto.61",
+    "ข้อมูลอัปเดตล่าสุดในหน่วยงานด้านสุขภาพของรัฐบาลกลาง สถาบันวิจัย และนโยบายของสหรัฐอเมริกา",
+    "ที่มา: STAT, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The Food and Drug Administration remains on uneven footing heading into what promises to be an eventful 2027.",
+    "In 2026, leadership departures , staff turnover , and a record-setting Cyclospora outbreak put the spotlight on the continuing aftershocks of the 2025 DOGE-led personnel cuts at the agency.",
+    "One FDA reviewer told STAT they worry about damage caused by the turmoil of the past two years to the agency’s international reputation as the regulatory gold standard.",
+    "Continue to STAT+ to read the full story…",
+    "Margaret is a Washington correspondent covering the Food and Drug Administration and other federal health agencies.",
+    "Reach her on Signal at margaretmanto.61.",
+    "The latest updates in federal health agencies, research institutes, and U.S. policy",
+    "Source: STAT, 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "tr": "mt",
+   "story_try": 1
+  },
+  {
+   "id": "biotech-stocks-in-focus-as-blood-cancer-treatment",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "아시아경제",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Sa01YWDlrdjdWbHJncGZQTWY2Z2NPMmNzQm10MmNUeWU3NEJrRG1kUlB0WWFBd29VTWFScGVNeXZJQnp5UVZmd3dpM1VOOWlaSDkzSU1JMnlLckc5UzljY2ZNb2U?oc=5",
+   "title": "หุ้นเทคโนโลยีชีวภาพมุ่งความสนใจไปที่การรักษาโรคมะเร็งในเลือดได้รับการอนุมัติในญี่ปุ่น... จะเป็นอย่างไรหากคุณกังวลเกี่ยวกับการขายหุ้น?",
+   "title_en": "Biotech Stocks in Focus as Blood Cancer Treatment Wins Approval in Japan... What If You're Worried About Selling Your Shares?",
+   "key": "หุ้นเทคโนโลยีชีวภาพมุ่งความสนใจไปที่การรักษาโรคมะเร็งในเลือดได้รับการอนุมัติในญี่ปุ่น... จะเป็นอย่างไรหากคุณกังวลเกี่ยวกับการขายหุ้น?",
+   "key_en": "Biotech Stocks in Focus as Blood Cancer Treatment Wins Approval in Japan... What If You're Worried About Selling Your Shares?",
+   "tags": [
+    "biosim",
+    "reg",
+    "asia",
+    "onc"
+   ],
+   "points": [
+    "ผู้ผลิตชีวเภสัชภัณฑ์ในประเทศได้รับการอนุมัติทางการตลาดในญี่ปุ่นสำหรับการรักษามะเร็งเม็ดเลือดโดยชีววัตถุคล้ายคลึง พร้อมขยายธุรกิจในตลาดด้านเนื้องอกวิทยาในต่างประเทศ",
+    "แม้ว่าหุ้นที่เกี่ยวข้องกับเซมิคอนดักเตอร์และรถยนต์จะได้รับการแก้ไขเมื่อเร็วๆ นี้ แต่หุ้นในกลุ่มเภสัชภัณฑ์และเทคโนโลยีชีวภาพก็มีการดำเนินงานค่อนข้างดี",
+    "นโยบายของญี่ปุ่นในการลดต้นทุนทางการแพทย์ถือว่าเอื้ออำนวยต่อการเข้าสู่ตลาดผลิตภัณฑ์ชีววัตถุคล้ายคลึง",
+    "หากการเปิดตัวผลิตภัณฑ์ใหม่ที่ได้รับการอนุมัติและการขยายเครือข่ายการจัดจำหน่ายในท้องถิ่นทำให้ยอดขายเพิ่มขึ้น ความคาดหวังในการเติบโตของบริษัทที่เกี่ยวข้องก็มีแนวโน้มที่จะเพิ่มขึ้นเช่นกัน",
+    "ในขณะเดียวกันความสนใจในสินเชื่อที่ได้รับการสนับสนุนจากหุ้นก็เพิ่มขึ้นในแต่ละวัน",
+    "นักลงทุนที่ต้องการหลีกเลี่ยงโอกาสในการลงทุนหันไปหาเงินกู้เหล่านี้ ซึ่งช่วยให้พวกเขาสามารถเข้าถึงแหล่งเงินทุนสำหรับการซื้อหุ้นได้มากขึ้น",
+    "ข้อดีอีกประการหนึ่งของสินเชื่อที่มีหุ้นค้ำประกันคือ นักลงทุนที่เผชิญกับความเสี่ยงของการบังคับชำระบัญชีหลังจากราคาหุ้นลดลงอย่างมากในขณะที่ใช้มาร์จิ้นหรือการจัดหาสินเชื่อสามารถสลับกองทุนได้อย่างง่ายดายโดยไม่ต้องเพิ่มหลักประกันหรือขายการถือครอง จากนั้นรอการฟื้นตัว",
+    "ที่มา: 아시아경제, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "A domestic biopharmaceutical manufacturer has secured marketing approval in Japan for a biosimilar treatment for blood cancer, moving to expand its presence in overseas oncology markets.",
+    "While semiconductor- and auto-related stocks have recently undergone a correction, pharmaceutical and biotech stocks have performed relatively well.",
+    "Japan's policies to reduce medical costs are considered favorable to the market entry of biosimilar products.",
+    "If the launch of the newly approved product and the expansion of its local distribution network lead to higher sales, expectations for growth at related companies are also likely to rise.",
+    "Meanwhile, interest in stock-backed loans is growing by the day.",
+    "Investors looking to avoid missing investment opportunities are turning to these loans, which allow them to access more funds for stock purchases.",
+    "Another advantage of stock-backed loans is that investors facing a risk of forced liquidation after a sharp drop in share prices while using margin or credit financing can switch over easily without adding collateral or selling holdings, then wait for a rebound.",
+    "Source: 아시아경제, 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "biosimilar-switching-studies",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSkp1ejAtYzZMS05DX1M0U0ZONWNOU0hka3I2MHpXdzJkMFRGeEc2YlI1bm9OUlEtZ0RORkp1TWQtQlp0UGhHQ2xOaDYtVS1oRVhTdzhZbFY2R2h6MDJubG0tV0ZNWHJkYnp5My1aNWdvUldKRzJnMW1Da2hsWG00V0xn?oc=5",
+   "title": "ชีววัตถุคล้ายคลึง+การสับเปลี่ยน+การศึกษา",
+   "title_en": "Biosimilar+switching+studies",
+   "key": "ชีววัตถุคล้ายคลึง+การสับเปลี่ยน+การศึกษา",
+   "key_en": "Biosimilar+switching+studies",
+   "tags": [
+    "asia",
+    "biosim"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: ETPharma, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: ETPharma, 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "the-fda-warns-of-parcels-that-do-not",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "thailandplus",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XczRwdS1lM01jNUhMOTNhOGI4SlJGcEhZVktYSjl3U1lPYzBfdV9LclVENHg3VGZOcXN6RHk1TlNsVGwwa0NhU295Z2l0OXloZGxiTWJzQQ?oc=5",
+   "title": "อย. เตือนภัย “พัสดุไม่ตรงปก” สินค้าไร้ฉลากภาษาไทย ไม่มีเลข อย. เช็กก่อนซื้อ ป้องกันตกเป็นเหยื่อมิจฉาชีพ",
+   "title_en": "The FDA warns of \"parcels that do not match the cover\" of products without labels in Thai and without FDA numbers. Check before purchasing to prevent falling prey to scammers.",
+   "key": "อย. เตือนภัย “พัสดุไม่ตรงปก” สินค้าไร้ฉลากภาษาไทย ไม่มีเลข อย. เช็กก่อนซื้อ ป้องกันตกเป็นเหยื่อมิจฉาชีพ",
+   "key_en": "The FDA warns of \"parcels that do not match the cover\" of products without labels in Thai and without FDA numbers. Check before purchasing to prevent falling prey to scammers.",
+   "tags": [
+    "asia",
+    "reg",
+    "fda"
+   ],
+   "points": [
+    "สำนักงานคณะกรรมการอาหารและยา (อย.) ได้รับเรื่องร้องเรียนจากผู้บริโภคผ่านทางอินเทอร์เน็ต กรณีสั่งซื้อสินค้าทางออนไลน์และเมื่อได้รับสินค้าแล้วพบความผิดปกติ โดยพบสินค้าที่มีการจัดส่งจากบ้านเลขที่ 108/17 ตำบลบางพลีใหญ่ อำเภอบางพลี จังหวัดสมุทรปราการ จำนวน 2 รายการ ได้แก่ กรรเชียงปูกระป๋อง และผลิตภัณฑ์เสริมอาหาร ซึ่งไม่มีฉลากภาษาไทยและไม่พบเลขสารบบอาหารบนฉลากผลิตภัณฑ์",
+    "อย. ได้ประสานให้สำนักงานสาธารณสุขจังหวัดสมุทรปราการตรวจสอบข้อเท็จจริง พบว่า บ้านเลขที่ดังกล่าว ไม่พบผู้พักอาศัย และไม่พบกิจกรรมที่เกี่ยวข้องกับการขายสินค้าออนไลน์ นอกจากนี้ ยังพบโพสต์จากผู้เสียหายที่ได้รับสินค้าจากที่อยู่ดังกล่าวจำนวนมาก ซึ่งสอดคล้องกับข่าวที่เผยแพร่เมื่อวันที่ 5 กุมภาพันธ์ 2569 เกี่ยวกับการทลายโกดังสินค้าในพื้นที่อำเภอบางพลี ซึ่งมีพฤติการณ์จัดส่งสินค้าแบบสุ่มกว่า 53,000 กล่อง และหลอกเรียกเก็บเงินปลายทาง โดยหน้ากล่องพัสดุระบุที่อยู่เดียวกันคือบ้านเลขที่ 108/17 อย. จึงขอเตือนประชาชนให้ระมัดระวังในการซื้อผลิตภัณฑ์ผ่านแพลตฟอร์ม โดยเฉพาะผลิตภัณฑ์ที่ไม่มีฉลากภาษาไทยและเลขสารบบอาหาร ซึ่งอาจเสี่ยงต่อการได้รับผลิตภัณฑ์ที่ไม่ได้มาตรฐานและไม่ปลอดภัยต่อสุขภาพ ทั้งนี้ ควรเลือกซื้อสินค้าจากร้านค้าหรือแพลตฟอร์มที่น่าเชื่อถือ ไม่หลงเชื่อโฆษณาหรือข้อเสนอที่มีราคาถูกผิดปกติ และตรวจสอบความถูกต้องของสินค้าก่อนชำระเงินปลายทาง เพื่อป้องกันการตกเป็นเหยื่อของมิจฉาชีพ",
+    "หากมีข้อสงสัยเกี่ยวกับความปลอดภัยของผลิตภัณฑ์สุขภาพ สามารถสอบถามหรือแจ้งร้องเรียนได้ที่สายด่วน อย.",
+    "1556 หรือผ่าน Line@FDAThai, Facebook : FDAThai หรือ E-mail : 1556@fda.moph.go.th ตู้ปณ.",
+    "1556 ปณฝ. กระทรวงสาธารณสุข จ.นนทบุรี 11004 หรือสำนักงานสาธารณสุขจังหวัดทั่วประเทศ",
+    "ที่มา: thailandplus, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The Food and Drug Administration (FDA) receives complaints from consumers via the internet. In the case of ordering products online and upon receiving the products, an abnormality is found. It was found that 2 items were delivered from house number 108/17, Bang Phli Yai Subdistrict, Bang Phli District, Samut Prakan Province, including canned crab outriggers. and dietary supplements which does not have a Thai language label and cannot find the food serial number on the product label",
+    "The FDA has coordinated with the Samut Prakan Provincial Public Health Office to investigate the facts and found that the house number said No resident found and no activity related to selling products online was found. In addition, many posts from victims who received products from the said address were found. This is in line with the news published on February 5, 2026 about the destruction of warehouses in the Bang Phli District area. which had the behavior of randomly delivering more than 53,000 boxes of products and deceivingly collecting money on delivery The front of the parcel box indicates the same address, which is house number 108/17. The FDA therefore would like to warn the public to be careful when purchasing products through the platform. Especially products that do not have Thai language labels and food serial numbers. This may be at risk of receiving products that are not up to standard and are not safe for health. You should choose to buy products from reliable stores or platforms. Don't be fooled by advertisements or offers that are unusually cheap. and check the authenticity of the product before paying on delivery To prevent becoming a victim of fraudsters",
+    "If you have questions about the safety of health products You can inquire or file a complaint at the FDA hotline.",
+    "1556 หรือผ่าน Line@FDAThai, Facebook : FDAThai หรือ E-mail : 1556@fda.moph.go.th ตู้ ปณ.",
+    "1556 P.O.F., Ministry of Public Health, Nonthaburi Province 11004 or Provincial Public Health Offices nationwide.",
+    "Source: thailandplus, 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "head_lang": "th",
+   "tr": "mt",
+   "src_lang": "th"
+  },
+  {
+   "id": "fda-adjusts-393-manuals-for-citizens-to-reduce",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "thailandplus",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LNUR0TjJxWExwM2QtYU1DeU54bHhuTXFNODNfOFM1dEM0MjBHZFhLYVNQQlNLdDFfeFNKQVBEUm5Ya0Z4bC1Bd2NvLXdlVmc0b1NkelFCYw?oc=5",
+   "title": "อย. ปรับ 393 คู่มือสำหรับประชาชน ลดภาระเอกสาร ยกระดับการบริการ รับ พ.ร.บ. อำนวยความสะดวกฯ ปี 69",
+   "title_en": "FDA adjusts 393 manuals for citizens to reduce document burdens, improve service levels, and accept the Facilitation Act of 2026.",
+   "key": "อย. ปรับ 393 คู่มือสำหรับประชาชน ลดภาระเอกสาร ยกระดับการบริการ รับ พ.ร.บ. อำนวยความสะดวกฯ ปี 69",
+   "key_en": "FDA adjusts 393 manuals for citizens to reduce document burdens, improve service levels, and accept the Facilitation Act of 2026.",
+   "tags": [
+    "asia",
+    "reg",
+    "fda"
+   ],
+   "points": [
+    "อย. ยกระดับการให้บริการประชาชนและผู้ประกอบการ ปรับปรุงคู่มือสำหรับประชาชน 393 คู่มือ ครอบคลุมผลิตภัณฑ์สุขภาพทุกกลุ่ม ลดภาระการจัดเตรียมเอกสาร เพิ่มความสะดวกในการยื่นคำขอผ่านระบบอิเล็กทรอนิกส์ พร้อมสร้างความชัดเจนและโปร่งใสในการพิจารณาอนุญาต รองรับพระราชบัญญัติการอำนวยความสะดวกในการพิจารณาอนุญาตและการให้บริการแก่ประชาชน พ.ศ.",
+    "2569 ที่จะมีผลบังคับใช้ในวันที่ 4 มกราคม 2570",
+    "นอกจากนี้ อย. ยังลดภาระการยื่นเอกสารที่ภาครัฐสามารถเชื่อมโยงข้อมูลได้ เช่น สำเนาบัตรประจำตัวประชาชน สำเนาทะเบียนบ้าน และหนังสือรับรองนิติบุคคล พร้อมทั้งปรับกระบวนการขออนุญาตโฆษณาผลิตภัณฑ์สุขภาพจากการใช้เอกสารกระดาษสู่ระบบดิจิทัลเพื่ออำนวยความสะดวก ลดระยะเวลาและค่าใช้จ่ายในการติดต่อราชการ และสนับสนุนให้การให้บริการเป็นไปในแนวทางเดียวกันทั่วประเทศ",
+    "เลขาธิการฯ กล่าวเพิ่มเติมว่า การดำเนินงานดังกล่าวเป็นอีกก้าวสำคัญของการพัฒนา อย. สู่การเป็นองค์กรดิจิทัลที่ให้ความสำคัญกับผู้รับบริการ โดยมุ่งลดภาระที่ไม่จำเป็น ควบคู่กับการรักษามาตรฐานการกำกับดูแลคุณภาพและความปลอดภัยของผลิตภัณฑ์สุขภาพ เพื่อสร้างความเชื่อมั่นแก่ประชาชนและเอื้อต่อการประกอบธุรกิจผลิตภัณฑ์สุขภาพของประเทศ ประชาชนและผู้ประกอบการสามารถศึกษารายละเอียดคู่มือสำหรับประชาชนได้ทางเว็บไซต์ อย. www.fda.moph.go.th และระบบศูนย์รวมข้อมูลเพื่อติดต่อราชการ www.info.go.th",
+    "ที่มา: thailandplus, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "FDA raises the level of service to the public and entrepreneurs. Update 393 manuals for the public, covering all groups of health products. Reduce the burden of preparing documents Increase convenience in submitting applications through the electronic system. Ready to create clarity and transparency in granting permission. Supports the Act on Facilitation of Permission Consideration and Provision of Services to the Public, B.E.",
+    "2026 that will come into effect on January 4, 2027.",
+    "In addition, the FDA also reduces the burden of submitting documents that the government can link to, such as copies of national ID cards. Copy of house registration and legal entity certificate As well as adjusting the process for requesting permission to advertise health products from using paper documents to a digital system for convenience. Reduce the time and cost of contacting government officials. and support the provision of services in the same way throughout the country.",
+    "The Secretary-General added that Such operations are another important step in developing the FDA into a digital organization that places importance on service recipients. with the aim of reducing unnecessary burdens along with maintaining standards for quality supervision and safety of health products To build confidence among the people and facilitate the business of health products in the country. Citizens and entrepreneurs can study the details of the manual for the public on the FDA website www.fda.moph.go.th. and information center system for contacting government agencies www.info.go.th",
+    "Source: thailandplus, 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "head_lang": "th",
+   "tr": "mt",
+   "src_lang": "th"
+  },
+  {
+   "id": "micro-crispr",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lNnFyZVAtRGs2c1BEVHdNdlJ2Qmx6dDJ6NzBKY09HZ2xKZFIwYkVyLVpHc2tleVZ5ck1YRFAxdUhMdC1CM1JOQWRoYkFxTlplYjZVX3Q1RER2TlJ6cnRBWE9JRGlOSGNTSk9LVQ?oc=5",
+   "title": "ไมโคร+คริสปี้",
+   "title_en": "Micro+crispr",
+   "key": "ไมโคร+คริสปี้",
+   "key_en": "Micro+crispr",
+   "tags": [
+    "asia",
+    "cgt"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: ETPharma, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: ETPharma, 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "u-s-law-grants-biosimilars-interchangeability-status-without",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "더파마뉴스",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYk1fRkNuOFFldFN6VlZjQ0FLd04xUDNNSjhGTnBQaGtOM0ExcVdqdTFVOFo4Z1l0YnlMTFdUU1ZSNjYwclZHbHBsR25GR19UMDV2XzRCRUxyUHozTndSWlgyVEV5MGhRZ1hadEpNaEJ6WFlwZndrZmE4TE83UzRFZjBPOTA?oc=5",
+   "title": "กฎหมายของสหรัฐอเมริกาให้สถานะความสามารถในการแลกเปลี่ยนไบโอซิมิลาร์ได้โดยไม่ต้องมีการตรวจสอบ FDA แยกต่างหาก",
+   "title_en": "U.S. law grants biosimilars interchangeability status without separate FDA review",
+   "key": "กฎหมายของสหรัฐอเมริกาให้สถานะความสามารถในการแลกเปลี่ยนไบโอซิมิลาร์ได้โดยไม่ต้องมีการตรวจสอบ FDA แยกต่างหาก",
+   "key_en": "U.S. law grants biosimilars interchangeability status without separate FDA review",
+   "tags": [
+    "biosim",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: 더파마뉴스, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: 더파마뉴스, 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "cabinet-approves-2-916-million-baht-to-push",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "added_time": "16:00",
+   "source": "newswit",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qQl85cGpsWFNBd0dkT0xrT1Fab2hxb2I1c0JZaUpfVUxVNzdEelVmLUxkbzZWNU5DclphYlRjUzJSNm9BZ19renB5RE9KZXJhY2FaSkhybWQ5SFNidUR2N3JLVDl1REc3aE9F?oc=5",
+   "title": "ครม. อนุมัติ 2,916 ล้านบาท ดันคณะแพทยศาสตร์ และศูนย์การแพทย์แบบองค์รวม ม.ทักษิณ เตรียมรับนิสิตแพทย์รุ่นแรกปีการศึกษา 2570",
+   "title_en": "Cabinet approves 2,916 million baht to push the Faculty of Medicine and the Thaksin University Holistic Medical Center preparing to welcome the first batch of medical students in the academic year 2027.",
+   "key": "ครม. อนุมัติ 2,916 ล้านบาท ดันคณะแพทยศาสตร์ และศูนย์การแพทย์แบบองค์รวม ม.ทักษิณ เตรียมรับนิสิตแพทย์รุ่นแรกปีการศึกษา 2570",
+   "key_en": "Cabinet approves 2,916 million baht to push the Faculty of Medicine and the Thaksin University Holistic Medical Center preparing to welcome the first batch of medical students in the academic year 2027.",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "คณะรัฐมนตรีอนุมัติกรอบวงเงิน 2,916 ล้านบาท ดันคณะแพทยศาสตร์และศูนย์การแพทย์แบบองค์รวม มหาวิทยาลัยทักษิณ มุ่งสู่ความเป็นเลิศด้านสุขภาพปฐมภูมิและนวัตกรรมสุขภาพ วางรากฐานการผลิตแพทย์และบุคลากรด้านสุขภาพที่ตอบโจทย์บริบทพื้นที่ ควบคู่กับการพัฒนาศูนย์การแพทย์แบบองค์รวม ณ วิทยาเขต พัทลุง เพื่อแก้ปัญหาการขาดแคลนแพทย์ ลดความเหลื่อมล้ำในการเข้าถึงบริการสุขภาพ และสร้างความมั่นคงด้านสุขภาพให้แก่ประชาชนภาคใต้ในระยะยาว เตรียมเปิดรับนิสิตแพทย์รุ่นแรกในปีการศึกษา 2570",
+    "เมื่อวันที่ 29 ธันวาคม 2569 คณะรัฐมนตรี (ครม.) มีมติเห็นชอบจัดตั้งคณะแพทยศาสตร์และศูนย์การแพทย์แบบองค์รวม มหาวิทยาลัยทักษิณ ตามที่ กระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) เสนอ ภายใต้กรอบวงเงินงบประมาณแผ่นดิน 2,916 ล้านบาท กรอบอัตรากำลัง 323 อัตรา ระยะเวลาดำเนินโครงการ 10 ปี (พ.ศ.",
+    "รองศาสตราจารย์ ดร. ณฐพงศ์ จิตรนิรัตน์ ผู้รักษาการแทนอธิการบดีมหาวิทยาลัยทักษิณ กล่าวว่า การจัดตั้งคณะแพทยศาสตร์และศูนย์การแพทย์แบบองค์รวม มหาวิทยาลัยทักษิณ เป็นการขับเคลื่อนต่อเนื่องจากมติคณะรัฐมนตรีในการประชุมอย่างเป็นทางการนอกสถานที่ เมื่อวันที่ 18 กุมภาพันธ์ 2568 ณ จังหวัด สงขลา ซึ่งมีมติรับทราบโครงการและให้หน่วยงานที่เกี่ยวข้องพิจารณาบรรจุโครงการไว้ในแผนปฏิบัติราชการและดำเนินการตามขั้นตอนการจัดสรรงบประมาณ ต่อมาสภามหาวิทยาลัยทักษิณมีมติอนุมัติจัดตั้งศูนย์การแพทย์แบบองค์รวม เมื่อวันที่ 3 พฤษภาคม 2568 และอนุมัติจัดตั้งคณะแพทยศาสตร์ เมื่อวันที่ 7 กุมภาพันธ์ 2569 โดยทั้งสองส่วนงานได้รับการประกาศจัดตั้งในราชกิจจานุเบกษาแล้ว นับเป็นพัฒนาการสำคัญในการขับเคลื่อนนโยบายสู่การปฏิบัติอย่างเป็นรูปธรรม",
+    "\"การที่คณะรัฐมนตรีให้ความเห็นชอบจัดตั้งคณะแพทยศาสตร์และศูนย์การแพทย์แบบองค์รวมในครั้งนี้ นับเป็นก้าวสำคัญของมหาวิทยาลัยทักษิณในการขยายบทบาทจากสถาบันอุดมศึกษาสู่การเป็นกลไกสำคัญในการพัฒนาระบบสุขภาพและยกระดับคุณภาพชีวิตของประชาชนในภูมิภาค โดยเฉพาะการนำศักยภาพด้านการจัดการศึกษา การวิจัย นวัตกรรม และพันธกิจสัมพันธ์ของมหาวิทยาลัยมาเชื่อมโยงกับการแก้ไขปัญหาและความต้องการของสังคมอย่างเป็นรูปธรรมในการสร้างระบบสุขภาพที่ประชาชนสามารถเข้าถึงได้อย่างทั่วถึงเพื่ออนาคตและคุณภาพชีวิตของประชาชนภาคใต้\" รองศาสตราจารย์ ดร.ณฐพงศ์ จิตรนิรัตน์ กล่าว",
+    "ผู้รักษาการแทนอธิการบดีมหาวิทยาลัยทักษิณ กล่าวเพิ่มเติมว่า การดำเนินงานดังกล่าวสอดคล้องกับวิสัยทัศน์การเป็นมหาวิทยาลัยนวัตกรรมสังคมระดับแนวหน้า ที่ให้ความสำคัญกับการสร้างองค์ความรู้และนวัตกรรมเพื่อแก้ไขปัญหาสังคม ลดความเหลื่อมล้ำ และสร้างโอกาสในการพัฒนาคุณภาพชีวิตของประชาชน โดยอาศัยความร่วมมือจากทุกภาคส่วนในการขับเคลื่อนระบบสุขภาพของภูมิภาคให้มีความเข้มแข็งและยั่งยืน การจัดตั้งคณะแพทยศาสตร์และศูนย์การแพทย์แบบองค์รวม มหาวิทยาลัยทักษิณ อยู่ภายใต้แนวคิด \"พื้นที่เป็นฐาน ประชาชนเป็นศูนย์กลาง\" (Context-based and People-centered Approach) ควบคู่กับ \"การบริการด้วยหัวใจความเป็นมนุษย์\" (Humanized Health Care) มุ่งพัฒนาบุคลากรทางการแพทย์ที่มีความรู้และทักษะทางวิชาชีพ เข้าใจบริบททางสังคม วัฒนธรรม และวิถีชีวิตของประชาชน สามารถตอบสนองต่อความต้องการด้านสุขภาพของชุมชนได้อย่างมีประสิทธิภาพ",
+    "ด้านนายแพทย์ สุวัฒน์ วิริยพงษ์สุกิจ ผู้รักษาการแทนรองอธิการบดีฝ่ายการแพทย์และวิทยาการสุขภาพ กล่าวว่า การขาดแคลนและการกระจายตัวของแพทย์ยังเป็นความท้าทายสำคัญของระบบสุขภาพไทย โดยประเทศไทยมีสัดส่วนแพทย์ต่อประชากรเฉลี่ย 1 ต่อ 1,794 คน ขณะที่ภาคใต้มีสัดส่วน 1 ต่อ 2,428 คน และจังหวัดพัทลุงมีสัดส่วนประมาณ 1 ต่อ 2,800-3,300 คน สะท้อนให้เห็นถึงข้อจำกัดในการเข้าถึงบริการทางการแพทย์ของประชาชนในภูมิภาค การเพิ่มศักยภาพการผลิตแพทย์ควบคู่กับการพัฒนาระบบบริการสุขภาพในพื้นที่ จึงเป็นกลไกสำคัญในการลดช่องว่างดังกล่าว",
+    "\"มหาวิทยาลัยทักษิณกำหนดทิศทางการเป็นต้นแบบการผลิตและพัฒนากำลังคนด้านสุขภาพที่สอดคล้องกับบริบทของพื้นที่และความต้องการของระบบสุขภาพปฐมภูมิ (Primary Health Care System) โดยให้ความสำคัญกับการผลิตแพทย์ที่มีพื้นฐานด้านเวชศาสตร์ครอบครัว และการพัฒนาบุคลากรด้านกิจกรรมบำบัด ซึ่งเป็นกำลังสำคัญในการดูแลสุขภาพประชาชนในระดับบุคคล ครอบครัว และชุมชน\" นายแพทย์สุวัฒน์ วิริยพงษ์สุกิจ กล่าว",
+    "ที่มา: newswit, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The Cabinet approves a budget of 2,916 million baht to push the Faculty of Medicine and holistic medical centers. Thaksin University Aiming for excellence in primary health and health innovation Lay the foundation for producing doctors and health personnel that meet the needs of the local context. In parallel with the development of a holistic medical center at the Phatthalung campus to solve the problem of doctor shortages. Reduce inequality in access to health services and create long-term health security for the people of the southern region. Preparing to welcome the first generation of medical students in the academic year 2027.",
+    "On December 29, 2026, the Cabinet (Cabinet) passed a resolution approving the establishment of the Faculty of Medicine and Holistic Medical Center. Thaksin University as proposed by the Ministry of Higher Education, Science, Research and Innovation (Ministry of Higher Education, Science, Research and Innovation) under the framework of the national budget of 2,916 million baht, staffing framework of 323 positions, project implementation period of 10 years (B.E.",
+    "Associate Professor Dr. Natthaphong Jitnirat, Acting President of Thaksin University, said that the establishment of the Faculty of Medicine and Holistic Medical Center Thaksin University It is a continuation of the Cabinet resolution at an off-site official meeting on February 18, 2025 in Songkhla Province, which resolved to acknowledge the project and have relevant agencies consider including the project in the government action plan and proceed with the budget allocation process. Later, the Thaksin University Council passed a resolution approving the establishment of a holistic medical center on May 3, 2025 and approving the establishment of the Faculty of Medicine on February 7, 2026, with both departments having been announced in the Royal Gazette. This is an important development in driving policy towards concrete implementation.",
+    "“The Cabinet has approved the establishment of the Faculty of Medicine and Holistic Medical Center this time. This is an important step for Thaksin University in expanding its role from a higher education institution to being an important mechanism for developing the health system and improving the quality of life of people in the region. In particular, bringing the university's potential in education, research, innovation, and mission relations together to concretely solve problems and needs of society in creating a health system that people can access universally for the future and quality of life of the people of the southern region,\" Associate Professor Dr. Natthaphong Jitnirat said.",
+    "Acting President of Thaksin University Added that Such operations are in line with the vision of being a leading social innovation university. that emphasizes the creation of knowledge and innovation to solve social problems Reduce inequality and create opportunities to develop the quality of life of the people By relying on cooperation from all sectors to drive the region's health system to be strong and sustainable. Establishment of the Faculty of Medicine and Holistic Medical Center Thaksin University Under the concept \"Space is the base People-centered\" (Context-based and People-centered Approach) along with \"Service with a human heart\" (Humanized Health Care) aimed at developing medical personnel with professional knowledge and skills. Understand the social context, culture and way of life of the people. Able to respond effectively to the health needs of the community",
+    "Dr. Suwat Viriyapongsukit Acting Vice President for Medicine and Health Sciences said that the shortage and distribution of doctors remains a major challenge for the Thai health system. Thailand has an average doctor-to-population ratio of 1 to 1,794 people, while the southern region has a ratio of 1 to 2,428 people, and Phatthalung Province has a ratio of approximately 1 to 2,800-3,300 people, reflecting the limitations in access to medical services for people in the region. Increasing the potential for producing doctors along with developing the health service system in the area. Therefore, it is an important mechanism for reducing this gap.",
+    "\"Thaksin University has set the direction to be a model for producing and developing health workforce that is consistent with the local context and needs of the Primary Health Care System, with emphasis on producing doctors with a background in family medicine. and development of occupational therapy personnel which is an important force in taking care of people's health at the individual, family and community levels\" Dr. Suwat Wiriyapongsukit said.",
+    "Source: newswit, 2026-12-30. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-30",
+   "tv": 2,
+   "head_lang": "th",
+   "tr": "mt",
+   "src_lang": "th"
+  },
   {
    "id": "hotgen-biotech-s-affiliate-yaojing-gene-licenses-heart",
    "kind": "news",
@@ -30128,5 +30700,5 @@
    "auto": true
   }
  ],
- "updated_time": "07:00"
+ "updated_time": "16:00"
 }
