@@ -1,6 +1,6 @@
 {
  "note": "Items older than 30 days (kept up to 45 days; dc/probio/patent up to 180, thaideal up to 365). Loaded by index.html after data.json.",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
   {
    "id": "bayer-beijing-500m-plant",
