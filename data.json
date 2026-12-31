@@ -1,7 +1,584 @@
 {
  "updated": "2026-12-31",
- "next_update": "2026-12-31",
+ "next_update": "2027-01-01",
  "items": [
+  {
+   "id": "biogen-s-high-dose-nusinersen-regimen-receives-nmpa",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "PharmaShots",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbWZRQjNvYWFwY05DOXhkOGR6eXVVdmpVV0tlTXVZVHJRZjdfb21HYkhFVjVDaG5kM1JGMDg0OTVIZFdVd0k5WWJ3UEhOcHh1V0ctQVNFYlF3Vlc4eno2Z3NwUW04Sktrd09pTDlsbDZKYTJOQ1FLUnE2SWhsZDBnaXBpdXEzTUxXSXc?oc=5",
+   "title": "ยานูซิเนอร์เซนขนาดสูงของไบโอเจนได้รับการอนุมัติ NMPA สำหรับภาวะกล้ามเนื้อลีบของกระดูกสันหลังขนาด 5 คิวในประเทศจีน",
+   "title_en": "Biogen’s High-Dose Nusinersen Regimen Receives NMPA Approval for 5q Spinal Muscular Atrophy in China",
+   "key": "ยานูซิเนอร์เซนขนาดสูงของไบโอเจนได้รับการอนุมัติ NMPA สำหรับภาวะกล้ามเนื้อลีบของกระดูกสันหลังขนาด 5 คิวในประเทศจีน",
+   "key_en": "Biogen’s High-Dose Nusinersen Regimen Receives NMPA Approval for 5q Spinal Muscular Atrophy in China",
+   "tags": [
+    "reg",
+    "asia"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: PharmaShots, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: PharmaShots, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "savara-expects-mhra-decision-on-molgramostim-maa-for",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "PharmaShots",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3hVQV9uanYxelZiTjVHdGpuTThhVk1rSXl3dmZQZU1KTzR5NzZkVzRYaC1iczItcGZ2TTBNQWY1MlJQR3lqUFhhVnJ4STBSTVBMdU04VjNwVHRDNHZxZWFmZnROYTVKeDRSaEF3YmszdTlrN0JLdWR2US01T2E3WnlR?oc=5",
+   "title": "Savara คาดว่า MHRA การตัดสินใจเกี่ยวกับ Molgramostim MAA สำหรับภาวะโปรตีนในถุงลมโป่งพองจากภูมิต้านทานตนเองใน Q1 ปี 2027",
+   "title_en": "Savara Expects MHRA Decision on Molgramostim MAA for Autoimmune Pulmonary Alveolar Proteinosis in Q1 2027",
+   "key": "Savara คาดว่า MHRA การตัดสินใจเกี่ยวกับ Molgramostim MAA สำหรับภาวะโปรตีนในถุงลมโป่งพองจากภูมิต้านทานตนเองใน Q1 ปี 2027",
+   "key_en": "Savara Expects MHRA Decision on Molgramostim MAA for Autoimmune Pulmonary Alveolar Proteinosis in Q1 2027",
+   "tags": [
+    "autoimmune",
+    "reg"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: PharmaShots, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: PharmaShots, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "orchid-pharma-and-arcera-life-sciences-expand-exblifep",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "BioSpectrum Asia",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTkprRC1DYWtmT2REQkQtTHRUaHhNSjVab3pxenBPNWpHa0Z1R3ktMGFYRUYzVzk2ZGF6LVpobS1iTF9pUHZaZDJobFhXRExwS2xDWk9ScGJ5WGprN0JCSzdfTThINGhQd3R6NVhoS0tfRllBTTNsV1QtTy1sbWFEaGJWVkNyZjAzWW5DOExsVjRaaHlkWk42dE11ZnpkcXhfd28yeDJELUZjQS1PNnMxM1VOQnZKM3BqSDk0cE9rZGd1dmh6X2ZNZGs3OEQzNFFscEJOMUF1V3RqX3Q4WGVWa09Md2FGZXloMlRPZmZWUU9wdmRMVWZQeWtFRQ?oc=5",
+   "title": "Orchid Pharma และ Arcera Life Sciences ขยายความร่วมมือระหว่าง Exblifep® ไปยังอิรัก โมร็อกโก อียิปต์ เคนยา นามิเบีย และมอริเชียส",
+   "title_en": "Orchid Pharma and Arcera Life Sciences expand Exblifep® partnership to Iraq, Morocco, Egypt, Kenya, Namibia and Mauritius",
+   "key": "Orchid Pharma และ Arcera Life Sciences ขยายความร่วมมือระหว่าง Exblifep® ไปยังอิรัก โมร็อกโก อียิปต์ เคนยา นามิเบีย และมอริเชียส",
+   "key_en": "Orchid Pharma and Arcera Life Sciences expand Exblifep® partnership to Iraq, Morocco, Egypt, Kenya, Namibia and Mauritius",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "Orchid Pharma and Acino จากอินเดีย ซึ่งเป็นส่วนหนึ่งของ Arcera Life Sciences ในสหรัฐอาหรับเอมิเรตส์ ได้ลงนามในการแก้ไขข้อตกลงใบอนุญาตและจัดหา Exblifep® (cefepime/enmetazobactam) ที่มีอยู่",
+    "Exblifep เป็นการผสมผสานขนาดคงที่ต้านเชื้อแบคทีเรียทางหลอดเลือดดำ",
+    "ในสหภาพยุโรป Exblifep ได้รับการอนุมัติสำหรับการรักษาผู้ใหญ่ที่ติดเชื้อทางเดินปัสสาวะที่ซับซ้อน (cUTIs) ซึ่งรวมถึง pyelonephritis และโรคปอดบวมที่ได้มาจากโรงพยาบาล (HAP) รวมถึงโรคปอดบวมที่เกี่ยวข้องกับเครื่องช่วยหายใจ (VAP) และภาวะแบคทีเรียในเลือดที่เกี่ยวข้องกับหรือสงสัยว่าจะเกี่ยวข้องกับการติดเชื้อเหล่านี้",
+    "การดื้อยาต้านจุลชีพ (AMR) ทำให้การติดเชื้อร้ายแรงบางอย่างยากต่อการรักษามากขึ้น",
+    "เมื่อใช้ร่วมกับ cefepime enmetazobactam จะทำให้ cefepime ทำหน้าที่ต่อต้านแบคทีเรียที่อาจต้านทานต่อยาปฏิชีวนะนี้ได้",
+    "Exblifep เสริมสร้างทางเลือกในการรักษาสำหรับแพทย์ที่รักษาการติดเชื้อแบคทีเรียดื้อยา โดยตอบสนองความต้องการที่เพิ่มขึ้นในการดูแลโรคติดเชื้อสมัยใหม่",
+    "Acino จะรับผิดชอบในการจดทะเบียน นำเข้า และจำหน่าย Exblifep ในตลาดใหม่ทั้ง 6 แห่ง ในขณะที่ Orchid จะจัดหาผลิตภัณฑ์สำเร็จรูป",
+    "ที่มา: BioSpectrum Asia, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "India-based Orchid Pharma and Acino, part of UAE-based Arcera Life Sciences have signed an amendment to their existing licensing and supply agreement for Exblifep® (cefepime/enmetazobactam).",
+    "Exblifep is an intravenous antibacterial fixed-dose combination.",
+    "In the European Union, Exblifep is approved for the treatment of adults with complicated urinary tract infections (cUTIs), including pyelonephritis, and hospital-acquired pneumonia (HAP), including ventilator-associated pneumonia (VAP) and bacteraemia associated with, or suspected to be associated with, these infections.",
+    "Antimicrobial resistance (AMR) is making certain serious infections increasingly difficult to treat.",
+    "When used in combination with cefepime, enmetazobactam allows cefepime to act against bacteria that would otherwise be resistant to this antibiotic.",
+    "Exblifep strengthens the therapeutic options available to clinicians treating resistant bacterial infections, addressing a growing need in modern infectious disease care.",
+    "Acino will be responsible for registering, importing and commercialising Exblifep in the six new markets, while Orchid will supply the finished product.",
+    "Source: BioSpectrum Asia, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt",
+   "story_try": 1
+  },
+  {
+   "id": "china-has-developed-a-strong-computational-biology-and",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "BioSpectrum Asia",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTXlPWFZBQ1R4anRVV0VqY25BSFRNZ1hQTHRhUjVLYVNtWk5qT0JiOUtYdklTbnRubXRIemZtNE1ENDJyWDdUWWxJSmZrSHJlZzlHMEsyVTNpR2t6eGVDa0R5eHV0cWgtcEJOUk1aanEtWlhaTEdyQkFSTW1TUkVMYlVPa2xnbHFRZ2wzbWZhUnNlM2U5bXJMa2t0X3E2MUR6aDhKMXVoVzdaNnhRSnJDU0UzQ25tang5ZlRBR25waHY?oc=5",
+   "title": "“จีนได้พัฒนาชีววิทยาด้านการคำนวณที่แข็งแกร่งและฐานความสามารถ AI”",
+   "title_en": "“China has developed a strong computational biology and AI talent base”",
+   "key": "“จีนได้พัฒนาชีววิทยาด้านการคำนวณที่แข็งแกร่งและฐานความสามารถ AI”",
+   "key_en": "“China has developed a strong computational biology and AI talent base”",
+   "tags": [
+    "asia",
+    "ai"
+   ],
+   "points": [
+    "31 ธันวาคม 2569 | พฤหัสบดี | ความคิดเห็น | โดย ดร.มณีนา ชวาลา",
+    "ในปี 2026 เราได้ขยายขอบเขตความร่วมมือทางการค้าของเรา",
+    "เราได้ดำเนินโครงการวิจัยและพัฒนาร่วมกับพันธมิตรหลายโครงการ รวมถึงบริษัทข้ามชาติระดับโลกและบริษัทยาชั้นนำ",
+    "พันธมิตรปัจจุบันยังเปิดตัวโครงการใหม่กับเรา",
+    "ความร่วมมือเหล่านี้ครอบคลุมเป้าหมาย รูปแบบโมเลกุล และวัตถุประสงค์ทางวิศวกรรมโปรตีนที่หลากหลายมากขึ้น",
+    "ในความร่วมมือเหล่านี้ เทคโนโลยีของเราถูกนำไปใช้กับความท้าทายทางวิศวกรรมโมเลกุลในโลกแห่งความเป็นจริง รวมถึงการสุกงอมของความสัมพันธ์ การเพิ่มประสิทธิภาพการพัฒนาโปรตีน การออกแบบทางชีววิทยาที่ซับซ้อน และวิศวกรรมเอนไซม์ทางอุตสาหกรรม",
+    "เราทำงานร่วมกับพันธมิตรในอุตสาหกรรมในสองวิธีหลัก: ผ่านโครงการการค้นพบโมเลกุลและวิศวกรรมร่วมกัน และโดยการเข้าถึง MoleculeOS ซึ่งเป็นระบบปฏิบัติการ R&D แบบตัวแทน AI ของเรา ซึ่งช่วยให้พันธมิตรสามารถนำเทคโนโลยีของเราไปประยุกต์ใช้ภายในโครงการวิจัยของพวกเขาเอง",
+    "ที่มา: BioSpectrum Asia, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "December 31, 2026 | Thursday | Opinion | By Dr Manbeena Chawla",
+    "In 2026, we broadened the scope of our commercial collaborations.",
+    "We secured several joint R&D projects with partners including global multinationals and leading pharmaceutical companies.",
+    "Existing partners also launched new projects with us.",
+    "These collaborations now span a wider range of targets, molecular formats and protein engineering objectives.",
+    "Across these collaborations, our technology has been applied to real-world molecular engineering challenges, including affinity maturation, protein developability optimization, complex biologic design and industrial enzyme engineering.",
+    "We work with industry partners in two main ways: through joint molecular discovery and engineering programs, and by providing access to MoleculeOS, our agentic AI R&D operating system, which enables partners to apply our technology within their own research programs.",
+    "Source: BioSpectrum Asia, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt",
+   "story_try": 1
+  },
+  {
+   "id": "2-posing-as-maha-fda-officials-arrested-for",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNk5XUDhOMkw1TDMwd1EwRHlkTGNEZGx2Uk1VSUpnemdWekVuZWZ3RW5TS19ZVGxkeFdLT09lQlpJWmFEdUlhWVRucExscG5yaXRlR1pBLWRXUTExMkRPaWZSVTQ1NEJrMWR3QS1wbFNtUU5YRDJGV2dMYm1URTVuY1ZBc3h6cGhFaHpnN0h6YVFMREN3Vjd0REM4VlBVV2xnV1JCR0dYU3V0X09DNEJDeFJ5VTNLWWY5RWhIX1ZHX1c1T1FQNUZ30gHMAUFVX3lxTE13VzdJY3FGZUYwa1NHSW9pZFM4WndCVlk0RVJndkRvVXN5VVdmWE51WTlweXpkd0wtV05NVW5YMDJWcFBXNzVzVWc0RnVqWGVSNlN6clVweGxtaFRkV0VzMlk1TmZ0V3FHdnI5d0RSQ3RZdktiamhsbnNwREtiY3BPZ3prVjBkQkpQdWpOdld0V2kwcWdjYy1hbk1tMVN3OVA2Q29SMmRiUzBBVzVlVFhNYzRuc081ZzF0YVo0S3RXRWNmN1pwNFptczNIcw?oc=5",
+   "title": "2 รายสวมรอยเป็นเจ้าหน้าที่มหา FDA ถูกจับฐานขู่กรรโชกทรัพย์",
+   "title_en": "2 posing as Maha FDA officials arrested for extortion",
+   "key": "2 รายสวมรอยเป็นเจ้าหน้าที่มหา FDA ถูกจับฐานขู่กรรโชกทรัพย์",
+   "key_en": "2 posing as Maha FDA officials arrested for extortion",
+   "tags": [
+    "asia",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: ETPharma, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: ETPharma, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "the-department-of-pharmacy-has-improved-various-procedures",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1hKVzkxZkJ6QjlQYlFyRzZoSmdRbHN0SGxTNmtQRTVZQXc1Rm10WDc4Y2Z0Y0pFNFE0UFlBRHRIYmpMRGpGZkFIWUNUUTV5MUNlRUFBWEtZWnI1UmRjdnowNnRRQnFrMEhDRHFOemVZclNtTmxfbXJBYWQ4ZVM4ejNDYmd0UQ?oc=5",
+   "title": "กรมเภสัชกรรมได้ปรับปรุงขั้นตอนต่างๆ และกระจายอำนาจไปยังระดับท้องถิ่น",
+   "title_en": "The Department of Pharmacy has improved various procedures. and decentralize power to the local level",
+   "key": "กรมเภสัชกรรมได้ปรับปรุงขั้นตอนต่างๆ และกระจายอำนาจไปยังระดับท้องถิ่น",
+   "key_en": "The Department of Pharmacy has improved various procedures. and decentralize power to the local level",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "หลังจากลดขั้นตอนการบริหารในภาคเภสัชกรรมและเครื่องสำอางลง 43.5% แล้ว จะมีการกระจายอำนาจขั้นตอนเพิ่มเติมอีก 16 ขั้นตอนไปยังหน่วยงานท้องถิ่นหลังจากวันที่ 1 กรกฎาคม 2560 โดยขั้นตอนด้านเครื่องสำอางทั้งหมด 100% จะอยู่ภายใต้การดูแลของหน่วยงานท้องถิ่น เครือข่ายฐานข้อมูลด้านเภสัชกรรมและเครื่องสำอางทั่วประเทศจะช่วยให้การบริหารจัดการมีประสิทธิภาพยิ่งขึ้น",
+    "124 คือจำนวนขั้นตอนการบริหารในภาคเภสัชกรรมและเครื่องสำอางที่ดำเนินการโดยสำนักงานคณะกรรมการอาหารและยาแห่งเวียดนาม ( กระทรวงสาธารณสุข ) ก่อนวันที่ 1 กรกฎาคม 2568 โดยในจำนวน 124 ขั้นตอนนั้น 112 ขั้นตอนอยู่ในภาคเภสัชกรรม และ 12 ขั้นตอนอยู่ในภาคเครื่องสำอาง",
+    "ภายในสิ้นปี 2026 ภาคอุตสาหกรรมยาและเครื่องสำอางจะมีขั้นตอนการกำกับดูแล 70 ขั้นตอน (ลดลง 43.5%) ซึ่งในจำนวนนี้ 62 ขั้นตอนอยู่ในภาคอุตสาหกรรมยา (ลดลง 44.6%) และ 8 ขั้นตอนอยู่ในภาคอุตสาหกรรมเครื่องสำอาง (ลดลง 33.3%)",
+    "กรมบริหารยาประกาศว่า หลังวันที่ 1 กรกฎาคม 2560 จะยังคงกระจายอำนาจกระบวนการบริหาร 16 เรื่องไปยังหน่วยงานท้องถิ่นต่อไป โดย ณ เวลานั้น หน่วยงานส่วนกลางจะรับผิดชอบ 32 เรื่อง และหน่วยงานท้องถิ่นจะรับผิดชอบ 30 เรื่อง คิดเป็นอัตราการกระจายอำนาจเกือบ 50%",
+    "ในภาคอุตสาหกรรมเครื่องสำอาง มีขั้นตอนการดำเนินงาน 2 ขั้นตอนที่ดำเนินการในระดับส่วนกลาง และอีก 6 ขั้นตอนที่กระจายอำนาจไปยังหน่วยงานท้องถิ่น ในอนาคต เมื่อมีการออกพระราชกฤษฎีกาว่าด้วยการจัดการเครื่องสำอาง ขั้นตอนการดำเนินงานที่เหลืออีก 2 ขั้นตอนจะถูกกระจายอำนาจไปยังหน่วยงานท้องถิ่นเพิ่มเติม ดังนั้น ในภาคอุตสาหกรรมเครื่องสำอาง ขั้นตอนการบริหารจัดการทั้งหมด 100% จะเป็นความรับผิดชอบของหน่วยงานท้องถิ่น",
+    "กระทรวงสาธารณสุขเล็งเห็นว่าการปฏิรูปกระบวนการบริหารและ การเปลี่ยนแปลงสู่ระบบดิจิทัล เป็นภารกิจสำคัญในการสร้างสรรค์นวัตกรรมวิธีการบริหารจัดการภาครัฐสำหรับอุตสาหกรรมยาและเครื่องสำอาง ควบคู่ไปกับการอำนวยความสะดวกในการผลิตและการดำเนินธุรกิจ พร้อมทั้งรับประกันคุณภาพ ความปลอดภัย และประสิทธิภาพของยาและเครื่องสำอางที่ใช้ในการดูแลสุขภาพของประชาชน ดังนั้น กระทรวงสาธารณสุขจะทำการทบทวน ลด และทำให้กระบวนการบริหารง่ายขึ้นอย่างต่อเนื่อง ปรับโครงสร้างกระบวนการไปสู่ระบบอิเล็กทรอนิกส์ และใช้ข้อมูลมาทดแทนเอกสารต่างๆ ตลอดปี 2025-2026",
+    "ควบคู่ไปกับการกระจายอำนาจอย่างเข้มแข็งไปยังหน่วยงานท้องถิ่น กรมบริหารยา ซึ่งเป็นหน่วยงานบริหารจัดการที่รับผิดชอบในการกำกับดูแลและดำเนินการจัดการธุรกิจและการปฏิบัติงานด้านเภสัชกรรม ตลอดจนการจัดการยาและวัตถุดิบทางเภสัชกรรม กำลังดำเนินการจัดทำระบบซอฟต์แวร์ย่อยสำหรับการรายงานและสถิติเกี่ยวกับยาและเครื่องสำอาง (ซึ่งเป็นส่วนประกอบหนึ่งของระบบข้อมูลการรายงานของกระทรวง สาธารณสุข ) ให้แล้วเสร็จ สิ่งนี้จะช่วยให้เกิดความสม่ำเสมอและช่วยให้สามารถประเมินกิจกรรมที่เกี่ยวข้องกับการออกใบอนุญาต ความต้องการใช้ยา และการควบคุมคุณภาพยาได้ทั่วประเทศ โดยสอดคล้องกับการกระจายอำนาจอย่างเข้มแข็งไปยังหน่วยงานท้องถิ่น",
+    "ที่มา: Vietnam.vn, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "After reducing administrative procedures in the pharmaceutical and cosmetics sector by 43.5%, an additional 16 procedures will be decentralized to local authorities after 1 July 2017, with 100% of all cosmetic procedures being overseen by local authorities. A nationwide network of pharmaceutical and cosmetic databases will help make management more efficient.",
+    "124 is the number of administrative procedures in the pharmaceutical and cosmetics sector carried out by the Vietnam Food and Drug Administration (Ministry of Health) before 1 July 2025. Of the 124 procedures, 112 were in the pharmaceutical sector and 12 were in the cosmetics sector.",
+    "By the end of 2026, the pharmaceutical and cosmetics sector will have 70 regulatory procedures (down 43.5%), of which 62 are in the pharmaceutical sector (down 44.6%) and 8 are in the cosmetics sector (down 33.3%).",
+    "The Department of Drug Administration announced that after July 1, 2017, it will continue to decentralize administrative processes for 16 matters to local authorities. At that time, central authorities will be responsible for 32 matters and local authorities will be responsible for 30 matters, representing a decentralization rate of nearly 50%.",
+    "In the cosmetics industry There are two operational steps that are carried out at the central level and six that are decentralized to local authorities. In the future, when the Royal Decree on Cosmetics Management is issued. The remaining two operational steps will be further decentralized to local authorities. Therefore, in the cosmetics sector 100% of the administrative procedures will be the responsibility of the local authority.",
+    "The Ministry of Public Health sees that reforming the administrative process and digital transformation It is an important mission to create innovative public management methods for the pharmaceutical and cosmetic industries. along with facilitating production and business operations. As well as ensuring the quality, safety, and efficiency of medicines and cosmetics used in public health care, the Ministry of Public Health will continually review, reduce, and simplify the administrative process. Restructuring the process to an electronic system and use data to replace various documents throughout 2025-2026",
+    "Along with strong decentralization to local authorities, the Department of Drug Administration is the administrative agency responsible for overseeing and managing pharmaceutical business and operations. as well as the management of drugs and pharmaceutical raw materials. A software subsystem for reporting and statistics on medicines and cosmetics is in progress. (which is a component of the Ministry of Public Health's reporting information system) will be completed. This will help provide consistency and allow for the assessment of licensing-related activities. Demand for medicine and drug quality control throughout the country This is consistent with strong decentralization to local authorities.",
+    "Source: Vietnam.vn, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "head_lang": "th",
+   "tr": "mt",
+   "src_lang": "th"
+  },
+  {
+   "id": "high-resolution-metagenomic-profiling-identifies-microbial-determinants-of",
+   "kind": "paper",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "Cell Host Microbe (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43258548/",
+   "title": "การทำโปรไฟล์ metagenomic ที่มีความละเอียดสูงระบุปัจจัยกำหนดจุลินทรีย์ของความหลากหลายของโรคลำไส้อักเสบ",
+   "title_en": "High-resolution metagenomic profiling identifies microbial determinants of inflammatory bowel disease heterogeneity",
+   "key": "ยากดภูมิคุ้มกันและการผ่าตัดแบบทั่วไปมีความสัมพันธ์กับภาวะ dysbiosis ที่แย่ลง IBD ในขณะที่สารชีววิทยามีความสัมพันธ์กับการฟื้นฟูส่วนที่หายไปบางส่วน",
+   "key_en": "Conventional immunosuppressants and surgery were associated with worsened IBD dysbiosis, while biologics correlated with partial recovery of depleted commensals.",
+   "tags": [
+    "research",
+    "probio",
+    "autoimmune"
+   ],
+   "points": [
+    "ไมโครไบโอมในลำไส้ของมนุษย์มีส่วนทำให้เกิดอาการและการลุกลามของโรคลำไส้อักเสบ (IBD) รวมถึงโรคโครห์นและลำไส้ใหญ่อักเสบแบบเป็นแผล",
+    "เงื่อนไขเหล่านี้มีความแตกต่างกันในการนำเสนอทางคลินิก ทำให้ความพยายามในการกำหนดความสัมพันธ์ของไมโครไบโอมและโรคมีความสอดคล้องกัน",
+    "ด้วยการใช้ประโยชน์จากกลุ่มหน้าตัดขวางด้วยตัวอย่าง metagenomic ของปืนลูกซองและข้อมูลเมตาทางคลินิก เราดำเนินการวิเคราะห์ความสัมพันธ์ของไมโครไบโอม-ฟีโนไทป์อย่างละเอียดใน IBD",
+    "เราพบลายเซ็นของจุลินทรีย์ที่ใช้ร่วมกันและเฉพาะโรคหรือกิจกรรม รวมถึงสัญญาณ triphasic ที่ไม่ใช่แบบโมโนโทนิกสำหรับแท็กซ่าของแบคทีเรียบางชนิด",
+    "ยากดภูมิคุ้มกันและการผ่าตัดแบบทั่วไปมีความสัมพันธ์กับภาวะ dysbiosis ที่แย่ลง IBD ในขณะที่สารชีววิทยามีความสัมพันธ์กับการฟื้นฟูส่วนที่หายไปบางส่วน",
+    "ความแปรผันของระดับความเครียดที่เกี่ยวข้องกับ IBD ดูเหมือนจะได้รับแรงผลักดันจากความหลากหลายของเนื้อหายีนเป็นหลัก โดยมีรูปแบบระดับความเครียดที่แตกต่างกันสำหรับ IBD เมื่อเทียบกับแฟลร์ และการเปลี่ยนแปลงที่โดดเด่นใน Faecalibacterium prausnitzii ข้ามชนิดย่อยของโรค",
+    "ดังนั้นรูปแบบของไมโครไบโอมระดับความเครียดจึงขนานกัน IBD ความหลากหลาย ซึ่งเสนอช่องทางสำหรับการแทรกแซงและการวินิจฉัยที่ปรับให้เหมาะสม",
+    "ที่มา: Cell Host Microbe (PubMed), 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The human gut microbiome contributes to the onset and progression of inflammatory bowel disease (IBD), including Crohn's disease and ulcerative colitis.",
+    "These conditions are heterogeneous across clinical presentations, complicating efforts to define consistent microbiome-disease associations.",
+    "Leveraging a cross-sectional cohort with shotgun metagenomic samples and clinical metadata, we perform a fine-grained dissection of microbiome-phenotype relationships in IBD.",
+    "We found shared and disease- or activity-specific microbial signatures, including a non-monotonic triphasic signal for some bacterial taxa.",
+    "Conventional immunosuppressants and surgery were associated with worsened IBD dysbiosis, while biologics correlated with partial recovery of depleted commensals.",
+    "IBD-associated strain-level variations appeared to be mainly driven by gene-content diversity, with distinct strain-level patterns for IBD versus flares, and notable changes in Faecalibacterium prausnitzii across disease subtypes.",
+    "Thus, strain-level microbiome patterns parallel IBD heterogeneity, offering avenues for tailored interventions and diagnostics.",
+    "Source: Cell Host Microbe (PubMed), 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt",
+   "story_try": 1
+  },
+  {
+   "id": "seres-caps-2026-with-search-for-a-new",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
+   "title": "เฉลิมฉลองปี 2026 ด้วยการค้นหาบ้านใหม่สำหรับการบำบัดทางชีวภาพที่มีชีวิต",
+   "title_en": "Seres caps 2026 with search for a new home for live biotherapeutics",
+   "key": "การเดินทาง 15 ปีของ Seres Therapeutics ในการเปลี่ยนอุจจาระให้เป็นการบำบัด โดยเริ่มต้นในห้องทดลองของ Flagship Pioneering อาจถึงบทสรุปแล้ว",
+   "key_en": "Seres Therapeutics' 15-year journey of transforming poop into treatments, beginning in the labs of Flagship Pioneering, could be reaching its conclusion.",
+   "tags": [
+    "probio",
+    "lifesci"
+   ],
+   "points": [
+    "การเดินทาง 15 ปีของ Seres Therapeutics ในการเปลี่ยนอุจจาระให้เป็นการบำบัด โดยเริ่มต้นในห้องทดลองของ Flagship Pioneering อาจถึงบทสรุปแล้ว",
+    "เทคโนโลยีชีวภาพจากเคมบริดจ์ รัฐแมสซาชูเซตส์ กล่าวในวันสุดท้ายของ ...",
+    "ที่มา: Endpoints News, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Seres Therapeutics' 15-year journey of transforming poop into treatments, beginning in the labs of Flagship Pioneering, could be reaching its conclusion.",
+    "The Cambridge, MA-based biotech said on the penultimate day of ...",
+    "Source: Endpoints News, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "exosomes-as-programmable-immuno-nanoplatforms-for-cancer-vaccines",
+   "kind": "paper",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "J Immunother Cancer (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43258941/",
+   "title": "Exosomes เป็นแพลตฟอร์มอิมมูโนนาโนที่ตั้งโปรแกรมได้สำหรับวัคซีนมะเร็ง: การเชื่อมความซับซ้อนทางชีวภาพและการแปลทางคลินิก",
+   "title_en": "Exosomes as programmable immuno-nanoplatforms for cancer vaccines: bridging biological complexity and clinical translation",
+   "key": "วัคซีนป้องกันมะเร็งจะต้องส่งสารจำเพาะของแอนติเจน การกระตุ้นภูมิคุ้มกัน และการนำส่งที่มีประสิทธิภาพไปพร้อม ๆ กัน",
+   "key_en": "Therapeutic cancer vaccines must deliver antigen specificity, immune activation and efficient delivery simultaneously.",
+   "tags": [
+    "dc",
+    "io",
+    "research",
+    "cgt",
+    "vaccine",
+    "biosim",
+    "onc"
+   ],
+   "points": [
+    "วัคซีนป้องกันมะเร็งจะต้องส่งสารจำเพาะของแอนติเจน การกระตุ้นภูมิคุ้มกัน และการนำส่งที่มีประสิทธิภาพไปพร้อม ๆ กัน",
+    "เอ็กโซโซม ซึ่งเป็นถุงนาโนที่ได้มาจากทางชีวภาพขนาด 30-150 นาโนเมตร ได้รับการตรวจสอบเพื่อใช้เป็นฐานของวัคซีนมาเกือบสามทศวรรษแล้ว นับตั้งแต่การสาธิตในปี 2541 ว่าเอ็กโซโซมที่ได้มาจากเซลล์เดนไดรต์ (DEX) สามารถกำจัดเนื้องอกที่ก่อตัวขึ้นของหนูได้",
+    "พวกเขายังคงเป็นที่สนใจเพราะพวกเขารวมการนำเสนอแอนติเจนที่ซับซ้อนทางจุลพยาธิวิทยาที่สำคัญ (MHC) การขนส่งสินค้าแบบเลือกสรรและการส่งสัญญาณแบบปรับภูมิคุ้มกันในถุงเดียว",
+    "เราติดตามสาขานี้ตั้งแต่การศึกษาก่อตั้ง จนถึงการทดลองทางคลินิกรุ่นแรก ไปจนถึงรุ่นปัจจุบันของถุงที่ได้รับการออกแบบทางวิศวกรรม โดยให้ความสนใจเป็นพิเศษต่อความก้าวหน้าที่รายงานระหว่างปี 2023 ถึง 2025",
+    "เราประเมิน DEX เอ็กโซโซมที่ได้มาจากเนื้องอก และนาโนเวซิเคิลลูกผสมที่ได้รับการออกแบบทางวิศวกรรม โดยถามแต่ละเทคโนโลยีว่าเอ็กโซโซมนั้นมีความจำเป็นเชิงกลไกหรือเป็นหนึ่งในพาหะที่เปลี่ยนแทนกันได้หลายตัว และการค้นพบนั้นได้รับการทำซ้ำอย่างอิสระหรืออยู่ในรายงานฉบับเดียวหรือไม่",
+    "อุปสรรคหลักมีทั้งทางภูมิคุ้มกันและทางอุตสาหกรรม: เอ็กโซโซมที่ได้มาจากเนื้องอกมีศักยภาพ เป็นตัวขับเคลื่อนการกดภูมิคุ้มกันเฉพาะผู้ป่วย และมาตรการรับมือที่นำเสนอยังคงไม่ได้รับการยืนยันในมนุษย์",
+    "เรายืนยันว่าการฉีดวัคซีนเอ็กโซโซมมีความเป็นไปได้มากที่สุดสำหรับโรคตกค้างหรือโรคระยะเริ่มแรกน้อยที่สุด และความคืบหน้านั้นขึ้นอยู่กับการตรวจสอบความถูกต้องครั้งแรกของเอ็กโซโซมในฐานะตัวชี้วัดทางชีวภาพของการมีอยู่ของโรค การลุกลาม และการกำเริบของโรค",
+    "ที่มา: J Immunother Cancer (PubMed), 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Therapeutic cancer vaccines must deliver antigen specificity, immune activation and efficient delivery simultaneously.",
+    "Exosomes, biologically derived nanovesicles of 30-150 nm, have been investigated as vaccine platforms for close to three decades, since the demonstration in 1998 that dendritic cell-derived exosomes (DEX) could eradicate established murine tumors.",
+    "They remain of interest because they combine major histocompatibility complex (MHC)-mediated antigen presentation, selective cargo transport and immune-modulatory signaling in a single vesicle.",
+    "We trace the field from its founding studies, through the first generation of clinical trials, to the current generation of engineered vesicles, with particular attention to advances reported between 2023 and 2025.",
+    "We evaluate DEX, tumor-derived exosomes and engineered hybrid nanovesicles, asking of each technology whether the exosome is mechanistically essential or is one of several interchangeable carriers, and whether the finding has been independently reproduced or rests on a single report.",
+    "The principal obstacles are immunological as well as industrial: tumor-derived exosomes are potent, patient-specific drivers of immune suppression, and the proposed countermeasures remain unvalidated in humans.",
+    "We argue that exosome vaccination is most plausible in minimal residual or early disease, and that progress depends on first validating exosomes as biomarkers of disease presence, progression and relapse.",
+    "Source: J Immunother Cancer (PubMed), 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt",
+   "story_try": 1
+  },
+  {
+   "id": "r-pharm-and-generium-receives-approval-for-production",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "The Pharma Letter",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdks3OE1USmZBeC12UFdWV2p3a0pGM082aEIxOWhDaVhUOE9ia0ZUbDdYZ19BWEYzam91OXhaZ0dlZFcySGVJRzdNZVhVUzhrNE92UzFIU1FfcE15UkJ5TXhFNUdEVU9hWGhaYWUwUVNISVhnOVQ1MU9QTWhMUmtfYVZqU2FvMzU4TnBRYkJoeXprblU1U05VZXdid2dNNmEyR3JWajhiT0g4bXk1RktGa3hMZlNPN0ZzWVZUTVUtQ0UyckF1MGdHZU1oS1JQdVU?oc=5",
+   "title": "R-Pharm และ Generium ได้รับการอนุมัติให้ผลิตยาที่มี ocrelizumab",
+   "title_en": "R-Pharm and Generium receives approval for production of drugs containing ocrelizumab",
+   "key": "R-Pharm และ Generium ได้รับการอนุมัติให้ผลิตยาที่มี ocrelizumab",
+   "key_en": "R-Pharm and Generium receives approval for production of drugs containing ocrelizumab",
+   "tags": [
+    "biosim",
+    "mab",
+    "reg"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: The Pharma Letter, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: The Pharma Letter, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "korean-biotech-cgbio-wins-malaysia-approval-for-facetem",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "더파마뉴스",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12YzhBUTQ4cFhYdjktcUsyT21ROFZsWG10Ym1wcGtacDgwNGdZQlRDd2JveVRZaHN4bUxqSTRZUS1tcHdINDhGNmZFU2c2alZvYl95Mm1ZbnNZZUdGNFJoNWN4TGRwbl9XU0UwQ1AyVl9IMnh4Mkc4?oc=5",
+   "title": "CGBio เทคโนโลยีชีวภาพของเกาหลีชนะการอนุมัติจากมาเลเซียสำหรับ FACETEM",
+   "title_en": "Korean biotech CGBio wins Malaysia approval for FACETEM",
+   "key": "CGBio เทคโนโลยีชีวภาพของเกาหลีชนะการอนุมัติจากมาเลเซียสำหรับ FACETEM",
+   "key_en": "Korean biotech CGBio wins Malaysia approval for FACETEM",
+   "tags": [
+    "biosim",
+    "reg",
+    "asia"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: 더파마뉴스, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: 더파마뉴스, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "samsung-biologics-concludes-strike-saga-as-cdmo-reaches",
+   "kind": "mfg",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "Fierce Pharma",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTdCSUV5NnRfRHhFRWt3Nzh4RFAtQlFnOXlza2JUanBUTDdRdzN2MUZIYlROVzJZN3g4NG9FbFR6ak9WZnM5ZGMxbGtKU19tZ3FvbjNEUS1zc3l5SE92U2pwS2VwQXg0TkVvclhKMEVvbC1hNXRfUTRSbTVKUzNrclNmS3dyR2dacTRpSkE4WDJJR19SSGZGVldNeE5qZlV3NXRyQ0E1NTZPTi15ejdST3huQnh4YVQ0?oc=5",
+   "title": "Samsung Biologics ปิดตำนานการนัดหยุดงานเมื่อ CDMO บรรลุข้อตกลงกับสหภาพแรงงานเกาหลี",
+   "title_en": "Samsung Biologics concludes strike saga as CDMO reaches agreement with Korean labor union",
+   "key": "Samsung Biologics ปิดตำนานการนัดหยุดงานเมื่อ CDMO บรรลุข้อตกลงกับสหภาพแรงงานเกาหลี",
+   "key_en": "Samsung Biologics concludes strike saga as CDMO reaches agreement with Korean labor union",
+   "tags": [
+    "asia",
+    "mfg"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Fierce Pharma, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Fierce Pharma, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "china-s-biotech-licensing-deals-top-220-reaching",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NSHNKa0FTb2Y4MXNLMHZma1B0MFl0U3ltUmo5UHlQcUU3NDRFM181dzJxZldsWElremJCMEVzZXY3SU40Q1ZoZ3dmZFhabjVnSHdRNkRkWHVZekNWZ2RlOFR3?oc=5",
+   "title": "ข้อตกลงใบอนุญาตเทคโนโลยีชีวภาพของจีนติดอันดับ 220 ซึ่งมีมูลค่าสูงเป็นประวัติการณ์",
+   "title_en": "China's Biotech Licensing Deals Top 220, Reaching Record High Value",
+   "key": "ข้อตกลงใบอนุญาตเทคโนโลยีชีวภาพของจีนติดอันดับ 220 ซึ่งมีมูลค่าสูงเป็นประวัติการณ์",
+   "key_en": "China's Biotech Licensing Deals Top 220, Reaching Record High Value",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "ด้วยการชำระเงินล่วงหน้าที่เกินกว่า 12 พันล้านดอลลาร์ บริษัทยาข้ามชาติไม่เพียงแต่จัดหาสารที่เข้าข่ายเป็นรายบุคคลจากบริษัทจีนเท่านั้น แต่ยังรวมถึงโครงการวิจัยและแพลตฟอร์มการพัฒนายาหลายโครงการอีกด้วย",
+    "จากข้อมูลจากผู้ให้บริการข้อมูลยาของจีน DXY Novent สัญญาส่งออกเทคโนโลยีในต่างประเทศโดยบริษัทชีวภาพและเภสัชกรรมของจีนได้สูงถึง 220 สัญญาในปีนี้",
+    "ขนาดสัญญาที่เป็นไปได้ทั้งหมดมีมูลค่าเกิน 190 พันล้านดอลลาร์ โดยมีการชำระเงินล่วงหน้าเกินกว่า 12 พันล้านดอลลาร์",
+    "ศูนย์วิจัยเศรษฐกิจชีวภาพขององค์กรอุตสาหกรรมเทคโนโลยีชีวภาพเกาหลีนำเสนอแนวโน้มนี้ในการบรรยายสรุปประเด็นที่อ้างอิงรายงานจากหนังสือพิมพ์ภาษาอังกฤษของรัฐจีน",
+    "เนื่องจากมูลค่าสัญญาทั้งหมดอาจรวมถึงเหตุการณ์สำคัญที่ต้องชำระระหว่างขั้นตอนการพัฒนาและการขาย ตลอดจนค่าลิขสิทธิ์ในอนาคต การจ่ายเงินล่วงหน้าจึงแตกต่างจากรายได้ที่เกิดขึ้นจริง",
+    "ข้อตกลงที่สำคัญที่สุดในปีนี้คือความร่วมมือระหว่าง UK AstraZeneca และ CSPC Pharmaceutical Group ของจีน",
+    "ด้วยมูลค่าที่เป็นไปได้สูงสุดที่ 18.5 พันล้านดอลลาร์ ข้อตกลงดังกล่าวประกอบด้วยโครงการ 8 โครงการสำหรับการพัฒนาโรคอ้วนและการรักษาโรคเบาหวานประเภท 2",
+    "ที่มา: 재경일보, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "With upfront payments also surpassing $12 billion, multinational pharmaceutical companies are securing not only individual candidate substances from Chinese firms but also multiple research projects and drug development platforms.",
+    "According to data from Chinese pharmaceutical data provider DXY Novent, overseas technology export contracts by Chinese bio and pharmaceutical companies have topped 220 this year.",
+    "The total potential contract scale has exceeded $190 billion, with upfront payments surpassing $12 billion.",
+    "The Korea Biotechnology Industry Organization's Bioeconomy Research Center introduced this trend in an issue briefing that cited reports from a Chinese state-run English-language newspaper.",
+    "Since the total contract value can include milestones to be paid during development and sales phases as well as future royalties, upfront payments are distinguished from actual realized revenue.",
+    "The most significant deal this year is the collaboration between the UK's AstraZeneca and China's CSPC Pharmaceutical Group.",
+    "With a maximum potential value of $18.5 billion, the agreement includes eight programs for the development of obesity and type 2 diabetes treatments.",
+    "Source: 재경일보, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "alembic-pharma-hits-251-usfda-approvals-new-osteoporosis",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "Free Press Journal",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUm5uWGhaZVdpTmkxZXZFaTVva2YyeFYxRlNzeks4NENOd29ZTXI3T2EtVno5dkNrUktlbjNSTUZqWUJwOHZWQi1KSmhrM2JlUW1teG90VVFmX3VuMzg0RG9sbTF1SmlpdHcycE5xeHQ2QkJMV3hiN1N1UkpVa2VVTWVzTWpOWTFrdTlZOHo4RUVESmVlSklpektiVDM1X3ZCMmdoUFIwblQ2WnE2UmNTTnphWWpyQ09CQ3RLbGREMkMtRHBBeGNreGRPRTdqb21Hb2fSAdcBQVVfeXFMTzlnOV9iQUN1QmxPaDRZeC1zVEtncjc1MmxreHE0cU9ZVkJyM25UQ1hWLXZTUy1tQzJGMlVhaTJ1MjVmenk0dWxtWVhpWW5obEVkUUZSRkVyYjNNYWVGNlRtNE9Zd3RJNWFWQ1lqSDJOeWVqLXNkM3BJVWRzejVyVlNKVVRZalE2QVd2WWNPTUc5WlNZOUdsVGtvYVhoRXpmR1RkZGM3OHpSakF5MUVmQ0RPWmktaUlvemZFZ0p3MVBBb1poY0dsSmhrQk0wMTVGOFZkd0VzVWM?oc=5",
+   "title": "Alembic Pharma ได้รับการอนุมัติ 251 USFDA ยารักษาโรคกระดูกพรุนชนิดใหม่เปิดประตูสู่ตลาดมูลค่า 487 ล้านดอลลาร์",
+   "title_en": "Alembic Pharma Hits 251 USFDA Approvals, New Osteoporosis Drug Opens Doors To $487 Million Market",
+   "key": "Alembic Pharma ได้รับการอนุมัติ 251 USFDA ยารักษาโรคกระดูกพรุนชนิดใหม่เปิดประตูสู่ตลาดมูลค่า 487 ล้านดอลลาร์",
+   "key_en": "Alembic Pharma Hits 251 USFDA Approvals, New Osteoporosis Drug Opens Doors To $487 Million Market",
+   "tags": [
+    "biosim",
+    "reg"
+   ],
+   "points": [
+    "มุมไบ: Alembic Pharmaceuticals ได้รับการอนุมัติขั้นสุดท้ายจาก US สำนักงานคณะกรรมการอาหารและยา (USFDA) สำหรับ Teriparatide Injection ซึ่งจะช่วยเสริมความแข็งแกร่งให้กับกลุ่มผลิตภัณฑ์ยาของบริษัทในสหรัฐอเมริกา",
+    "บริษัทประกาศการพัฒนาด้านกฎระเบียบเมื่อวันที่ 31 ธันวาคม 2569",
+    "ยาที่ได้รับการอนุมัติใช้ในการรักษาโรคกระดูกพรุน ซึ่งเป็นภาวะทางการแพทย์ที่ทำให้กระดูกอ่อนแอและเพิ่มความเสี่ยงต่อกระดูกหัก",
+    "บริษัทยาได้รับการอนุมัติขั้นสุดท้ายสำหรับการใช้ตัวยาใหม่แบบย่อ (ANDA) สำหรับการฉีด Teriparatide USP 560 ไมโครกรัมต่อ 2.24 มล. ซึ่งมีจำหน่ายในปากกาที่เติมไว้ล่วงหน้าสำหรับผู้ป่วยรายเดียว",
+    "การรับรองด้านกฎระเบียบทำให้ Alembic Pharmaceuticals สามารถทำการตลาดสูตรยาสามัญที่ได้รับอนุมัติในตลาดยา US ได้",
+    "การฉีดที่ได้รับการอนุมัตินั้นเทียบเท่ากับการรักษาของ Forteo Injection ซึ่งเป็นยาที่อยู่ในรายการอ้างอิงซึ่งพัฒนาโดย Eli Lilly และบริษัท",
+    "ตามข้อมูล IQVIA ที่อ้างโดย Alembic Pharmaceuticals Teriparatide Injection บันทึกขนาดตลาดโดยประมาณที่ 487 ล้านดอลลาร์ในช่วง 12 เดือนสิ้นสุดเดือนกันยายน 2026",
+    "ที่มา: Free Press Journal, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Mumbai: Alembic Pharmaceuticals has received final approval from the US Food and Drug Administration (USFDA) for its Teriparatide Injection, strengthening its pharmaceutical product portfolio in the United States.",
+    "The company announced the regulatory development on December 31, 2026.",
+    "The approved drug is used in the treatment of osteoporosis, a medical condition that weakens bones and increases the risk of fractures.",
+    "The pharmaceutical company received final approval for its Abbreviated New Drug Application (ANDA) for Teriparatide Injection USP, 560 mcg per 2.24 mL, available in single-patient-use prefilled pens.",
+    "The regulatory clearance enables Alembic Pharmaceuticals to market its approved generic formulation in the US pharmaceutical market.",
+    "The approved injection is therapeutically equivalent to Forteo Injection, a reference-listed drug developed by Eli Lilly and Company.",
+    "According to IQVIA data cited by Alembic Pharmaceuticals, Teriparatide Injection recorded an estimated market size of $487 million during the twelve months ended September 2026.",
+    "Source: Free Press Journal, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "dermatology-s-coming-patent-expirations-may-not-guarantee",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGN0SEhGemtvWTFkQW1uSWFZV1A2N0Ffcm95WTRFYnYxek0xOGgxcC1EaUVadGM5b2sxNkhJR0lDWWNaT1ByNk5Wc3pzY1k3SlZHVXFIXzF0ZHB5Z0lpSmJ6SzAwVzJqSWNTTTZzNng0TjNQRWVob1BLLUxHNENrdEFiTDJPWUg0bHNHQWI4SF9QQzJsUEx5Q1RzQl9naHc?oc=5",
+   "title": "การหมดอายุของสิทธิบัตรด้านผิวหนังที่กำลังจะมาถึงอาจไม่รับประกันต้นทุนยาที่ลดลง",
+   "title_en": "Dermatology’s Coming Patent Expirations May Not Guarantee Lower Drug Costs",
+   "key": "การหมดอายุของสิทธิบัตรด้านผิวหนังที่กำลังจะมาถึงอาจไม่รับประกันต้นทุนยาที่ลดลง",
+   "key_en": "Dermatology’s Coming Patent Expirations May Not Guarantee Lower Drug Costs",
+   "tags": [
+    "biosim",
+    "patent"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Bioengineer.org, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Bioengineer.org, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "celltrion-wins-korean-nod-for-autoinjector-version-of",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "Korea Biomedical Review",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qUElGVkw5VFhCdl80VDZxOWlBYmVpZmJPZmlwTkxvd1pPbUVobXQzRWM5el9fQlNDTmhqUUdVX29nbzluU3RXdWFKS3BRN2ZsWjVvSW5YUUNwM1NfNWJuc3lZT09MM2xUcEtjNURR0gFyQVVfeXFMT0tNZ1FpYTFvLVVRTUoyR0hKRXRLVDB6WngxQTNMQndfOVBmOTFNdkU5UzJmZnQwU1EyV3dOT2Ntc2x1UEhZMXQ4TTNCdHUyTmxjeTg1RnJqWlpycFJvMk01d1M3bXVvc0pmMUhxUDEtOFFn?oc=5",
+   "title": "Celltrion ได้รับการยกย่องจากเกาหลีสำหรับเวอร์ชันหัวฉีดอัตโนมัติของ Stelara biosimilar ของ J&J",
+   "title_en": "Celltrion wins Korean nod for autoinjector version of J&J's Stelara biosimilar",
+   "key": "Celltrion ได้รับการยกย่องจากเกาหลีสำหรับเวอร์ชันหัวฉีดอัตโนมัติของ Stelara biosimilar ของ J&J",
+   "key_en": "Celltrion wins Korean nod for autoinjector version of J&J's Stelara biosimilar",
+   "tags": [
+    "biosim",
+    "asia"
+   ],
+   "points": [
+    "กระทรวงความปลอดภัยด้านอาหารและยา (MFDS) เคลียร์เครื่องฉีดอัตโนมัติ ustekinumab ขนาด 90 มก. สำหรับโรคสะเก็ดเงินจากคราบจุลินทรีย์ โรคข้ออักเสบสะเก็ดเงิน (PsA) โรคโครห์น (CD) และอาการลำไส้ใหญ่บวมเป็นแผล (UC)",
+    "การอนุมัติยังครอบคลุมถึงโรคสะเก็ดเงินจากคราบพลัคในเด็กในผู้ป่วยอายุ 6 ปีขึ้นไป",
+    "เครื่องฉีดอัตโนมัติได้รับการออกแบบมาเพื่อการจัดการด้วยตนเอง และไม่จำเป็นต้องให้ผู้ป่วยกดลูกสูบ",
+    "Steqeyma ได้รับการอนุมัติในเกาหลีแล้วว่าเป็นยาฉีดเข้าเส้นเลือดดำขนาด 130 มก. (IV) และเป็นเข็มฉีดยาที่บรรจุไว้ล่วงหน้าขนาด 45 มก. และ 90 มก. (PFS) สำหรับการฉีดเข้าใต้ผิวหนัง (SC)",
+    "ยุโรปอนุมัติระบบหัวฉีดอัตโนมัติในเดือนธันวาคม พ.ศ. 2568 ตามมาด้วยแคนาดาในเดือนมีนาคม",
+    "ทั้งเวอร์ชันเคลียร์ 45 มก. และ 90 มก.",
+    "Celltrion วางแผนที่จะขออนุมัติในประเทศอื่นๆ เพิ่มเติม",
+    "ที่มา: Korea Biomedical Review, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The Ministry of Food and Drug Safety (MFDS) cleared the 90 mg ustekinumab autoinjector for plaque psoriasis, psoriatic arthritis (PsA), Crohn's disease (CD) and ulcerative colitis (UC).",
+    "The approval also covers pediatric plaque psoriasis in patients 6 years and older.",
+    "The autoinjector is designed for self-administration and does not require patients to press a plunger.",
+    "Steqeyma was already approved in Korea as a 130 mg intravenous (IV) formulation and as 45 mg and 90 mg prefilled syringes (PFS) for subcutaneous (SC) injection.",
+    "Europe approved the autoinjector in December 2025, followed by Canada in March.",
+    "Both cleared 45 mg and 90 mg versions.",
+    "Celltrion plans to seek approvals in more countries.",
+    "Source: Korea Biomedical Review, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2026-12-31",
+   "tv": 2,
+   "tr": "mt"
+  },
   {
    "id": "nanjing-leads-biolabs-wins-nmpa-ind-acceptance-for",
    "kind": "news",
@@ -815,7 +1392,6 @@
     "ในการประชุมด้านเภสัชกรรมและเครื่องสำอางประจำปี 2026 ที่จัดโดยกระทรวงสาธารณสุขเมื่อเร็วๆ นี้ กรมบริหารยาได้ระบุว่า เพื่อลดขั้นตอนและเพิ่มประสิทธิภาพในการบริหารจัดการภาคเภสัชกรรมและเครื่องสำอาง กระทรวงสาธารณสุขได้เร่งดำเนินการปฏิรูปการบริหารและ เปลี่ยนผ่านสู่ระบบดิจิทัล ส่งผลให้จำนวนขั้นตอนการบริหารในภาคเภสัชกรรมและเครื่องสำอางได้รับการทบทวนและลดจาก 124 ขั้นตอน เหลือ 70 ขั้นตอน คิดเป็นลดลง 43.5% นอกจากนี้ ยังได้เสริมสร้างการกระจายอำนาจและการมอบอำนาจให้แก่ท้องถิ่น เพื่อลดขั้นตอน ประหยัดเวลา และค่าใช้จ่ายสำหรับธุรกิจต่างๆ",
     "จากรายงานระบุว่า ในด้านการเปลี่ยนแปลงทางดิจิทัล มีการให้บริการสาธารณะออนไลน์ 47 รายการ ระบบฐานข้อมูลยาแห่งชาติเชื่อมต่อกับสถานประกอบการค้าปลีกยามากกว่า 43,000 แห่ง และสถานประกอบการค้าส่งยา 2,212 แห่ง บันทึกข้อมูลการแลกเปลี่ยนมากกว่า 1.6 ล้านรายการ การตรวจสอบและติดตามคุณภาพยายังคงดำเนินการอย่างกว้างขวาง ระบบการทดสอบของรัฐได้เก็บตัวอย่างยามากกว่า 30,000 ตัวอย่างเพื่อทำการทดสอบ โดยมีอัตราความล้มเหลว 0.2% และอัตรายาปลอม 0.02% วัคซีนและผลิตภัณฑ์ชีวภาพทุกชุดได้รับการตรวจสอบก่อนวางจำหน่ายในตลาด และไม่พบชุดใดที่ไม่ได้มาตรฐาน",
     "ในการตรวจสอบและติดตามผลหลังการตรวจสอบ สำนักงานคณะกรรมการอาหารและยาแห่งเวียดนาม ร่วมกับกรม อนามัย จังหวัดและเมืองต่างๆ ได้ปรับเงินสถานประกอบการที่ฝ่าฝืนกฎระเบียบในภาคเภสัชกรรมและเครื่องสำอางไปแล้วหลายพันแห่ง รวมเป็นเงินกว่า 25,000 ล้านดอง และเพิกถอนการขึ้นทะเบียนผลิตภัณฑ์เครื่องสำอางที่ไม่เป็นไปตามข้อกำหนดจำนวน 9,475 รายการ แม้จะประสบความสำเร็จดังกล่าว การบริหารจัดการด้านเภสัชกรรมและเครื่องสำอางยังคงเผชิญกับความท้าทายอยู่บ้าง การกระจายตัวของเภสัชกรที่จบการศึกษาจากมหาวิทยาลัยยังไม่เท่าเทียมกันระหว่างเมืองใหญ่และพื้นที่ภูเขา และศักยภาพในการตรวจวิเคราะห์ในบางพื้นที่ยังคงมีจำกัด",
-    "โดยเฉพาะอย่างยิ่ง สถานการณ์เกี่ยวกับการค้าและการโฆษณาเครื่องสำอางอย่างผิดกฎหมายบนสื่อสังคมออนไลน์และแพลตฟอร์มอีคอมเมิร์ซยังคงมีความซับซ้อน จึงจำเป็นต้องมีการตรวจสอบ กำกับดูแล และติดตามผลอย่างเข้มงวดมากขึ้น นอกจากนี้ ยังมีการปรับปรุงบทบัญญัติทางกฎหมายใหม่ๆ มากมายที่เกี่ยวข้องกับการจัดการยาและวัตถุดิบยาที่ต้องมีการควบคุมเป็นพิเศษ การขึ้นทะเบียนยา การทดสอบความเท่าเทียมทางชีวภาพ หลักปฏิบัติที่ดีในการผลิต (GMP) และการจัดการเครื่องสำอาง",
     "ที่มา: Vietnam.vn, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
@@ -825,7 +1401,6 @@
     "At the 2026 Annual Pharmacy and Cosmetics Conference organized by the Ministry of Public Health recently, the Department of Drug Administration stated that To reduce steps and increase efficiency in the management of the pharmaceutical and cosmetics sectors. The Ministry of Public Health has accelerated the implementation of administrative reforms and Digital transformation As a result, the number of administrative procedures in the pharmaceutical and cosmetics sector has been reviewed and reduced from 124 to 70, representing a decrease of 43.5%. In addition, decentralization and delegation of authority to localities have been strengthened. To reduce steps, save time and costs for various businesses.",
     "From the report it is stated that In the field of digital transformation There are 47 online public services. The National Drug Database System connects more than 43,000 drug retail establishments and 2,212 drug wholesale establishments, recording more than 1.6 million exchange data. Drug quality inspection and monitoring continue to be extensive. The state testing system has collected more than 30,000 drug samples for testing. It has a failure rate of 0.2% and a counterfeit drug rate of 0.02%. Every batch of vaccines and biological products is inspected before being released on the market. and did not find any set that was not up to standard",
     "In checking and following up after inspection Vietnam Food and Drug Administration together with the Department of Health, provinces and cities It has fined thousands of establishments that violate regulations in the pharmaceutical and cosmetics sectors. totaling more than 25 billion dong and revoked the registration of 9,475 non-conforming cosmetic products. Pharmaceutical and cosmetics management still faces some challenges. The distribution of university-educated pharmacists remains uneven between large cities and mountainous areas. and the potential for analysis in some areas is still limited.",
-    "especially The situation regarding the illegal trade and advertising of cosmetics on social media and e-commerce platforms remains complex. Therefore, stricter inspection, supervision and follow-up are required. In addition, new legal provisions are being developed. There are many matters related to the management of medicines and pharmaceutical raw materials that require special control. drug registration Bioequivalence Test Good Manufacturing Practices (GMP) and Cosmetic Handling",
     "Source: Vietnam.vn, 2026-12-30. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
@@ -1185,7 +1760,6 @@
     "เลขาธิการ กล่าวเสริมว่า การดำเนินการดังกล่าวเป็นอีกก้าวสำคัญในการพัฒนา FDA ให้เป็นองค์กรดิจิทัลที่ให้ความสำคัญกับผู้รับบริการ โดยมีวัตถุประสงค์เพื่อลดภาระที่ไม่จำเป็นพร้อมทั้งรักษามาตรฐานการกำกับดูแลคุณภาพและความปลอดภัยของผลิตภัณฑ์สุขภาพ เพื่อสร้างความเชื่อมั่นให้กับประชาชนและอำนวยความสะดวกในการดำเนินธุรกิจผลิตภัณฑ์สุขภาพในประเทศ ประชาชนและผู้ประกอบการสามารถศึกษารายละเอียดคู่มือให้ประชาชนทราบได้ที่เว็บไซต์ FDA www.fda.moph.go.th และระบบศูนย์ข้อมูลสำหรับติดต่อหน่วยงานราชการ www.info.go.th",
     "อย. ยกระดับการให้บริการประชาชนและผู้ประกอบการ ปรับปรุงคู่มือสำหรับประชาชน 393 คู่มือ ครอบคลุมผลิตภัณฑ์สุขภาพทุกกลุ่ม ลดภาระการจัดเตรียมเอกสาร เพิ่มความสะดวกในการยื่นคำขอผ่านระบบอิเล็กทรอนิกส์ พร้อมสร้างความชัดเจนและโปร่งใสในการพิจารณาอนุญาต รองรับพระราชบัญญัติการอำนวยความสะดวกในการพิจารณาอนุญาตและการให้บริการแก่ประชาชน พ.ศ.",
     "2569 ที่จะมีผลบังคับใช้ในวันที่ 4 มกราคม 2570",
-    "นอกจากนี้ อย. ยังลดภาระการยื่นเอกสารที่ภาครัฐสามารถเชื่อมโยงข้อมูลได้ เช่น สำเนาบัตรประจำตัวประชาชน สำเนาทะเบียนบ้าน และหนังสือรับรองนิติบุคคล พร้อมทั้งปรับกระบวนการขออนุญาตโฆษณาผลิตภัณฑ์สุขภาพจากการใช้เอกสารกระดาษสู่ระบบดิจิทัลเพื่ออำนวยความสะดวก ลดระยะเวลาและค่าใช้จ่ายในการติดต่อราชการ และสนับสนุนให้การให้บริการเป็นไปในแนวทางเดียวกันทั่วประเทศ",
     "ที่มา: thailandplus, 30 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
    ],
    "points_en": [
@@ -1194,7 +1768,6 @@
     "The Secretary-General added that Such operations are another important step in developing the FDA into a digital organization that places importance on service recipients. with the aim of reducing unnecessary burdens along with maintaining standards for quality supervision and safety of health products To build confidence among the people and facilitate the business of health products in the country. Citizens and entrepreneurs can study the details of the manual for the public on the FDA website www.fda.moph.go.th. and information center system for contacting government agencies www.info.go.th",
     "FDA raises the level of service to the public and entrepreneurs. Update 393 manuals for the public, covering all groups of health products. Reduce the burden of preparing documents Increase convenience in submitting applications through the electronic system. Ready to create clarity and transparency in granting permission. Supports the Act on Facilitation of Permission Consideration and Provision of Services to the Public, B.E.",
     "2026 that will come into effect on January 4, 2027.",
-    "In addition, the FDA also reduces the burden of submitting documents that the government can link to, such as copies of national ID cards. Copy of house registration and legal entity certificate As well as adjusting the process for requesting permission to advertise health products from using paper documents to a digital system for convenience. Reduce the time and cost of contacting government officials. and support the provision of services in the same way throughout the country.",
     "Source: thailandplus, 2026-12-30. Summary taken from the source's own text; open the original for full details."
    ],
    "auto": true,
@@ -31741,5 +32314,5 @@
    "auto": true
   }
  ],
- "updated_time": "07:00"
+ "updated_time": "16:00"
 }
