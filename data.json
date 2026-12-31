@@ -1,7 +1,552 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "next_update": "2027-01-01",
  "items": [
+  {
+   "id": "junshi-js203-cd20-cd3-fosun-wanbang-china-license",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Junshi Biosciences (GlobeNewswire)",
+   "url": "https://rss.globenewswire.com/news-release/2026/12/31/3428817/0/en/junshi-biosciences-enters-into-license-agreement-for-js203-cd20-cd3-bsab-with-fosun-wanbang.html",
+   "title": "Junshi ให้สิทธิ์ JS203 แอนติบอดี CD20/CD3 ในจีนแก่ Fosun Wanbang",
+   "title_en": "Junshi licenses China rights to CD20/CD3 bispecific JS203 to Fosun Wanbang",
+   "key": "Junshi รับเงินล่วงหน้า 218 ล้านหยวน และอาจได้ milestone เพิ่มสูงสุดราว 1.64 พันล้านหยวน",
+   "key_en": "Junshi gets RMB 218 million upfront and up to about RMB 1.64 billion in later milestones",
+   "tags": [
+    "mab",
+    "modality",
+    "io",
+    "onc",
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "Junshi Biosciences ให้สิทธิ์พัฒนา ขึ้นทะเบียน ผลิต และจำหน่าย JS203 แก่ Fosun Wanbang บริษัทลูกของ Fosun Pharma ประกาศเมื่อ 31 ธ.ค. 2026",
+    "สิทธิ์ครอบคลุมจีนแผ่นดินใหญ่ ฮ่องกง มาเก๊า และไต้หวัน",
+    "เงินล่วงหน้า 218 ล้านหยวน บวก milestone การพัฒนาระยะใกล้ 53 ล้านหยวน และ milestone ด้านการพัฒนา การถ่ายทอดเทคโนโลยีการผลิต และยอดขายสูงสุด 1,637.7 ล้านหยวน",
+    "Junshi จะได้ค่าสิทธิแบบขั้นบันไดเป็นเปอร์เซ็นต์สองหลักของยอดขายสุทธิในจีน และเงินชดเชยค่าใช้จ่ายการทดลองเฟส 3 สูงสุด 25 ล้านหยวน",
+    "JS203 เป็น bispecific antibody ที่จับ CD20 บนเซลล์ B และ CD3 บนเซลล์ T โดยปรับแรงจับ CD3 เพื่อลดความเสี่ยงการหลั่งไซโตไคน์",
+    "ในเฟส 1 ขนาด 30 มก. ผู้ป่วย DLBCL ที่กลับมาเป็นซ้ำหรือดื้อยา 33 คนที่ประเมินผลได้ ตอบสนอง 69.7% และตอบสนองสมบูรณ์ 39.4%",
+    "ในผู้ป่วยมะเร็งต่อมน้ำเหลืองชนิด B-cell 66 คนที่ได้ขนาดนี้ พบ cytokine release syndrome 27.3% และไม่พบพิษต่อระบบประสาทแบบ ICANS",
+    "กำลังทดลองเฟส 3 ร่วมกับเคมีบำบัดใน DLBCL และได้รับอนุญาตให้เริ่มทดลองในโรคไต primary membranous nephropathy แล้ว"
+   ],
+   "points_en": [
+    "Junshi Biosciences licensed development, registration, manufacturing and commercial rights for JS203 to Fosun Wanbang, a Fosun Pharma subsidiary, on Dec 31, 2026.",
+    "The territory is mainland China, Hong Kong, Macao and Taiwan.",
+    "Terms are RMB 218 million upfront, a RMB 53 million near-term development milestone, and up to RMB 1,637.7 million in development, manufacturing-transfer and sales milestones.",
+    "Junshi also gets tiered double-digit royalties on China net sales and up to RMB 25 million to cover Phase 3 costs already incurred.",
+    "JS203 is a bispecific antibody that binds CD20 on B cells and CD3 on T cells, with CD3 affinity tuned to lower cytokine-release risk.",
+    "In Phase 1 at 30 mg, 33 evaluable patients with relapsed or refractory DLBCL had a 69.7% response rate and a 39.4% complete response rate.",
+    "Among 66 B-cell lymphoma patients at that dose, 27.3% had cytokine release syndrome and none had ICANS neurotoxicity.",
+    "A Phase 3 trial with chemotherapy in DLBCL is under way, and a trial application in primary membranous nephropathy has been cleared."
+   ]
+  },
+  {
+   "id": "korea-cdmo-special-act-export-biologics-registration",
+   "kind": "mfg",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Korea Biomedical Review",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34371",
+   "title": "เกาหลีใช้กฎหมาย CDMO ฉบับใหม่ โรงงานที่ผลิตเพื่อส่งออกแค่จดทะเบียน",
+   "title_en": "Korea's new CDMO law lets export-only biologics plants register instead of seeking a licence",
+   "key": "ตั้งแต่ 31 ธ.ค. ผู้รับจ้างผลิตชีววัตถุเพื่อส่งออกเท่านั้นไม่ต้องขอใบอนุญาตผลิตยาแบบเดิม",
+   "key_en": "From Dec 31, contract makers of export-only biologics no longer need a conventional drug manufacturing licence",
+   "tags": [
+    "mfg",
+    "reg",
+    "asia"
+   ],
+   "points": [
+    "กฎหมายพิเศษสนับสนุนผู้รับจ้างพัฒนาและผลิตชีวเภสัชภัณฑ์ (CDMO) ของเกาหลีใต้มีผลเมื่อ 31 ธ.ค. 2026",
+    "บริษัทที่รับผลิตชีววัตถุเพื่อส่งออกเท่านั้นใช้การจดทะเบียนกับหน่วยงานกำกับดูแลแทนใบอนุญาตผลิตแบบเดิมได้",
+    "ผู้ที่จดทะเบียนแบบส่งออกแต่นำยาไปขายในประเทศจะถูกเพิกถอน และจดทะเบียนใหม่ไม่ได้เป็นเวลา 1 ปี",
+    "ระบบประเมินคุณภาพการผลิตที่ใช้เป็นแนวทางภายในมาตั้งแต่ปี 2014 มีกฎหมายรองรับแล้ว ใบรับรองใหม่มีอายุทั่วไป 3 ปี",
+    "กฎหมายช่วยให้นำเข้าวัตถุดิบ เซลล์ตั้งต้น อาหารเลี้ยงเซลล์ และเวกเตอร์ได้เร็วขึ้น และให้คำปรึกษาก่อนสร้างหรือขยายโรงงาน",
+    "Lotte Biologics มีโรงงาน 120,000 ลิตรที่ซงโด วางแผนผลิตเชิงพาณิชย์ในปี 2027 ส่วน Celltrion ลงทุน 1.23 ล้านล้านวอนสร้างอีก 2 โรง รวม 180,000 ลิตร",
+    "ใบรับรองนี้ไม่ยกเว้นการตรวจโรงงานของ FDA สหรัฐฯ ซึ่งมีข้อตกลงยอมรับผลตรวจร่วมกับ EU สวิตเซอร์แลนด์ และสหราชอาณาจักร แต่ไม่มีกับเกาหลี"
+   ],
+   "points_en": [
+    "South Korea's special act supporting biopharmaceutical contract developers and manufacturers (CDMOs) took effect on Dec 31, 2026.",
+    "Companies making biologics under contract solely for export can register with regulators instead of getting a conventional manufacturing licence.",
+    "An export registrant that sells those products at home loses its registration and cannot re-register for one year.",
+    "The quality assessment run under internal guidelines since 2014 now has a legal basis, and new certificates generally last three years.",
+    "It speeds imports of drug substances, cell banks, culture media and vectors, and offers technical advice before plants are built or expanded.",
+    "Lotte Biologics plans commercial output in 2027 at its 120,000-litre Songdo plant, and Celltrion is spending 1.23 trillion won on two more plants totalling 180,000 litres.",
+    "The certificate does not replace US FDA inspections. The FDA has mutual recognition deals with the EU, Switzerland and the UK, but not Korea."
+   ]
+  },
+  {
+   "id": "samsung-biologics-european-contract-201-million",
+   "kind": "mfg",
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Korea Biomedical Review",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34351",
+   "title": "Samsung Biologics ขยายสัญญาผลิตยากับบริษัทยุโรปเป็น 201 ล้านดอลลาร์",
+   "title_en": "Samsung Biologics expands a European manufacturing contract to $201 million",
+   "key": "สัญญาเดิม 68.8 ล้านดอลลาร์เพิ่มเกือบ 3 เท่าเป็น 201.4 ล้านดอลลาร์ และยาวถึงสิ้นปี 2031",
+   "key_en": "A $68.8 million contract nearly triples to $201.4 million and runs through the end of 2031",
+   "tags": [
+    "mfg",
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "Samsung Biologics เพิ่มมูลค่าสัญญากับบริษัทยายุโรปที่ไม่เปิดเผยชื่ออีก 132.6 ล้านดอลลาร์ รวมเป็น 201.4 ล้านดอลลาร์",
+    "สัญญาเดิมที่ทำเมื่อเดือนตุลาคมมีมูลค่า 68.8 ล้านดอลลาร์",
+    "บริษัทจะผลิตยาให้ลูกค้ารายนี้ถึงสิ้นปี 2031 โดยเอกสารไม่ระบุชื่อผลิตภัณฑ์",
+    "เป็นคำสั่งซื้อที่ใหญ่เป็นอันดับ 4 จาก 13 รายการที่เปิดเผยในปี 2026 ซึ่งรวมกันราว 1.8 ล้านล้านวอน (1.3 พันล้านดอลลาร์)",
+    "เฉพาะเดือนธันวาคม สัญญาที่ขยายเพิ่มมีมูลค่า 325.5 พันล้านวอน",
+    "ยุโรปคิดเป็น 57.1% ของรายได้ใน 3 ไตรมาสแรกของปี 2026 และบริษัทเปิดสำนักงานขายที่เนเธอร์แลนด์เมื่อเดือนสิงหาคม",
+    "บริษัทซื้อโรงงานที่ Rockville รัฐแมริแลนด์ของสหรัฐฯ แล้ว และกำลังเสนอซื้อ PolyPeptide Group ของสวิตเซอร์แลนด์เพื่อเข้าสู่ตลาดรับจ้างผลิตเปปไทด์"
+   ],
+   "points_en": [
+    "Samsung Biologics added $132.6 million to its contract with an unnamed European drugmaker, for a total of $201.4 million.",
+    "The original October deal was worth $68.8 million.",
+    "It will make drugs for the client through the end of 2031. The filing does not name the products.",
+    "It is the fourth-largest of 13 orders disclosed in 2026, which total about 1.8 trillion won ($1.3 billion).",
+    "Expanded contracts brought in 325.5 billion won in December alone.",
+    "Europe made up 57.1% of revenue in the first three quarters of 2026, and the company opened a Dutch sales office in August.",
+    "It has bought a US plant in Rockville, Maryland, and is pursuing Switzerland's PolyPeptide Group to enter peptide contract manufacturing."
+   ]
+  },
+  {
+   "id": "silexion-sil204-lapc-first-cohort-dosed",
+   "kind": "trial",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Silexion Therapeutics (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428821/0/en/silexion-therapeutics-announces-successful-completion-of-first-cohort-dosing-in-phase-2-3-clinical-trial-of-sil204-in-locally-advanced-pancreatic-cancer.html",
+   "title": "Silexion ให้ยา SIL204 ครบกลุ่มแรกในการทดลองมะเร็งตับอ่อนเฟส 2/3",
+   "title_en": "Silexion completes first-cohort dosing of KRAS siRNA SIL204 in pancreatic cancer",
+   "key": "ผู้ป่วย 4 คนแรกยังไม่พบพิษที่จำกัดขนาดยา แต่ยังไม่มีข้อมูลประสิทธิผล",
+   "key_en": "No dose-limiting toxicity so far in the first four patients, but no efficacy data yet",
+   "tags": [
+    "onc",
+    "modality"
+   ],
+   "points": [
+    "Silexion Therapeutics ให้ยา SIL204 ครบกลุ่มแรก 4 คนในการทดลองเฟส 2/3 ผู้ป่วยมะเร็งตับอ่อนระยะลุกลามเฉพาะที่ (LAPC)",
+    "SIL204 เป็น siRNA รุ่นที่สองที่มุ่งเป้ามะเร็งที่ขับเคลื่อนด้วย KRAS",
+    "กลุ่มแรกได้ยา 100 มก. ฉีดเข้าก้อนผ่านกล้องอัลตราซาวด์ทุก 3 เดือน บวกฉีดใต้ผิวหนัง 50 มก. ทุกเดือน ร่วมกับเคมีบำบัดมาตรฐาน",
+    "จนถึงขณะนี้ไม่พบพิษที่จำกัดขนาดยา และผู้ป่วยรายแรกผ่านช่วงประเมิน 28 วันแล้ว",
+    "ผู้ป่วยรักษาที่ Tel Aviv Sourasky ในอิสราเอล และโรงพยาบาลมหาวิทยาลัยในมิวนิกและอุล์มของเยอรมนี ซึ่งเป็นผู้ป่วยกลุ่มแรกใน EU",
+    "คณะกรรมการความปลอดภัยจะประชุมปลายเดือนมกราคม 2027 เพื่อพิจารณาเพิ่มยาฉีดใต้ผิวหนังเป็น 200 มก.",
+    "การทดลองวางแผนให้มีผู้ป่วยราว 18 คนในช่วงประเมินความปลอดภัย แล้วสุ่มอีกราว 166 คน เทียบกับเคมีบำบัดอย่างเดียว",
+    "คาดว่าจะมีข้อมูลตัวชี้วัดทางชีวภาพชุดแรกภายในสิ้นไตรมาสแรกปี 2027 และเพิ่มขนาดยาเสร็จในไตรมาส 3"
+   ],
+   "points_en": [
+    "Silexion Therapeutics finished dosing the first cohort of four patients in its Phase 2/3 trial of SIL204 in locally advanced pancreatic cancer (LAPC).",
+    "SIL204 is a second-generation small interfering RNA (siRNA) aimed at KRAS-driven cancers.",
+    "The first cohort gets 100 mg injected into the tumour by endoscopic ultrasound every three months plus 50 mg under the skin monthly, alongside standard chemotherapy.",
+    "No dose-limiting toxicities have been seen to date, and the first patient has passed the 28-day evaluation period.",
+    "Patients were treated at Tel Aviv Sourasky in Israel and at university hospitals in Munich and Ulm, Germany, the trial's first in the EU.",
+    "A safety committee meets in late January 2027 to decide on raising the under-the-skin dose to 200 mg.",
+    "The trial plans about 18 patients in the safety run-in, then about 166 randomised against chemotherapy alone.",
+    "First biomarker data are expected by the end of Q1 2027, with dose escalation finishing in Q3 2027."
+   ]
+  },
+  {
+   "id": "nuvectis-nxp200-braf-ciprocopan-2027-plans",
+   "kind": "trial",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Nuvectis Pharma (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428827/0/en/nuvectis-pharma-highlights-recent-pipeline-progress-and-outlines-2027-development-plans.html",
+   "title": "Nuvectis เตรียมทดลองยา BRAF จากจีนในสหรัฐฯ ครึ่งแรกของปี 2027",
+   "title_en": "Nuvectis plans US trials of a China-sourced BRAF drug in the first half of 2027",
+   "key": "NXP200 ทำให้ก้อนมะเร็งตอบสนอง 47% (8 จาก 17 คน) ในการทดลองเฟส 1b ขนาดเล็กในจีน",
+   "key_en": "NXP200 shrank tumours in 47% (8 of 17) of patients in a small Phase 1b study in China",
+   "tags": [
+    "onc",
+    "asia",
+    "fda"
+   ],
+   "points": [
+    "Nuvectis Pharma สรุปแผนปี 2027 ของยาที่ได้สิทธิ์จาก Haisco ของจีนในปี 2026 ได้แก่ NXP200 และ ciprocopan (NXP100)",
+    "NXP200 เป็นยากิน BRAF inhibitor รุ่นที่สอง คำขอทดลองในสหรัฐฯ มีผลเมื่อเดือนธันวาคม 2026 และจะเริ่มเฟส 1b ในครึ่งแรกของปี 2027",
+    "เฟส 1b ในจีนมีผู้ป่วย 17 คน ตอบสนอง 47% โดยเป็น 62.5% (5/8) ในผู้ไม่เคยได้ BRAF inhibitor และ 33% (3/9) ในผู้เคยได้",
+    "ในเนื้องอกสมองชนิด BRAF V600 ที่กลับมาเป็นซ้ำ 27 คน อัตราตอบสนองอยู่ที่ 40.0% ในชนิดเกรดสูง และ 42.9% ในชนิดเกรดต่ำ",
+    "ciprocopan เป็นยากินวันละครั้งที่ยับยั้ง Factor B จีนอนุมัติสำหรับโรค PNH เมื่อเดือนกรกฎาคม 2026",
+    "ในเฟส 3 ของจีน ฮีโมโกลบินเพิ่ม 5.3 g/dL ที่ 24 สัปดาห์ เทียบกับ 2.4 g/dL ของ eculizumab",
+    "บริษัทวางแผนทดลองเฟส 3 หลายประเทศในผู้ป่วย PNH ที่ยังมีภาวะโลหิตจาง แต่ FDA ยังต้องพิจารณาโปรโตคอล",
+    "คาดว่ามีเงินสดราว 134 ล้านดอลลาร์ ณ สิ้นปี 2026 พอใช้ถึงครึ่งหลังของปี 2029"
+   ],
+   "points_en": [
+    "Nuvectis Pharma set out 2027 plans for two drugs licensed from China's Haisco in 2026: NXP200 and ciprocopan (NXP100).",
+    "NXP200 is a second-generation oral BRAF inhibitor. Its US trial application took effect in December 2026, and a Phase 1b is planned for the first half of 2027.",
+    "In a 17-patient Phase 1b in China, the response rate was 47%: 62.5% (5/8) in patients new to BRAF inhibitors and 33% (3/9) in those treated before.",
+    "Among 27 patients with recurrent BRAF V600 glioma, response rates were 40.0% in high-grade and 42.9% in low-grade disease.",
+    "Ciprocopan is a once-daily oral Factor B inhibitor that China approved for the blood disease PNH in July 2026.",
+    "In its Chinese Phase 3, haemoglobin rose 5.3 g/dL at 24 weeks versus 2.4 g/dL with eculizumab.",
+    "A multinational Phase 3 is planned in PNH patients who remain anaemic, with the protocol still subject to FDA review.",
+    "The company expects about $134 million in cash at the end of 2026, enough to run into the second half of 2029."
+   ]
+  },
+  {
+   "id": "cellectar-phospholipid-drug-conjugate-patents-2026",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Cellectar Biosciences (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428850/29076/en/cellectar-biosciences-announces-expansion-of-global-intellectual-property-portfolio-supporting-proprietary-phospholipid-drug-conjugate-platform.html",
+   "title": "Cellectar ได้สิทธิบัตรเพิ่มหลายประเทศสำหรับยากัมมันตรังสี iopofosine",
+   "title_en": "Cellectar wins more patents for its radiotherapy iopofosine and related conjugates",
+   "key": "สิทธิบัตรใหม่คุ้มครองทั้งตัวสารและวิธีใช้ของยากัมมันตรังสี 3 ตัวในหลายประเทศ รวมถึงญี่ปุ่นและออสเตรเลีย",
+   "key_en": "New patents cover composition and use of three radioconjugates in countries including Japan and Australia",
+   "tags": [
+    "patent",
+    "modality",
+    "onc"
+   ],
+   "points": [
+    "Cellectar Biosciences ประกาศเมื่อ 31 ธ.ค. 2026 ว่าได้รับสิทธิบัตรเพิ่มสำหรับแพลตฟอร์ม phospholipid drug conjugate (PDC)",
+    "สิทธิบัตรกลุ่ม phospholipid ether analogs ได้รับในญี่ปุ่น ยูเรเชีย นิวซีแลนด์ และออสเตรเลีย ครอบคลุมตัวสารและวิธีใช้ของ iopofosine I 131, CLR 125 และ CLR 225",
+    "สิทธิบัตรการแบ่งให้ iopofosine I 131 หลายครั้งได้รับในออสเตรเลียและญี่ปุ่น",
+    "สิทธิบัตร conjugate กับ flavagline ซึ่งเป็นสารพิษต่อเซลล์จากธรรมชาติ ขยายไปยังนิวซีแลนด์ เกาหลี และสหรัฐอาหรับเอมิเรตส์ จากเดิมที่มีในสหรัฐฯ และยุโรป",
+    "iopofosine I 131 อยู่ในการทดลองเฟส 2b ใน Waldenström macroglobulinemia, multiple myeloma และมะเร็งต่อมน้ำเหลืองในระบบประสาทส่วนกลาง",
+    "ยานี้มีสถานะ Breakthrough Therapy ของ FDA และ PRIME ของ EMA",
+    "CLR 125 ใช้ไอโอดีน-125 และอยู่ในเฟส 1b รวมกลุ่มมะเร็งเต้านม triple-negative ส่วน CLR 225 ใช้แอกทิเนียม-225 และพร้อมเข้าเฟส 1"
+   ],
+   "points_en": [
+    "Cellectar Biosciences said on Dec 31, 2026 that it has gained more patents for its phospholipid drug conjugate (PDC) platform.",
+    "Patents on phospholipid ether analogs were granted in Japan, Eurasia, New Zealand and Australia, covering composition and use of iopofosine I 131, CLR 125 and CLR 225.",
+    "A patent on fractionated dosing of iopofosine I 131 was granted in Australia and Japan.",
+    "A patent on conjugates with flavaglines, natural cell-killing molecules, was extended to New Zealand, Korea and the UAE, adding to the US and Europe.",
+    "Iopofosine I 131 is in Phase 2b studies in Waldenström macroglobulinemia, multiple myeloma and central nervous system lymphoma.",
+    "It holds FDA Breakthrough Therapy and EMA PRIME designations.",
+    "CLR 125, which uses iodine-125, is in Phase 1b with a triple-negative breast cancer arm. CLR 225, which uses actinium-225, is ready for Phase 1."
+   ]
+  },
+  {
+   "id": "findcure-series-b-plus-fap-acp3-radiopharmaceuticals",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Fineline Cube",
+   "url": "https://flcube.com/findcure-closes-series-b-of-nearly-rmb-300-million-to-push-fap-and-acp3-radiopharmaceuticals-toward-ind-and-dual-u-s-china-filings",
+   "title": "FindCure ของจีนระดมทุนเกือบ 300 ล้านหยวนพัฒนายากัมมันตรังสีรักษามะเร็ง",
+   "title_en": "China's FindCure raises nearly RMB 300 million for cancer radiopharmaceuticals",
+   "key": "เงินเกือบ 300 ล้านหยวนจะใช้ดันยาที่มุ่งเป้า FAP และ ACP3 สู่การยื่นขอทดลองในจีนและสหรัฐฯ",
+   "key_en": "Nearly RMB 300 million will move FAP and ACP3 drugs toward trial filings in China and the US",
+   "tags": [
+    "modality",
+    "asia",
+    "deal",
+    "onc"
+   ],
+   "points": [
+    "FindCure Biosciences จากเมืองจงซาน ประเทศจีน ปิดรอบระดมทุน Series B+ เกือบ 300 ล้านหยวน เมื่อ 31 ธ.ค. 2026",
+    "บริษัทพัฒนายากัมมันตรังสีแบบ radionuclide-drug conjugate (RDC) บนแพลตฟอร์ม InnoRDC",
+    "ยาหลักมุ่งเป้า FAP และ ACP3 แทนเป้าหมายที่มีการแข่งขันสูงอย่าง PSMA และ SSTR",
+    "บริษัทระบุว่ามีการศึกษาในผู้ป่วยแล้วมากกว่า 100 คน และกำลังเตรียมยื่นขอทดลองในจีนและสหรัฐฯ ควบคู่กัน",
+    "เงินส่วนใหญ่จะใช้ปรับปรุงแพลตฟอร์มและพัฒนาทางคลินิก ที่เหลือใช้กับการผลิตและองค์กร",
+    "ยังไม่เปิดเผยวันยื่นเอกสารหรือรูปแบบการทดลอง และยังไม่มีผลิตภัณฑ์ใดได้รับอนุมัติ"
+   ],
+   "points_en": [
+    "FindCure Biosciences of Zhongshan, China, closed a Series B+ round of nearly RMB 300 million on Dec 31, 2026.",
+    "It develops radionuclide-drug conjugates (RDCs) on its InnoRDC platform.",
+    "Its lead drugs target FAP and ACP3 rather than the crowded PSMA and SSTR targets.",
+    "The company says studies in more than 100 patients are complete, and it is preparing China and US filings in parallel.",
+    "Most of the money goes to platform upgrades and clinical work, with the rest for manufacturing and the organisation.",
+    "Filing dates and trial designs were not disclosed, and none of its products is approved."
+   ]
+  },
+  {
+   "id": "vivacta-gt801-in-vivo-car-t-china-us-trial-clearance",
+   "kind": "trial",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Fineline Cube",
+   "url": "https://flcube.com/vivactas-gt801-becomes-first-mrna-lnp-in-vivo-car-t-to-win-clinical-trial-approvals-in-both-china-and-the-u-s/",
+   "title": "GT801 ซึ่งเป็น in vivo CAR-T แบบ mRNA-LNP ได้ไฟเขียวให้ทดลองทั้งในจีนและสหรัฐฯ",
+   "title_en": "In vivo CAR-T GT801 cleared for trials in both China and the US",
+   "key": "บริษัทระบุว่าเป็น in vivo CAR-T แบบ mRNA-LNP ตัวแรกของโลกที่ได้อนุญาตทดลองทั้งสองประเทศ",
+   "key_en": "The company calls it the world's first mRNA-LNP in vivo CAR-T cleared for trials in both countries",
+   "tags": [
+    "car-t",
+    "cgt",
+    "modality",
+    "asia",
+    "reg",
+    "fda"
+   ],
+   "points": [
+    "Vivacta Biotechnology จากเซี่ยงไฮ้ประกาศเมื่อ 29 ธ.ค. 2026 ว่า FDA สหรัฐฯ และ NMPA จีนอนุญาตให้เริ่มทดลอง GT801 ทางคลินิก",
+    "Vivacta แยกตัวจาก Grit Biotherapeutics เพื่อพัฒนาแพลตฟอร์ม in vivo CAR-T",
+    "GT801 ใช้อนุภาคไขมันนาโน (LNP) ที่ติดแอนติบอดีจับเซลล์ T เพื่อส่ง mRNA ให้เซลล์สร้าง CAR ที่จับ CD19 ภายในร่างกาย",
+    "ในผู้ป่วยโลหิตจางจากภูมิคุ้มกันทำลายเม็ดเลือดแดง (AIHA) ที่ดื้อต่อการรักษากลุ่มเล็ก ทุกคนสร้าง CAR-T ในร่างกายได้และเซลล์ B ในเลือดลดลงมากต่อเนื่อง",
+    "ข้อมูลนี้มาจากผู้ป่วยจำนวนน้อยและยังไม่ยืนยันประโยชน์ทางคลินิก",
+    "การอนุญาตนี้ให้เริ่มทดลองเท่านั้น ไม่ใช่การอนุมัติให้จำหน่าย และยังไม่เปิดเผยรูปแบบการทดลองหรือกำหนดรายงานผล"
+   ],
+   "points_en": [
+    "Shanghai's Vivacta Biotechnology said on Dec 29, 2026 that the US FDA and China's NMPA had cleared clinical trials of GT801.",
+    "Vivacta was spun out of Grit Biotherapeutics to develop its in vivo CAR-T platform.",
+    "GT801 uses lipid nanoparticles (LNPs) coated with T-cell-binding antibodies to deliver mRNA, so T cells make a CD19-targeting CAR inside the body.",
+    "In a small group with refractory autoimmune haemolytic anaemia (AIHA), all patients generated CAR-T cells in the body and had deep, sustained loss of blood B cells.",
+    "These early observations come from few patients and do not establish clinical benefit.",
+    "This is permission to run trials, not marketing approval. Trial designs and readout timing were not disclosed."
+   ]
+  },
+  {
+   "id": "kyverna-miv-cel-stiff-person-bla-priority-review",
+   "kind": "news",
+   "date": "2026-12-15",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Kyverna Therapeutics (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421575/0/en/kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome.html",
+   "title": "FDA รับพิจารณา miv-cel ซึ่งอาจเป็น CAR-T ตัวแรกสำหรับโรคภูมิคุ้มกันทำลายตนเอง",
+   "title_en": "FDA accepts miv-cel, a possible first CAR-T for an autoimmune disease",
+   "key": "FDA ให้ priority review แก่ miv-cel ในโรค stiff person syndrome กำหนดตัดสิน 15 มิ.ย. 2027",
+   "key_en": "The FDA granted priority review for miv-cel in stiff person syndrome, with a decision due June 15, 2027",
+   "tags": [
+    "car-t",
+    "cgt",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "FDA รับคำขออนุมัติ (BLA) ของ miv-cel จาก Kyverna Therapeutics เมื่อ 14 ธ.ค. 2026 พร้อมให้ priority review",
+    "กำหนดวันตัดสิน (PDUFA) คือ 15 มิ.ย. 2027",
+    "miv-cel (KYV-101) เป็น CAR-T จากเซลล์ผู้ป่วยเองที่มุ่งเป้า CD19 และใช้ตัวกระตุ้นร่วม CD28",
+    "ข้อบ่งใช้คือ stiff person syndrome โรคหายากทางระบบประสาทที่ทำให้กล้ามเนื้อแข็งเกร็งและปวด ในสหรัฐฯ มีผู้ได้รับการวินิจฉัยราว 6,000 คน",
+    "การทดลอง KYSA-8 เป็นเฟส 2 แบบแขนเดียวในผู้ป่วย 26 คน ให้ยาครั้งเดียว ตัวชี้วัดหลักคือเวลาเดิน 25 ฟุตที่ 16 สัปดาห์และความปลอดภัย",
+    "ปัจจุบันยังไม่มียาที่ FDA อนุมัติสำหรับโรคนี้ แพทย์ใช้ IVIg, rituximab หรือ plasmapheresis นอกข้อบ่งใช้",
+    "มีผู้ป่วยโรคภูมิคุ้มกันได้รับ miv-cel แล้วมากกว่า 100 คน และกำลังทดลองเพื่อขึ้นทะเบียนใน generalized myasthenia gravis"
+   ],
+   "points_en": [
+    "The FDA accepted Kyverna Therapeutics' marketing application (BLA) for miv-cel on Dec 14, 2026 and granted priority review.",
+    "The decision (PDUFA) date is June 15, 2027.",
+    "Miv-cel (KYV-101) is a CAR-T made from the patient's own cells that targets CD19 and uses CD28 co-stimulation.",
+    "The target disease is stiff person syndrome, a rare neurological disease causing stiffness and painful spasms, with about 6,000 diagnosed US patients.",
+    "KYSA-8 is a single-arm Phase 2 in 26 patients given one dose. The main measures are a timed 25-foot walk at 16 weeks and safety.",
+    "No drug is FDA-approved for the disease. Doctors use IVIg, rituximab or plasmapheresis off-label.",
+    "More than 100 autoimmune patients have received miv-cel, and a registrational trial in generalised myasthenia gravis is under way."
+   ]
+  },
+  {
+   "id": "fortitude-101-bemarituzumab-gastric-lancet-oncology",
+   "kind": "paper",
+   "date": "2027-01-01",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Lancet Oncology (Jan 2027 issue)",
+   "url": "https://doi.org/10.1016/S1470-2045(26)00452-3",
+   "title": "ประโยชน์ของ bemarituzumab ในมะเร็งกระเพาะอาหารลดลงเมื่อติดตามนานขึ้น",
+   "title_en": "Bemarituzumab's survival gain in gastric cancer fades with longer follow-up",
+   "key": "ค่ามัธยฐานการรอดชีวิตต่างกัน 5.4 เดือนในการวิเคราะห์หลัก แต่เหลือ 1.3 เดือนเมื่อติดตามนานขึ้น",
+   "key_en": "The median survival gap shrank from 5.4 months at the primary analysis to 1.3 months with longer follow-up",
+   "tags": [
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "FORTITUDE-101 เป็นการทดลองเฟส 3 แบบสุ่มและปกปิดสองฝ่าย ใน 193 โรงพยาบาล 33 ประเทศ (NCT05052801) โดย Amgen สนับสนุนทุน",
+    "bemarituzumab เป็นแอนติบอดีที่จับ FGFR2b ให้ร่วมกับเคมีบำบัด mFOLFOX6 เป็นยาแรกในมะเร็งกระเพาะอาหารหรือรอยต่อหลอดอาหารระยะลุกลาม",
+    "คัดกรองผู้ป่วย 4,298 คนและสุ่ม 547 คน (274 ต่อ 273) โดย 40% อยู่ในเอเชีย การวิเคราะห์หลักใช้ 324 คนที่มี FGFR2b มากเกินในเซลล์มะเร็งอย่างน้อย 10%",
+    "ในการวิเคราะห์หลัก ค่ามัธยฐานการรอดชีวิตคือ 17.9 เดือน เทียบกับ 12.5 เดือน (HR 0.61, p=0.0047)",
+    "เมื่อติดตามนานขึ้นเป็นค่ามัธยฐาน 19.4 เดือน เหลือ 14.5 เทียบกับ 13.2 เดือน (HR 0.82, ช่วงเชื่อมั่น 95% 0.62–1.08)",
+    "ผลข้างเคียงระดับ 3 ขึ้นไปพบ 89% เทียบกับ 79% โดยกลุ่มที่ได้ยามีการมองเห็นลดลง 33% และกระจกตาอักเสบ 26%",
+    "ผู้วิจัยสรุปว่าผลนี้ยังไม่เพียงพอที่จะเปลี่ยนแนวทางการรักษา และต้องหากลุ่มผู้ป่วยที่ได้ประโยชน์มากที่สุด"
+   ],
+   "points_en": [
+    "FORTITUDE-101 was a randomised, double-blind Phase 3 trial at 193 hospitals in 33 countries (NCT05052801), funded by Amgen.",
+    "Bemarituzumab, an antibody against FGFR2b, was added to mFOLFOX6 chemotherapy as first treatment for advanced gastric or gastro-oesophageal junction cancer.",
+    "Of 4,298 people prescreened, 547 were randomised (274 vs 273), 40% of them in Asia. The primary analysis covered 324 with FGFR2b overexpressed in at least 10% of tumour cells.",
+    "At the primary analysis, median survival was 17.9 versus 12.5 months (HR 0.61, p=0.0047).",
+    "At a median follow-up of 19.4 months, it was 14.5 versus 13.2 months (HR 0.82, 95% CI 0.62–1.08).",
+    "Grade 3 or worse side effects occurred in 89% versus 79%. In the drug group, 33% had reduced vision and 26% had corneal inflammation.",
+    "The authors say the results do not currently warrant a change in practice, and that the patients most likely to benefit still need to be identified."
+   ]
+  },
+  {
+   "id": "probiotic-vlbw-infants-immune-rct-frontiers",
+   "kind": "paper",
+   "date": "2026-12-15",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Frontiers in Immunology",
+   "url": "https://www.frontiersin.org/articles/10.3389/fimmu.2026.1991566/full",
+   "title": "การทดลองขนาดเล็กชี้โพรไบโอติกอาจลดการอักเสบในลำไส้ของทารกน้ำหนักน้อยมาก",
+   "title_en": "Small trial hints probiotics lower gut inflammation in very low birth weight infants",
+   "key": "ค่า fecal calprotectin ต่ำกว่าในกลุ่มโพรไบโอติก (629 เทียบกับ 953 µg/g) แต่มีตัวอย่างเพียง 13 ราย",
+   "key_en": "Fecal calprotectin was lower with probiotics (629 vs 953 µg/g), but only 13 samples were compared",
+   "tags": [
+    "probio",
+    "research"
+   ],
+   "points": [
+    "การทดลองแบบสุ่มที่ศูนย์เดียวในสหรัฐฯ วิเคราะห์ทารกเกิดก่อนกำหนดน้ำหนักน้อยมาก 35 คน ได้โพรไบโอติก 17 คน และไม่ได้ 18 คน",
+    "ใช้ Abbott Tri-Blend ซึ่งมี B. lactis BB-12, B. infantis BB-02 และ S. thermophilus ผสมนมแม่ให้ทุกวันจนอายุครรภ์รวม 34 สัปดาห์",
+    "ที่ 3–4 สัปดาห์ fecal calprotectin ซึ่งบ่งชี้การอักเสบในลำไส้อยู่ที่ 629 µg/g (n=7) เทียบกับ 953 µg/g (n=6) (p<0.05)",
+    "ไม่พบลำไส้เน่า (NEC) ในทั้งสองกลุ่ม ส่วนการติดเชื้อในกระแสเลือดพบ 1 รายเทียบกับ 2 ราย จึงสรุปผลทางคลินิกไม่ได้",
+    "ผลไซโตไคน์ในเลือดไปหลายทิศทาง: IL-1β และ IFN-γ เพิ่มน้อยกว่าในกลุ่มโพรไบโอติก แต่ CRP และ IL-1α เพิ่มขึ้น ส่วน IL-10 ลดลง",
+    "ข้อจำกัดคือจำนวนทารกต่ำกว่าแผน 46 คน ไม่ปกปิดกลุ่ม และเป็นการศึกษานำร่อง ผู้วิจัยระบุว่าต้องยืนยันด้วยการศึกษาที่ใหญ่และติดตามนานขึ้น"
+   ],
+   "points_en": [
+    "This single-centre US randomised trial analysed 35 very low birth weight preterm infants: 17 got a probiotic and 18 did not.",
+    "The product was Abbott Tri-Blend (B. lactis BB-12, B. infantis BB-02 and S. thermophilus), mixed into human milk daily until 34 weeks postmenstrual age.",
+    "At 3–4 weeks, fecal calprotectin, a marker of gut inflammation, was 629 µg/g (n=7) versus 953 µg/g (n=6) (p<0.05).",
+    "Neither group had necrotising enterocolitis, and confirmed sepsis occurred in 1 versus 2 infants, too few to show a clinical effect.",
+    "Blood cytokines were mixed: IL-1β and IFN-γ rose less with probiotics, but CRP and IL-1α went up and IL-10 fell.",
+    "Enrolment fell short of the planned 46, the trial was not blinded and it was a pilot. The authors call for larger, longer studies."
+   ]
+  },
+  {
+   "id": "pd1-tim3-biliary-tract-cancer-longitudinal-biopsies",
+   "kind": "paper",
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "OncoImmunology",
+   "url": "https://doi.org/10.1080/2162402X.2026.2781706",
+   "title": "ยาคู่ PD1/TIM3 ปลุกภูมิคุ้มกันในมะเร็งท่อน้ำดีได้ แต่ก้อนมะเร็งส่วนใหญ่ไม่ยุบ",
+   "title_en": "PD1/TIM3 blockade wakes immunity in biliary cancer, but few tumours shrink",
+   "key": "พบการกระตุ้นภูมิคุ้มกันในก้อนส่วนใหญ่ แต่มีผู้ป่วยตอบสนองบางส่วนเพียง 2 คน",
+   "key_en": "Most evaluable tumours showed immune activation, yet only two patients had a partial response",
+   "tags": [
+    "io",
+    "onc",
+    "research",
+    "mab"
+   ],
+   "points": [
+    "นักวิจัยของ Servier และคณะวิเคราะห์ชิ้นเนื้อและพลาสมาก่อนและระหว่างการรักษาจากการทดลองเฟส 1b ในมะเร็งท่อน้ำดีระยะลุกลาม",
+    "ผู้ป่วยได้ยาที่ยับยั้ง PD1 และ TIM3 พร้อมกัน มะเร็งชนิดนี้มักตอบสนองต่อยากลุ่ม checkpoint inhibitor ไม่ดี",
+    "หลังรักษา สัญญาณที่เกี่ยวกับ IFNγ เพิ่มขึ้น และเซลล์ T กับ NK เข้าไปในก้อนมะเร็งมากขึ้น",
+    "การเปลี่ยนแปลงนี้พบในก้อนส่วนใหญ่ที่ประเมินได้ รวมถึงผู้ป่วยที่ก้อนไม่ยุบ แสดงว่าการกระตุ้นภูมิคุ้มกันอย่างเดียวอาจไม่พอ",
+    "มีผู้ตอบสนองบางส่วน 2 คน แต่มีชิ้นเนื้อต่อเนื่องเพียงคนเดียว ซึ่งพบสัญญาณด้านภาวะขาดออกซิเจน หลอดเลือด และเนื้อเยื่อเกี่ยวพันลดลง",
+    "ผู้วิจัยย้ำว่าข้อมูลจากผู้ป่วยคนเดียวเป็นเพียงสมมติฐาน และต้องศึกษาบทบาทของ stroma ในกลุ่มที่ใหญ่ขึ้น"
+   ],
+   "points_en": [
+    "Servier researchers and colleagues analysed serial tumour biopsies and plasma from a Phase 1b trial in advanced biliary tract cancer.",
+    "Patients received combined PD1 and TIM3 blockade. This cancer usually responds poorly to checkpoint inhibitors.",
+    "After treatment, IFNγ-related signals rose and more T and NK cells entered the tumours.",
+    "The changes appeared in most evaluable tumours, including those that did not shrink, so immune activation alone may not be enough.",
+    "Two patients had partial responses, but serial tissue existed for only one, whose tumour showed lower hypoxia, blood-vessel and matrix signals.",
+    "The authors stress that one case only raises a hypothesis, and that the role of the tumour stroma needs testing in larger groups."
+   ]
+  },
+  {
+   "id": "baylor-dendritic-cell-ifn-glioblastoma-kr-patent",
+   "kind": "news",
+   "date": "2026-12-08",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Patsnap Eureka (KR1020260174202A)",
+   "url": "https://eureka.patsnap.com/patent/KR1020260174202A",
+   "title": "Baylor ยื่นสิทธิบัตรในเกาหลีสำหรับวัคซีนเซลล์เดนไดรติกร่วม interferon รักษา glioblastoma",
+   "title_en": "Baylor seeks Korean patent on a dendritic cell vaccine plus interferon for glioblastoma",
+   "key": "ผู้ป่วยชนิด MGMT unmethylated รอดชีวิตที่ 1 ปี 6 จาก 7 คน แต่กลุ่มเล็กมากและไม่มีนัยสำคัญ",
+   "key_en": "Six of seven unmethylated-MGMT patients were alive at one year, but the group is tiny and the result not significant",
+   "tags": [
+    "dc",
+    "patent",
+    "io",
+    "cgt",
+    "onc"
+   ],
+   "points": [
+    "Baylor College of Medicine เป็นผู้ยื่นคำขอสิทธิบัตรเกาหลี KR1020260174202A เผยแพร่เมื่อ 8 ธ.ค. 2026 สถานะยังรอพิจารณา",
+    "ครอบคลุมการรักษา glioblastoma ชนิดที่ MGMT promoter ไม่ถูกเติมหมู่เมทิล",
+    "ใช้เซลล์เดนไดรติกของผู้ป่วยเองที่บรรจุ mRNA และสารสกัดจากก้อนมะเร็งของผู้ป่วย ร่วมกับ type I interferon เช่น IFN-α",
+    "ข้อถือสิทธิระบุการฉีดใกล้ต่อมน้ำเหลืองลึกที่คอทั้งสองข้างโดยใช้อัลตราซาวด์นำ อย่างน้อย 3 ครั้ง ห่างกันราว 2 สัปดาห์",
+    "ให้ interferon ใต้ผิวหนังทุกสัปดาห์อย่างน้อย 6 ครั้ง โดยเริ่ม 0.5–48 ชั่วโมงหลังให้เซลล์",
+    "เอกสารรายงานการรอดชีวิตที่ 1 ปี 86% (6 จาก 7 คน) ในผู้ป่วยชนิด unmethylated ซึ่งในอดีตมีค่ามัธยฐานการรอดชีวิตราว 12.7 เดือน",
+    "ผลรวมของกลุ่ม 8 คนอยู่ที่ 88% (p=0.07) ซึ่งไม่มีนัยสำคัญทางสถิติ และเป็นข้อมูลจากผู้ยื่นเอง"
+   ],
+   "points_en": [
+    "Baylor College of Medicine filed Korean patent application KR1020260174202A, published Dec 8, 2026 and still pending.",
+    "It covers treatment of glioblastoma with an unmethylated MGMT promoter.",
+    "The method uses the patient's own mature dendritic cells, loaded with mRNA and lysate from their tumour, plus a type I interferon such as IFN-α.",
+    "Claims describe ultrasound-guided injection near the deep neck lymph nodes on both sides, at least three times about two weeks apart.",
+    "Interferon is given under the skin weekly for at least six doses, 0.5–48 hours after the cells.",
+    "The filing reports one-year survival of 86% (6 of 7) in unmethylated patients, whose median survival has historically been about 12.7 months.",
+    "In the mixed group of eight, the figure was 88% (p=0.07), which is not statistically significant and is the applicant's own data."
+   ]
+  },
+  {
+   "id": "shanghai-dc-vesicle-sting-gp100-melanoma-us-patent",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Patsnap Eureka (US20260393325A1)",
+   "url": "https://eureka.patsnap.com/patent/US20260393325A1",
+   "title": "โรงพยาบาลเซี่ยงไฮ้ยื่นสิทธิบัตรวัคซีน melanoma จากถุงนาโนของเซลล์เดนไดรติก",
+   "title_en": "Shanghai hospital seeks US patent on dendritic cell vesicle vaccine for melanoma",
+   "key": "วัคซีนนี้รวมถุงนาโนจากเซลล์เดนไดรติก สารกระตุ้น STING และเปปไทด์ gp100 มีข้อมูลเฉพาะในหนู",
+   "key_en": "The vaccine combines dendritic cell vesicles, a STING agonist and gp100 peptide; data are from mice only",
+   "tags": [
+    "dc",
+    "patent",
+    "io",
+    "asia"
+   ],
+   "points": [
+    "Shanghai Dermatology Hospital เป็นผู้ยื่นคำขอสิทธิบัตรสหรัฐฯ US20260393325A1 เผยแพร่เมื่อ 10 ธ.ค. 2026 สถานะยังรอพิจารณา",
+    "สิ่งประดิษฐ์คือถุงนาโนที่ทำจากเซลล์เดนไดรติก ภายในบรรจุสารกระตุ้น STING ชื่อ diABZI และผิวนอกติดเปปไทด์ gp100 ของ melanoma",
+    "ผลิตโดยผสมเซลล์กับ diABZI แล้วอัดรีดให้เป็นถุงขนาดเล็ก ก่อนติดเปปไทด์",
+    "คำขอมี 16 ข้อถือสิทธิ ครอบคลุมตัวถุงนาโน วิธีผลิต และวัคซีน melanoma ขนาดอนุภาค 50–300 นาโนเมตร",
+    "ตัวอย่างในเอกสารมีขนาด 242.4 นาโนเมตร และคงตัวที่ 4 และ −80 องศาเซลเซียสตลอดช่วงทดสอบ",
+    "ในหนูที่มีมะเร็ง B16 melanoma ก้อนมะเร็งเล็กกว่ากลุ่มอื่นอย่างมีนัยสำคัญ ยังไม่มีข้อมูลในคน"
+   ],
+   "points_en": [
+    "Shanghai Dermatology Hospital filed US application US20260393325A1, published Dec 10, 2026 and still pending.",
+    "The invention is a vesicle made from dendritic cells, carrying the STING agonist diABZI inside and the melanoma peptide gp100 on its surface.",
+    "It is made by mixing the cells with diABZI, extruding them into vesicles, then attaching the peptide.",
+    "The 16 claims cover the vesicle, how it is made and a melanoma vaccine, with particles of 50–300 nm.",
+    "The example measured 242.4 nm and stayed stable at 4 °C and −80 °C over the test period.",
+    "In mice with B16 melanoma, tumours were significantly smaller than in other groups. The filing has no human data."
+   ]
+  },
+  {
+   "id": "amgen-v-boan-denosumab-32-patents-bpcia",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Goodwin (Big Molecule Watch)",
+   "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/12/amgen-accuses-boans-denosumab-biosimilars-of-infringement",
+   "title": "Amgen ฟ้อง Boan ของจีนว่า biosimilar ของ denosumab ละเมิด 32 สิทธิบัตร",
+   "title_en": "Amgen sues China's Boan over denosumab biosimilars, citing 32 patents",
+   "key": "Amgen ขอให้ศาลสหรัฐฯ ห้ามขาย biosimilar ของ Prolia และ Xgeva จนกว่าสิทธิบัตรที่ละเมิดจะหมดอายุ",
+   "key_en": "Amgen wants a US court to block Prolia and Xgeva biosimilars until any infringed patents expire",
+   "tags": [
+    "biosim",
+    "patent",
+    "mab",
+    "asia"
+   ],
+   "points": [
+    "Amgen ยื่นฟ้องเมื่อ 4 ธ.ค. 2026 ที่ศาลแขวงสหรัฐฯ เขต Northern District of Illinois คดีหมายเลข 1:26-cv-15191",
+    "จำเลยคือ Shandong Boan Biotechnology, Luye Pharma, Meitheal Pharmaceuticals และ Nanjing King-Friend",
+    "Amgen กล่าวหาว่ายาที่เสนอเป็น biosimilar ของ Prolia และ Xgeva ละเมิดสิทธิบัตรของบริษัท 32 ฉบับ",
+    "Boan แจ้งเมื่อเดือนพฤษภาคม 2026 ว่ายื่นคำขออนุมัติต่อ FDA แล้ว สำหรับ BA6101 ขนาด 60 มก. และ BA1102 ขนาด 120 มก.",
+    "Amgen อ้างว่าจำเลยไม่เปิดเผยข้อมูลกระบวนการผลิตตามที่กฎหมาย BPCIA กำหนดในขั้นตอนแลกเปลี่ยนข้อมูลสิทธิบัตร",
+    "Amgen ขอคำสั่งห้ามขายถาวรจนกว่าสิทธิบัตรที่ศาลเห็นว่าละเมิดจะหมดอายุ พร้อมค่าเสียหาย ทั้งหมดนี้ยังเป็นข้อกล่าวหา"
+   ],
+   "points_en": [
+    "Amgen sued on Dec 4, 2026 in the US District Court for the Northern District of Illinois, case 1:26-cv-15191.",
+    "The defendants are Shandong Boan Biotechnology, Luye Pharma, Meitheal Pharmaceuticals and Nanjing King-Friend.",
+    "Amgen alleges that the proposed biosimilars of Prolia and Xgeva infringe 32 of its patents.",
+    "Boan said in May 2026 that it had filed with the FDA for BA6101 (60 mg) and BA1102 (120 mg).",
+    "Amgen says the defendants did not hand over manufacturing information required by the BPCIA's patent exchange process.",
+    "Amgen seeks a permanent sales ban until any patents found infringed expire, plus damages. These are allegations, not findings."
+   ]
+  },
   {
    "id": "biogen-s-high-dose-nusinersen-regimen-receives-nmpa",
    "kind": "news",
@@ -263,33 +808,38 @@
   {
    "id": "seres-caps-2026-with-search-for-a-new",
    "kind": "news",
-   "date": "2026-12-31",
+   "date": "2026-12-30",
    "added": "2026-12-31",
    "added_time": "16:00",
-   "source": "Endpoints News",
-   "url": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
-   "title": "เฉลิมฉลองปี 2026 ด้วยการค้นหาบ้านใหม่สำหรับการบำบัดทางชีวภาพที่มีชีวิต",
-   "title_en": "Seres caps 2026 with search for a new home for live biotherapeutics",
-   "key": "การเดินทาง 15 ปีของ Seres Therapeutics ในการเปลี่ยนอุจจาระให้เป็นการบำบัด โดยเริ่มต้นในห้องทดลองของ Flagship Pioneering อาจถึงบทสรุปแล้ว",
-   "key_en": "Seres Therapeutics' 15-year journey of transforming poop into treatments, beginning in the labs of Flagship Pioneering, could be reaching its conclusion.",
+   "source": "Seres Therapeutics (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428646/0/en/seres-therapeutics-announces-exploration-of-strategic-alternatives-to-maximize-stakeholder-value.html",
+   "title": "Seres ผู้บุกเบิกยาจากไมโครไบโอม หาทางเลือกขายหรือควบรวมกิจการ",
+   "title_en": "Microbiome pioneer Seres explores a sale, merger or wind-down",
+   "key": "เงินสดราว 20 ล้านดอลลาร์พอใช้ถึงไตรมาสแรกปี 2027 จึงเปิดทุกทางเลือก รวมถึงการเลิกกิจการ",
+   "key_en": "With about $20 million in cash, enough through Q1 2027, all options are open, including dissolution",
    "tags": [
     "probio",
-    "lifesci"
+    "lifesci",
+    "deal"
    ],
    "points": [
-    "การเดินทาง 15 ปีของ Seres Therapeutics ในการเปลี่ยนอุจจาระให้เป็นการบำบัด โดยเริ่มต้นในห้องทดลองของ Flagship Pioneering อาจถึงบทสรุปแล้ว",
-    "เทคโนโลยีชีวภาพจากเคมบริดจ์ รัฐแมสซาชูเซตส์ กล่าวในวันสุดท้ายของ ...",
-    "ที่มา: Endpoints News, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "Seres Therapeutics ประกาศเมื่อ 30 ธ.ค. 2026 ว่ากำลังทบทวนทางเลือกเชิงกลยุทธ์ โดยมี MTS Health Partners เป็นที่ปรึกษา",
+    "ทางเลือกมีทั้งควบรวม ขายกิจการ ระดมทุน ให้สิทธิ์ยา ปรับโครงสร้าง หรือเลิกกิจการ โดยไม่มีกำหนดเวลา",
+    "คาดว่ามีเงินสดราว 20 ล้านดอลลาร์ ณ สิ้นปี 2026 พอใช้ถึงไตรมาสแรกปี 2027",
+    "ยาหลัก SER-155 ลดการติดเชื้อในกระแสเลือดหลังปลูกถ่ายเซลล์ต้นกำเนิด เหลือ 10% เทียบกับ 43% ของยาหลอก ในการทดลองเฟส 1b (n=34)",
+    "SER-155 มีสถานะ Breakthrough Therapy และ Fast Track ของ FDA และพร้อมเข้าเฟส 2",
+    "ในผู้ป่วยลำไส้อักเสบจากยา checkpoint inhibitor 15 คน มี 12 คน (80%) ตอบสนองที่วันที่ 15 โดยไม่ใช้ยากดภูมิ แต่เป็นการศึกษาแบบเปิด",
+    "Seres เป็นผู้พัฒนา VOWST ยาไมโครไบโอมชนิดกินตัวแรกที่ FDA อนุมัติ ก่อนขายให้ Nestlé Health Science"
    ],
    "points_en": [
-    "Seres Therapeutics' 15-year journey of transforming poop into treatments, beginning in the labs of Flagship Pioneering, could be reaching its conclusion.",
-    "The Cambridge, MA-based biotech said on the penultimate day of ...",
-    "Source: Endpoints News, 2026-12-31. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "detail_try": "2026-12-31",
-   "tv": 2,
-   "tr": "mt"
+    "Seres Therapeutics said on Dec 30, 2026 that it is reviewing strategic alternatives, advised by MTS Health Partners.",
+    "Options include a merger, sale, financing, licensing, restructuring or dissolution, with no set timetable.",
+    "It expects about $20 million in cash at the end of 2026, enough to operate through the first quarter of 2027.",
+    "Lead drug SER-155 cut bloodstream infections after stem cell transplant to 10%, versus 43% on placebo, in a Phase 1b study (n=34).",
+    "SER-155 has FDA Breakthrough Therapy and Fast Track status and is ready for Phase 2.",
+    "In 15 patients with bowel inflammation caused by checkpoint inhibitors, 12 (80%) responded by day 15 without immunosuppressants, in an open-label study.",
+    "Seres developed VOWST, the first oral microbiome drug approved by the FDA, before selling it to Nestlé Health Science."
+   ]
   },
   {
    "id": "exosomes-as-programmable-immuno-nanoplatforms-for-cancer-vaccines",
@@ -585,34 +1135,36 @@
    "date": "2026-12-31",
    "added": "2026-12-31",
    "added_time": "07:00",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeGhWVFZmOEs2QjZZUWRWUlkyT0FKOFFtOE02eHBOVlhFRUNZRWVFQ2ZPTXRmMW5CVGg5VzVZNVBONTY0c2J2X1hhR0pURHdiX2tQbTlFNXhyd2laSll2b2pEOVFRckhOdDhMZjRKZjZITUMxdW9mdTlsRmEybU1nalIxMUlKQkhUU0VmcjEzYmEyTTFCc1BCY0pNMEpLVzFlUVlmMTB4MGJrZHFtOVRkRUhBV3FYYl9OUkJucQ?oc=5",
-   "title": "Nanjing เป็นผู้นำ Biolabs ชนะ NMPA IND การยอมรับสำหรับ LBL-066",
-   "title_en": "Nanjing Leads Biolabs Wins NMPA IND Acceptance for LBL-066",
-   "key": "Nanjing เป็นผู้นำ Biolabs ชนะ NMPA IND การยอมรับสำหรับ LBL-066",
-   "key_en": "Nanjing Leads Biolabs Wins NMPA IND Acceptance for LBL-066",
+   "source": "Fineline Cube",
+   "url": "https://flcube.com/leads-biolabs-lbl-066-trispecific-4-1bb-agonist-ind-accepted-for-review-by-chinas-nmpa/",
+   "title": "จีนรับพิจารณาคำขอทดลอง LBL-066 แอนติบอดีสามเป้าหมายของ Leads Biolabs",
+   "title_en": "China accepts Leads Biolabs' trial application for trispecific antibody LBL-066",
+   "key": "LBL-066 กระตุ้นเซลล์ T ผ่าน 4-1BB สำหรับมะเร็งชนิดก้อน แต่ยังไม่ได้รับอนุญาตให้เริ่มทดลอง",
+   "key_en": "LBL-066 activates T cells through 4-1BB for solid tumours, but trials are not yet cleared to start",
    "tags": [
+    "mab",
+    "modality",
+    "io",
+    "onc",
     "asia",
     "reg"
    ],
    "points": [
-    "ข่าวประชาสัมพันธ์ฉบับนี้ไม่มีเงื่อนไขทางการเงินหรือผลลัพธ์ทางคลินิก",
-    "นี่เป็นเหตุการณ์สำคัญระยะเริ่มต้น รายการยาที่กำลังพัฒนา (pipeline) โดยไม่มีการเปิดเผยผลลัพธ์ทางคลินิกสำหรับ LBL-066",
-    "ตัวเร่งปฏิกิริยาถัดไปคือความก้าวหน้าในการพัฒนาทางคลินิก รวมถึงการเริ่มการประเมินทางคลินิกและข้อมูลการทดลองที่ตามมา",
-    "อ้างอิงจากข่าวประชาสัมพันธ์ต้นฉบับจาก Nanjing Leads Biolabs Co., Ltd. ซึ่งจัดจำหน่ายโดย GlobeNewswire",
-    "ที่มา: TradingView, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "NMPA ของจีนรับคำขอทดลองทางคลินิกของ LBL-066 จาก Nanjing Leads Biolabs (HKEX: 9887) ไว้พิจารณา ประกาศเมื่อ 31 ธ.ค. 2026",
+    "นี่เป็นเพียงการรับเอกสาร ยังไม่ใช่การอนุญาตให้เริ่มทดลอง",
+    "LBL-066 เป็นแอนติบอดีสามเป้าหมายสำหรับมะเร็งชนิดก้อน มีแกนหลักกระตุ้นเซลล์ T ผ่าน 4-1BB",
+    "บริษัทระบุว่ายาช่วยคลายการยับยั้งภูมิคุ้มกัน ปรับสภาพแวดล้อมของก้อนมะเร็ง และส่งสัญญาณกระตุ้นร่วมไปพร้อมกัน",
+    "เป็นยาที่ต่อยอดจาก LBL-024 (opamtistomig) ผลิตภัณฑ์หลักของบริษัท และใช้แพลตฟอร์ม X-body",
+    "ข่าวไม่เปิดเผยรูปแบบการทดลอง เลขทะเบียน หรือกำหนดให้ยาผู้ป่วยรายแรก"
    ],
    "points_en": [
-    "The release provides no financial terms or clinical results.",
-    "This is an early-stage pipeline milestone, with no clinical results disclosed for LBL-066.",
-    "The next catalyst would be clinical development progress, including the start of clinical evaluation and subsequent trial data.",
-    "Based on the original press release from Nanjing Leads Biolabs Co., Ltd. distributed by GlobeNewswire.",
-    "Source: TradingView, 2026-12-31. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "detail_try": "2026-12-31",
-   "tv": 2,
-   "tr": "mt"
+    "China's NMPA accepted for review the trial application for LBL-066 from Nanjing Leads Biolabs (HKEX: 9887), announced Dec 31, 2026.",
+    "This is acceptance of the filing, not permission to start the trial.",
+    "LBL-066 is a trispecific antibody for solid tumours, built around T-cell co-stimulation through 4-1BB.",
+    "The company says it relieves immune suppression, reshapes the tumour's surroundings and delivers a co-stimulation signal together.",
+    "It follows the company's core product LBL-024 (opamtistomig) and uses its X-body platform.",
+    "The trial design, registration number and first-patient date were not disclosed."
+   ]
   },
   {
    "id": "pharma-body-opposes-time-limit-for-pre-grant",
@@ -16321,31 +16873,35 @@
    "date": "2026-12-21",
    "added": "2026-12-22",
    "added_time": "07:00",
-   "source": "Endpoints News",
-   "url": "https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/",
-   "title": "FDA ปฏิเสธอิมลิฟิเดสของ Hansa สำหรับผู้ป่วยปลูกถ่ายไตที่มีความไวสูง",
-   "title_en": "FDA rejects Hansa's imlifidase for highly sensitized kidney transplant patients",
-   "key": "FDA ได้ปฏิเสธยาที่ออกแบบมาเพื่อให้ผู้ป่วยบางรายได้รับการปลูกถ่ายไตได้ง่ายขึ้น",
-   "key_en": "The FDA has rejected a drug designed to make it easier for some patients to get kidney transplants.",
+   "source": "Fierce Pharma",
+   "url": "https://www.fiercepharma.com/pharma/hansas-us-kidney-transplant-drug-approval-knocked-back-fda-over-cdmo-issues",
+   "title": "FDA ยังไม่อนุมัติ imlifidase ของ Hansa เพราะปัญหาโรงงานผู้รับจ้างผลิต",
+   "title_en": "FDA turns down Hansa's imlifidase over problems at a contract manufacturing plant",
+   "key": "FDA ติดที่โรงงานภายนอก ไม่ใช่ผลทางคลินิก นักวิเคราะห์ประเมินว่าอาจล่าช้าราว 1 ปี",
+   "key_en": "The issue is an outside plant, not the clinical data; analysts see a possible one-year delay",
    "tags": [
     "fda",
     "reg",
     "mfg"
    ],
    "points": [
-    "FDA ได้ปฏิเสธยาที่ออกแบบมาเพื่อให้ผู้ป่วยบางรายได้รับการปลูกถ่ายไตได้ง่ายขึ้น",
-    "FDA ได้ปฏิเสธยาที่ออกแบบมาเพื่อให้ผู้ป่วยบางรายได้รับการปลูกถ่ายไตได้ง่ายขึ้น",
-    "ที่มา: Endpoints News, 21 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "Hansa Biopharma แจ้งเมื่อ 18 ธ.ค. 2026 ว่าได้รับหนังสือ complete response letter จาก FDA สำหรับ imlifidase",
+    "ยานี้ใช้เตรียมผู้ป่วยปลูกถ่ายไตที่มีภูมิไวสูงและผล crossmatch เป็นบวก",
+    "FDA ระบุข้อบกพร่องที่โรงงานผู้ผลิตภายนอก ซึ่งต้องแก้ก่อนอนุมัติ",
+    "Hansa ระบุว่า FDA ไม่ติดใจข้อมูลประสิทธิผลและความปลอดภัย และไม่ต้องทดลองเพิ่ม",
+    "William Blair สันนิษฐานว่าเกี่ยวกับโรงงานของ Simtra ที่เมือง Halle เยอรมนี ซึ่งเคยได้หนังสือเตือนจาก FDA แต่ Hansa ไม่ได้ยืนยันชื่อโรงงาน",
+    "บริษัทจะขอประชุม Type A กับ FDA นักวิเคราะห์ประเมินว่าอาจยื่นใหม่กลางปี 2027 และเริ่มขายราวไตรมาสแรกปี 2028",
+    "ยาได้รับอนุมัติแล้วใน EU สหราชอาณาจักร ออสเตรเลีย และอิสราเอล และ Hansa ระบุว่ามีเงินทุนพอถึงปี 2028"
    ],
    "points_en": [
-    "The FDA has rejected a drug designed to make it easier for some patients to get kidney transplants.",
-    "The FDA has re­ject­ed a drug de­signed to make it eas­i­er for some pa­tients to get kid­ney trans­plants.",
-    "Source: Endpoints News, 2026-12-21. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-23",
-   "tv": 2
+    "Hansa Biopharma said on Dec 18, 2026 that it had received an FDA complete response letter for imlifidase.",
+    "The drug prepares highly sensitised adults with a positive crossmatch for a kidney transplant.",
+    "The FDA cited shortcomings at a third-party manufacturing site that must be fixed before approval.",
+    "Hansa says the efficacy and safety data raised no issues and no new studies are needed.",
+    "William Blair assumes it relates to Simtra's plant in Halle, Germany, which had an FDA warning letter. Hansa has not named the site.",
+    "Hansa will request a Type A meeting. Analysts see a refiling around mid-2027 and a launch around Q1 2028.",
+    "The drug is already approved in the EU, UK, Australia and Israel, and Hansa says its cash lasts into 2028."
+   ]
   },
   {
    "id": "senate-passes-healthcare-package-in-congress-final-hours",
@@ -16770,16 +17326,16 @@
   },
   {
    "id": "ipsen-adds-corellia-to-blood-cancer-dealmaking-in",
-   "kind": "paper",
+   "kind": "news",
    "date": "2026-12-21",
    "added": "2026-12-22",
    "added_time": "07:00",
-   "source": "Endpoints News",
-   "url": "https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/",
-   "title": "Ipsen เพิ่ม Corellia เพื่อทำข้อตกลงเรื่องมะเร็งในเลือดมูลค่าสูงถึง 880 ล้านเหรียญสหรัฐ",
-   "title_en": "Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M",
-   "key": "อิปเซ่นจะรับผิดชอบ...",
-   "key_en": "Ipsen will be responsible ...",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/biotech/ipsen-strengthens-adc-pipeline-880m-deal-preclinical-blood-cancer-asset",
+   "title": "Ipsen ซื้อสิทธิ์ ADC รักษามะเร็งเลือดจาก Corellia มูลค่าสูงสุด 880 ล้านดอลลาร์",
+   "title_en": "Ipsen licenses Corellia's preclinical blood cancer ADC for up to $880 million",
+   "key": "ดีลสูงสุด 880 ล้านดอลลาร์สำหรับ ADC ที่ยังไม่เริ่มทดลองในคน โดยไม่เปิดเผยเงินล่วงหน้า",
+   "key_en": "Up to $880 million for an ADC not yet tested in people; the upfront payment was not disclosed",
    "tags": [
     "mab",
     "modality",
@@ -16787,17 +17343,23 @@
     "deal"
    ],
    "points": [
-    "อิปเซ่นจะรับผิดชอบ...",
-    "ที่มา: Endpoints News, 21 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+    "Ipsen จากฝรั่งเศสได้สิทธิ์ antibody-drug conjugate (ADC) สำหรับมะเร็งเลือดจาก Corellia ในรัฐแมริแลนด์ สหรัฐฯ รายงานเมื่อ 21 ธ.ค. 2026",
+    "มูลค่ารวมสูงสุด 880 ล้านดอลลาร์ รวมเงินล่วงหน้าและ milestone ด้านการพัฒนา การขึ้นทะเบียน และยอดขาย โดยไม่แยกตัวเลข",
+    "ยายังอยู่ในขั้นก่อนทดลองในคน และ Ipsen จะรับผิดชอบการพัฒนาทั้งหมด",
+    "ทั้งสองบริษัทไม่เปิดเผยรายละเอียดมากนักเกี่ยวกับตัวยา",
+    "Corellia แยกตัวจาก Champions Oncology ในปี 2023 และใช้ข้อมูล multiomics ร่วมกับการทดลองในห้องแล็บเพื่อออกแบบ ADC ที่มีสารออกฤทธิ์หนึ่งหรือสองชนิด",
+    "Ipsen มีดีล ADC ก่อนหน้านี้กับ Sutro, Foreseen และ Simcere Zaiming แต่ตัดสินใจไม่เดินหน้ายา STRO-003 ของ Sutro",
+    "ในปี 2026 Ipsen ยังซื้อ Kartos Therapeutics ซึ่งมียามะเร็งเลือดเฟส 3 ด้วยเงิน 450 ล้านดอลลาร์"
    ],
    "points_en": [
-    "Ipsen will be responsible ...",
-    "Source: Endpoints News, 2026-12-21. Summary taken from the source's own text; open the original for full details."
-   ],
-   "auto": true,
-   "tr": "mt",
-   "detail_try": "2026-12-23",
-   "tv": 2
+    "France's Ipsen licensed a blood cancer antibody-drug conjugate (ADC) from Maryland-based Corellia, reported Dec 21, 2026.",
+    "The total of up to $880 million includes the upfront payment and development, regulatory and sales milestones, with no breakdown given.",
+    "The drug is still preclinical, and Ipsen will handle all further development.",
+    "The companies gave few specifics about the drug itself.",
+    "Corellia was launched out of Champions Oncology in 2023 and combines multiomic data with lab experiments to design ADCs with one or two payloads.",
+    "Ipsen earlier signed ADC deals with Sutro, Foreseen and Simcere Zaiming, but decided not to advance Sutro's STRO-003.",
+    "In 2026 Ipsen also paid $450 million for Kartos Therapeutics, which has a Phase 3 blood cancer drug."
+   ]
   },
   {
    "id": "abbvie-expands-its-obesity-pipeline-with-a-150m",
@@ -32043,6 +32605,17 @@
    "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/"
   },
   {
+   "date": "2027-03-10",
+   "type": "pdufa",
+   "tag": "cgt",
+   "label": "PDUFA: lonvo-z ยีนบำบัด CRISPR ในร่างกาย (Intellia) สำหรับ hereditary angioedema",
+   "label_en": "PDUFA: lonvo-z in vivo CRISPR therapy (Intellia) in hereditary angioedema",
+   "why": "เฟส 3 ลดอาการกำเริบ 87% เทียบกับยาหลอก อาจเป็น in vivo CRISPR ตัวแรกสำหรับโรคนี้",
+   "why_en": "Cut attacks by 87% versus placebo in Phase 3; could be the first in vivo CRISPR therapy for this disease",
+   "source": "HCPLive",
+   "url": "https://www.hcplive.com/view/lonvo-z-bla-accepted-fda-priority-review-hae"
+  },
+  {
    "date": "2027-03-30",
    "type": "pdufa",
    "tag": "onc",
@@ -32121,6 +32694,17 @@
    "source": "BIO",
    "url": "https://convention.bio.org/landing",
    "end": "2027-06-10"
+  },
+  {
+   "date": "2027-06-15",
+   "type": "pdufa",
+   "tag": "car-t",
+   "label": "PDUFA: miv-cel (Kyverna) ในโรค stiff person syndrome",
+   "label_en": "PDUFA: miv-cel (Kyverna) in stiff person syndrome",
+   "why": "อาจเป็น CAR-T ตัวแรกสำหรับโรคภูมิคุ้มกันทำลายตนเอง ข้อมูลหลักมาจากผู้ป่วย 26 คน",
+   "why_en": "Could be the first CAR-T for an autoimmune disease; the pivotal trial had 26 patients",
+   "source": "Kyverna Therapeutics",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421575/0/en/kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome.html"
   },
   {
    "date": "2027-06-25",
@@ -32314,5 +32898,5 @@
    "auto": true
   }
  ],
- "updated_time": "16:00"
+ "updated_time": "07:00"
 }
