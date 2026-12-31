@@ -1,7 +1,148 @@
 {
  "note": "Items older than 30 days (kept up to 45 days; dc/probio/patent up to 180, thaideal up to 365). Loaded by index.html after data.json.",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
+  {
+   "id": "legend-lb2505-invivo-cart",
+   "kind": "trial",
+   "date": "2026-11-30",
+   "source": "NuAxia / Legend Biotech",
+   "url": "https://www.nuaxia.com/post/legend-biotech-doses-first-patient-in-clinical-trial-of-in-vivo-bcma-targeted-car-t-therapy-for-mult",
+   "title": "Legend Biotech ให้ยาผู้ป่วยรายแรกด้วย in vivo CAR-T เป้า BCMA (LB2505) ในจีน",
+   "title_en": "Legend Biotech doses first patient with in vivo BCMA CAR-T LB2505 in China",
+   "key": "LB2505 สร้าง CAR-T ในร่างกายผู้ป่วยมัยอีโลมา เริ่ม Phase 1 (NCT07399444) วันที่ 30 พ.ย. 2026",
+   "key_en": "LB2505 generates CAR-T cells inside myeloma patients; Phase 1 (NCT07399444) dosed Nov 30, 2026",
+   "tags": [
+    "car-t",
+    "cgt",
+    "modality",
+    "asia",
+    "onc"
+   ],
+   "points": [
+    "Legend Biotech ประกาศ 30 พ.ย. 2026 ว่าให้ยาผู้ป่วยรายแรกด้วย LB2505",
+    "LB2505 เป็น in vivo CAR-T เป้า BCMA ออกแบบให้สร้าง CAR-T ภายในร่างกายผู้ป่วยโดยตรง",
+    "เป้าหมายคือลดขั้นตอนการผลิตเซลล์นอกร่างกายแบบ CAR-T autologous ทั่วไป",
+    "เป็นการศึกษา Phase 1 แบบ investigator-initiated, open-label, dose-escalation ในมัยอีโลมาที่กลับเป็นซ้ำ/ดื้อยา ที่ประเทศจีน (NCT07399444)",
+    "วัตถุประสงค์: ความปลอดภัย การทนยา และฤทธิ์ต้านมะเร็งเบื้องต้น",
+    "ยังไม่เปิดเผยชนิด vector/ระบบนำส่ง ขนาดยา หรือข้อมูลก่อนหน้า Legend เป็นผู้พัฒนาร่วม Carvykti กับ J&J"
+   ],
+   "points_en": [
+    "Legend Biotech announced on Nov 30, 2026 that the first patient was dosed with LB2505.",
+    "LB2505 is a BCMA-targeted in vivo CAR-T designed to generate CAR-T cells directly inside the patient.",
+    "It aims to avoid ex vivo manufacturing steps of conventional autologous CAR-T.",
+    "An investigator-initiated, open-label Phase 1 dose-escalation study in relapsed/refractory myeloma in China (NCT07399444).",
+    "Objectives: safety, tolerability and preliminary antitumour activity.",
+    "Vector/delivery platform, doses and prior data were not disclosed; Legend co-developed Carvykti with J&J."
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "bayer-hansoh-hs20122-adc",
+   "kind": "news",
+   "date": "2026-11-30",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
+   "title": "Bayer จ่าย 150 ล้านดอลลาร์ล่วงหน้า ซื้อสิทธิ์ ADC สองเป้า EGFR/c-MET จาก Hansoh ของจีน",
+   "title_en": "Bayer pays $150M upfront for Hansoh's EGFR/c-MET bispecific ADC",
+   "key": "Bayer จ่าย 150 ล้านดอลลาร์ล่วงหน้า + สูงสุด 3.1 พันล้านดอลลาร์ สำหรับ HS-20122 ADC เป้า EGFR และ c-MET",
+   "key_en": "Bayer pays $150M upfront plus up to $3.1B for HS-20122, an EGFR x c-MET ADC",
+   "tags": [
+    "deal",
+    "asia",
+    "modality",
+    "mab",
+    "onc"
+   ],
+   "points": [
+    "Bayer จ่ายเงินล่วงหน้า 150 ล้านดอลลาร์ให้ Hansoh Pharma (เซี่ยงไฮ้) และอาจจ่ายเพิ่มได้อีกสูงสุด 3.1 พันล้านดอลลาร์",
+    "Bayer ได้สิทธิ์ความเป็นเจ้าของส่วนใหญ่ของยา HS-20122",
+    "HS-20122 เป็น antibody-drug conjugate แบบ 'สองลำกล้อง' ที่จับโปรตีนมะเร็ง EGFR และ c-MET",
+    "Hansoh นำเสนอข้อมูล Phase 1 ในเดือน ต.ค. และมองศักยภาพในเนื้องอกแข็งหลายชนิด รวมถึง NSCLC",
+    "เป็นดีล cross-border licensing ครั้งที่ 6 ของ Hansoh นับตั้งแต่ต้นปี 2025 ตามข้อมูล BioPharma Dive",
+    "ในข่าวเดียวกัน FDA ขยายเวลาพิจารณา povetacicept ของ Vertex (IgA nephropathy) ไปเป็น 28 ก.พ. 2027 และรับคำขอ darovasertib + crizotinib ของ Ideaya (PDUFA 30 พ.ค. 2027)"
+   ],
+   "points_en": [
+    "Bayer pays Shanghai-based Hansoh Pharma $150M upfront, with up to $3.1B more possible.",
+    "Bayer gets most ownership rights to HS-20122.",
+    "HS-20122 is a 'double-barreled' antibody-drug conjugate aimed at EGFR and c-MET.",
+    "Hansoh presented Phase 1 data in October and sees potential in multiple solid tumors including NSCLC.",
+    "It is Hansoh's sixth cross-border licensing deal since the start of 2025, per BioPharma Dive data.",
+    "In the same roundup, FDA extended Vertex's povetacicept (IgA nephropathy) review to Feb 28, 2027, and accepted Ideaya's darovasertib + crizotinib NDA (PDUFA May 30, 2027)."
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "zidesamtinib",
+   "date": "2026-11-30",
+   "source": "OncLive",
+   "url": "https://www.onclive.com/view/the-oncfive-top-oncology-articles-for-the-week-of-11-29",
+   "title": "Zidesamtinib ยื่นขยายข้อบ่งใช้ในมะเร็งปอด ROS1 ที่ยังไม่เคยได้ยา TKI",
+   "title_en": "Zidesamtinib sNDA seeks expansion in TKI-naive ROS1+ NSCLC",
+   "tags": [
+    "fda",
+    "onc"
+   ],
+   "points": [
+    "FDA รับพิจารณา sNDA ขยายข้อบ่งใช้ zidesamtinib (Jideytro, Nuvalent) ให้ครอบคลุม NSCLC ROS1+ ทุกราย รวมผู้ที่ยังไม่เคยได้ TKI",
+    "ปัจจุบันอนุมัติเฉพาะหลังเคยได้ ROS1 TKI มาก่อน กำหนด PDUFA 23 ก.ค. 2027",
+    "ข้อมูลจากส่วน Phase 2 ของ ARROS-1 (NCT05118789)",
+    "ในผู้ป่วยที่ไม่เคยได้ TKI (n=94): ORR 94% และ complete response 15%",
+    "ระยะเวลาตอบสนองและ PFS มัธยฐานยังไม่ถึง ที่การติดตามมัธยฐาน 15.2 เดือน",
+    "ผู้ที่มีรอยโรคในสมองวัดได้ 10 ราย: ORR ในสมอง 100% และ complete response ในสมอง 70%",
+    "ผลข้างเคียงที่พบบ่อย: บวมส่วนปลาย น้ำหนักเพิ่ม CPK สูง การรับรสเปลี่ยน และ AST สูง",
+    "ลดขนาดยา 11% และหยุดยาเพียง 1%"
+   ],
+   "kind": "news",
+   "key": "Zidesamtinib ตอบสนอง 94% ในมะเร็งปอด ROS1 ที่ยังไม่เคยได้ยามุ่งเป้า",
+   "added": "2026-12-08",
+   "key_en": "Zidesamtinib achieves a 94% response rate in ROS1 lung cancer patients new to targeted therapy",
+   "points_en": [
+    "FDA accepted an sNDA to expand zidesamtinib (Jideytro, Nuvalent) to all ROS1+ NSCLC, including TKI-naive patients",
+    "Currently approved only after a prior ROS1 TKI; PDUFA date July 23, 2027",
+    "Based on the Phase 2 portion of ARROS-1 (NCT05118789)",
+    "TKI-naive (n=94): ORR 94%, complete response 15%",
+    "Median DOR and PFS not reached at 15.2 months median follow-up",
+    "Measurable brain metastases (n=10): intracranial ORR 100%, intracranial CR 70%",
+    "Common side effects: peripheral edema, weight gain, raised CPK, taste change and raised AST",
+    "Dose reductions 11%, discontinuations 1%"
+   ]
+  },
+  {
+   "id": "fda-leadership",
+   "date": "2026-11-30",
+   "source": "KHIDI USA Weekly Brief",
+   "url": "https://www.khidiusa.org/post/december-7-2026-weekly-us-bio-health-brief",
+   "title": "Sara Brenner เป็นรักษาการกรรมาธิการ FDA และ NIH เตรียมนโยบาย preprint",
+   "title_en": "Sara Brenner named acting FDA commissioner; NIH drafts preprint policy",
+   "tags": [
+    "lifesci",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "รมว. สาธารณสุขสหรัฐฯ Robert F. Kennedy Jr. ประกาศเมื่อ 30 พ.ย. 2026 ให้ Sara Brenner (MD, MPH) เป็นรักษาการกรรมาธิการ FDA",
+    "Kyle Diamantas ซึ่งรักษาการมาตั้งแต่ Marty Makary ลาออกเมื่อ พ.ค. 2026 พ้นตำแหน่ง 4 ธ.ค.",
+    "ตำแหน่งกรรมาธิการตัวจริงยังว่าง หลังการเสนอชื่อ Heidi Overton (ส.ค. 2026) ถูกถอนเมื่อ พ.ย.",
+    "ผู้อำนวยการ NIH Jay Bhattacharya แถลง 3 ธ.ค. ว่า NIH จะออกร่างนโยบายให้นักวิจัยที่ได้ทุน NIH เผยแพร่ผลงานบน preprint server ที่เข้าเกณฑ์",
+    "ร่างนโยบายจะเปิดรับความเห็นสาธารณะ และต่อยอดจากงานจัดทำดัชนี preprint ที่ NIH ทำอยู่",
+    "ปัจจุบัน NIH บังคับให้มีแผนจัดการข้อมูลและฝากต้นฉบับที่ได้รับตีพิมพ์ไว้ใน PubMed Central อยู่แล้ว",
+    "การเปลี่ยนผู้นำ FDA บ่อยเป็นความไม่แน่นอนที่บริษัทยาต้องจับตาเรื่องนโยบายและกำหนดการพิจารณายา"
+   ],
+   "kind": "news",
+   "key": "FDA ได้รักษาการกรรมาธิการคนใหม่ NIH เตรียมให้เผยแพร่งานวิจัยแบบ preprint",
+   "added": "2026-12-08",
+   "key_en": "FDA gets a new acting commissioner; NIH plans a preprint policy",
+   "points_en": [
+    "HHS Secretary Robert F. Kennedy Jr. named Sara Brenner, MD, MPH, acting FDA commissioner on Nov 30, 2026",
+    "Kyle Diamantas, acting since Marty Makary resigned in May 2026, departed Dec 4",
+    "The permanent post is still vacant after Heidi Overton’s August nomination was withdrawn in November",
+    "NIH Director Jay Bhattacharya said on Dec 3 that NIH will draft a policy asking funded researchers to post results on eligible preprint servers",
+    "The draft will go out for public comment and builds on NIH’s preprint indexing work",
+    "NIH already requires data management plans and PubMed Central deposit of accepted manuscripts",
+    "Frequent FDA leadership turnover adds policy and review-timing uncertainty for drug developers"
+   ]
+  },
   {
    "id": "bayer-beijing-500m-plant",
    "kind": "mfg",
