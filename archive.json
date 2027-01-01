@@ -1,7 +1,259 @@
 {
  "note": "Items older than 30 days (kept up to 45 days; dc/probio/patent up to 180, thaideal up to 365). Loaded by index.html after data.json.",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "id": "halozyme-merck-keytruda-sc-uk-patent-trial",
+   "kind": "news",
+   "date": "2026-12-01",
+   "added": "2026-12-29",
+   "added_time": "07:00",
+   "source": "Settlement Insight",
+   "url": "https://settlementinsight.com/news/keytruda-lawsuit-trial-opened-november-30-2026-london-halozyme-merck",
+   "title": "ศาลลอนดอนเริ่มพิจารณาคดีสิทธิบัตร Keytruda แบบฉีดใต้ผิวหนัง ระหว่าง Merck กับ Halozyme",
+   "title_en": "London court opens Merck v Halozyme patent trial over subcutaneous Keytruda",
+   "key": "คดีสิทธิบัตร EP 3 130 347 เริ่ม 30 พ.ย. คาดใช้เวลา 15 วัน และยังไม่มีกำหนดตัดสิน",
+   "key_en": "The trial over patent EP 3 130 347 opened Nov 30, was estimated at 15 days, and has no judgment date yet",
+   "tags": [
+    "patent",
+    "biosim",
+    "mab",
+    "io"
+   ],
+   "points": [
+    "Merck ขอให้ Patents Court ในลอนดอนเพิกถอนสิทธิบัตร EP 3 130 347 ส่วน Halozyme ขอให้คงไว้",
+    "Keytruda แบบฉีดใต้ผิวหนังมีเอนไซม์ berahyaluronidase alfa (ALT-B4) และวางขายในสหราชอาณาจักรเมื่อ พ.ค. 2026",
+    "สิทธิบัตรอีกฉบับ EP 2 797 622 ถูกเพิกถอนในสหราชอาณาจักรเมื่อ 21 พ.ค. 2026 โดย Halozyme ยินยอม",
+    "ศาลเนเธอร์แลนด์สั่งห้ามเมื่อ 7 ต.ค. 2026 ซึ่ง Halozyme ระบุว่าครอบคลุม 8 ประเทศ",
+    "ในเยอรมนี ศาลอุทธรณ์ยกเลิกคำสั่งห้ามชั่วคราวเมื่อ 19 พ.ย. 2026 และ Halozyme ระบุว่าจะฟ้องละเมิดสิทธิบัตร",
+    "ในสหรัฐฯ รายงานของ Merck ระบุว่า PTAB ตัดสินแล้ว 11 คำร้อง โดยทุกข้อถือสิทธิ์ที่ถูกคัดค้านไม่ควรได้รับสิทธิบัตร แต่ยังอุทธรณ์ได้",
+    "Halozyme ฟ้อง Merck ในรัฐนิวเจอร์ซีย์ตั้งแต่ เม.ย. 2025 เกี่ยวกับสิทธิบัตร 15 ฉบับ"
+   ],
+   "points_en": [
+    "Merck is asking London's Patents Court to revoke patent EP 3 130 347; Halozyme wants it maintained.",
+    "Subcutaneous Keytruda contains the enzyme berahyaluronidase alfa (ALT-B4) and launched in the UK in May 2026.",
+    "A second patent, EP 2 797 622, was revoked in the UK on May 21, 2026 with Halozyme's consent.",
+    "A Dutch court granted an injunction on Oct 7, 2026, which Halozyme says covers eight countries.",
+    "In Germany, an appeal court overturned a preliminary injunction on Nov 19, 2026; Halozyme says it will file an infringement suit.",
+    "In the US, Merck reports that the PTAB found every challenged claim unpatentable in 11 petitions; those rulings can still be appealed.",
+    "Halozyme sued Merck in New Jersey in April 2025 over 15 patents."
+   ]
+  },
+  {
+   "id": "umoja-ubvv500-first-patient",
+   "kind": "trial",
+   "date": "2026-12-01",
+   "source": "Umoja Biopharma / BriefGlance",
+   "url": "https://briefglance.com/articles/bypassing-the-lab-umojas-in-vivo-trial-signals-a-cell-therapy-shift",
+   "title": "Umoja ให้ยาผู้ป่วยรายแรกด้วย in vivo CAR-T สองเป้า BCMA x GPRC5D (UB-VV500) ในมัยอีโลมา",
+   "title_en": "Umoja doses first patient with dual BCMA x GPRC5D in vivo CAR-T UB-VV500 in myeloma",
+   "key": "CAR-T สร้างในร่างกายผ่าน lentiviral VivoVec ไม่ต้อง apheresis หรือเคมีบำบัด lymphodepletion ข้อมูลแรกคาดครึ่งหลังปี 2027",
+   "key_en": "In vivo CAR-T via VivoVec lentivirus skips apheresis and lymphodepletion; first data expected 2H 2027",
+   "tags": [
+    "car-t",
+    "cgt",
+    "modality",
+    "io",
+    "onc"
+   ],
+   "points": [
+    "Umoja Biopharma (ซีแอตเทิล) ให้ยาผู้ป่วยรายแรกใน Phase 1 VIRTUOSO-1 ของ UB-VV500 ในมัยอีโลมาที่กลับเป็นซ้ำ/ดื้อยา",
+    "UB-VV500 เป็น in vivo CAR-T ที่จับ BCMA และ/หรือ GPRC5D เพื่อลดการหลบหนีของแอนติเจน",
+    "ใช้ lentiviral vector แพลตฟอร์ม VivoVec ที่มีโปรตีนหลอมรวมช่วยจับ กระตุ้น และ transduce T cell ในร่างกาย",
+    "มีระบบ RACR ที่กระตุ้นด้วย rapamycin ให้แพทย์เร่งการขยายตัวและการอยู่รอดของ CAR-T หลังให้ยา",
+    "ออกแบบให้ไม่ต้อง apheresis ผลิตนอกร่างกาย หรือให้เคมีบำบัด lymphodepletion (เป็นการออกแบบ ยังไม่ใช่ผลทดลอง)",
+    "ทดลองเฉพาะในออสเตรเลียภายใต้ระบบ CTN ของ TGA ได้รับ Orphan Drug Designation จาก FDA",
+    "วางแผนยื่น IND สหรัฐฯ ครึ่งแรกปี 2027 และคาดข้อมูลทางคลินิกแรกครึ่งหลังปี 2027 ผลิต vector ที่โรงงาน CLIMB (77,000 ตร.ฟุต) รัฐโคโลราโด"
+   ],
+   "points_en": [
+    "Seattle-based Umoja dosed the first patient in the Phase 1 VIRTUOSO-1 trial of UB-VV500 in relapsed/refractory multiple myeloma.",
+    "UB-VV500 is an in vivo CAR-T engaging BCMA and/or GPRC5D to limit antigen escape.",
+    "It uses the VivoVec lentiviral platform with a fusion protein that targets, activates and transduces T cells in the body.",
+    "A rapamycin-activated cytokine receptor (RACR) lets physicians drive CAR-T expansion and persistence after infusion.",
+    "Designed to avoid apheresis, ex vivo engineering and lymphodepleting chemo (intended design, not yet trial results).",
+    "Runs in Australia only under the TGA CTN scheme; the product has FDA Orphan Drug Designation.",
+    "A US IND is planned for 1H 2027 and first clinical data in 2H 2027; vector is made at the 77,000 sq ft CLIMB facility in Colorado."
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "kabp-probiotic-menopause-rct",
+   "kind": "paper",
+   "date": "2026-12-01",
+   "source": "Menopause (via ByteWire News)",
+   "url": "https://bytewire.news/three-strain-probiotic-eases-some-menopause-symptoms-but-not-hot-flashes-in-industry-funded-trial/",
+   "title": "โพรไบโอติก 3 สายพันธุ์ช่วยอาการวัยทองบางด้าน แต่ไม่ลดอาการร้อนวูบวาบ (RCT 245 ราย)",
+   "title_en": "Three-strain probiotic eases some menopause symptoms but not hot flashes in 245-woman RCT",
+   "key": "คะแนน Menopause Rating Scale ดีขึ้นมากกว่ายาหลอกราว 1 คะแนน (P=.033) แต่อาการร้อนวูบวาบไม่ต่างกัน",
+   "key_en": "Menopause Rating Scale improved ~1 point more than placebo (P=.033), but hot flashes did not differ",
+   "tags": [
+    "probio",
+    "research"
+   ],
+   "points": [
+    "ตีพิมพ์ในวารสาร Menopause วันที่ 1 ธ.ค. 2026 สนับสนุนทุนโดย AB-Biotics (เครือ Kaneka ญี่ปุ่น) และผู้เขียน 5 คนเป็นพนักงานบริษัท",
+    "แคปซูลวันละ 1 พันล้าน CFU ประกอบด้วย L. brevis KABP052, L. plantarum KABP051 และ P. acidilactici KABP021 เทียบกับยาหลอก maltodextrin",
+    "RCT แบบทางไกลในสเปน หญิงอายุ 45–60 ปี 245 ราย (โพรไบโอติก 160, ยาหลอก 85) นาน 3 เดือน ลงทะเบียน NCT06604234 ต่ำกว่าเป้า 300 ราย",
+    "คะแนน Menopause Rating Scale (44 คะแนน) ดีขึ้นมากกว่ายาหลอกราว 1 คะแนน (P=.033) ผู้เขียนระบุว่าเป็นประโยชน์เพิ่มเล็กน้อย",
+    "ดีขึ้นชัดในอาการใจสั่น (P=.002) ปัญหาการนอน (P=.001) และอารมณ์ซึมเศร้า (P=.025) แต่อาการร้อนวูบวาบ (พบ ~87%) ช่องคลอด ปัสสาวะ และทางเดินอาหารไม่ต่างกัน",
+    "ไม่พบผลข้างเคียงร้ายแรง",
+    "ข้อจำกัด: ทุนจากผู้ผลิต ไม่ควบคุมอาหาร ไม่เก็บเลือด/อุจจาระจึงไม่ได้ทดสอบกลไก และต้องการการทำซ้ำโดยอิสระ"
+   ],
+   "points_en": [
+    "Published in Menopause on Dec 1, 2026; funded by AB-Biotics (part of Japan's Kaneka), with five authors employed by the sponsor.",
+    "Daily 1-billion-CFU capsule of L. brevis KABP052, L. plantarum KABP051 and P. acidilactici KABP021 vs maltodextrin placebo.",
+    "Remote RCT in Spain: 245 women aged 45–60 (160 probiotic, 85 placebo) for 3 months, NCT06604234; enrolment fell short of the 300 target.",
+    "Menopause Rating Scale (44 points) improved about 1 point more than placebo (P=.033), described as a modest added benefit.",
+    "Greater gains in heart discomfort (P=.002), sleep problems (P=.001) and depressive mood (P=.025), but no difference in hot flashes (~87% at baseline) or vaginal, urinary or digestive symptoms.",
+    "No serious adverse events were reported.",
+    "Limitations: industry funding, no diet control, no blood or stool samples so mechanisms were untested, and independent replication is needed."
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "jnj-850m-irvine-puerto-rico",
+   "kind": "mfg",
+   "date": "2026-12-01",
+   "source": "PharmTech",
+   "url": "https://www.pharmtech.com/view/manufacturing-investments-roundup-december-2026",
+   "title": "J&J ลงทุนกว่า 850 ล้านดอลลาร์ ยกระดับโรงงานเปอร์โตริโกและ R&D ที่ Irvine",
+   "title_en": "J&J commits over $850M to Puerto Rico manufacturing upgrades and Irvine R&D",
+   "key": "เกือบ 750 ล้านดอลลาร์ลงที่ 3 โรงงานในเปอร์โตริโก สร้างงาน 675+ ตำแหน่ง ส่วนหนึ่งของแผนลงทุนสหรัฐฯ 55 พันล้านดอลลาร์",
+   "key_en": "Nearly $750M goes to three Puerto Rico plants (675+ jobs), part of a $55B US commitment",
+   "tags": [
+    "mfg"
+   ],
+   "points": [
+    "J&J ประกาศ 1 ธ.ค. 2026 ลงทุนรวมกว่า 850 ล้านดอลลาร์ เป็นส่วนหนึ่งของแผนลงทุนในสหรัฐฯ 55 พันล้านดอลลาร์ถึงต้นปี 2029",
+    "เกือบ 750 ล้านดอลลาร์ใช้ยกระดับโรงงานผลิต 3 แห่งในเปอร์โตริโก คาดสร้างงานกว่า 675 ตำแหน่ง",
+    "กว่า 100 ล้านดอลลาร์ขยาย R&D ด้าน electrophysiology ที่ Irvine รัฐแคลิฟอร์เนีย ซึ่งเริ่มก่อสร้างแล้ว",
+    "โรงงานมูลค่า 1 พันล้านดอลลาร์ที่ Montgomery County รัฐเพนซิลเวเนีย ที่ประกาศก่อนหน้า เริ่มเตรียมพื้นที่แล้ว",
+    "ในรอบเดียวกัน WuXi Biologics ซื้อไซต์ DS/DP ที่ Xiaoshan หางโจว เพิ่มกำลังผลิต drug substance ราว 20% พร้อมโรงงาน biologics high-potency",
+    "ACG Capsules ลงทุน 125 ล้านดอลลาร์สร้างโรงงานแคปซูล 125,000 ตร.ฟุต ที่ Guilford County รัฐนอร์ทแคโรไลนา"
+   ],
+   "points_en": [
+    "J&J announced on Dec 1, 2026 more than $850M of investment, part of a $55B US commitment through early 2029.",
+    "Nearly $750M will upgrade three manufacturing facilities in Puerto Rico, expected to create 675+ jobs.",
+    "Over $100M expands electrophysiology R&D in Irvine, California, where construction has begun.",
+    "Site preparation has begun at the previously announced $1B Montgomery County, Pennsylvania plant.",
+    "In the same roundup, WuXi Biologics is buying a Xiaoshan, Hangzhou DS/DP site adding ~20% drug-substance capacity and a high-potency biologics facility.",
+    "ACG Capsules is investing $125M in a 125,000 sq ft capsule plant in Guilford County, North Carolina."
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "wuxi-hangzhou-hp",
+   "kind": "mfg",
+   "date": "2026-12-01",
+   "source": "Fierce Pharma",
+   "url": "https://www.fiercepharma.com/manufacturing/wuxi-biologics-add-first-commercial-high-potency-plant-hangzhou-site-buyout",
+   "title": "WuXi Biologics ซื้อไซต์ผลิตในหางโจว เพิ่มโรงงานผลิต ADC แบบ high-potency เชิงพาณิชย์แห่งแรก",
+   "title_en": "WuXi Biologics adds first commercial high-potency plant in Hangzhou site buyout",
+   "key": "WuXi เพิ่มกำลังผลิต drug substance 20% เป็นกว่า 600,000 ลิตร พร้อมโรงงาน ADC แห่งแรก",
+   "key_en": "WuXi lifts drug substance capacity 20% to over 600,000 L, adding its first commercial ADC plant",
+   "tags": [
+    "mfg",
+    "mab",
+    "asia",
+    "modality"
+   ],
+   "points": [
+    "WuXi Biologics ซื้อไซต์ผลิตทั้ง drug substance และ drug product ใน Hangzhou Biotech Valley ติดสนามบินหางโจว (ประกาศ 1 ธ.ค. 2026) ไม่เปิดเผยผู้ขายและราคา",
+    "พื้นที่ราว 70,000 ตร.ม. มีโรงงาน biologics 3 แห่ง กำลังผลิตรวมราว 90,000 ลิตร",
+    "มีสายบรรจุปลอดเชื้อ 3 สาย (cartridge, prefilled syringe และ vial ทั้งน้ำและผงแห้ง) โดยสาย cartridge เป็นสายแรกของบริษัท",
+    "โรงงานเชิงพาณิชย์แห่งหนึ่งจะเป็นโรงงานแรกของ WuXi Bio ที่ทุ่มให้ biologics ฤทธิ์สูง รวม ADC และ bioconjugate",
+    "โรงงานคลินิก 2 แห่งเพิ่มราว 300 batch ต่อปี ทำให้รับโปรเจกต์คลินิกใหม่ได้ 400 โปรเจกต์ต่อปี โดยแห่งแรกเริ่มปี 2027",
+    "กำลังผลิต drug substance ทั่วโลกของบริษัทเพิ่มราว 20% เป็นกว่า 600,000 ลิตร",
+    "บริษัทมี backlog รวม 25.1 พันล้านดอลลาร์ จากกว่า 1,000 โปรเจกต์ และเพิ่งเซ็นดีลพัฒนา biosimilar สูงสุด 37 ตัวกับ Fresenius",
+    "ก่อนหน้านี้ WuXi XDC ถือหุ้น 60% ใน BioDlink และ WuXi Bio ซื้อสินทรัพย์การผลิตของ Transcenta ในหางโจว"
+   ],
+   "points_en": [
+    "WuXi Biologics bought a drug substance and drug product site in Hangzhou Biotech Valley by the airport (announced Dec 1, 2026); seller and price undisclosed",
+    "About 70,000 m² with three biologics facilities totaling about 90,000 L",
+    "Three sterile lines (cartridges, prefilled syringes, liquid and lyophilized vials); the cartridge line is WuXi Bio’s first",
+    "One commercial facility will be WuXi Bio’s first dedicated to high-potency biologics, including ADCs and bioconjugates",
+    "Two clinical facilities add about 300 batches a year, doubling capacity to 400 new clinical projects; the first starts in 2027",
+    "Global drug substance capacity rises about 20% to over 600,000 L",
+    "Backlog of $25.1 billion across 1,000+ projects; a new deal with Fresenius covers up to 37 biosimilars",
+    "Earlier, WuXi XDC took 60% of BioDlink and WuXi Bio bought Transcenta’s Hangzhou manufacturing assets"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "dc-pedglio-apheresis",
+   "kind": "paper",
+   "date": "2026-12-01",
+   "source": "J Clin Apher (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43058036",
+   "tags": [
+    "dc",
+    "cgt",
+    "mfg",
+    "onc",
+    "research",
+    "vaccine"
+   ],
+   "title": "J Clin Apher: บทเรียนการเก็บ monocyte และผลิตวัคซีน dendritic cell WT1 mRNA ในเด็กเป็นมะเร็งสมอง",
+   "title_en": "From vein to vaccine: monocyte apheresis and dendritic cell vaccine manufacturing in children",
+   "key": "งานจริงจากการผลิตวัคซีน dendritic cell ในเด็ก แนะนำให้ monocyte ก่อนเก็บอย่างน้อย 240/μL",
+   "key_en": "Real-world dendritic cell vaccine manufacturing in children recommends a pre-apheresis monocyte count of at least 240/μL",
+   "points": [
+    "Antwerp University Hospital ประเทศเบลเยียม ในการทดลอง ADDICT-pedGLIO (NCT04911621)",
+    "วิเคราะห์เด็ก 10 รายที่เป็น high-grade glioma หรือ DMG เทียบกับผู้ใหญ่ 22 ราย ที่ผลิตวัคซีน DC electroporate WT1 mRNA",
+    "ปริมาณเลือดที่ผ่านเครื่อง อัตราไหล และ monocyte ตั้งต้น สัมพันธ์กับผลผลิต CD14+",
+    "การทำ apheresis ซ้ำหลายรอบเพิ่มผลข้างเคียงและลดประสิทธิภาพ แนะนำใช้สายสวนหลอดเลือดดำส่วนกลางและเฝ้าระวังเกลือแร่",
+    "ผู้วิจัยเสนอให้มี monocyte ในเลือดอย่างน้อย 240/μL ก่อนทำ apheresis ในเด็ก",
+    "ตีพิมพ์ใน Journal of Clinical Apheresis (ธ.ค. 2026, 41(6): e70214)"
+   ],
+   "points_en": [
+    "Antwerp University Hospital, Belgium, within the ADDICT-pedGLIO trial (NCT04911621)",
+    "10 children with high-grade glioma or DMG compared with 22 adults; WT1 mRNA-electroporated DC vaccines",
+    "Processed blood volume, flow rate and baseline monocytes correlated with CD14+ yield",
+    "Repeated processing raised adverse events and lowered efficiency; central lines and electrolyte monitoring advised",
+    "Authors suggest a peripheral monocyte count of at least 240/μL before apheresis in children",
+    "Published in Journal of Clinical Apheresis (Dec 2026, 41(6): e70214)"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "cart-pregnancy",
+   "date": "2026-12-01",
+   "source": "NEJM / ACR Convergence 2026 (ผ่าน WiseVoter)",
+   "url": "https://wisevoter.com/world/2026/12/01/car-t-therapy-healthy-pregnancies-autoimmune-patients",
+   "title": "ผู้ป่วยโรคภูมิต้านตนเองที่ได้ CAR-T ตั้งครรภ์และคลอดทารกสุขภาพดีได้",
+   "title_en": "CAR T therapy yields healthy pregnancies in autoimmune patients",
+   "tags": [
+    "car-t",
+    "research",
+    "modality",
+    "cgt",
+    "autoimmune"
+   ],
+   "points": [
+    "รายงานเป็นจดหมายใน NEJM เมื่อ ก.ค. 2026 และนำเสนอที่ ACR Convergence วันที่ 30 พ.ย. 2026",
+    "ผู้ป่วยโรคภูมิต้านตนเอง 13 รายที่ได้รับ CAR-T ตั้งครรภ์รวม 14 ครั้ง ในจำนวนนี้ 8 รายเป็นโรค SLE",
+    "ทุกรายได้เคมีบำบัดเตรียมร่างกาย (cyclophosphamide และ fludarabine) ก่อนรับ CAR-T",
+    "ระยะเวลามัธยฐานจากรับ CAR-T ถึงตั้งครรภ์ 16.4 เดือน",
+    "คลอดทารกแข็งแรง 7 ครั้ง กำลังตั้งครรภ์อยู่ 6 ครั้ง และยุติ 1 ครั้งด้วยเหตุผลที่ไม่เกี่ยวกับโรค อายุครรภ์มัธยฐาน 37 สัปดาห์",
+    "ไม่มีรายงานโรคกำเริบระหว่างตั้งครรภ์",
+    "ตรวจทารก 8 ราย ไม่พบ CAR-T cell ในทารกเลย",
+    "ข้อจำกัด: จำนวนน้อยและยังไม่ได้ติดตามระยะยาว จึงยังสรุปความปลอดภัยไม่ได้ การวางแผนตั้งครรภ์ควรปรึกษาแพทย์"
+   ],
+   "kind": "paper",
+   "key": "หลังได้ CAR-T ผู้ป่วยภูมิต้านตนเองตั้งครรภ์และคลอดทารกสุขภาพดีได้ ไม่พบ CAR-T ในทารก",
+   "added": "2026-12-08",
+   "key_en": "Autoimmune patients treated with CAR-T went on to have healthy pregnancies, with no CAR-T cells found in babies",
+   "points_en": [
+    "Reported as NEJM correspondence in July 2026 and presented at ACR Convergence on Nov 30, 2026",
+    "13 autoimmune patients treated with CAR-T had 14 pregnancies; 8 had SLE",
+    "All received cyclophosphamide/fludarabine lymphodepletion before CAR-T",
+    "Median time from CAR-T to conception was 16.4 months",
+    "7 healthy deliveries, 6 ongoing, 1 termination unrelated to disease; median gestation 37 weeks",
+    "No disease flares were reported during pregnancy",
+    "CAR-T cells were not detected in any of the 8 newborns tested",
+    "Limitations: small series without long-term follow-up; pregnancy decisions should involve treating physicians"
+   ]
+  },
   {
    "id": "legend-lb2505-invivo-cart",
    "kind": "trial",
@@ -621,47 +873,6 @@
     "After alectinib only (n=67): ORR 49%; 52% of responders lasted ≥1 year",
     "After ≥2 TKIs and chemo (n=155): ORR 32%; 51% of responders lasted ≥1 year",
     "Designed to be ALK-selective against resistance mutations; confirmatory evidence is required"
-   ]
-  },
-  {
-   "id": "ivonescimab-crl",
-   "date": "2026-11-16",
-   "source": "BioPharm International",
-   "url": "https://www.biopharminternational.com/view/fda-rejects-summit-s-pd-1-vegf-bispecific-ivonescimab-in-egfr-mutated-nsclc-citing-lack-of-survival-benefit",
-   "title": "FDA ปฏิเสธ ivonescimab (PD-1×VEGF bispecific) ในมะเร็งปอด EGFR เพราะไม่มีประโยชน์ด้านการรอดชีวิต",
-   "title_en": "FDA rejects Summit's PD-1×VEGF bispecific ivonescimab in EGFR-mutated NSCLC",
-   "tags": [
-    "mab",
-    "fda",
-    "onc",
-    "modality",
-    "asia",
-    "io",
-    "reg"
-   ],
-   "points": [
-    "FDA ออก Complete Response Letter ไม่อนุมัติ ivonescimab (Summit/Akeso) ร่วมกับเคมีบำบัดใน NSCLC กลายพันธุ์ EGFR ที่เคยรักษามาแล้ว เป็น PD-1×VEGF bispecific ตัวแรกที่ยื่นขออนุมัติในสหรัฐฯ",
-    "เหตุผล: ไม่มีประโยชน์ด้านอัตรารอดชีวิต (OS) อย่างมีนัยสำคัญ และ FDA เห็นว่าประโยชน์ด้าน PFS อย่างเดียวไม่พอให้สมดุลประโยชน์-ความเสี่ยงเป็นบวก",
-    "การศึกษา Phase 3 HARMONi (NCT06396065) แบบ double-blind ผู้ป่วย 438 ราย เทียบ ivonescimab 20 มก./กก. กับยาหลอก ร่วมกับ carboplatin + pemetrexed",
-    "PFS มัธยฐาน 6.8 vs 4.4 เดือน (HR 0.52) แต่ OS 16.8 vs 14.0 เดือน (HR 0.79, p=0.057) ไม่ถึงเกณฑ์นัยสำคัญ",
-    "ผลข้างเคียงร้ายแรงจากยาสูงกว่า (28.0% vs 15.1%) และผลข้างเคียงเกรด ≥3 จากยา 50.0% vs 42.2%",
-    "จีนอนุมัติ ivonescimab + เคมีบำบัดเป็นการรักษาแรกใน squamous NSCLC แล้วเมื่อ ส.ค. (HARMONi-6)",
-    "Summit ระบุว่ามีผล Phase 3 เป็นบวก 5 การศึกษาและจะพัฒนาต่อ ยายังไม่ได้รับอนุมัติในสหรัฐฯ และยุโรป",
-    "คู่แข่งในกลุ่ม PD-1×VEGF เช่น Pfizer ที่ซื้อสิทธิ์ tivunatamig จาก 3SBio จึงต้องจับตาว่ามาตรฐาน OS ของ FDA จะกระทบทั้งกลุ่ม"
-   ],
-   "kind": "news",
-   "key": "FDA ไม่อนุมัติ ivonescimab เพราะไม่ช่วยให้รอดชีวิตนานขึ้นอย่างมีนัยสำคัญ",
-   "added": "2026-12-08",
-   "key_en": "FDA rejects ivonescimab because it did not significantly extend survival",
-   "points_en": [
-    "FDA issued a complete response letter for ivonescimab (Summit/Akeso) plus chemo in previously treated EGFR-mutated NSCLC; the first PD-1×VEGF bispecific to seek US approval",
-    "Reason: no statistically significant overall survival gain; FDA said a PFS benefit alone did not support a favorable benefit-risk",
-    "Phase 3 HARMONi (NCT06396065), double-blind, 438 patients: ivonescimab 20 mg/kg vs placebo, each with carboplatin + pemetrexed",
-    "Median PFS 6.8 vs 4.4 months (HR 0.52), but OS 16.8 vs 14.0 months (HR 0.79, p=0.057) missed significance",
-    "More serious treatment-related AEs (28.0% vs 15.1%) and grade ≥3 treatment-related AEs (50.0% vs 42.2%)",
-    "China approved ivonescimab + chemo for first-line squamous NSCLC in August (HARMONi-6)",
-    "Summit cites five positive Phase 3 studies and will keep developing the drug; it is not approved in the US or Europe",
-    "Rival PD-1×VEGF programs include Pfizer’s tivunatamig (from 3SBio), so the FDA’s OS bar matters for the whole class"
    ]
   },
   {

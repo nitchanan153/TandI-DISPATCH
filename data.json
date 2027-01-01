@@ -3,6 +3,612 @@
  "next_update": "2027-01-01",
  "items": [
   {
+   "id": "washington-s-china-biotech-crackdown-could-backfire",
+   "kind": "news",
+   "date": "2027-01-01",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "BioWorld News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcUJDMG9OM2Qxb2ljUWlRaS1vdzFOc0Zwc3JLREkwU2xubEoydWY0emtCRC01UWJwbVlscVkwTUpXS3hySVJfdk9SMnhoWk1qSmc5QWZyYTNiZDNUZUJ2THB2N2RVdE9Hb1Y4TnZZSEduQTQzZVBZX1NWVVJRTzVpcHdtWXVILVdWcF9PRXBsc2szNS13VlE?oc=5",
+   "title": "การปราบปรามเทคโนโลยีชีวภาพในจีนของวอชิงตันอาจส่งผลย้อนกลับ",
+   "title_en": "Washington's China biotech crackdown could backfire",
+   "key": "การปราบปรามเทคโนโลยีชีวภาพในจีนของวอชิงตันอาจส่งผลย้อนกลับ",
+   "key_en": "Washington's China biotech crackdown could backfire",
+   "tags": [
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: BioWorld News, 1 ม.ค. 2027 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: BioWorld News, 2027-01-01. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "immunotherapy-in-prostate-cancer-from-checkpoint-inhibition-to",
+   "kind": "paper",
+   "date": "2027-01-01",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43260900/",
+   "title": "ภูมิคุ้มกันบำบัดในมะเร็งต่อมลูกหมาก จากยายับยั้งจุดตรวจสู่การนำพาเซลล์ทีเข้าโจมตี",
+   "title_en": "Immunotherapy in prostate cancer: from checkpoint inhibition to engineered T-cell redirection",
+   "key": "มะเร็งต่อมลูกหมากตอบสนองต่อภูมิคุ้มกันบำบัดได้จำกัดเพราะเป็นก้อนเนื้องอกชนิดเย็น แต่ผู้ป่วยกลุ่มน้อยที่มีภาวะ dMMR หรือ MSI-H ได้ประโยชน์อย่างมีนัยสำคัญ",
+   "key_en": "Prostate cancer is largely resistant to immune checkpoint inhibitors due to its immunologically cold nature, but durable benefits occur in a small molecular subset with dMMR or MSI-H.",
+   "tags": [
+    "modality",
+    "mab",
+    "onc",
+    "research",
+    "dc",
+    "io",
+    "vaccine"
+   ],
+   "points": [
+    "มะเร็งต่อมลูกหมากดื้อต่อภูมิคุ้มกันบำบัดเป็นส่วนใหญ่เนื่องจากมีภาระการกลายพันธุ์ต่ำและมีเซลล์ทีแทรกซึมน้อย",
+    "ยายับยั้งจุดตรวจภูมิคุ้มกันไม่ได้ช่วยยืดการรอดชีวิตโดยรวมในผู้ป่วยมะเร็งต่อมลูกหมากระยะแพร่กระจายที่ไม่ได้คัดกรอง",
+    "ผู้ป่วยกลุ่มน้อยที่มีลักษณะ dMMR หรือ MSI-H ได้รับประโยชน์ทางคลินิกอย่างชัดเจนจากการรักษายับยั้ง PD-1",
+    "การตรวจสารพันธุกรรมของเนื้องอกอย่างครอบคลุมช่วยระบุผู้ป่วยกลุ่มน้อยที่จะได้ประโยชน์จากการรักษา",
+    "ที่มา: Front Immunol (PubMed), 1 ม.ค. 2027 เรียบเรียงโดย AI จากต้นฉบับ เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Prostate cancer is largely resistant to immunotherapy due to low mutational burden and sparse T-cell infiltration.",
+    "Immune checkpoint inhibitors have failed to show overall survival benefit in unselected metastatic prostate cancer.",
+    "A small subset of patients harboring dMMR or MSI-H derives substantial clinical benefit from PD-1 blockade.",
+    "Comprehensive genomic profiling is essential to identify the small subset of patients responsive to targeted immunotherapy.",
+    "Source: Front Immunol (PubMed), 2027-01-01. Rewritten by AI from the source; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "gemini",
+   "story": {
+    "paras": [
+     "การรักษาด้วยยายับยั้งจุดตรวจภูมิคุ้มกัน (immune checkpoint inhibitors) มักใช้ไม่ได้ผลกับมะเร็งต่อมลูกหมาก เนื่องจากสภาพแวดล้อมของโรคนี้เป็นเนื้องอกชนิดเย็น มีการกลายพันธุ์น้อยและมีเซลล์ทีทำหน้าที่ (effector T cells) แทรกซึมเข้าไปน้อยมาก อีกทั้งสภาพแวดล้อมจุลภาคที่มีการกระจายไปกระดูกยังคอยกดภูมิคุ้มกันเอาไว้ การใช้ยากลุ่มนี้ในผู้ป่วยที่ไม่ได้คัดกรองตัวบ่งชี้ทางชีวภาพจึงไม่ได้ช่วยยืดระยะเวลาการรอดชีวิตโดยรวม (overall survival)",
+     "อย่างไรก็ตาม มีผู้ป่วยกลุ่มเล็กๆ ราว 2 ถึง 5 เปอร์เซ็นต์ ที่เนื้องอกมีความบกพร่องในการซ่อมแซมดีเอ็นเอชนิด dMMR หรือมีความไม่เสถียรของไมโครแซทเทลไลท์ระดับสูง (MSI-H) เซลล์มะเร็งในกลุ่มนี้มีภาระการกลายพันธุ์และแอนติเจนแปลกปลอมสูงกว่า จึงตอบสนองต่อยาได้ดีกว่า เมื่อให้ยายับยั้งโปรตีน PD-1 ซึ่งปลดสัญญาณยับยั้งเซลล์ที ผู้ป่วยกลุ่มนี้ราว 40 ถึง 50 เปอร์เซ็นต์มีระดับ PSA ลดลงอย่างน้อยครึ่งหนึ่ง",
+     "แม้ว่า Sipuleucel-T จะช่วยยืดชีวิตผู้ป่วยระยะแพร่กระจายที่ไม่ตอบสนองต่อการตัดฮอร์โมนได้ แต่ยานี้ไม่ค่อยทำให้ PSA ลดลงหรือก้อนเนื้อยุบตามภาพถ่ายรังสีอย่างสม่ำเสมอ ทั้งยังมีข้อจำกัดด้านการผลิต ส่วนการทดลองจับคู่ยากับยาเคมีบำบัดหรือยาต้านฮอร์โมนในกลุ่มผู้ป่วยทั่วไป เช่น KEYNOTE-641 และ CheckMate 7DX ก็ไม่พบการยืดชีวิตโดยรวม วงการแพทย์จึงเริ่มเบนเข็มไปสู่การพัฒนาเซลล์บำบัดและยาแอนติบอดีที่ช่วยนำพาเซลล์ทีเข้ามาจู่โจมเซลล์มะเร็งโดยตรง"
+    ],
+    "limits": "หลักฐานประโยชน์ของยาในกลุ่มที่มีภาวะ MSI-H หรือ dMMR สำหรับมะเร็งต่อมลูกหมากส่วนใหญ่มาจากข้อมูลย้อนหลังกลุ่มเล็ก ไม่ใช่การทดลองแบบสุ่มที่มีการคัดเลือกผู้ป่วยตามตัวบ่งชี้ทางชีวภาพ",
+    "terms": [
+     {
+      "term": "dMMR",
+      "meaning": "ภาวะที่ระบบซ่อมแซมการจับคู่เบสที่ผิดพลาดของดีเอ็นเอทำงานบกพร่อง"
+     },
+     {
+      "term": "MSI-H",
+      "meaning": "ภาวะที่มีความไม่เสถียรของลำดับดีเอ็นเอซ้ำๆ ในระดับสูงจากการขาดระบบซ่อมแซมดีเอ็นเอ"
+     },
+     {
+      "term": "PD-1",
+      "meaning": "โปรตีนตัวรับบนผิวเซลล์ทีที่ทำหน้าที่ส่งสัญญาณยับยั้งการทำงานของเซลล์ภูมิคุ้มกัน"
+     },
+     {
+      "term": "PSA",
+      "meaning": "โปรตีนแอนติเจนจำเพาะต่อมลูกหมากที่ใช้ติดตามการตอบสนองของโรค"
+     }
+    ],
+    "evidence": "ศึกษาในคน"
+   }
+  },
+  {
+   "id": "immunology-paradigm-shift-from-systemic-attack-to-local",
+   "kind": "paper",
+   "date": "2027-01-01",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Front Immunol (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43260871/",
+   "title": "กระบวนทัศน์ภูมิคุ้มกันวิทยาเปลี่ยนจากการโจมตีอย่างเป็นระบบไปสู่การเปลี่ยนแปลงในท้องถิ่นและการทำงานร่วมกันข้ามระบบ: การทบทวนความก้าวหน้าการวิจัยด้านการเปลี่ยนแปลงชายแดนสามประการ",
+   "title_en": "Immunology paradigm shift from systemic attack to local remodeling and cross-system collaboration: a review of three transformative frontier research advances",
+   "key": "พัฒนาการล่าสุดในด้านภูมิคุ้มกันวิทยากำลังขยายขอบเขตของเป้าหมายการรักษาและระดับการแทรกแซง",
+   "key_en": "Recent developments in immunology are expanding the range of therapeutic targets and intervention scales.",
+   "tags": [
+    "car-t",
+    "cgt",
+    "research",
+    "autoimmune",
+    "vaccine",
+    "onc",
+    "deal"
+   ],
+   "points": [
+    "พัฒนาการล่าสุดในด้านภูมิคุ้มกันวิทยากำลังขยายขอบเขตของเป้าหมายการรักษาและระดับการแทรกแซง",
+    "ทิศทางเสริมสามประการมีความเกี่ยวข้องอย่างยิ่ง",
+    "ประการแรก การบำบัดด้วยทีเซลล์ของตัวรับแอนติเจนแบบคิเมริก (CAR-T) สามารถกระตุ้นให้เกิดการสูญเสียบีเซลล์ทั่วร่างกายอย่างลึกซึ้งและการบรรเทาอาการโดยปราศจากการบำบัดในผู้ป่วยบางรายที่มีโรคภูมิต้านตนเองที่ดื้อต่อการรักษา",
+    "การตอบสนองเหล่านี้แสดงถึงความทนทานต่อภูมิคุ้มกันที่ได้รับการฟื้นฟูหรือไม่นั้นยังไม่แน่ชัด",
+    "ประการที่สอง การศึกษาเปปไทด์ที่เกี่ยวข้องกับยีนแคลซิโทนินที่ได้มาจากตัวรับความรู้สึกเจ็บปวด (CGRP) เซลล์เกลียในลำไส้ และหลอดเลือดน้ำเหลืองที่เยื่อหุ้มสมอง เผยให้เห็นปฏิสัมพันธ์ระหว่างการควบคุมระบบประสาทและภูมิคุ้มกัน",
+    "เราแยกแยะความแตกต่างจากการสังเกตทางคลินิกจากกลไกที่นำเสนอ และหารือเกี่ยวกับความทนทาน ความปลอดภัย ความหลากหลายของเนื้องอก และการเข้าถึงได้",
+    "การพัฒนาเหล่านี้สนับสนุนความสนใจในวงกว้างมากขึ้นในการปรับโครงสร้างภูมิคุ้มกันแบบเลือกสรร ขณะเดียวกันก็มีหลักฐานไม่เพียงพอสำหรับการทดแทนการบำบัดแบบทั่วๆ ไปโดยการปรับเปลี่ยนเฉพาะที่",
+    "ที่มา: Front Immunol (PubMed), 1 ม.ค. 2027 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Recent developments in immunology are expanding the range of therapeutic targets and intervention scales.",
+    "Three complementary directions are particularly relevant.",
+    "First, chimeric antigen receptor T-cell (CAR-T) therapy can induce profound systemic B-cell depletion and treatment-free remission in selected patients with refractory autoimmune diseases.",
+    "Whether these responses represent restored immune tolerance remains uncertain.",
+    "Second, studies of nociceptor-derived calcitonin gene-related peptide (CGRP), enteric glial cells, and meningeal lymphatic vessels reveal interactions between neural and immune regulation.",
+    "We distinguish clinical observations from proposed mechanisms and discuss durability, safety, tumor heterogeneity, and accessibility.",
+    "These developments support a broader interest in selective immune reconfiguration, while providing insufficient evidence for a universal replacement of systemic therapy by local remodeling.",
+    "Source: Front Immunol (PubMed), 2027-01-01. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "mt",
+   "story_try": 1
+  },
+  {
+   "id": "omitting-rituximab-maintenance-managing-infections-with-1l-zanubrutinib",
+   "kind": "news",
+   "date": "2027-01-01",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "CancerNetwork",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONEJWTFZWRXlhaEkyXy1jWlZVa0xfMTRCQmNzSzZSOGZYRm85dlpHTl93b3ZXeklTQmdDYW5EX3U2cllwMDlUUzl3bFJJNmZPN25hQWphVVU3NExHQUVDckNJaUZWNGx0SWNRdzJLWGNKaEZaaWxGb2ZINHhMaVIwa3Fua1ZfMDVjQkRveTBiOS1kWWZsMjlaRDFIZDBrUXJud0I3M09NMWoweDBfbm5BU3FUTQ?oc=5",
+   "title": "การละเว้นการบำรุงรักษา/การจัดการ Rituximab ด้วยยา Zanubrutinib 1 ลิตรใน MCL",
+   "title_en": "Omitting Rituximab Maintenance/Managing Infections With 1L Zanubrutinib in MCL",
+   "key": "การละเว้นการบำรุงรักษา/การจัดการ Rituximab ด้วยยา Zanubrutinib 1 ลิตรใน MCL",
+   "key_en": "Omitting Rituximab Maintenance/Managing Infections With 1L Zanubrutinib in MCL",
+   "tags": [
+    "onc",
+    "mab"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: CancerNetwork, 1 ม.ค. 2027 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: CancerNetwork, 2027-01-01. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "the-fda-s-next-user-fee-deal-is",
+   "kind": "news",
+   "date": "2027-01-01",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Fierce Pharma",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZXBOWk9yM3BtY19kSEwwYWJvTVlKXzJMNF9xZVVKY0NGbThDXzg0UXc4OEprczMxRGRzRHh5djJPRHJyVHcwRmlvUUpyS0lGRnBhT1A1N2VKV1VhSzFDUVF0bU1TZXVWT0RlQUZONFN4aUVZQTBwejd0WFN2WDY0a1JRcUl4aHBraEs1VVhZbldISXFyOHhpNlRsUmd6UGgzT01jdlpn?oc=5",
+   "title": "ข้อตกลงค่าธรรมเนียมผู้ใช้ครั้งต่อไปของ FDA ถือเป็นการพลาดสำหรับหนึ่งในสาขาที่เคลื่อนไหวเร็วที่สุดของการแพทย์",
+   "title_en": "The FDA’s next user-fee deal is a miss for one of medicine’s fastest-moving fields",
+   "key": "ข้อตกลงค่าธรรมเนียมผู้ใช้ครั้งต่อไปของ FDA ถือเป็นการพลาดสำหรับหนึ่งในสาขาที่เคลื่อนไหวเร็วที่สุดของการแพทย์",
+   "key_en": "The FDA’s next user-fee deal is a miss for one of medicine’s fastest-moving fields",
+   "tags": [
+    "fda",
+    "reg",
+    "deal"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Fierce Pharma, 1 ม.ค. 2027 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Fierce Pharma, 2027-01-01. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "the-top-gastric-gej-cancer-news-of-2026",
+   "kind": "news",
+   "date": "2027-01-01",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Targeted Oncology",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0ycVhDTDZtZmw4dllpOTRhdnVQVW9ZNVBkYVlxYkNFbWxadjJudmxJc0VLd05RM2k5WlR6Yi1GaDRMUmdPdzhDVThpYzMwS3NTcHc5UzRRRWs2YklxZXp3bmtRVTZ1MmxkQmJtYnB3MG1FT0k?oc=5",
+   "title": "ข่าวมะเร็งกระเพาะอาหาร / GEJ ยอดนิยมประจำปี 2569",
+   "title_en": "The Top Gastric/GEJ Cancer News of 2026",
+   "key": "ข่าวมะเร็งกระเพาะอาหาร / GEJ ยอดนิยมประจำปี 2569",
+   "key_en": "The Top Gastric/GEJ Cancer News of 2026",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Targeted Oncology, 1 ม.ค. 2027 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Targeted Oncology, 2027-01-01. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "fortitude-101-bemarituzumab-gastric-lancet-oncology",
+   "kind": "paper",
+   "date": "2027-01-01",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Lancet Oncology (Jan 2027 issue)",
+   "url": "https://doi.org/10.1016/S1470-2045(26)00452-3",
+   "title": "ประโยชน์ของ bemarituzumab ในมะเร็งกระเพาะอาหารลดลงเมื่อติดตามนานขึ้น",
+   "title_en": "Bemarituzumab's survival gain in gastric cancer fades with longer follow-up",
+   "key": "ค่ามัธยฐานการรอดชีวิตต่างกัน 5.4 เดือนในการวิเคราะห์หลัก แต่เหลือ 1.3 เดือนเมื่อติดตามนานขึ้น",
+   "key_en": "The median survival gap shrank from 5.4 months at the primary analysis to 1.3 months with longer follow-up",
+   "tags": [
+    "mab",
+    "onc",
+    "research"
+   ],
+   "points": [
+    "FORTITUDE-101 เป็นการทดลองเฟส 3 แบบสุ่มและปกปิดสองฝ่าย ใน 193 โรงพยาบาล 33 ประเทศ (NCT05052801) โดย Amgen สนับสนุนทุน",
+    "bemarituzumab เป็นแอนติบอดีที่จับ FGFR2b ให้ร่วมกับเคมีบำบัด mFOLFOX6 เป็นยาแรกในมะเร็งกระเพาะอาหารหรือรอยต่อหลอดอาหารระยะลุกลาม",
+    "คัดกรองผู้ป่วย 4,298 คนและสุ่ม 547 คน (274 ต่อ 273) โดย 40% อยู่ในเอเชีย การวิเคราะห์หลักใช้ 324 คนที่มี FGFR2b มากเกินในเซลล์มะเร็งอย่างน้อย 10%",
+    "ในการวิเคราะห์หลัก ค่ามัธยฐานการรอดชีวิตคือ 17.9 เดือน เทียบกับ 12.5 เดือน (HR 0.61, p=0.0047)",
+    "เมื่อติดตามนานขึ้นเป็นค่ามัธยฐาน 19.4 เดือน เหลือ 14.5 เทียบกับ 13.2 เดือน (HR 0.82, ช่วงเชื่อมั่น 95% 0.62–1.08)",
+    "ผลข้างเคียงระดับ 3 ขึ้นไปพบ 89% เทียบกับ 79% โดยกลุ่มที่ได้ยามีการมองเห็นลดลง 33% และกระจกตาอักเสบ 26%",
+    "ผู้วิจัยสรุปว่าผลนี้ยังไม่เพียงพอที่จะเปลี่ยนแนวทางการรักษา และต้องหากลุ่มผู้ป่วยที่ได้ประโยชน์มากที่สุด"
+   ],
+   "points_en": [
+    "FORTITUDE-101 was a randomised, double-blind Phase 3 trial at 193 hospitals in 33 countries (NCT05052801), funded by Amgen.",
+    "Bemarituzumab, an antibody against FGFR2b, was added to mFOLFOX6 chemotherapy as first treatment for advanced gastric or gastro-oesophageal junction cancer.",
+    "Of 4,298 people prescreened, 547 were randomised (274 vs 273), 40% of them in Asia. The primary analysis covered 324 with FGFR2b overexpressed in at least 10% of tumour cells.",
+    "At the primary analysis, median survival was 17.9 versus 12.5 months (HR 0.61, p=0.0047).",
+    "At a median follow-up of 19.4 months, it was 14.5 versus 13.2 months (HR 0.82, 95% CI 0.62–1.08).",
+    "Grade 3 or worse side effects occurred in 89% versus 79%. In the drug group, 33% had reduced vision and 26% had corneal inflammation.",
+    "The authors say the results do not currently warrant a change in practice, and that the patients most likely to benefit still need to be identified."
+   ]
+  },
+  {
+   "id": "weekly-buzz-eols-gets-fda-nod-apyx-wins",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS2xmUUVXR1FvZ1c1RjFIaFktMWU2Q3hYU2dqN0FGaDZqbzNKNWpHVnhJeG5FaVZyZVFlR0UxSks4ZjdqZ0ozVzF3Vkt0SlVXQzYwVFFGekRSTXBJQjY3VUROTzA5ZHN2SHMzNGVTdkRnNHBQUmhON05zTGhrWjJ2d3A0cll0bWpIcG4tV3lNUDBvclpkTFZZZ0g5NzdhTzJjQ1h4TEtXQ1FGY0RvQ1VRNHJ6OFZJZFd1V3VaRldvcw?oc=5",
+   "title": "Buzz รายสัปดาห์: EOLS ได้รับ FDA พยักหน้า; APYX ชนะ CE มาร์ค; DERM ขยายข้อตกลง; MRNA โพสต์ข้อมูลเชิงบวก",
+   "title_en": "Weekly Buzz: EOLS Gets FDA Nod; APYX Wins CE Mark; DERM Expands Deal; MRNA Posts Positive Data",
+   "key": "Buzz รายสัปดาห์: EOLS ได้รับ FDA พยักหน้า; APYX ชนะ CE มาร์ค; DERM ขยายข้อตกลง; MRNA โพสต์ข้อมูลเชิงบวก",
+   "key_en": "Weekly Buzz: EOLS Gets FDA Nod; APYX Wins CE Mark; DERM Expands Deal; MRNA Posts Positive Data",
+   "tags": [
+    "asia",
+    "reg",
+    "fda",
+    "deal"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Nasdaq, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Nasdaq, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "nda-accepted-by-nmpa-for-vcare-pharmatech-s",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "The Manila Times",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOT3pCTUlzVTlTak5sbWRZdUJENmZyWnFWYU00MWE2RFlMcy1vZWxrM1EtXzQ5UjdZZW9JbFVvWm0zdVhOQ3RDbzk1anJTZFhtYllPSXFISzRLTGtfQ2pMblVnbVpucEtqY2VVLUlBUExVZ0NWQVM1U3lmWmFsTEhhN1lvNEY5bmxtUkVuU1FzQTVRT1E5STRBTHJtTFRYWlhHVGt2UXd3UWpxZncyRmd0Rk03VkdpRXVqVjZadDlsellCZDhFSXlCemZWSEtPN2s1LS0xTzJVeHJnSFozYmRQQy1LVkRyRkRZUGNNNU43NlROa2F4ZDNmQWx2eTU3VVNpZzlUNllic3RfdzU5Z3RFYWQ2U1nSAZoCQVVfeXFMT0k4UjVFRHRsYWlzVkJpS3BmSDVqQ0VlYWNJZGRpSW05Y2hFcFFjTXlzNjdGTjN5amgwODk2bTJJdEpKTUN2d09VQXdnNGJ4SmtVSG1XVGJDeXFnT3dRVVN3SEFibnVETDJOMGF0Y1ctd0NwRTBsSUFPV05RcXhrQXgxRDloVkxLTXJ0NGVHb0ozRU1LeTk2Z0dUU19rUDRqajA2VS13Vjl1WDJ2dGYyeHJaUHlsMXU0Y0pWb3RydXE1ajFVU3prNnNXVHlobzZ6elNYcmRxV1Q1WkZ6SGN6NTU0b05CSnpoTVhoekVWejRfWFpjZ1NMbkJoUjZpcmlfWW9IekFheXNsWmxXM0pCcUtORTV6aFFnZ1dn?oc=5",
+   "title": "NDA ได้รับการยอมรับจาก NMPA สำหรับแท็บเล็ต VC005 ของ Vcare PharmaTech ซึ่งเป็นนวัตกรรมยาที่พัฒนาตนเองรุ่นที่ 1 แห่งที่สามของบริษัท",
+   "title_en": "NDA Accepted by NMPA for Vcare PharmaTech's VC005 Tablets, the Company's Third Self-Developed Class 1 Innovative Drug",
+   "key": "NDA ได้รับการยอมรับจาก NMPA สำหรับแท็บเล็ต VC005 ของ Vcare PharmaTech ซึ่งเป็นนวัตกรรมยาที่พัฒนาตนเองรุ่นที่ 1 แห่งที่สามของบริษัท",
+   "key_en": "NDA Accepted by NMPA for Vcare PharmaTech's VC005 Tablets, the Company's Third Self-Developed Class 1 Innovative Drug",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "31 ต.ค. 2569 /พีอาร์นิวส์ไวร์/ -- เมื่อเร็ว ๆ นี้ NDA สำหรับ VC005 แท็บเล็ตสำหรับการรักษาโรคผิวหนังภูมิแพ้ระดับปานกลางถึงรุนแรง (AD) ยื่นโดย Jiangsu Vcare PharmaTech Co., Ltd.",
+    "สิ่งนี้แสดงถึงความสำเร็จครั้งสำคัญของ Vcare PharmaTech ในด้านโรคอักเสบและภูมิต้านทานตนเอง และถือเป็นก้าวสำคัญสู่การเปิดตัวแท็บเล็ต VC005 ในเชิงพาณิชย์ในอนาคต",
+    "NDA ได้รับการสนับสนุนเบื้องต้นจากการทดลองทางคลินิกระยะ III แบบสหสถาบัน สุ่มตัวอย่าง ปกปิดทั้งสองด้าน และควบคุมด้วยยาหลอก ซึ่งดำเนินการในประเทศจีน",
+    "หลังจากความสำเร็จของ ตัวชี้วัดหลัก (primary endpoint) การศึกษาได้ประเมินประสิทธิภาพและความปลอดภัยในระยะยาวเพิ่มเติม",
+    "การตอบสนองที่ยั่งยืนและลึกซึ้งยิ่งขึ้น: ณ สัปดาห์ที่ 16 อัตราการตอบสนอง EASI-75 ในกลุ่มที่ได้รับยาขนาดต่ำและสูงอยู่ที่ 66% และ 79% ตามลำดับ ซึ่งแสดงให้เห็นความแตกต่างที่มีนัยสำคัญทางสถิติเมื่อเทียบกับยาหลอก (P การเริ่มมีอาการอย่างรวดเร็วและบรรเทาอาการคัน: VC005 ยาเม็ดแสดงให้เห็นการออกฤทธิ์อย่างรวดเร็ว",
+    "ในวันที่ให้ยา อัตราการตอบสนอง WI-NRS-4 ในทุกกลุ่มขนาดยาสูงกว่ากลุ่มที่ได้รับยาหลอก และความแตกต่างก็กว้างขึ้นอีกในวันรุ่งขึ้น",
+    "เหตุการณ์ไม่พึงประสงค์ที่เกิดขึ้นจากการรักษาส่วนใหญ่ไม่รุนแรงถึงปานกลาง (ระดับ 1-2) ไม่แสดงความสัมพันธ์ระหว่างขนาดยากับการตอบสนองต่อขนาดยา และไม่พบสัญญาณความปลอดภัยใหม่",
+    "ที่มา: The Manila Times, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "31, 2026 /PRNewswire/ -- Recently, the NDA for VC005 Tablets for the treatment of moderate-to-severe atopic dermatitis (AD), submitted by Jiangsu Vcare PharmaTech Co., Ltd.",
+    "This represents a milestone achievement for Vcare PharmaTech in inflammatory and autoimmune diseases and marks a key step toward the future commercial launch of VC005 Tablets.",
+    "The NDA is primarily supported by a multicenter, randomized, double-blind, placebo-controlled Phase III clinical trial conducted in China.",
+    "Following the achievement of its primary endpoint, the study further evaluated long-term efficacy and safety.",
+    "Sustained and deepening response: At Week 16, the EASI-75 response rates in the low-dose and high-dose groups were 66% and 79%, respectively, showing statistically significant differences versus placebo (P Rapid onset and itch relief: VC005 Tablets demonstrated rapid onset of action.",
+    "On the day of administration, the WI-NRS-4 response rates in all dose groups were higher than those in the placebo group, and the differences widened further on the following day.",
+    "Most treatment-emergent adverse events were mild to moderate (Grade 1-2), showed no dose-response relationship, and no new safety signals were observed.",
+    "Source: The Manila Times, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "mt",
+   "story_try": 1
+  },
+  {
+   "id": "pharma-industry-2026-snapshot-price-pacts-patent-cliffs",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "ETPharma",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMFhEeVV0c3NzWUxWTWhzMnpCZHQ1YVhnVTdlaWFvMWNHNlN5VTRKazFxNV9KOUx1cWlybmtiTzUyYUNILU81Z0FZUnFYcjF5YjlfQ2o0cVRNSVdHQnd4ZlB5emc4bDMzSjUyUDdlcmRhekZqcTQ3Z2VKYUxDX0NKOEVqZ1RXOGhuMlA1cURyMTdCVjhpR2g0bWdNbkhKZWJ5ZUc3dHI4UDVJcjQwR3lOQ0RWMWhiR0ZpSG94UUZ0N3hqVmtReW1GTWNR0gHPAUFVX3lxTE5BZVBqUXFBT2VkWXd0MEpPUjNUbjRkSS1XdU0zUnVLcHpOVmo4Y0lRTjdwSUpGWU1vZ0pVSWljY3ZRREtFcXVjZ3VGVUVIVnBTckZhREhMQjFYUERraGZkbmtabFRnQ19JV0lLeVFSQ3NueUhtYjVJODRFeGhnTDBLaHFobU5JX1B3QTR4SjFrZGpjcEVHQVgtWmhWYS00TG1BMlVtbHRBTXQzNllSc0Q4Z25ydGROaFZCNnVaRHJQMTNNNkNPSDNMTVlBTU9NZw?oc=5",
+   "title": "ภาพรวมอุตสาหกรรมยาปี 2026: ราคา ข้อตกลง และข้อตกลงด้านสิทธิบัตร",
+   "title_en": "Pharma industry 2026 snapshot: Price, Pacts & Patent Cliffs",
+   "key": "ภาพรวมอุตสาหกรรมยาปี 2026: ราคา ข้อตกลง และข้อตกลงด้านสิทธิบัตร",
+   "key_en": "Pharma industry 2026 snapshot: Price, Pacts & Patent Cliffs",
+   "tags": [
+    "asia",
+    "patent",
+    "biosim"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: ETPharma, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: ETPharma, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "is-teng-cold-or-addicted-to-drugs-tengnongwitthayakhom",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Workpoint TV",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Vb2Q1RzZLWkdvdHVzcU4zdlBJZ1ZyaHEwSHBQWTZRTW9YQ2JycGxpaUZPU3NHUlk2NjlSSVhfT3Q1bnROanNTY1kxRzZ3N0FiUU02Y0M0ek9oQQ?oc=5",
+   "title": "เท่งหนาวหรือติดยากันแน่ #เท่งโหน่งวิทยาคม | Shorts",
+   "title_en": "Is Teng cold or addicted to drugs? #Tengnongwitthayakhom | Shorts",
+   "key": "เท่งหนาวหรือติดยากันแน่ #เท่งโหน่งวิทยาคม | Shorts",
+   "key_en": "Is Teng cold or addicted to drugs? #Tengnongwitthayakhom | Shorts",
+   "tags": [
+    "asia",
+    "reg"
+   ],
+   "points": [
+    "พายหักแด่แม่ - เลิฟ พงศ์วรพัฒน์ ทีมโค้ชแช้ส | รอบชิงชนะเลิศ 🎡 รายการ โควตาชิงช้าสวรรค์ 🎡",
+    "คิดถึงจริงเหรอคะ - เพลง ฝนทิพย์ ทีมโค้ชเจา | รอบชิงชนะเลิศ 🎡 รายการ โควตาชิงช้าสวรรค์ 🎡",
+    "เจ้าน้ำตา - ภูมิ ไชยพศ ทีมโค้ชโบว์ | รอบชิงชนะเลิศ 🎡 รายการ โควตาชิงช้าสวรรค์ 🎡",
+    "ทุยจ๋า - อันดามัน สกุณา ทีมโค้ชแชมป์ | รอบชิงชนะเลิศ 🎡 รายการ โควตาชิงช้าสวรรค์ 🎡",
+    "ที่มา: Workpoint TV, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Broken Pie for Mother - Love Phongworaphat, Chas Coach Team | Finals 🎡 Ferris Wheel Quota Program 🎡",
+    "Do you really miss me? - Song Fonthip, Coach Jao's team | Final round 🎡 Ferris wheel quota program 🎡",
+    "Teardrop Prince - Phum Chaiyapot, Coach Bow Team | Finals 🎡 Ferris Wheel Quota Program 🎡",
+    "Tui Ja - Andaman Sakuna Champion Coach Team | Finals 🎡 Ferris Wheel Quota Program 🎡",
+    "Source: Workpoint TV, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "head_lang": "th",
+   "tr": "mt",
+   "src_lang": "th"
+  },
+  {
+   "id": "seres-caps-2026-with-search-for-a-new-2",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
+   "title": "เฉลิมฉลองปี 2026 ด้วยการค้นหาบ้านใหม่สำหรับการบำบัดทางชีวภาพที่มีชีวิต",
+   "title_en": "Seres caps 2026 with search for a new home for live biotherapeutics",
+   "key": "การเดินทาง 15 ปีของ Seres Therapeutics ในการเปลี่ยนอุจจาระให้เป็นการบำบัด โดยเริ่มต้นในห้องทดลองของ Flagship Pioneering อาจถึงบทสรุปแล้ว",
+   "key_en": "Seres Therapeutics' 15-year journey of transforming poop into treatments, beginning in the labs of Flagship Pioneering, could be reaching its conclusion.",
+   "tags": [
+    "probio",
+    "lifesci"
+   ],
+   "points": [
+    "การเดินทาง 15 ปีของ Seres Therapeutics ในการเปลี่ยนอุจจาระให้เป็นการบำบัด โดยเริ่มต้นในห้องทดลองของ Flagship Pioneering อาจถึงบทสรุปแล้ว",
+    "เทคโนโลยีชีวภาพจากเคมบริดจ์ รัฐแมสซาชูเซตส์ กล่าวในวันสุดท้ายของ ...",
+    "ที่มา: Endpoints News, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Seres Therapeutics' 15-year journey of transforming poop into treatments, beginning in the labs of Flagship Pioneering, could be reaching its conclusion.",
+    "The Cambridge, MA-based biotech said on the penultimate day of ...",
+    "Source: Endpoints News, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "genmab-lists-celltrion-s-avastin-biosimilar-in-phase",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Korea Biomedical Review",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nQlE2TE5RMXl0UUowSWI3MVUxRkxDQWN6SjVGRGlGWUxRWTNHSEZhYzVRU2lYYjFTWU9pMWJYVWRQMkprbFZDT2VvUG1TOERNS0ZTN193dnNMSFRGNlgydDBJVnYxaGp3cjJXX0Z30gFyQVVfeXFMTXhKN0tjV2hHZHViM2JzNHBUbV9wRml2TzFsUkNkWU5sTXVXeUVlUnprbWEzQ0lncVByREVNajQ1RE5WemxSWjZlTjQ4NFNpNUMwZFk5RFRBQVVfSU9qVEFtLUtRWEpuXzBTTXM1ckstVDd3?oc=5",
+   "title": "Genmab แสดงรายการยาชีววัตถุคล้ายคลึง Avastin ของ Celltrion ในการทดลองมะเร็งรังไข่ระยะที่ 3 ADC",
+   "title_en": "Genmab lists Celltrion's Avastin biosimilar in phase 3 ovarian cancer ADC trial",
+   "key": "Genmab แสดงรายการยาชีววัตถุคล้ายคลึง Avastin ของ Celltrion ในการทดลองมะเร็งรังไข่ระยะที่ 3 ADC",
+   "key_en": "Genmab lists Celltrion's Avastin biosimilar in phase 3 ovarian cancer ADC trial",
+   "tags": [
+    "biosim",
+    "mab",
+    "modality",
+    "onc"
+   ],
+   "points": [
+    "รายการ EU Clinical Trials Information System (CTIS) แสดงรายการสูตร Vegzelma ขนาด 25 มก./มล. โดยมีการระบุการติดฉลากใหม่เพื่อใช้ในช่วงทดลอง",
+    "มันจัดประเภท biosimilar เป็นตัวเปรียบเทียบควบคู่ไปกับยาเคมีบำบัด",
+    "รายการผลิตภัณฑ์ไม่ได้ระบุรายละเอียดการใช้งานเฉพาะแบรนด์โดย กลุ่มที่ได้รับการรักษา หรือเปิดเผยข้อตกลงการจัดหากับ Celltrion",
+    "การทดลอง RAINFOL-07 กำลังทดสอบ Rina-S โดยมีหรือไม่มี bevacizumab เพื่อเป็นการรักษาทางเลือกที่สองสำหรับมะเร็งรังไข่ที่ไวต่อแพลตตินัมที่กลับเป็นซ้ำ (PSOC)",
+    "กลุ่มควบคุม จะได้รับทางเลือกของผู้วิจัยในการรักษาด้วยเคมีบำบัดที่มีแพลตตินัมโดยมีหรือไม่มีเบวาซิซูแมบ",
+    "ตัวชี้วัดหลัก (primary endpoint) ของการศึกษาแบบ open-label แบบสุ่มนี้คือ ระยะเวลาที่โรคไม่ลุกลาม (progression-free survival) (PFS) ประเมินโดยการตรวจสอบจากส่วนกลางที่เป็นอิสระโดยไม่เปิดเผย (BICR)",
+    "การรอดชีวิตโดยรวม (overall survival) (OS) is a ตัวชี้วัดรอง (secondary endpoint).",
+    "ที่มา: Korea Biomedical Review, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "The EU Clinical Trials Information System (CTIS) entry lists the 25 mg/mL formulation of Vegzelma, with relabeling specified for trial use.",
+    "It classifies the biosimilar as a comparator alongside the chemotherapy drugs.",
+    "The product listing does not provide a brand-specific breakdown of use by treatment arm or disclose a supply agreement with Celltrion.",
+    "The RAINFOL-07 trial is testing Rina-S with or without bevacizumab as a second-line treatment for recurrent platinum-sensitive ovarian cancer (PSOC).",
+    "The control arm will receive the investigator's choice of platinum-based chemotherapy with or without bevacizumab.",
+    "The primary endpoint of this randomized, open-label study is progression-free survival (PFS), assessed by blinded independent central review (BICR).",
+    "Overall survival (OS) is a secondary endpoint.",
+    "Source: Korea Biomedical Review, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "mt",
+   "story_try": 1
+  },
+  {
+   "id": "the-detective-of-breast-cancer-how-an-oncologist",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "OncLive",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY1dkTElCZHBobU41R0ktcTNLNTZrdU8zVG50Mnp4UzJQenJWZnFheWo3dVAxdzFoUWdJZHlWbHpxZ2ZnVF9EdndmZV93STJMaEhHV2QxQno1a2RWTGpVcHZCWDZ0bXVwcE5pTFRuNklXMENxYTNjamYweTQteDJOSzRJRHZ4SFRZUHhvNDc4WXhzS3A4ay1hQTMwdXJJUWhuQVRmSmQyNUJ5eVNuOXBaSUU5UTVoSDQ?oc=5",
+   "title": "นักสืบมะเร็งเต้านม: แพทย์ด้านเนื้องอกวิทยา/นักวิจัยจัดทำแผนที่ของโรคขึ้นมาใหม่ได้อย่างไร",
+   "title_en": "The Detective of Breast Cancer: How an Oncologist/Researcher Redrew the Map of a Disease",
+   "key": "นักสืบมะเร็งเต้านม: แพทย์ด้านเนื้องอกวิทยา/นักวิจัยจัดทำแผนที่ของโรคขึ้นมาใหม่ได้อย่างไร",
+   "key_en": "The Detective of Breast Cancer: How an Oncologist/Researcher Redrew the Map of a Disease",
+   "tags": [
+    "onc"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: OncLive, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: OncLive, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "clearone-extends-merger-deadline-with-vivani-s-cortigent",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "PharmaShots",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmM3ZTdocWN2WC02R0hpamlKNEJlaTZ3ZEw4MXJYSGppS3BBdTJaYzBoT2hwLW8zNDYtOGt3X0ZDeDh5czNzYlI0dl9BR2RzVDZsRG1xT0JVS0kxUEtlWS1wblh0aW9SM21OUUVWYlFBVnBlb001TEZpb0thZ2pxaEFDQnloakctMFZ1YlZreEtTUTlZcGx2WHlTdFpzUQ?oc=5",
+   "title": "ClearOne ขยายกำหนดเวลาการควบรวมกิจการกับ Cortigent ของ Vivani ออกไป 30 วัน",
+   "title_en": "ClearOne Extends Merger Deadline with Vivani’s Cortigent by 30 Days",
+   "key": "ClearOne ขยายกำหนดเวลาการควบรวมกิจการกับ Cortigent ของ Vivani ออกไป 30 วัน",
+   "key_en": "ClearOne Extends Merger Deadline with Vivani’s Cortigent by 30 Days",
+   "tags": [
+    "deal"
+   ],
+   "points": [
+    "อ้างอิง: Businesswire | ภาพ: ClearOne และ Vivani | ข่าวประชาสัมพันธ์",
+    "ที่มา: PharmaShots, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Ref: Businesswire | Image: ClearOne & Vivani | Press Release",
+    "Source: PharmaShots, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "china-s-new-drug-r-d-will-likely",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Yicai Global",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFNxVkhhU2xVYWxqWElLTFN4NUpOM2l0WXRFQkhINktLSFRFdDkxX1VKQmdBZ3VyT0M4czhwU2ZMNzVDVGJacHd5anNqdDl4eW5fd2tibDhuc3dpd1diZE0tMDd1YUFxdEVkLWZlU05TQ1FnNnVtcTFFenVtMnp5SkwzTldoRHMyR01EVmhLUGFIbUtxdDhZYzZmcXB2MzZWRzZfZFJIdmNSSTdnYS1uLS13?oc=5",
+   "title": "การวิจัยและพัฒนายาตัวใหม่ของจีนมีแนวโน้มที่จะเกิดผลในทศวรรษหน้า CAS นักวิชาการกล่าว",
+   "title_en": "China's New Drug R&D Will Likely Bear Fruit Over Next Decade, CAS Academician Says",
+   "key": "การวิจัยและพัฒนายาตัวใหม่ของจีนมีแนวโน้มที่จะเกิดผลในทศวรรษหน้า CAS นักวิชาการกล่าว",
+   "key_en": "China's New Drug R&D Will Likely Bear Fruit Over Next Decade, CAS Academician Says",
+   "tags": [
+    "asia",
+    "lifesci"
+   ],
+   "points": [
+    "ในยุค 2.0 มีความจำเป็นต้องพัฒนายาที่มีข้อได้เปรียบที่แตกต่างกันในด้านใดด้านหนึ่ง รวมถึงการบริหารช่องปาก ความถี่ในการให้ยา ประสิทธิภาพ ความปลอดภัย ช่วงบ่งชี้ หรือประโยชน์ของผู้ป่วย โดยมุ่งมั่นที่จะเป็นเลิศในระดับเดียวกัน หม่าชี้ให้เห็น",
+    "มีสองเส้นทางที่สำคัญสำหรับการวิจัยและพัฒนายาใหม่ในประเทศจีน หม่ากล่าว",
+    "ประการแรกคือการพัฒนายาโมเลกุลเล็กชนิดใหม่บนเป้าหมายที่เติบโตเต็มที่ และสร้างผลิตภัณฑ์ที่แตกต่างโดยมีคุณค่าทางคลินิกโดยการปรับปรุงประสิทธิภาพ ความปลอดภัย ความสะดวกในการใช้ยา หรือต้นทุน และอีกประการหนึ่งคือการค้นหาโมเลกุลออกฤทธิ์ใหม่จากผลิตภัณฑ์จากธรรมชาติและทรัพยากรทางเภสัชกรรมแบบดั้งเดิม และค้นพบโมเลกุลของยาที่ยังไม่พบทั่วโลกโดยการคัดกรองฟีโนไทป์ การวิจัยความสัมพันธ์ระหว่างโครงสร้างและกิจกรรม การควบคุมคุณภาพ และการตรวจสอบทางคลินิก",
+    "ปัญญาประดิษฐ์สามารถช่วยในการวิจัยและพัฒนายาได้ แต่ก็ยากที่จะเห็นว่าปัญญาประดิษฐ์จะสร้างการปฏิวัติขั้นพื้นฐานในระยะสั้น ตามที่หม่ากล่าว",
+    "\"AI เป็นเพียงเครื่องมือเสริม",
+    "สามารถเร่งการวิจัยและพัฒนายาได้ แต่ไม่สามารถทดแทนการตรวจสอบเชิงทดลองจำนวนมากได้ โดยเฉพาะอย่างยิ่งในระยะการทดลองทางคลินิกในมนุษย์\"",
+    "การวิจัยและพัฒนายาจำเป็นต้องมีการทดลองที่ซับซ้อนจำนวนมาก ซึ่งต้องใช้วิจารณญาณของมนุษย์ ประสบการณ์ และการดำเนินการที่เชี่ยวชาญ รวมถึงการปรับเปลี่ยนอย่างต่อเนื่องตามผลลัพธ์ หม่ากล่าว โดยตั้งข้อสังเกตว่าการตั้งคำถามทางวิทยาศาสตร์ การออกแบบแผนการทดลอง และการประเมินผลลัพธ์ไม่สามารถทำได้หากไม่มีมนุษย์",
+    "ที่มา: Yicai Global, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "In the 2.0 era, it is necessary to develop drugs with differentiated advantages in any one of the areas including oral administration, dosing frequency, efficacy, safety, indication range, or patient benefits, striving to be best in class, Ma pointed out.",
+    "There are two important paths for new drug R&D in China, Ma said.",
+    "One is to develop new small-molecule drugs on mature targets and create differentiated products with clinical value by improving efficacy, safety, medication convenience, or cost, and the other is to search for new active molecules from natural products and traditional pharmaceutical resources, and discover drug molecules that have not yet been found worldwide by phenotype screening, structure-activity relationship research, quality control, and clinical validation.",
+    "Artificial intelligence can help with drug R&D, but it is hard to see it creating a fundamental revolution in the short term, according to Ma.",
+    "\"AI is just an auxiliary tool.",
+    "It can speed up drug R&D but cannot replace a large amount of experimental verification, especially in the human clinical trials phase.\"",
+    "Drug R&D requires many complex experiments that need human judgment, experience, and skillful operation, as well as continuous adjustments based on results, Ma said, noting that formulating scientific questions, designing experimental plans, and assessing results cannot be done without humans.",
+    "Source: Yicai Global, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
+   "id": "how-contact-center-leaders-use-ai-agents-to",
+   "kind": "news",
+   "date": "2026-12-31",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Fierce Pharma",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYlBiZVo3VnpLQm44MUJZR1Q1LVlscmk1cHBFcEZqZWVCMENxcGZmVjNzOGxNY1JrOHp0eVFHTFRFM29hb2tFUjRNYl8ta1NBQ0NTQkxvQm5YdS1wcV81SmtMZEFtSHBGNXBveUYzV3JkdGlyTmdOS3NuWUpBRFZfU2hULWxHbjdHdzNVeVFwc3kzZzJhOVZpOGRpdmdCRXVp?oc=5",
+   "title": "วิธีที่ผู้นำศูนย์ติดต่อใช้ AI ตัวแทนเพื่อล้างคิวและลดเวลาในการจัดการ บล็อก Invoca, Inc. ฟรี",
+   "title_en": "How Contact Center Leaders Use AI Agents to Clear the Queue and Cut Handle Time, Free Invoca, Inc. Blog",
+   "key": "วิธีที่ผู้นำศูนย์ติดต่อใช้ AI ตัวแทนเพื่อล้างคิวและลดเวลาในการจัดการ บล็อก Invoca, Inc. ฟรี",
+   "key_en": "How Contact Center Leaders Use AI Agents to Clear the Queue and Cut Handle Time, Free Invoca, Inc. Blog",
+   "tags": [
+    "ai"
+   ],
+   "points": [
+    "ข่าวสั้น: แหล่งข่าวเปิดให้อ่านเฉพาะหัวข้อ กดอ่านต้นฉบับเพื่อดูเนื้อหา",
+    "ที่มา: Fierce Pharma, 31 ธ.ค. 2026 สรุปจากข้อความของแหล่งข่าว เปิดต้นฉบับเพื่อดูรายละเอียดทั้งหมด"
+   ],
+   "points_en": [
+    "Short item: the source gives only the headline here. Open the original to read the story.",
+    "Source: Fierce Pharma, 2026-12-31. Summary taken from the source's own text; open the original for full details."
+   ],
+   "auto": true,
+   "detail_try": "2027-01-01",
+   "tv": 2,
+   "tr": "mt"
+  },
+  {
    "id": "junshi-js203-cd20-cd3-fosun-wanbang-china-license",
    "kind": "news",
    "date": "2026-12-31",
@@ -77,42 +683,6 @@
     "It speeds imports of drug substances, cell banks, culture media and vectors, and offers technical advice before plants are built or expanded.",
     "Lotte Biologics plans commercial output in 2027 at its 120,000-litre Songdo plant, and Celltrion is spending 1.23 trillion won on two more plants totalling 180,000 litres.",
     "The certificate does not replace US FDA inspections. The FDA has mutual recognition deals with the EU, Switzerland and the UK, but not Korea."
-   ]
-  },
-  {
-   "id": "samsung-biologics-european-contract-201-million",
-   "kind": "mfg",
-   "date": "2026-12-30",
-   "added": "2027-01-01",
-   "added_time": "07:00",
-   "source": "Korea Biomedical Review",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34351",
-   "title": "Samsung Biologics ขยายสัญญาผลิตยากับบริษัทยุโรปเป็น 201 ล้านดอลลาร์",
-   "title_en": "Samsung Biologics expands a European manufacturing contract to $201 million",
-   "key": "สัญญาเดิม 68.8 ล้านดอลลาร์เพิ่มเกือบ 3 เท่าเป็น 201.4 ล้านดอลลาร์ และยาวถึงสิ้นปี 2031",
-   "key_en": "A $68.8 million contract nearly triples to $201.4 million and runs through the end of 2031",
-   "tags": [
-    "mfg",
-    "asia",
-    "deal"
-   ],
-   "points": [
-    "Samsung Biologics เพิ่มมูลค่าสัญญากับบริษัทยายุโรปที่ไม่เปิดเผยชื่ออีก 132.6 ล้านดอลลาร์ รวมเป็น 201.4 ล้านดอลลาร์",
-    "สัญญาเดิมที่ทำเมื่อเดือนตุลาคมมีมูลค่า 68.8 ล้านดอลลาร์",
-    "บริษัทจะผลิตยาให้ลูกค้ารายนี้ถึงสิ้นปี 2031 โดยเอกสารไม่ระบุชื่อผลิตภัณฑ์",
-    "เป็นคำสั่งซื้อที่ใหญ่เป็นอันดับ 4 จาก 13 รายการที่เปิดเผยในปี 2026 ซึ่งรวมกันราว 1.8 ล้านล้านวอน (1.3 พันล้านดอลลาร์)",
-    "เฉพาะเดือนธันวาคม สัญญาที่ขยายเพิ่มมีมูลค่า 325.5 พันล้านวอน",
-    "ยุโรปคิดเป็น 57.1% ของรายได้ใน 3 ไตรมาสแรกของปี 2026 และบริษัทเปิดสำนักงานขายที่เนเธอร์แลนด์เมื่อเดือนสิงหาคม",
-    "บริษัทซื้อโรงงานที่ Rockville รัฐแมริแลนด์ของสหรัฐฯ แล้ว และกำลังเสนอซื้อ PolyPeptide Group ของสวิตเซอร์แลนด์เพื่อเข้าสู่ตลาดรับจ้างผลิตเปปไทด์"
-   ],
-   "points_en": [
-    "Samsung Biologics added $132.6 million to its contract with an unnamed European drugmaker, for a total of $201.4 million.",
-    "The original October deal was worth $68.8 million.",
-    "It will make drugs for the client through the end of 2031. The filing does not name the products.",
-    "It is the fourth-largest of 13 orders disclosed in 2026, which total about 1.8 trillion won ($1.3 billion).",
-    "Expanded contracts brought in 325.5 billion won in December alone.",
-    "Europe made up 57.1% of revenue in the first three quarters of 2026, and the company opened a Dutch sales office in August.",
-    "It has bought a US plant in Rockville, Maryland, and is pursuing Switzerland's PolyPeptide Group to enter peptide contract manufacturing."
    ]
   },
   {
@@ -296,255 +866,6 @@
     "In a small group with refractory autoimmune haemolytic anaemia (AIHA), all patients generated CAR-T cells in the body and had deep, sustained loss of blood B cells.",
     "These early observations come from few patients and do not establish clinical benefit.",
     "This is permission to run trials, not marketing approval. Trial designs and readout timing were not disclosed."
-   ]
-  },
-  {
-   "id": "kyverna-miv-cel-stiff-person-bla-priority-review",
-   "kind": "news",
-   "date": "2026-12-15",
-   "added": "2027-01-01",
-   "added_time": "07:00",
-   "source": "Kyverna Therapeutics (GlobeNewswire)",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421575/0/en/kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome.html",
-   "title": "FDA รับพิจารณา miv-cel ซึ่งอาจเป็น CAR-T ตัวแรกสำหรับโรคภูมิคุ้มกันทำลายตนเอง",
-   "title_en": "FDA accepts miv-cel, a possible first CAR-T for an autoimmune disease",
-   "key": "FDA ให้ priority review แก่ miv-cel ในโรค stiff person syndrome กำหนดตัดสิน 15 มิ.ย. 2027",
-   "key_en": "The FDA granted priority review for miv-cel in stiff person syndrome, with a decision due June 15, 2027",
-   "tags": [
-    "car-t",
-    "cgt",
-    "fda",
-    "reg"
-   ],
-   "points": [
-    "FDA รับคำขออนุมัติ (BLA) ของ miv-cel จาก Kyverna Therapeutics เมื่อ 14 ธ.ค. 2026 พร้อมให้ priority review",
-    "กำหนดวันตัดสิน (PDUFA) คือ 15 มิ.ย. 2027",
-    "miv-cel (KYV-101) เป็น CAR-T จากเซลล์ผู้ป่วยเองที่มุ่งเป้า CD19 และใช้ตัวกระตุ้นร่วม CD28",
-    "ข้อบ่งใช้คือ stiff person syndrome โรคหายากทางระบบประสาทที่ทำให้กล้ามเนื้อแข็งเกร็งและปวด ในสหรัฐฯ มีผู้ได้รับการวินิจฉัยราว 6,000 คน",
-    "การทดลอง KYSA-8 เป็นเฟส 2 แบบแขนเดียวในผู้ป่วย 26 คน ให้ยาครั้งเดียว ตัวชี้วัดหลักคือเวลาเดิน 25 ฟุตที่ 16 สัปดาห์และความปลอดภัย",
-    "ปัจจุบันยังไม่มียาที่ FDA อนุมัติสำหรับโรคนี้ แพทย์ใช้ IVIg, rituximab หรือ plasmapheresis นอกข้อบ่งใช้",
-    "มีผู้ป่วยโรคภูมิคุ้มกันได้รับ miv-cel แล้วมากกว่า 100 คน และกำลังทดลองเพื่อขึ้นทะเบียนใน generalized myasthenia gravis"
-   ],
-   "points_en": [
-    "The FDA accepted Kyverna Therapeutics' marketing application (BLA) for miv-cel on Dec 14, 2026 and granted priority review.",
-    "The decision (PDUFA) date is June 15, 2027.",
-    "Miv-cel (KYV-101) is a CAR-T made from the patient's own cells that targets CD19 and uses CD28 co-stimulation.",
-    "The target disease is stiff person syndrome, a rare neurological disease causing stiffness and painful spasms, with about 6,000 diagnosed US patients.",
-    "KYSA-8 is a single-arm Phase 2 in 26 patients given one dose. The main measures are a timed 25-foot walk at 16 weeks and safety.",
-    "No drug is FDA-approved for the disease. Doctors use IVIg, rituximab or plasmapheresis off-label.",
-    "More than 100 autoimmune patients have received miv-cel, and a registrational trial in generalised myasthenia gravis is under way."
-   ]
-  },
-  {
-   "id": "fortitude-101-bemarituzumab-gastric-lancet-oncology",
-   "kind": "paper",
-   "date": "2027-01-01",
-   "added": "2027-01-01",
-   "added_time": "07:00",
-   "source": "Lancet Oncology (Jan 2027 issue)",
-   "url": "https://doi.org/10.1016/S1470-2045(26)00452-3",
-   "title": "ประโยชน์ของ bemarituzumab ในมะเร็งกระเพาะอาหารลดลงเมื่อติดตามนานขึ้น",
-   "title_en": "Bemarituzumab's survival gain in gastric cancer fades with longer follow-up",
-   "key": "ค่ามัธยฐานการรอดชีวิตต่างกัน 5.4 เดือนในการวิเคราะห์หลัก แต่เหลือ 1.3 เดือนเมื่อติดตามนานขึ้น",
-   "key_en": "The median survival gap shrank from 5.4 months at the primary analysis to 1.3 months with longer follow-up",
-   "tags": [
-    "mab",
-    "onc",
-    "research"
-   ],
-   "points": [
-    "FORTITUDE-101 เป็นการทดลองเฟส 3 แบบสุ่มและปกปิดสองฝ่าย ใน 193 โรงพยาบาล 33 ประเทศ (NCT05052801) โดย Amgen สนับสนุนทุน",
-    "bemarituzumab เป็นแอนติบอดีที่จับ FGFR2b ให้ร่วมกับเคมีบำบัด mFOLFOX6 เป็นยาแรกในมะเร็งกระเพาะอาหารหรือรอยต่อหลอดอาหารระยะลุกลาม",
-    "คัดกรองผู้ป่วย 4,298 คนและสุ่ม 547 คน (274 ต่อ 273) โดย 40% อยู่ในเอเชีย การวิเคราะห์หลักใช้ 324 คนที่มี FGFR2b มากเกินในเซลล์มะเร็งอย่างน้อย 10%",
-    "ในการวิเคราะห์หลัก ค่ามัธยฐานการรอดชีวิตคือ 17.9 เดือน เทียบกับ 12.5 เดือน (HR 0.61, p=0.0047)",
-    "เมื่อติดตามนานขึ้นเป็นค่ามัธยฐาน 19.4 เดือน เหลือ 14.5 เทียบกับ 13.2 เดือน (HR 0.82, ช่วงเชื่อมั่น 95% 0.62–1.08)",
-    "ผลข้างเคียงระดับ 3 ขึ้นไปพบ 89% เทียบกับ 79% โดยกลุ่มที่ได้ยามีการมองเห็นลดลง 33% และกระจกตาอักเสบ 26%",
-    "ผู้วิจัยสรุปว่าผลนี้ยังไม่เพียงพอที่จะเปลี่ยนแนวทางการรักษา และต้องหากลุ่มผู้ป่วยที่ได้ประโยชน์มากที่สุด"
-   ],
-   "points_en": [
-    "FORTITUDE-101 was a randomised, double-blind Phase 3 trial at 193 hospitals in 33 countries (NCT05052801), funded by Amgen.",
-    "Bemarituzumab, an antibody against FGFR2b, was added to mFOLFOX6 chemotherapy as first treatment for advanced gastric or gastro-oesophageal junction cancer.",
-    "Of 4,298 people prescreened, 547 were randomised (274 vs 273), 40% of them in Asia. The primary analysis covered 324 with FGFR2b overexpressed in at least 10% of tumour cells.",
-    "At the primary analysis, median survival was 17.9 versus 12.5 months (HR 0.61, p=0.0047).",
-    "At a median follow-up of 19.4 months, it was 14.5 versus 13.2 months (HR 0.82, 95% CI 0.62–1.08).",
-    "Grade 3 or worse side effects occurred in 89% versus 79%. In the drug group, 33% had reduced vision and 26% had corneal inflammation.",
-    "The authors say the results do not currently warrant a change in practice, and that the patients most likely to benefit still need to be identified."
-   ]
-  },
-  {
-   "id": "probiotic-vlbw-infants-immune-rct-frontiers",
-   "kind": "paper",
-   "date": "2026-12-15",
-   "added": "2027-01-01",
-   "added_time": "07:00",
-   "source": "Frontiers in Immunology",
-   "url": "https://www.frontiersin.org/articles/10.3389/fimmu.2026.1991566/full",
-   "title": "การทดลองขนาดเล็กชี้โพรไบโอติกอาจลดการอักเสบในลำไส้ของทารกน้ำหนักน้อยมาก",
-   "title_en": "Small trial hints probiotics lower gut inflammation in very low birth weight infants",
-   "key": "ค่า fecal calprotectin ต่ำกว่าในกลุ่มโพรไบโอติก (629 เทียบกับ 953 µg/g) แต่มีตัวอย่างเพียง 13 ราย",
-   "key_en": "Fecal calprotectin was lower with probiotics (629 vs 953 µg/g), but only 13 samples were compared",
-   "tags": [
-    "probio",
-    "research"
-   ],
-   "points": [
-    "การทดลองแบบสุ่มที่ศูนย์เดียวในสหรัฐฯ วิเคราะห์ทารกเกิดก่อนกำหนดน้ำหนักน้อยมาก 35 คน ได้โพรไบโอติก 17 คน และไม่ได้ 18 คน",
-    "ใช้ Abbott Tri-Blend ซึ่งมี B. lactis BB-12, B. infantis BB-02 และ S. thermophilus ผสมนมแม่ให้ทุกวันจนอายุครรภ์รวม 34 สัปดาห์",
-    "ที่ 3–4 สัปดาห์ fecal calprotectin ซึ่งบ่งชี้การอักเสบในลำไส้อยู่ที่ 629 µg/g (n=7) เทียบกับ 953 µg/g (n=6) (p<0.05)",
-    "ไม่พบลำไส้เน่า (NEC) ในทั้งสองกลุ่ม ส่วนการติดเชื้อในกระแสเลือดพบ 1 รายเทียบกับ 2 ราย จึงสรุปผลทางคลินิกไม่ได้",
-    "ผลไซโตไคน์ในเลือดไปหลายทิศทาง: IL-1β และ IFN-γ เพิ่มน้อยกว่าในกลุ่มโพรไบโอติก แต่ CRP และ IL-1α เพิ่มขึ้น ส่วน IL-10 ลดลง",
-    "ข้อจำกัดคือจำนวนทารกต่ำกว่าแผน 46 คน ไม่ปกปิดกลุ่ม และเป็นการศึกษานำร่อง ผู้วิจัยระบุว่าต้องยืนยันด้วยการศึกษาที่ใหญ่และติดตามนานขึ้น"
-   ],
-   "points_en": [
-    "This single-centre US randomised trial analysed 35 very low birth weight preterm infants: 17 got a probiotic and 18 did not.",
-    "The product was Abbott Tri-Blend (B. lactis BB-12, B. infantis BB-02 and S. thermophilus), mixed into human milk daily until 34 weeks postmenstrual age.",
-    "At 3–4 weeks, fecal calprotectin, a marker of gut inflammation, was 629 µg/g (n=7) versus 953 µg/g (n=6) (p<0.05).",
-    "Neither group had necrotising enterocolitis, and confirmed sepsis occurred in 1 versus 2 infants, too few to show a clinical effect.",
-    "Blood cytokines were mixed: IL-1β and IFN-γ rose less with probiotics, but CRP and IL-1α went up and IL-10 fell.",
-    "Enrolment fell short of the planned 46, the trial was not blinded and it was a pilot. The authors call for larger, longer studies."
-   ]
-  },
-  {
-   "id": "pd1-tim3-biliary-tract-cancer-longitudinal-biopsies",
-   "kind": "paper",
-   "date": "2026-12-30",
-   "added": "2027-01-01",
-   "added_time": "07:00",
-   "source": "OncoImmunology",
-   "url": "https://doi.org/10.1080/2162402X.2026.2781706",
-   "title": "ยาคู่ PD1/TIM3 ปลุกภูมิคุ้มกันในมะเร็งท่อน้ำดีได้ แต่ก้อนมะเร็งส่วนใหญ่ไม่ยุบ",
-   "title_en": "PD1/TIM3 blockade wakes immunity in biliary cancer, but few tumours shrink",
-   "key": "พบการกระตุ้นภูมิคุ้มกันในก้อนส่วนใหญ่ แต่มีผู้ป่วยตอบสนองบางส่วนเพียง 2 คน",
-   "key_en": "Most evaluable tumours showed immune activation, yet only two patients had a partial response",
-   "tags": [
-    "io",
-    "onc",
-    "research",
-    "mab"
-   ],
-   "points": [
-    "นักวิจัยของ Servier และคณะวิเคราะห์ชิ้นเนื้อและพลาสมาก่อนและระหว่างการรักษาจากการทดลองเฟส 1b ในมะเร็งท่อน้ำดีระยะลุกลาม",
-    "ผู้ป่วยได้ยาที่ยับยั้ง PD1 และ TIM3 พร้อมกัน มะเร็งชนิดนี้มักตอบสนองต่อยากลุ่ม checkpoint inhibitor ไม่ดี",
-    "หลังรักษา สัญญาณที่เกี่ยวกับ IFNγ เพิ่มขึ้น และเซลล์ T กับ NK เข้าไปในก้อนมะเร็งมากขึ้น",
-    "การเปลี่ยนแปลงนี้พบในก้อนส่วนใหญ่ที่ประเมินได้ รวมถึงผู้ป่วยที่ก้อนไม่ยุบ แสดงว่าการกระตุ้นภูมิคุ้มกันอย่างเดียวอาจไม่พอ",
-    "มีผู้ตอบสนองบางส่วน 2 คน แต่มีชิ้นเนื้อต่อเนื่องเพียงคนเดียว ซึ่งพบสัญญาณด้านภาวะขาดออกซิเจน หลอดเลือด และเนื้อเยื่อเกี่ยวพันลดลง",
-    "ผู้วิจัยย้ำว่าข้อมูลจากผู้ป่วยคนเดียวเป็นเพียงสมมติฐาน และต้องศึกษาบทบาทของ stroma ในกลุ่มที่ใหญ่ขึ้น"
-   ],
-   "points_en": [
-    "Servier researchers and colleagues analysed serial tumour biopsies and plasma from a Phase 1b trial in advanced biliary tract cancer.",
-    "Patients received combined PD1 and TIM3 blockade. This cancer usually responds poorly to checkpoint inhibitors.",
-    "After treatment, IFNγ-related signals rose and more T and NK cells entered the tumours.",
-    "The changes appeared in most evaluable tumours, including those that did not shrink, so immune activation alone may not be enough.",
-    "Two patients had partial responses, but serial tissue existed for only one, whose tumour showed lower hypoxia, blood-vessel and matrix signals.",
-    "The authors stress that one case only raises a hypothesis, and that the role of the tumour stroma needs testing in larger groups."
-   ]
-  },
-  {
-   "id": "baylor-dendritic-cell-ifn-glioblastoma-kr-patent",
-   "kind": "news",
-   "date": "2026-12-08",
-   "added": "2027-01-01",
-   "added_time": "07:00",
-   "source": "Patsnap Eureka (KR1020260174202A)",
-   "url": "https://eureka.patsnap.com/patent/KR1020260174202A",
-   "title": "Baylor ยื่นสิทธิบัตรในเกาหลีสำหรับวัคซีนเซลล์เดนไดรติกร่วม interferon รักษา glioblastoma",
-   "title_en": "Baylor seeks Korean patent on a dendritic cell vaccine plus interferon for glioblastoma",
-   "key": "ผู้ป่วยชนิด MGMT unmethylated รอดชีวิตที่ 1 ปี 6 จาก 7 คน แต่กลุ่มเล็กมากและไม่มีนัยสำคัญ",
-   "key_en": "Six of seven unmethylated-MGMT patients were alive at one year, but the group is tiny and the result not significant",
-   "tags": [
-    "dc",
-    "patent",
-    "io",
-    "cgt",
-    "onc"
-   ],
-   "points": [
-    "Baylor College of Medicine เป็นผู้ยื่นคำขอสิทธิบัตรเกาหลี KR1020260174202A เผยแพร่เมื่อ 8 ธ.ค. 2026 สถานะยังรอพิจารณา",
-    "ครอบคลุมการรักษา glioblastoma ชนิดที่ MGMT promoter ไม่ถูกเติมหมู่เมทิล",
-    "ใช้เซลล์เดนไดรติกของผู้ป่วยเองที่บรรจุ mRNA และสารสกัดจากก้อนมะเร็งของผู้ป่วย ร่วมกับ type I interferon เช่น IFN-α",
-    "ข้อถือสิทธิระบุการฉีดใกล้ต่อมน้ำเหลืองลึกที่คอทั้งสองข้างโดยใช้อัลตราซาวด์นำ อย่างน้อย 3 ครั้ง ห่างกันราว 2 สัปดาห์",
-    "ให้ interferon ใต้ผิวหนังทุกสัปดาห์อย่างน้อย 6 ครั้ง โดยเริ่ม 0.5–48 ชั่วโมงหลังให้เซลล์",
-    "เอกสารรายงานการรอดชีวิตที่ 1 ปี 86% (6 จาก 7 คน) ในผู้ป่วยชนิด unmethylated ซึ่งในอดีตมีค่ามัธยฐานการรอดชีวิตราว 12.7 เดือน",
-    "ผลรวมของกลุ่ม 8 คนอยู่ที่ 88% (p=0.07) ซึ่งไม่มีนัยสำคัญทางสถิติ และเป็นข้อมูลจากผู้ยื่นเอง"
-   ],
-   "points_en": [
-    "Baylor College of Medicine filed Korean patent application KR1020260174202A, published Dec 8, 2026 and still pending.",
-    "It covers treatment of glioblastoma with an unmethylated MGMT promoter.",
-    "The method uses the patient's own mature dendritic cells, loaded with mRNA and lysate from their tumour, plus a type I interferon such as IFN-α.",
-    "Claims describe ultrasound-guided injection near the deep neck lymph nodes on both sides, at least three times about two weeks apart.",
-    "Interferon is given under the skin weekly for at least six doses, 0.5–48 hours after the cells.",
-    "The filing reports one-year survival of 86% (6 of 7) in unmethylated patients, whose median survival has historically been about 12.7 months.",
-    "In the mixed group of eight, the figure was 88% (p=0.07), which is not statistically significant and is the applicant's own data."
-   ]
-  },
-  {
-   "id": "shanghai-dc-vesicle-sting-gp100-melanoma-us-patent",
-   "kind": "news",
-   "date": "2026-12-10",
-   "added": "2027-01-01",
-   "added_time": "07:00",
-   "source": "Patsnap Eureka (US20260393325A1)",
-   "url": "https://eureka.patsnap.com/patent/US20260393325A1",
-   "title": "โรงพยาบาลเซี่ยงไฮ้ยื่นสิทธิบัตรวัคซีน melanoma จากถุงนาโนของเซลล์เดนไดรติก",
-   "title_en": "Shanghai hospital seeks US patent on dendritic cell vesicle vaccine for melanoma",
-   "key": "วัคซีนนี้รวมถุงนาโนจากเซลล์เดนไดรติก สารกระตุ้น STING และเปปไทด์ gp100 มีข้อมูลเฉพาะในหนู",
-   "key_en": "The vaccine combines dendritic cell vesicles, a STING agonist and gp100 peptide; data are from mice only",
-   "tags": [
-    "dc",
-    "patent",
-    "io",
-    "asia"
-   ],
-   "points": [
-    "Shanghai Dermatology Hospital เป็นผู้ยื่นคำขอสิทธิบัตรสหรัฐฯ US20260393325A1 เผยแพร่เมื่อ 10 ธ.ค. 2026 สถานะยังรอพิจารณา",
-    "สิ่งประดิษฐ์คือถุงนาโนที่ทำจากเซลล์เดนไดรติก ภายในบรรจุสารกระตุ้น STING ชื่อ diABZI และผิวนอกติดเปปไทด์ gp100 ของ melanoma",
-    "ผลิตโดยผสมเซลล์กับ diABZI แล้วอัดรีดให้เป็นถุงขนาดเล็ก ก่อนติดเปปไทด์",
-    "คำขอมี 16 ข้อถือสิทธิ ครอบคลุมตัวถุงนาโน วิธีผลิต และวัคซีน melanoma ขนาดอนุภาค 50–300 นาโนเมตร",
-    "ตัวอย่างในเอกสารมีขนาด 242.4 นาโนเมตร และคงตัวที่ 4 และ −80 องศาเซลเซียสตลอดช่วงทดสอบ",
-    "ในหนูที่มีมะเร็ง B16 melanoma ก้อนมะเร็งเล็กกว่ากลุ่มอื่นอย่างมีนัยสำคัญ ยังไม่มีข้อมูลในคน"
-   ],
-   "points_en": [
-    "Shanghai Dermatology Hospital filed US application US20260393325A1, published Dec 10, 2026 and still pending.",
-    "The invention is a vesicle made from dendritic cells, carrying the STING agonist diABZI inside and the melanoma peptide gp100 on its surface.",
-    "It is made by mixing the cells with diABZI, extruding them into vesicles, then attaching the peptide.",
-    "The 16 claims cover the vesicle, how it is made and a melanoma vaccine, with particles of 50–300 nm.",
-    "The example measured 242.4 nm and stayed stable at 4 °C and −80 °C over the test period.",
-    "In mice with B16 melanoma, tumours were significantly smaller than in other groups. The filing has no human data."
-   ]
-  },
-  {
-   "id": "amgen-v-boan-denosumab-32-patents-bpcia",
-   "kind": "news",
-   "date": "2026-12-14",
-   "added": "2027-01-01",
-   "added_time": "07:00",
-   "source": "Goodwin (Big Molecule Watch)",
-   "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/12/amgen-accuses-boans-denosumab-biosimilars-of-infringement",
-   "title": "Amgen ฟ้อง Boan ของจีนว่า biosimilar ของ denosumab ละเมิด 32 สิทธิบัตร",
-   "title_en": "Amgen sues China's Boan over denosumab biosimilars, citing 32 patents",
-   "key": "Amgen ขอให้ศาลสหรัฐฯ ห้ามขาย biosimilar ของ Prolia และ Xgeva จนกว่าสิทธิบัตรที่ละเมิดจะหมดอายุ",
-   "key_en": "Amgen wants a US court to block Prolia and Xgeva biosimilars until any infringed patents expire",
-   "tags": [
-    "biosim",
-    "patent",
-    "mab",
-    "asia"
-   ],
-   "points": [
-    "Amgen ยื่นฟ้องเมื่อ 4 ธ.ค. 2026 ที่ศาลแขวงสหรัฐฯ เขต Northern District of Illinois คดีหมายเลข 1:26-cv-15191",
-    "จำเลยคือ Shandong Boan Biotechnology, Luye Pharma, Meitheal Pharmaceuticals และ Nanjing King-Friend",
-    "Amgen กล่าวหาว่ายาที่เสนอเป็น biosimilar ของ Prolia และ Xgeva ละเมิดสิทธิบัตรของบริษัท 32 ฉบับ",
-    "Boan แจ้งเมื่อเดือนพฤษภาคม 2026 ว่ายื่นคำขออนุมัติต่อ FDA แล้ว สำหรับ BA6101 ขนาด 60 มก. และ BA1102 ขนาด 120 มก.",
-    "Amgen อ้างว่าจำเลยไม่เปิดเผยข้อมูลกระบวนการผลิตตามที่กฎหมาย BPCIA กำหนดในขั้นตอนแลกเปลี่ยนข้อมูลสิทธิบัตร",
-    "Amgen ขอคำสั่งห้ามขายถาวรจนกว่าสิทธิบัตรที่ศาลเห็นว่าละเมิดจะหมดอายุ พร้อมค่าเสียหาย ทั้งหมดนี้ยังเป็นข้อกล่าวหา"
-   ],
-   "points_en": [
-    "Amgen sued on Dec 4, 2026 in the US District Court for the Northern District of Illinois, case 1:26-cv-15191.",
-    "The defendants are Shandong Boan Biotechnology, Luye Pharma, Meitheal Pharmaceuticals and Nanjing King-Friend.",
-    "Amgen alleges that the proposed biosimilars of Prolia and Xgeva infringe 32 of its patents.",
-    "Boan said in May 2026 that it had filed with the FDA for BA6101 (60 mg) and BA1102 (120 mg).",
-    "Amgen says the defendants did not hand over manufacturing information required by the BPCIA's patent exchange process.",
-    "Amgen seeks a permanent sales ban until any patents found infringed expire, plus damages. These are allegations, not findings."
    ]
   },
   {
@@ -804,42 +1125,6 @@
    "tv": 2,
    "tr": "mt",
    "story_try": 1
-  },
-  {
-   "id": "seres-caps-2026-with-search-for-a-new",
-   "kind": "news",
-   "date": "2026-12-30",
-   "added": "2026-12-31",
-   "added_time": "16:00",
-   "source": "Seres Therapeutics (GlobeNewswire)",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428646/0/en/seres-therapeutics-announces-exploration-of-strategic-alternatives-to-maximize-stakeholder-value.html",
-   "title": "Seres ผู้บุกเบิกยาจากไมโครไบโอม หาทางเลือกขายหรือควบรวมกิจการ",
-   "title_en": "Microbiome pioneer Seres explores a sale, merger or wind-down",
-   "key": "เงินสดราว 20 ล้านดอลลาร์พอใช้ถึงไตรมาสแรกปี 2027 จึงเปิดทุกทางเลือก รวมถึงการเลิกกิจการ",
-   "key_en": "With about $20 million in cash, enough through Q1 2027, all options are open, including dissolution",
-   "tags": [
-    "probio",
-    "lifesci",
-    "deal"
-   ],
-   "points": [
-    "Seres Therapeutics ประกาศเมื่อ 30 ธ.ค. 2026 ว่ากำลังทบทวนทางเลือกเชิงกลยุทธ์ โดยมี MTS Health Partners เป็นที่ปรึกษา",
-    "ทางเลือกมีทั้งควบรวม ขายกิจการ ระดมทุน ให้สิทธิ์ยา ปรับโครงสร้าง หรือเลิกกิจการ โดยไม่มีกำหนดเวลา",
-    "คาดว่ามีเงินสดราว 20 ล้านดอลลาร์ ณ สิ้นปี 2026 พอใช้ถึงไตรมาสแรกปี 2027",
-    "ยาหลัก SER-155 ลดการติดเชื้อในกระแสเลือดหลังปลูกถ่ายเซลล์ต้นกำเนิด เหลือ 10% เทียบกับ 43% ของยาหลอก ในการทดลองเฟส 1b (n=34)",
-    "SER-155 มีสถานะ Breakthrough Therapy และ Fast Track ของ FDA และพร้อมเข้าเฟส 2",
-    "ในผู้ป่วยลำไส้อักเสบจากยา checkpoint inhibitor 15 คน มี 12 คน (80%) ตอบสนองที่วันที่ 15 โดยไม่ใช้ยากดภูมิ แต่เป็นการศึกษาแบบเปิด",
-    "Seres เป็นผู้พัฒนา VOWST ยาไมโครไบโอมชนิดกินตัวแรกที่ FDA อนุมัติ ก่อนขายให้ Nestlé Health Science"
-   ],
-   "points_en": [
-    "Seres Therapeutics said on Dec 30, 2026 that it is reviewing strategic alternatives, advised by MTS Health Partners.",
-    "Options include a merger, sale, financing, licensing, restructuring or dissolution, with no set timetable.",
-    "It expects about $20 million in cash at the end of 2026, enough to operate through the first quarter of 2027.",
-    "Lead drug SER-155 cut bloodstream infections after stem cell transplant to 10%, versus 43% on placebo, in a Phase 1b study (n=34).",
-    "SER-155 has FDA Breakthrough Therapy and Fast Track status and is ready for Phase 2.",
-    "In 15 patients with bowel inflammation caused by checkpoint inhibitors, 12 (80%) responded by day 15 without immunosuppressants, in an open-label study.",
-    "Seres developed VOWST, the first oral microbiome drug approved by the FDA, before selling it to Nestlé Health Science."
-   ]
   },
   {
    "id": "exosomes-as-programmable-immuno-nanoplatforms-for-cancer-vaccines",
@@ -1462,6 +1747,113 @@
    "detail_try": "2026-12-31",
    "tv": 2,
    "tr": "mt"
+  },
+  {
+   "id": "samsung-biologics-european-contract-201-million",
+   "kind": "mfg",
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Korea Biomedical Review",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34351",
+   "title": "Samsung Biologics ขยายสัญญาผลิตยากับบริษัทยุโรปเป็น 201 ล้านดอลลาร์",
+   "title_en": "Samsung Biologics expands a European manufacturing contract to $201 million",
+   "key": "สัญญาเดิม 68.8 ล้านดอลลาร์เพิ่มเกือบ 3 เท่าเป็น 201.4 ล้านดอลลาร์ และยาวถึงสิ้นปี 2031",
+   "key_en": "A $68.8 million contract nearly triples to $201.4 million and runs through the end of 2031",
+   "tags": [
+    "mfg",
+    "asia",
+    "deal"
+   ],
+   "points": [
+    "Samsung Biologics เพิ่มมูลค่าสัญญากับบริษัทยายุโรปที่ไม่เปิดเผยชื่ออีก 132.6 ล้านดอลลาร์ รวมเป็น 201.4 ล้านดอลลาร์",
+    "สัญญาเดิมที่ทำเมื่อเดือนตุลาคมมีมูลค่า 68.8 ล้านดอลลาร์",
+    "บริษัทจะผลิตยาให้ลูกค้ารายนี้ถึงสิ้นปี 2031 โดยเอกสารไม่ระบุชื่อผลิตภัณฑ์",
+    "เป็นคำสั่งซื้อที่ใหญ่เป็นอันดับ 4 จาก 13 รายการที่เปิดเผยในปี 2026 ซึ่งรวมกันราว 1.8 ล้านล้านวอน (1.3 พันล้านดอลลาร์)",
+    "เฉพาะเดือนธันวาคม สัญญาที่ขยายเพิ่มมีมูลค่า 325.5 พันล้านวอน",
+    "ยุโรปคิดเป็น 57.1% ของรายได้ใน 3 ไตรมาสแรกของปี 2026 และบริษัทเปิดสำนักงานขายที่เนเธอร์แลนด์เมื่อเดือนสิงหาคม",
+    "บริษัทซื้อโรงงานที่ Rockville รัฐแมริแลนด์ของสหรัฐฯ แล้ว และกำลังเสนอซื้อ PolyPeptide Group ของสวิตเซอร์แลนด์เพื่อเข้าสู่ตลาดรับจ้างผลิตเปปไทด์"
+   ],
+   "points_en": [
+    "Samsung Biologics added $132.6 million to its contract with an unnamed European drugmaker, for a total of $201.4 million.",
+    "The original October deal was worth $68.8 million.",
+    "It will make drugs for the client through the end of 2031. The filing does not name the products.",
+    "It is the fourth-largest of 13 orders disclosed in 2026, which total about 1.8 trillion won ($1.3 billion).",
+    "Expanded contracts brought in 325.5 billion won in December alone.",
+    "Europe made up 57.1% of revenue in the first three quarters of 2026, and the company opened a Dutch sales office in August.",
+    "It has bought a US plant in Rockville, Maryland, and is pursuing Switzerland's PolyPeptide Group to enter peptide contract manufacturing."
+   ]
+  },
+  {
+   "id": "pd1-tim3-biliary-tract-cancer-longitudinal-biopsies",
+   "kind": "paper",
+   "date": "2026-12-30",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "OncoImmunology",
+   "url": "https://doi.org/10.1080/2162402X.2026.2781706",
+   "title": "ยาคู่ PD1/TIM3 ปลุกภูมิคุ้มกันในมะเร็งท่อน้ำดีได้ แต่ก้อนมะเร็งส่วนใหญ่ไม่ยุบ",
+   "title_en": "PD1/TIM3 blockade wakes immunity in biliary cancer, but few tumours shrink",
+   "key": "พบการกระตุ้นภูมิคุ้มกันในก้อนส่วนใหญ่ แต่มีผู้ป่วยตอบสนองบางส่วนเพียง 2 คน",
+   "key_en": "Most evaluable tumours showed immune activation, yet only two patients had a partial response",
+   "tags": [
+    "io",
+    "onc",
+    "research",
+    "mab"
+   ],
+   "points": [
+    "นักวิจัยของ Servier และคณะวิเคราะห์ชิ้นเนื้อและพลาสมาก่อนและระหว่างการรักษาจากการทดลองเฟส 1b ในมะเร็งท่อน้ำดีระยะลุกลาม",
+    "ผู้ป่วยได้ยาที่ยับยั้ง PD1 และ TIM3 พร้อมกัน มะเร็งชนิดนี้มักตอบสนองต่อยากลุ่ม checkpoint inhibitor ไม่ดี",
+    "หลังรักษา สัญญาณที่เกี่ยวกับ IFNγ เพิ่มขึ้น และเซลล์ T กับ NK เข้าไปในก้อนมะเร็งมากขึ้น",
+    "การเปลี่ยนแปลงนี้พบในก้อนส่วนใหญ่ที่ประเมินได้ รวมถึงผู้ป่วยที่ก้อนไม่ยุบ แสดงว่าการกระตุ้นภูมิคุ้มกันอย่างเดียวอาจไม่พอ",
+    "มีผู้ตอบสนองบางส่วน 2 คน แต่มีชิ้นเนื้อต่อเนื่องเพียงคนเดียว ซึ่งพบสัญญาณด้านภาวะขาดออกซิเจน หลอดเลือด และเนื้อเยื่อเกี่ยวพันลดลง",
+    "ผู้วิจัยย้ำว่าข้อมูลจากผู้ป่วยคนเดียวเป็นเพียงสมมติฐาน และต้องศึกษาบทบาทของ stroma ในกลุ่มที่ใหญ่ขึ้น"
+   ],
+   "points_en": [
+    "Servier researchers and colleagues analysed serial tumour biopsies and plasma from a Phase 1b trial in advanced biliary tract cancer.",
+    "Patients received combined PD1 and TIM3 blockade. This cancer usually responds poorly to checkpoint inhibitors.",
+    "After treatment, IFNγ-related signals rose and more T and NK cells entered the tumours.",
+    "The changes appeared in most evaluable tumours, including those that did not shrink, so immune activation alone may not be enough.",
+    "Two patients had partial responses, but serial tissue existed for only one, whose tumour showed lower hypoxia, blood-vessel and matrix signals.",
+    "The authors stress that one case only raises a hypothesis, and that the role of the tumour stroma needs testing in larger groups."
+   ]
+  },
+  {
+   "id": "seres-caps-2026-with-search-for-a-new",
+   "kind": "news",
+   "date": "2026-12-30",
+   "added": "2026-12-31",
+   "added_time": "16:00",
+   "source": "Seres Therapeutics (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428646/0/en/seres-therapeutics-announces-exploration-of-strategic-alternatives-to-maximize-stakeholder-value.html",
+   "title": "Seres ผู้บุกเบิกยาจากไมโครไบโอม หาทางเลือกขายหรือควบรวมกิจการ",
+   "title_en": "Microbiome pioneer Seres explores a sale, merger or wind-down",
+   "key": "เงินสดราว 20 ล้านดอลลาร์พอใช้ถึงไตรมาสแรกปี 2027 จึงเปิดทุกทางเลือก รวมถึงการเลิกกิจการ",
+   "key_en": "With about $20 million in cash, enough through Q1 2027, all options are open, including dissolution",
+   "tags": [
+    "probio",
+    "lifesci",
+    "deal"
+   ],
+   "points": [
+    "Seres Therapeutics ประกาศเมื่อ 30 ธ.ค. 2026 ว่ากำลังทบทวนทางเลือกเชิงกลยุทธ์ โดยมี MTS Health Partners เป็นที่ปรึกษา",
+    "ทางเลือกมีทั้งควบรวม ขายกิจการ ระดมทุน ให้สิทธิ์ยา ปรับโครงสร้าง หรือเลิกกิจการ โดยไม่มีกำหนดเวลา",
+    "คาดว่ามีเงินสดราว 20 ล้านดอลลาร์ ณ สิ้นปี 2026 พอใช้ถึงไตรมาสแรกปี 2027",
+    "ยาหลัก SER-155 ลดการติดเชื้อในกระแสเลือดหลังปลูกถ่ายเซลล์ต้นกำเนิด เหลือ 10% เทียบกับ 43% ของยาหลอก ในการทดลองเฟส 1b (n=34)",
+    "SER-155 มีสถานะ Breakthrough Therapy และ Fast Track ของ FDA และพร้อมเข้าเฟส 2",
+    "ในผู้ป่วยลำไส้อักเสบจากยา checkpoint inhibitor 15 คน มี 12 คน (80%) ตอบสนองที่วันที่ 15 โดยไม่ใช้ยากดภูมิ แต่เป็นการศึกษาแบบเปิด",
+    "Seres เป็นผู้พัฒนา VOWST ยาไมโครไบโอมชนิดกินตัวแรกที่ FDA อนุมัติ ก่อนขายให้ Nestlé Health Science"
+   ],
+   "points_en": [
+    "Seres Therapeutics said on Dec 30, 2026 that it is reviewing strategic alternatives, advised by MTS Health Partners.",
+    "Options include a merger, sale, financing, licensing, restructuring or dissolution, with no set timetable.",
+    "It expects about $20 million in cash at the end of 2026, enough to operate through the first quarter of 2027.",
+    "Lead drug SER-155 cut bloodstream infections after stem cell transplant to 10%, versus 43% on placebo, in a Phase 1b study (n=34).",
+    "SER-155 has FDA Breakthrough Therapy and Fast Track status and is ready for Phase 2.",
+    "In 15 patients with bowel inflammation caused by checkpoint inhibitors, 12 (80%) responded by day 15 without immunosuppressants, in an open-label study.",
+    "Seres developed VOWST, the first oral microbiome drug approved by the FDA, before selling it to Nestlé Health Science."
+   ]
   },
   {
    "id": "computer-scientist-proposes-regulating-ai-like-medicine-warns",
@@ -24256,6 +24648,76 @@
    "tv": 2
   },
   {
+   "id": "kyverna-miv-cel-stiff-person-bla-priority-review",
+   "kind": "news",
+   "date": "2026-12-15",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Kyverna Therapeutics (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421575/0/en/kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome.html",
+   "title": "FDA รับพิจารณา miv-cel ซึ่งอาจเป็น CAR-T ตัวแรกสำหรับโรคภูมิคุ้มกันทำลายตนเอง",
+   "title_en": "FDA accepts miv-cel, a possible first CAR-T for an autoimmune disease",
+   "key": "FDA ให้ priority review แก่ miv-cel ในโรค stiff person syndrome กำหนดตัดสิน 15 มิ.ย. 2027",
+   "key_en": "The FDA granted priority review for miv-cel in stiff person syndrome, with a decision due June 15, 2027",
+   "tags": [
+    "car-t",
+    "cgt",
+    "fda",
+    "reg"
+   ],
+   "points": [
+    "FDA รับคำขออนุมัติ (BLA) ของ miv-cel จาก Kyverna Therapeutics เมื่อ 14 ธ.ค. 2026 พร้อมให้ priority review",
+    "กำหนดวันตัดสิน (PDUFA) คือ 15 มิ.ย. 2027",
+    "miv-cel (KYV-101) เป็น CAR-T จากเซลล์ผู้ป่วยเองที่มุ่งเป้า CD19 และใช้ตัวกระตุ้นร่วม CD28",
+    "ข้อบ่งใช้คือ stiff person syndrome โรคหายากทางระบบประสาทที่ทำให้กล้ามเนื้อแข็งเกร็งและปวด ในสหรัฐฯ มีผู้ได้รับการวินิจฉัยราว 6,000 คน",
+    "การทดลอง KYSA-8 เป็นเฟส 2 แบบแขนเดียวในผู้ป่วย 26 คน ให้ยาครั้งเดียว ตัวชี้วัดหลักคือเวลาเดิน 25 ฟุตที่ 16 สัปดาห์และความปลอดภัย",
+    "ปัจจุบันยังไม่มียาที่ FDA อนุมัติสำหรับโรคนี้ แพทย์ใช้ IVIg, rituximab หรือ plasmapheresis นอกข้อบ่งใช้",
+    "มีผู้ป่วยโรคภูมิคุ้มกันได้รับ miv-cel แล้วมากกว่า 100 คน และกำลังทดลองเพื่อขึ้นทะเบียนใน generalized myasthenia gravis"
+   ],
+   "points_en": [
+    "The FDA accepted Kyverna Therapeutics' marketing application (BLA) for miv-cel on Dec 14, 2026 and granted priority review.",
+    "The decision (PDUFA) date is June 15, 2027.",
+    "Miv-cel (KYV-101) is a CAR-T made from the patient's own cells that targets CD19 and uses CD28 co-stimulation.",
+    "The target disease is stiff person syndrome, a rare neurological disease causing stiffness and painful spasms, with about 6,000 diagnosed US patients.",
+    "KYSA-8 is a single-arm Phase 2 in 26 patients given one dose. The main measures are a timed 25-foot walk at 16 weeks and safety.",
+    "No drug is FDA-approved for the disease. Doctors use IVIg, rituximab or plasmapheresis off-label.",
+    "More than 100 autoimmune patients have received miv-cel, and a registrational trial in generalised myasthenia gravis is under way."
+   ]
+  },
+  {
+   "id": "probiotic-vlbw-infants-immune-rct-frontiers",
+   "kind": "paper",
+   "date": "2026-12-15",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Frontiers in Immunology",
+   "url": "https://www.frontiersin.org/articles/10.3389/fimmu.2026.1991566/full",
+   "title": "การทดลองขนาดเล็กชี้โพรไบโอติกอาจลดการอักเสบในลำไส้ของทารกน้ำหนักน้อยมาก",
+   "title_en": "Small trial hints probiotics lower gut inflammation in very low birth weight infants",
+   "key": "ค่า fecal calprotectin ต่ำกว่าในกลุ่มโพรไบโอติก (629 เทียบกับ 953 µg/g) แต่มีตัวอย่างเพียง 13 ราย",
+   "key_en": "Fecal calprotectin was lower with probiotics (629 vs 953 µg/g), but only 13 samples were compared",
+   "tags": [
+    "probio",
+    "research"
+   ],
+   "points": [
+    "การทดลองแบบสุ่มที่ศูนย์เดียวในสหรัฐฯ วิเคราะห์ทารกเกิดก่อนกำหนดน้ำหนักน้อยมาก 35 คน ได้โพรไบโอติก 17 คน และไม่ได้ 18 คน",
+    "ใช้ Abbott Tri-Blend ซึ่งมี B. lactis BB-12, B. infantis BB-02 และ S. thermophilus ผสมนมแม่ให้ทุกวันจนอายุครรภ์รวม 34 สัปดาห์",
+    "ที่ 3–4 สัปดาห์ fecal calprotectin ซึ่งบ่งชี้การอักเสบในลำไส้อยู่ที่ 629 µg/g (n=7) เทียบกับ 953 µg/g (n=6) (p<0.05)",
+    "ไม่พบลำไส้เน่า (NEC) ในทั้งสองกลุ่ม ส่วนการติดเชื้อในกระแสเลือดพบ 1 รายเทียบกับ 2 ราย จึงสรุปผลทางคลินิกไม่ได้",
+    "ผลไซโตไคน์ในเลือดไปหลายทิศทาง: IL-1β และ IFN-γ เพิ่มน้อยกว่าในกลุ่มโพรไบโอติก แต่ CRP และ IL-1α เพิ่มขึ้น ส่วน IL-10 ลดลง",
+    "ข้อจำกัดคือจำนวนทารกต่ำกว่าแผน 46 คน ไม่ปกปิดกลุ่ม และเป็นการศึกษานำร่อง ผู้วิจัยระบุว่าต้องยืนยันด้วยการศึกษาที่ใหญ่และติดตามนานขึ้น"
+   ],
+   "points_en": [
+    "This single-centre US randomised trial analysed 35 very low birth weight preterm infants: 17 got a probiotic and 18 did not.",
+    "The product was Abbott Tri-Blend (B. lactis BB-12, B. infantis BB-02 and S. thermophilus), mixed into human milk daily until 34 weeks postmenstrual age.",
+    "At 3–4 weeks, fecal calprotectin, a marker of gut inflammation, was 629 µg/g (n=7) versus 953 µg/g (n=6) (p<0.05).",
+    "Neither group had necrotising enterocolitis, and confirmed sepsis occurred in 1 versus 2 infants, too few to show a clinical effect.",
+    "Blood cytokines were mixed: IL-1β and IFN-γ rose less with probiotics, but CRP and IL-1α went up and IL-10 fell.",
+    "Enrolment fell short of the planned 46, the trial was not blinded and it was a pilot. The authors call for larger, longer studies."
+   ]
+  },
+  {
    "id": "first-fda-approval-for-multi-cancer-detection-blood",
    "kind": "news",
    "date": "2026-12-15",
@@ -25127,6 +25589,41 @@
    "tr": "mt",
    "detail_try": "2026-12-21",
    "tv": 2
+  },
+  {
+   "id": "amgen-v-boan-denosumab-32-patents-bpcia",
+   "kind": "news",
+   "date": "2026-12-14",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Goodwin (Big Molecule Watch)",
+   "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/12/amgen-accuses-boans-denosumab-biosimilars-of-infringement",
+   "title": "Amgen ฟ้อง Boan ของจีนว่า biosimilar ของ denosumab ละเมิด 32 สิทธิบัตร",
+   "title_en": "Amgen sues China's Boan over denosumab biosimilars, citing 32 patents",
+   "key": "Amgen ขอให้ศาลสหรัฐฯ ห้ามขาย biosimilar ของ Prolia และ Xgeva จนกว่าสิทธิบัตรที่ละเมิดจะหมดอายุ",
+   "key_en": "Amgen wants a US court to block Prolia and Xgeva biosimilars until any infringed patents expire",
+   "tags": [
+    "biosim",
+    "patent",
+    "mab",
+    "asia"
+   ],
+   "points": [
+    "Amgen ยื่นฟ้องเมื่อ 4 ธ.ค. 2026 ที่ศาลแขวงสหรัฐฯ เขต Northern District of Illinois คดีหมายเลข 1:26-cv-15191",
+    "จำเลยคือ Shandong Boan Biotechnology, Luye Pharma, Meitheal Pharmaceuticals และ Nanjing King-Friend",
+    "Amgen กล่าวหาว่ายาที่เสนอเป็น biosimilar ของ Prolia และ Xgeva ละเมิดสิทธิบัตรของบริษัท 32 ฉบับ",
+    "Boan แจ้งเมื่อเดือนพฤษภาคม 2026 ว่ายื่นคำขออนุมัติต่อ FDA แล้ว สำหรับ BA6101 ขนาด 60 มก. และ BA1102 ขนาด 120 มก.",
+    "Amgen อ้างว่าจำเลยไม่เปิดเผยข้อมูลกระบวนการผลิตตามที่กฎหมาย BPCIA กำหนดในขั้นตอนแลกเปลี่ยนข้อมูลสิทธิบัตร",
+    "Amgen ขอคำสั่งห้ามขายถาวรจนกว่าสิทธิบัตรที่ศาลเห็นว่าละเมิดจะหมดอายุ พร้อมค่าเสียหาย ทั้งหมดนี้ยังเป็นข้อกล่าวหา"
+   ],
+   "points_en": [
+    "Amgen sued on Dec 4, 2026 in the US District Court for the Northern District of Illinois, case 1:26-cv-15191.",
+    "The defendants are Shandong Boan Biotechnology, Luye Pharma, Meitheal Pharmaceuticals and Nanjing King-Friend.",
+    "Amgen alleges that the proposed biosimilars of Prolia and Xgeva infringe 32 of its patents.",
+    "Boan said in May 2026 that it had filed with the FDA for BA6101 (60 mg) and BA1102 (120 mg).",
+    "Amgen says the defendants did not hand over manufacturing information required by the BPCIA's patent exchange process.",
+    "Amgen seeks a permanent sales ban until any patents found infringed expire, plus damages. These are allegations, not findings."
+   ]
   },
   {
    "id": "mhra-individualised-mrna-cancer-immunotherapy-guidance",
@@ -29450,6 +29947,41 @@
    "detail_try": "2026-12-23"
   },
   {
+   "id": "shanghai-dc-vesicle-sting-gp100-melanoma-us-patent",
+   "kind": "news",
+   "date": "2026-12-10",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Patsnap Eureka (US20260393325A1)",
+   "url": "https://eureka.patsnap.com/patent/US20260393325A1",
+   "title": "โรงพยาบาลเซี่ยงไฮ้ยื่นสิทธิบัตรวัคซีน melanoma จากถุงนาโนของเซลล์เดนไดรติก",
+   "title_en": "Shanghai hospital seeks US patent on dendritic cell vesicle vaccine for melanoma",
+   "key": "วัคซีนนี้รวมถุงนาโนจากเซลล์เดนไดรติก สารกระตุ้น STING และเปปไทด์ gp100 มีข้อมูลเฉพาะในหนู",
+   "key_en": "The vaccine combines dendritic cell vesicles, a STING agonist and gp100 peptide; data are from mice only",
+   "tags": [
+    "dc",
+    "patent",
+    "io",
+    "asia"
+   ],
+   "points": [
+    "Shanghai Dermatology Hospital เป็นผู้ยื่นคำขอสิทธิบัตรสหรัฐฯ US20260393325A1 เผยแพร่เมื่อ 10 ธ.ค. 2026 สถานะยังรอพิจารณา",
+    "สิ่งประดิษฐ์คือถุงนาโนที่ทำจากเซลล์เดนไดรติก ภายในบรรจุสารกระตุ้น STING ชื่อ diABZI และผิวนอกติดเปปไทด์ gp100 ของ melanoma",
+    "ผลิตโดยผสมเซลล์กับ diABZI แล้วอัดรีดให้เป็นถุงขนาดเล็ก ก่อนติดเปปไทด์",
+    "คำขอมี 16 ข้อถือสิทธิ ครอบคลุมตัวถุงนาโน วิธีผลิต และวัคซีน melanoma ขนาดอนุภาค 50–300 นาโนเมตร",
+    "ตัวอย่างในเอกสารมีขนาด 242.4 นาโนเมตร และคงตัวที่ 4 และ −80 องศาเซลเซียสตลอดช่วงทดสอบ",
+    "ในหนูที่มีมะเร็ง B16 melanoma ก้อนมะเร็งเล็กกว่ากลุ่มอื่นอย่างมีนัยสำคัญ ยังไม่มีข้อมูลในคน"
+   ],
+   "points_en": [
+    "Shanghai Dermatology Hospital filed US application US20260393325A1, published Dec 10, 2026 and still pending.",
+    "The invention is a vesicle made from dendritic cells, carrying the STING agonist diABZI inside and the melanoma peptide gp100 on its surface.",
+    "It is made by mixing the cells with diABZI, extruding them into vesicles, then attaching the peptide.",
+    "The 16 claims cover the vesicle, how it is made and a melanoma vaccine, with particles of 50–300 nm.",
+    "The example measured 242.4 nm and stayed stable at 4 °C and −80 °C over the test period.",
+    "In mice with B16 melanoma, tumours were significantly smaller than in other groups. The filing has no human data."
+   ]
+  },
+  {
    "id": "riken-wo2026255853-rorgt-dendritic-cells-runx1-patent",
    "kind": "news",
    "date": "2026-12-10",
@@ -30961,6 +31493,44 @@
    "tv": 2
   },
   {
+   "id": "baylor-dendritic-cell-ifn-glioblastoma-kr-patent",
+   "kind": "news",
+   "date": "2026-12-08",
+   "added": "2027-01-01",
+   "added_time": "07:00",
+   "source": "Patsnap Eureka (KR1020260174202A)",
+   "url": "https://eureka.patsnap.com/patent/KR1020260174202A",
+   "title": "Baylor ยื่นสิทธิบัตรในเกาหลีสำหรับวัคซีนเซลล์เดนไดรติกร่วม interferon รักษา glioblastoma",
+   "title_en": "Baylor seeks Korean patent on a dendritic cell vaccine plus interferon for glioblastoma",
+   "key": "ผู้ป่วยชนิด MGMT unmethylated รอดชีวิตที่ 1 ปี 6 จาก 7 คน แต่กลุ่มเล็กมากและไม่มีนัยสำคัญ",
+   "key_en": "Six of seven unmethylated-MGMT patients were alive at one year, but the group is tiny and the result not significant",
+   "tags": [
+    "dc",
+    "patent",
+    "io",
+    "cgt",
+    "onc"
+   ],
+   "points": [
+    "Baylor College of Medicine เป็นผู้ยื่นคำขอสิทธิบัตรเกาหลี KR1020260174202A เผยแพร่เมื่อ 8 ธ.ค. 2026 สถานะยังรอพิจารณา",
+    "ครอบคลุมการรักษา glioblastoma ชนิดที่ MGMT promoter ไม่ถูกเติมหมู่เมทิล",
+    "ใช้เซลล์เดนไดรติกของผู้ป่วยเองที่บรรจุ mRNA และสารสกัดจากก้อนมะเร็งของผู้ป่วย ร่วมกับ type I interferon เช่น IFN-α",
+    "ข้อถือสิทธิระบุการฉีดใกล้ต่อมน้ำเหลืองลึกที่คอทั้งสองข้างโดยใช้อัลตราซาวด์นำ อย่างน้อย 3 ครั้ง ห่างกันราว 2 สัปดาห์",
+    "ให้ interferon ใต้ผิวหนังทุกสัปดาห์อย่างน้อย 6 ครั้ง โดยเริ่ม 0.5–48 ชั่วโมงหลังให้เซลล์",
+    "เอกสารรายงานการรอดชีวิตที่ 1 ปี 86% (6 จาก 7 คน) ในผู้ป่วยชนิด unmethylated ซึ่งในอดีตมีค่ามัธยฐานการรอดชีวิตราว 12.7 เดือน",
+    "ผลรวมของกลุ่ม 8 คนอยู่ที่ 88% (p=0.07) ซึ่งไม่มีนัยสำคัญทางสถิติ และเป็นข้อมูลจากผู้ยื่นเอง"
+   ],
+   "points_en": [
+    "Baylor College of Medicine filed Korean patent application KR1020260174202A, published Dec 8, 2026 and still pending.",
+    "It covers treatment of glioblastoma with an unmethylated MGMT promoter.",
+    "The method uses the patient's own mature dendritic cells, loaded with mRNA and lysate from their tumour, plus a type I interferon such as IFN-α.",
+    "Claims describe ultrasound-guided injection near the deep neck lymph nodes on both sides, at least three times about two weeks apart.",
+    "Interferon is given under the skin weekly for at least six doses, 0.5–48 hours after the cells.",
+    "The filing reports one-year survival of 86% (6 of 7) in unmethylated patients, whose median survival has historically been about 12.7 months.",
+    "In the mixed group of eight, the figure was 88% (p=0.07), which is not statistically significant and is the applicant's own data."
+   ]
+  },
+  {
    "id": "altruist-biologics-hangzhou-long-term-supply",
    "kind": "mfg",
    "date": "2026-12-08",
@@ -32314,258 +32884,6 @@
     "Cachexia causes weight loss and makes treatment harder to tolerate, a second use for GDF-15 blockade",
     "Funds also go toward preparing pivotal trials",
     "The source does not name investors or give new efficacy data"
-   ]
-  },
-  {
-   "id": "halozyme-merck-keytruda-sc-uk-patent-trial",
-   "kind": "news",
-   "date": "2026-12-01",
-   "added": "2026-12-29",
-   "added_time": "07:00",
-   "source": "Settlement Insight",
-   "url": "https://settlementinsight.com/news/keytruda-lawsuit-trial-opened-november-30-2026-london-halozyme-merck",
-   "title": "ศาลลอนดอนเริ่มพิจารณาคดีสิทธิบัตร Keytruda แบบฉีดใต้ผิวหนัง ระหว่าง Merck กับ Halozyme",
-   "title_en": "London court opens Merck v Halozyme patent trial over subcutaneous Keytruda",
-   "key": "คดีสิทธิบัตร EP 3 130 347 เริ่ม 30 พ.ย. คาดใช้เวลา 15 วัน และยังไม่มีกำหนดตัดสิน",
-   "key_en": "The trial over patent EP 3 130 347 opened Nov 30, was estimated at 15 days, and has no judgment date yet",
-   "tags": [
-    "patent",
-    "biosim",
-    "mab",
-    "io"
-   ],
-   "points": [
-    "Merck ขอให้ Patents Court ในลอนดอนเพิกถอนสิทธิบัตร EP 3 130 347 ส่วน Halozyme ขอให้คงไว้",
-    "Keytruda แบบฉีดใต้ผิวหนังมีเอนไซม์ berahyaluronidase alfa (ALT-B4) และวางขายในสหราชอาณาจักรเมื่อ พ.ค. 2026",
-    "สิทธิบัตรอีกฉบับ EP 2 797 622 ถูกเพิกถอนในสหราชอาณาจักรเมื่อ 21 พ.ค. 2026 โดย Halozyme ยินยอม",
-    "ศาลเนเธอร์แลนด์สั่งห้ามเมื่อ 7 ต.ค. 2026 ซึ่ง Halozyme ระบุว่าครอบคลุม 8 ประเทศ",
-    "ในเยอรมนี ศาลอุทธรณ์ยกเลิกคำสั่งห้ามชั่วคราวเมื่อ 19 พ.ย. 2026 และ Halozyme ระบุว่าจะฟ้องละเมิดสิทธิบัตร",
-    "ในสหรัฐฯ รายงานของ Merck ระบุว่า PTAB ตัดสินแล้ว 11 คำร้อง โดยทุกข้อถือสิทธิ์ที่ถูกคัดค้านไม่ควรได้รับสิทธิบัตร แต่ยังอุทธรณ์ได้",
-    "Halozyme ฟ้อง Merck ในรัฐนิวเจอร์ซีย์ตั้งแต่ เม.ย. 2025 เกี่ยวกับสิทธิบัตร 15 ฉบับ"
-   ],
-   "points_en": [
-    "Merck is asking London's Patents Court to revoke patent EP 3 130 347; Halozyme wants it maintained.",
-    "Subcutaneous Keytruda contains the enzyme berahyaluronidase alfa (ALT-B4) and launched in the UK in May 2026.",
-    "A second patent, EP 2 797 622, was revoked in the UK on May 21, 2026 with Halozyme's consent.",
-    "A Dutch court granted an injunction on Oct 7, 2026, which Halozyme says covers eight countries.",
-    "In Germany, an appeal court overturned a preliminary injunction on Nov 19, 2026; Halozyme says it will file an infringement suit.",
-    "In the US, Merck reports that the PTAB found every challenged claim unpatentable in 11 petitions; those rulings can still be appealed.",
-    "Halozyme sued Merck in New Jersey in April 2025 over 15 patents."
-   ]
-  },
-  {
-   "id": "umoja-ubvv500-first-patient",
-   "kind": "trial",
-   "date": "2026-12-01",
-   "source": "Umoja Biopharma / BriefGlance",
-   "url": "https://briefglance.com/articles/bypassing-the-lab-umojas-in-vivo-trial-signals-a-cell-therapy-shift",
-   "title": "Umoja ให้ยาผู้ป่วยรายแรกด้วย in vivo CAR-T สองเป้า BCMA x GPRC5D (UB-VV500) ในมัยอีโลมา",
-   "title_en": "Umoja doses first patient with dual BCMA x GPRC5D in vivo CAR-T UB-VV500 in myeloma",
-   "key": "CAR-T สร้างในร่างกายผ่าน lentiviral VivoVec ไม่ต้อง apheresis หรือเคมีบำบัด lymphodepletion ข้อมูลแรกคาดครึ่งหลังปี 2027",
-   "key_en": "In vivo CAR-T via VivoVec lentivirus skips apheresis and lymphodepletion; first data expected 2H 2027",
-   "tags": [
-    "car-t",
-    "cgt",
-    "modality",
-    "io",
-    "onc"
-   ],
-   "points": [
-    "Umoja Biopharma (ซีแอตเทิล) ให้ยาผู้ป่วยรายแรกใน Phase 1 VIRTUOSO-1 ของ UB-VV500 ในมัยอีโลมาที่กลับเป็นซ้ำ/ดื้อยา",
-    "UB-VV500 เป็น in vivo CAR-T ที่จับ BCMA และ/หรือ GPRC5D เพื่อลดการหลบหนีของแอนติเจน",
-    "ใช้ lentiviral vector แพลตฟอร์ม VivoVec ที่มีโปรตีนหลอมรวมช่วยจับ กระตุ้น และ transduce T cell ในร่างกาย",
-    "มีระบบ RACR ที่กระตุ้นด้วย rapamycin ให้แพทย์เร่งการขยายตัวและการอยู่รอดของ CAR-T หลังให้ยา",
-    "ออกแบบให้ไม่ต้อง apheresis ผลิตนอกร่างกาย หรือให้เคมีบำบัด lymphodepletion (เป็นการออกแบบ ยังไม่ใช่ผลทดลอง)",
-    "ทดลองเฉพาะในออสเตรเลียภายใต้ระบบ CTN ของ TGA ได้รับ Orphan Drug Designation จาก FDA",
-    "วางแผนยื่น IND สหรัฐฯ ครึ่งแรกปี 2027 และคาดข้อมูลทางคลินิกแรกครึ่งหลังปี 2027 ผลิต vector ที่โรงงาน CLIMB (77,000 ตร.ฟุต) รัฐโคโลราโด"
-   ],
-   "points_en": [
-    "Seattle-based Umoja dosed the first patient in the Phase 1 VIRTUOSO-1 trial of UB-VV500 in relapsed/refractory multiple myeloma.",
-    "UB-VV500 is an in vivo CAR-T engaging BCMA and/or GPRC5D to limit antigen escape.",
-    "It uses the VivoVec lentiviral platform with a fusion protein that targets, activates and transduces T cells in the body.",
-    "A rapamycin-activated cytokine receptor (RACR) lets physicians drive CAR-T expansion and persistence after infusion.",
-    "Designed to avoid apheresis, ex vivo engineering and lymphodepleting chemo (intended design, not yet trial results).",
-    "Runs in Australia only under the TGA CTN scheme; the product has FDA Orphan Drug Designation.",
-    "A US IND is planned for 1H 2027 and first clinical data in 2H 2027; vector is made at the 77,000 sq ft CLIMB facility in Colorado."
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "id": "kabp-probiotic-menopause-rct",
-   "kind": "paper",
-   "date": "2026-12-01",
-   "source": "Menopause (via ByteWire News)",
-   "url": "https://bytewire.news/three-strain-probiotic-eases-some-menopause-symptoms-but-not-hot-flashes-in-industry-funded-trial/",
-   "title": "โพรไบโอติก 3 สายพันธุ์ช่วยอาการวัยทองบางด้าน แต่ไม่ลดอาการร้อนวูบวาบ (RCT 245 ราย)",
-   "title_en": "Three-strain probiotic eases some menopause symptoms but not hot flashes in 245-woman RCT",
-   "key": "คะแนน Menopause Rating Scale ดีขึ้นมากกว่ายาหลอกราว 1 คะแนน (P=.033) แต่อาการร้อนวูบวาบไม่ต่างกัน",
-   "key_en": "Menopause Rating Scale improved ~1 point more than placebo (P=.033), but hot flashes did not differ",
-   "tags": [
-    "probio",
-    "research"
-   ],
-   "points": [
-    "ตีพิมพ์ในวารสาร Menopause วันที่ 1 ธ.ค. 2026 สนับสนุนทุนโดย AB-Biotics (เครือ Kaneka ญี่ปุ่น) และผู้เขียน 5 คนเป็นพนักงานบริษัท",
-    "แคปซูลวันละ 1 พันล้าน CFU ประกอบด้วย L. brevis KABP052, L. plantarum KABP051 และ P. acidilactici KABP021 เทียบกับยาหลอก maltodextrin",
-    "RCT แบบทางไกลในสเปน หญิงอายุ 45–60 ปี 245 ราย (โพรไบโอติก 160, ยาหลอก 85) นาน 3 เดือน ลงทะเบียน NCT06604234 ต่ำกว่าเป้า 300 ราย",
-    "คะแนน Menopause Rating Scale (44 คะแนน) ดีขึ้นมากกว่ายาหลอกราว 1 คะแนน (P=.033) ผู้เขียนระบุว่าเป็นประโยชน์เพิ่มเล็กน้อย",
-    "ดีขึ้นชัดในอาการใจสั่น (P=.002) ปัญหาการนอน (P=.001) และอารมณ์ซึมเศร้า (P=.025) แต่อาการร้อนวูบวาบ (พบ ~87%) ช่องคลอด ปัสสาวะ และทางเดินอาหารไม่ต่างกัน",
-    "ไม่พบผลข้างเคียงร้ายแรง",
-    "ข้อจำกัด: ทุนจากผู้ผลิต ไม่ควบคุมอาหาร ไม่เก็บเลือด/อุจจาระจึงไม่ได้ทดสอบกลไก และต้องการการทำซ้ำโดยอิสระ"
-   ],
-   "points_en": [
-    "Published in Menopause on Dec 1, 2026; funded by AB-Biotics (part of Japan's Kaneka), with five authors employed by the sponsor.",
-    "Daily 1-billion-CFU capsule of L. brevis KABP052, L. plantarum KABP051 and P. acidilactici KABP021 vs maltodextrin placebo.",
-    "Remote RCT in Spain: 245 women aged 45–60 (160 probiotic, 85 placebo) for 3 months, NCT06604234; enrolment fell short of the 300 target.",
-    "Menopause Rating Scale (44 points) improved about 1 point more than placebo (P=.033), described as a modest added benefit.",
-    "Greater gains in heart discomfort (P=.002), sleep problems (P=.001) and depressive mood (P=.025), but no difference in hot flashes (~87% at baseline) or vaginal, urinary or digestive symptoms.",
-    "No serious adverse events were reported.",
-    "Limitations: industry funding, no diet control, no blood or stool samples so mechanisms were untested, and independent replication is needed."
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "id": "jnj-850m-irvine-puerto-rico",
-   "kind": "mfg",
-   "date": "2026-12-01",
-   "source": "PharmTech",
-   "url": "https://www.pharmtech.com/view/manufacturing-investments-roundup-december-2026",
-   "title": "J&J ลงทุนกว่า 850 ล้านดอลลาร์ ยกระดับโรงงานเปอร์โตริโกและ R&D ที่ Irvine",
-   "title_en": "J&J commits over $850M to Puerto Rico manufacturing upgrades and Irvine R&D",
-   "key": "เกือบ 750 ล้านดอลลาร์ลงที่ 3 โรงงานในเปอร์โตริโก สร้างงาน 675+ ตำแหน่ง ส่วนหนึ่งของแผนลงทุนสหรัฐฯ 55 พันล้านดอลลาร์",
-   "key_en": "Nearly $750M goes to three Puerto Rico plants (675+ jobs), part of a $55B US commitment",
-   "tags": [
-    "mfg"
-   ],
-   "points": [
-    "J&J ประกาศ 1 ธ.ค. 2026 ลงทุนรวมกว่า 850 ล้านดอลลาร์ เป็นส่วนหนึ่งของแผนลงทุนในสหรัฐฯ 55 พันล้านดอลลาร์ถึงต้นปี 2029",
-    "เกือบ 750 ล้านดอลลาร์ใช้ยกระดับโรงงานผลิต 3 แห่งในเปอร์โตริโก คาดสร้างงานกว่า 675 ตำแหน่ง",
-    "กว่า 100 ล้านดอลลาร์ขยาย R&D ด้าน electrophysiology ที่ Irvine รัฐแคลิฟอร์เนีย ซึ่งเริ่มก่อสร้างแล้ว",
-    "โรงงานมูลค่า 1 พันล้านดอลลาร์ที่ Montgomery County รัฐเพนซิลเวเนีย ที่ประกาศก่อนหน้า เริ่มเตรียมพื้นที่แล้ว",
-    "ในรอบเดียวกัน WuXi Biologics ซื้อไซต์ DS/DP ที่ Xiaoshan หางโจว เพิ่มกำลังผลิต drug substance ราว 20% พร้อมโรงงาน biologics high-potency",
-    "ACG Capsules ลงทุน 125 ล้านดอลลาร์สร้างโรงงานแคปซูล 125,000 ตร.ฟุต ที่ Guilford County รัฐนอร์ทแคโรไลนา"
-   ],
-   "points_en": [
-    "J&J announced on Dec 1, 2026 more than $850M of investment, part of a $55B US commitment through early 2029.",
-    "Nearly $750M will upgrade three manufacturing facilities in Puerto Rico, expected to create 675+ jobs.",
-    "Over $100M expands electrophysiology R&D in Irvine, California, where construction has begun.",
-    "Site preparation has begun at the previously announced $1B Montgomery County, Pennsylvania plant.",
-    "In the same roundup, WuXi Biologics is buying a Xiaoshan, Hangzhou DS/DP site adding ~20% drug-substance capacity and a high-potency biologics facility.",
-    "ACG Capsules is investing $125M in a 125,000 sq ft capsule plant in Guilford County, North Carolina."
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "id": "wuxi-hangzhou-hp",
-   "kind": "mfg",
-   "date": "2026-12-01",
-   "source": "Fierce Pharma",
-   "url": "https://www.fiercepharma.com/manufacturing/wuxi-biologics-add-first-commercial-high-potency-plant-hangzhou-site-buyout",
-   "title": "WuXi Biologics ซื้อไซต์ผลิตในหางโจว เพิ่มโรงงานผลิต ADC แบบ high-potency เชิงพาณิชย์แห่งแรก",
-   "title_en": "WuXi Biologics adds first commercial high-potency plant in Hangzhou site buyout",
-   "key": "WuXi เพิ่มกำลังผลิต drug substance 20% เป็นกว่า 600,000 ลิตร พร้อมโรงงาน ADC แห่งแรก",
-   "key_en": "WuXi lifts drug substance capacity 20% to over 600,000 L, adding its first commercial ADC plant",
-   "tags": [
-    "mfg",
-    "mab",
-    "asia",
-    "modality"
-   ],
-   "points": [
-    "WuXi Biologics ซื้อไซต์ผลิตทั้ง drug substance และ drug product ใน Hangzhou Biotech Valley ติดสนามบินหางโจว (ประกาศ 1 ธ.ค. 2026) ไม่เปิดเผยผู้ขายและราคา",
-    "พื้นที่ราว 70,000 ตร.ม. มีโรงงาน biologics 3 แห่ง กำลังผลิตรวมราว 90,000 ลิตร",
-    "มีสายบรรจุปลอดเชื้อ 3 สาย (cartridge, prefilled syringe และ vial ทั้งน้ำและผงแห้ง) โดยสาย cartridge เป็นสายแรกของบริษัท",
-    "โรงงานเชิงพาณิชย์แห่งหนึ่งจะเป็นโรงงานแรกของ WuXi Bio ที่ทุ่มให้ biologics ฤทธิ์สูง รวม ADC และ bioconjugate",
-    "โรงงานคลินิก 2 แห่งเพิ่มราว 300 batch ต่อปี ทำให้รับโปรเจกต์คลินิกใหม่ได้ 400 โปรเจกต์ต่อปี โดยแห่งแรกเริ่มปี 2027",
-    "กำลังผลิต drug substance ทั่วโลกของบริษัทเพิ่มราว 20% เป็นกว่า 600,000 ลิตร",
-    "บริษัทมี backlog รวม 25.1 พันล้านดอลลาร์ จากกว่า 1,000 โปรเจกต์ และเพิ่งเซ็นดีลพัฒนา biosimilar สูงสุด 37 ตัวกับ Fresenius",
-    "ก่อนหน้านี้ WuXi XDC ถือหุ้น 60% ใน BioDlink และ WuXi Bio ซื้อสินทรัพย์การผลิตของ Transcenta ในหางโจว"
-   ],
-   "points_en": [
-    "WuXi Biologics bought a drug substance and drug product site in Hangzhou Biotech Valley by the airport (announced Dec 1, 2026); seller and price undisclosed",
-    "About 70,000 m² with three biologics facilities totaling about 90,000 L",
-    "Three sterile lines (cartridges, prefilled syringes, liquid and lyophilized vials); the cartridge line is WuXi Bio’s first",
-    "One commercial facility will be WuXi Bio’s first dedicated to high-potency biologics, including ADCs and bioconjugates",
-    "Two clinical facilities add about 300 batches a year, doubling capacity to 400 new clinical projects; the first starts in 2027",
-    "Global drug substance capacity rises about 20% to over 600,000 L",
-    "Backlog of $25.1 billion across 1,000+ projects; a new deal with Fresenius covers up to 37 biosimilars",
-    "Earlier, WuXi XDC took 60% of BioDlink and WuXi Bio bought Transcenta’s Hangzhou manufacturing assets"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "dc-pedglio-apheresis",
-   "kind": "paper",
-   "date": "2026-12-01",
-   "source": "J Clin Apher (PubMed)",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43058036",
-   "tags": [
-    "dc",
-    "cgt",
-    "mfg",
-    "onc",
-    "research",
-    "vaccine"
-   ],
-   "title": "J Clin Apher: บทเรียนการเก็บ monocyte และผลิตวัคซีน dendritic cell WT1 mRNA ในเด็กเป็นมะเร็งสมอง",
-   "title_en": "From vein to vaccine: monocyte apheresis and dendritic cell vaccine manufacturing in children",
-   "key": "งานจริงจากการผลิตวัคซีน dendritic cell ในเด็ก แนะนำให้ monocyte ก่อนเก็บอย่างน้อย 240/μL",
-   "key_en": "Real-world dendritic cell vaccine manufacturing in children recommends a pre-apheresis monocyte count of at least 240/μL",
-   "points": [
-    "Antwerp University Hospital ประเทศเบลเยียม ในการทดลอง ADDICT-pedGLIO (NCT04911621)",
-    "วิเคราะห์เด็ก 10 รายที่เป็น high-grade glioma หรือ DMG เทียบกับผู้ใหญ่ 22 ราย ที่ผลิตวัคซีน DC electroporate WT1 mRNA",
-    "ปริมาณเลือดที่ผ่านเครื่อง อัตราไหล และ monocyte ตั้งต้น สัมพันธ์กับผลผลิต CD14+",
-    "การทำ apheresis ซ้ำหลายรอบเพิ่มผลข้างเคียงและลดประสิทธิภาพ แนะนำใช้สายสวนหลอดเลือดดำส่วนกลางและเฝ้าระวังเกลือแร่",
-    "ผู้วิจัยเสนอให้มี monocyte ในเลือดอย่างน้อย 240/μL ก่อนทำ apheresis ในเด็ก",
-    "ตีพิมพ์ใน Journal of Clinical Apheresis (ธ.ค. 2026, 41(6): e70214)"
-   ],
-   "points_en": [
-    "Antwerp University Hospital, Belgium, within the ADDICT-pedGLIO trial (NCT04911621)",
-    "10 children with high-grade glioma or DMG compared with 22 adults; WT1 mRNA-electroporated DC vaccines",
-    "Processed blood volume, flow rate and baseline monocytes correlated with CD14+ yield",
-    "Repeated processing raised adverse events and lowered efficiency; central lines and electrolyte monitoring advised",
-    "Authors suggest a peripheral monocyte count of at least 240/μL before apheresis in children",
-    "Published in Journal of Clinical Apheresis (Dec 2026, 41(6): e70214)"
-   ],
-   "added": "2026-12-08"
-  },
-  {
-   "id": "cart-pregnancy",
-   "date": "2026-12-01",
-   "source": "NEJM / ACR Convergence 2026 (ผ่าน WiseVoter)",
-   "url": "https://wisevoter.com/world/2026/12/01/car-t-therapy-healthy-pregnancies-autoimmune-patients",
-   "title": "ผู้ป่วยโรคภูมิต้านตนเองที่ได้ CAR-T ตั้งครรภ์และคลอดทารกสุขภาพดีได้",
-   "title_en": "CAR T therapy yields healthy pregnancies in autoimmune patients",
-   "tags": [
-    "car-t",
-    "research",
-    "modality",
-    "cgt",
-    "autoimmune"
-   ],
-   "points": [
-    "รายงานเป็นจดหมายใน NEJM เมื่อ ก.ค. 2026 และนำเสนอที่ ACR Convergence วันที่ 30 พ.ย. 2026",
-    "ผู้ป่วยโรคภูมิต้านตนเอง 13 รายที่ได้รับ CAR-T ตั้งครรภ์รวม 14 ครั้ง ในจำนวนนี้ 8 รายเป็นโรค SLE",
-    "ทุกรายได้เคมีบำบัดเตรียมร่างกาย (cyclophosphamide และ fludarabine) ก่อนรับ CAR-T",
-    "ระยะเวลามัธยฐานจากรับ CAR-T ถึงตั้งครรภ์ 16.4 เดือน",
-    "คลอดทารกแข็งแรง 7 ครั้ง กำลังตั้งครรภ์อยู่ 6 ครั้ง และยุติ 1 ครั้งด้วยเหตุผลที่ไม่เกี่ยวกับโรค อายุครรภ์มัธยฐาน 37 สัปดาห์",
-    "ไม่มีรายงานโรคกำเริบระหว่างตั้งครรภ์",
-    "ตรวจทารก 8 ราย ไม่พบ CAR-T cell ในทารกเลย",
-    "ข้อจำกัด: จำนวนน้อยและยังไม่ได้ติดตามระยะยาว จึงยังสรุปความปลอดภัยไม่ได้ การวางแผนตั้งครรภ์ควรปรึกษาแพทย์"
-   ],
-   "kind": "paper",
-   "key": "หลังได้ CAR-T ผู้ป่วยภูมิต้านตนเองตั้งครรภ์และคลอดทารกสุขภาพดีได้ ไม่พบ CAR-T ในทารก",
-   "added": "2026-12-08",
-   "key_en": "Autoimmune patients treated with CAR-T went on to have healthy pregnancies, with no CAR-T cells found in babies",
-   "points_en": [
-    "Reported as NEJM correspondence in July 2026 and presented at ACR Convergence on Nov 30, 2026",
-    "13 autoimmune patients treated with CAR-T had 14 pregnancies; 8 had SLE",
-    "All received cyclophosphamide/fludarabine lymphodepletion before CAR-T",
-    "Median time from CAR-T to conception was 16.4 months",
-    "7 healthy deliveries, 6 ongoing, 1 termination unrelated to disease; median gestation 37 weeks",
-    "No disease flares were reported during pregnancy",
-    "CAR-T cells were not detected in any of the 8 newborns tested",
-    "Limitations: small series without long-term follow-up; pregnancy decisions should involve treating physicians"
    ]
   }
  ],
