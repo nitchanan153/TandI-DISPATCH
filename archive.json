@@ -1,7 +1,226 @@
 {
  "note": "Items older than 30 days (kept up to 45 days; dc/probio/patent up to 180, thaideal up to 365). Loaded by index.html after data.json.",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
+  {
+   "id": "lactobacillus-crispatus-heat-stable-formulation-mit",
+   "kind": "paper",
+   "date": "2026-12-02",
+   "added": "2026-12-31",
+   "added_time": "07:00",
+   "source": "Science Translational Medicine (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43124243/",
+   "title": "MIT พัฒนาสูตรที่ทำให้ L. crispatus ยังมีชีวิตหลังเก็บที่ 60°C นานกว่า 2 เดือน",
+   "title_en": "MIT formulation keeps L. crispatus alive for over 2 months at 60°C",
+   "key": "สูตรสารช่วยสองชนิดอาจทำให้ยาจุลินทรีย์มีชีวิตสำหรับช่องคลอดไม่ต้องพึ่งการแช่เย็น",
+   "key_en": "A two-ingredient formulation could free vaginal live biotherapeutics from the cold chain",
+   "tags": [
+    "probio",
+    "mfg",
+    "research"
+   ],
+   "points": [
+    "ทีม MIT และ Broad Institute พัฒนาสูตรที่ใช้สารช่วยสองชนิดเพื่อรักษา Lactobacillus crispatus ให้มีชีวิตระหว่างทำแห้งแบบเยือกแข็ง",
+    "ยังตรวจพบเชื้อมีชีวิตหลังเก็บที่ 60°C นานกว่า 2 เดือน",
+    "ภาวะช่องคลอดอักเสบจากแบคทีเรียเกี่ยวข้องกับการสูญเสีย L. crispatus ซึ่งเป็นเชื้อป้องกันในช่องคลอด",
+    "อุปสรรคสำคัญของการใช้เชื้อนี้เป็นยาคือเชื้อตายระหว่างผลิต ขนส่ง และจัดเก็บ โดยเฉพาะในพื้นที่ที่ไม่มีระบบความเย็น",
+    "ทีมค้นหาสูตรด้วยการคัดกรองแบบ high-throughput และเชื้อที่ได้ทนต่อกระบวนการผลิตทั่วไป",
+    "สูตรนี้ใช้ได้กับแคปซูล ยาเม็ด oleogel และวงแหวนสอดช่องคลอด",
+    "ในแกะเพศเมีย เชื้อคงอยู่ในช่องคลอดได้นานและปลอดภัย",
+    "ยังไม่มีการทดสอบสูตรนี้ในคนในงานวิจัยนี้ ผู้วิจัยระบุว่าต้องศึกษาประสิทธิภาพทางคลินิกต่อ"
+   ],
+   "points_en": [
+    "Researchers at MIT and the Broad Institute developed a two-excipient formulation that protects Lactobacillus crispatus during freeze-drying.",
+    "Live bacteria were still detectable after more than 2 months of storage at 60°C.",
+    "Bacterial vaginosis is driven by loss of protective L. crispatus in the vaginal microbiome.",
+    "A key barrier to using it as a medicine is poor survival during manufacturing, transport and storage, especially without a cold chain.",
+    "The team used high-throughput screening, and the stabilized bacteria withstood conventional manufacturing stresses.",
+    "The formulation worked in capsules, tablets, oleogels and an intravaginal ring.",
+    "In ewes, the bacteria stayed in the vagina for a prolonged period and were safe.",
+    "The study did not test the formulation in people; the authors point to clinical efficacy studies as a next step."
+   ]
+  },
+  {
+   "id": "alterome-series-c-kras",
+   "kind": "news",
+   "date": "2026-12-02",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
+   "title": "Alterome ระดมทุน Series C สูงสุด 140 ล้านดอลลาร์ พัฒนายา KRAS รุ่นใหม่",
+   "title_en": "Alterome raises up to $140M for a next-generation KRAS drug",
+   "key": "ALTA3263 + cetuximab ให้อัตราตอบสนอง 31% ในมะเร็งลำไส้ใหญ่ระยะลุกลาม",
+   "key_en": "ALTA3263 plus cetuximab produced 31% responses in advanced colorectal cancer",
+   "tags": [
+    "deal",
+    "onc",
+    "mab"
+   ],
+   "points": [
+    "Alterome Therapeutics (ซานดิเอโก) ระดมทุน Series C สูงสุด 140 ล้านดอลลาร์ นำโดย Boxer Capital, Goldman Sachs Alternatives และ Nextech ร่วมกับ Deerfield, OrbiMed และอีกหลายราย",
+    "ยาหลัก ALTA3263 จับ KRAS โดยตรง และไม่จับ HRAS/NRAS ซึ่งอาจลดผลข้างเคียงอย่างผื่นและการอักเสบในปาก/ทางเดินอาหาร",
+    "บริษัทระบุว่ายาทำงานได้ทั้ง KRAS สถานะ 'on' และ 'off'",
+    "ข้อมูลระยะแรกเดือน พ.ย.: ALTA3263 + cetuximab ให้การตอบสนอง 31% ในผู้ป่วยมะเร็งลำไส้ใหญ่ระยะลุกลาม/แพร่กระจาย",
+    "กำลังทดสอบเป็นยาเดี่ยวในมะเร็งตับอ่อนชนิดที่พบบ่อยที่สุดด้วย",
+    "คู่แข่ง: Rasonque ของ Revolution Medicines ได้รับอนุมัติ ส.ค. 2026 ในมะเร็งตับอ่อน (รอดชีวิตเกือบสองเท่าเทียบเคมีบำบัด) แต่ได้ผลน้อยกว่าใน KRAS G12D ส่วน Verastem และ Erasca กำลังเข้าสู่ Phase 3",
+    "มะเร็งลำไส้ใหญ่ราวครึ่งหนึ่งมีการกลายพันธุ์ KRAS แต่มียาเป้า KRAS อนุมัติเพียงตัวเดียว และใช้ได้หลังการรักษา 2 สูตร"
+   ],
+   "points_en": [
+    "San Diego-based Alterome raised up to $140M in a Series C led by Boxer Capital, Goldman Sachs Alternatives and Nextech, joined by Deerfield, OrbiMed and others.",
+    "Lead drug ALTA3263 binds KRAS directly while sparing HRAS/NRAS, which could reduce rash and mouth/GI inflammation.",
+    "The company says it works against KRAS in both 'on' and 'off' states.",
+    "Early data in November: ALTA3263 + cetuximab produced responses in 31% of patients with advanced metastatic colorectal cancer.",
+    "It is also being tested as monotherapy in the most common form of pancreatic cancer.",
+    "Competition: RevMed's Rasonque was approved in August 2026 in pancreatic cancer (nearly doubled survival vs chemo) but works less well in G12D; Verastem and Erasca are moving to Phase 3.",
+    "About half of colorectal cancers carry a KRAS mutation, yet only one KRAS drug is approved there, and only after two prior lines."
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "uconn-synbiotic-grant",
+   "kind": "news",
+   "date": "2026-12-02",
+   "source": "UConn Today",
+   "url": "https://today.uconn.edu/2026/12/new-grant-supports-development-of-pre-and-probiotic-supplement-using-cutting-edge-technology/",
+   "tags": [
+    "probio",
+    "mfg",
+    "lifesci"
+   ],
+   "title": "UConn ได้ทุน USDA 800,000 ดอลลาร์ พัฒนาแคปซูล prebiotic + probiotic แบบไฮโดรเจล",
+   "title_en": "UConn wins $800,000 USDA grant for a hydrogel pre- and probiotic supplement",
+   "key": "ทุน 800,000 ดอลลาร์พัฒนาแคปซูลไฮโดรเจลที่ส่งโพรไบโอติกผ่านกระเพาะไปถึงลำไส้ใหญ่",
+   "key_en": "$800,000 grant to build a hydrogel capsule that carries probiotics past the stomach to the colon",
+   "points": [
+    "ทุนจาก USDA-NIFA 800,000 ดอลลาร์",
+    "prebiotic จาก polysaccharide ของสาหร่ายผ่านกระบวนการไมโครเวฟแบบควบคุม",
+    "ใช้ pasteurization ด้วยสนามไฟฟ้าเพื่อฆ่าเชื้อก่อโรคแต่คงโพรไบโอติกไว้",
+    "เป้าหมายคือให้เชื้อรอดผ่านกระเพาะไปถึงลำไส้ใหญ่",
+    "นำโดย Yangchao Luo (โภชนศาสตร์ UConn) ร่วมกับ Christopher Blesso, Zhenlei Xiao และ Fanbin Kong (University of Georgia)",
+    "ทดสอบการรอดในแบบจำลองทางเดินอาหาร 3 มิติของ UGA ผลิตภัณฑ์เป้าหมายคือแคปซูลไฮโดรเจลรวม prebiotic และ probiotic"
+   ],
+   "points_en": [
+    "$800,000 from USDA-NIFA",
+    "Prebiotics from seaweed polysaccharides via controlled microwave processing",
+    "Electric-field pasteurization to kill pathogens while keeping probiotics alive",
+    "Goal: survive the stomach and reach the colon intact",
+    "Led by Yangchao Luo (UConn nutritional sciences) with Christopher Blesso, Zhenlei Xiao and Fanbin Kong (University of Georgia)",
+    "Survival will be tested in UGA's 3D in-vitro digestion model; the end product is a capsule hydrogel combining pre- and probiotics"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "merck-biotechne",
+   "date": "2026-12-02",
+   "source": "Becker's Hospital Review",
+   "url": "https://www.beckershospitalreview.com/pharmacy/merck-kgaa-closes-11-3b-bio-techne-deal/",
+   "title": "Merck KGaA ปิดดีลซื้อ Bio-Techne 11.3 พันล้านดอลลาร์ เสริมธุรกิจ cell & gene therapy",
+   "title_en": "Merck KGaA closes $11.3B Bio-Techne deal",
+   "tags": [
+    "mfg",
+    "deal",
+    "car-t",
+    "cgt"
+   ],
+   "points": [
+    "Merck KGaA (ดาร์มชตัดท์ เยอรมนี) ปิดดีลซื้อ Bio-Techne (มินนีแอโพลิส) วันที่ 2 ธ.ค. 2026 มูลค่า enterprise ราว 1.13 หมื่นล้านดอลลาร์",
+    "CEO Kai Beckmann ระบุว่าเป็นการซื้อกิจการใหญ่เป็นอันดับ 2 ในประวัติศาสตร์ของ Merck KGaA",
+    "Bio-Techne มีพนักงานกว่า 3,000 คน และสินค้ากว่า 500,000 รายการ สำหรับนักวิจัย บริษัทยา และห้องแล็บคลินิก",
+    "ขยายธุรกิจ life science ของ Merck ไปสู่ precision diagnostics, drug discovery และการพัฒนาและผลิต cell & gene therapy",
+    "ได้หุ้น 19.9% ใน Wilson Wolf ซึ่งเครื่อง bioreactor ของบริษัทใช้ผลิต cell therapy ที่ได้รับอนุมัติแล้ว 6 ตัว",
+    "มีสัญญาซื้อหุ้นที่เหลือของ Wilson Wolf ทันทีหลังสิ้นปี 2027 หรือเร็วกว่านั้นหากถึงเป้าหมายบางข้อ",
+    "คาดเพิ่ม EBITDA margin ทันที เพิ่ม EPS ในปีที่ 3 และประหยัดต้นทุนราว 160 ล้านดอลลาร์ต่อปีภายในปีที่ 3",
+    "หุ้น Bio-Techne ถูกถอนจาก Nasdaq ลูกค้าจะยังไม่เห็นการเปลี่ยนแปลงสินค้าหรือผู้ติดต่อในทันที"
+   ],
+   "kind": "mfg",
+   "key": "Merck KGaA ซื้อ Bio-Techne 11.3 พันล้านดอลลาร์ เสริมเครื่องมือผลิต cell therapy",
+   "added": "2026-12-08",
+   "key_en": "Merck KGaA buys Bio-Techne for $11.3B, adding cell therapy manufacturing tools",
+   "points_en": [
+    "Merck KGaA (Darmstadt) closed its Bio-Techne (Minneapolis) acquisition on Dec 2, 2026, at about $11.3 billion enterprise value",
+    "CEO Kai Beckmann called it the second-largest acquisition in Merck KGaA’s history",
+    "Bio-Techne has 3,000+ employees and 500,000+ products for researchers, biopharma and clinical labs",
+    "Expands Merck’s life science business into precision diagnostics, drug discovery and cell & gene therapy development and manufacturing",
+    "Includes a 19.9% stake in Wilson Wolf, whose bioreactors make six approved cell therapies",
+    "A forward contract lets Merck buy the rest of Wilson Wolf right after end-2027, or earlier on milestones",
+    "Expected EBITDA-margin accretive immediately, EPS accretive by year 3, with about $160M annual cost synergies",
+    "Bio-Techne is delisted from Nasdaq; no immediate changes for customers"
+   ]
+  },
+  {
+   "id": "latus-lts201",
+   "kind": "trial",
+   "date": "2026-12-02",
+   "source": "Latus Bio / BioSpace",
+   "url": "https://www.biospace.com/press-releases/latus-bio-announces-fda-clearance-of-its-ind-application-for-lts-201-an-investigational-msh3-lowering-gene-therapy-for-huntingtons-disease",
+   "tags": [
+    "cgt",
+    "fda",
+    "lifesci",
+    "neuro",
+    "reg"
+   ],
+   "title": "FDA อนุญาต IND ยีนบำบัด LTS-201 ลด MSH3 สำหรับโรคฮันติงตัน",
+   "title_en": "FDA clears IND for LTS-201, an MSH3-lowering gene therapy for Huntington’s disease",
+   "key": "ยีนบำบัด AAV ตัวแรกที่มุ่งลด MSH3 ได้ไฟเขียวเข้า Phase 1/2 ในโรคฮันติงตัน",
+   "key_en": "First AAV gene therapy aimed at lowering MSH3 cleared for a Phase 1/2 Huntington’s trial",
+   "points": [
+    "FDA อนุมัติ IND ของ LTS-201 (AAV.DB3.miMSH3) ของ Latus Bio สำหรับโรคฮันติงตัน (ประกาศ 2 ธ.ค. 2026)",
+    "microRNA ลด MSH3 ซึ่งเป็นตัวขับการขยายตัวของ CAG repeat ในเซลล์ร่างกาย โดยไม่เปลี่ยนระดับโปรตีน HTT ปกติ",
+    "แคปซิด AAV-DB-3 ส่งยีนสู่ medium spiny neuron ในสไตรเอตัมและเซลล์ประสาทชั้น 5/6 ของคอร์เทกซ์ ผ่านการฉีดเข้า globus pallidus ครั้งเดียว",
+    "ในลิง ยาลด MSH3 mRNA ได้ 48-94% ในกว่า 90% ของเซลล์ประสาทเป้าหมาย และการศึกษาพิษวิทยา GLP เสร็จแล้ว",
+    "ตีพิมพ์ข้อมูลพรีคลินิกใน Nature Communications (Simpson et al., 28 ต.ค. 2026)",
+    "เฟส 1/2 (NCT07965763) ในผู้ป่วยระยะมีอาการเริ่มต้น เน้นความปลอดภัย พร้อม biomarker CSF NfL และ MRI ปริมาตร caudate",
+    "เป็น IND ที่สองของ Latus ต่อจาก LTS-101 (Batten CLN2) และยังไม่มียาปรับการดำเนินโรคฮันติงตันที่อนุมัติ"
+   ],
+   "points_en": [
+    "FDA cleared Latus Bio's IND for LTS-201 (AAV.DB3.miMSH3) in Huntington's disease (announced Dec 2, 2026)",
+    "A microRNA lowers MSH3, a driver of somatic CAG repeat expansion, without changing healthy HTT levels",
+    "The AAV-DB-3 capsid targets striatal medium spiny neurons and layer 5/6 cortical neurons via a one-time globus pallidus injection",
+    "In primates it cut MSH3 mRNA 48-94% in over 90% of target neurons; GLP toxicology is complete",
+    "Preclinical data were published in Nature Communications (Simpson et al., Oct 28, 2026)",
+    "Phase 1/2 (NCT07965763) in early symptomatic patients focuses on safety, with CSF NfL and caudate MRI biomarkers",
+    "Latus's second IND after LTS-101 (CLN2 Batten); no disease-modifying Huntington's therapy is approved"
+   ],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "catalym",
+   "date": "2026-12-02",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/",
+   "title": "CatalYm ระดมทุน 153 ล้านดอลลาร์ พัฒนา visugromab แอนติบอดีต้าน GDF-15",
+   "title_en": "CatalYm raises $153 million for closely watched cancer drug visugromab",
+   "tags": [
+    "mab",
+    "deal",
+    "onc",
+    "io"
+   ],
+   "points": [
+    "CatalYm บริษัทจากมิวนิกและซานฟรานซิสโก ระดมทุน Series E ราว 153 ล้านดอลลาร์ (2 ธ.ค. 2026)",
+    "Visugromab เป็นแอนติบอดีเป้า GDF-15 โปรตีนที่กดการทำงานของภูมิคุ้มกันและพบสูงในมะเร็งหลายชนิด",
+    "แนวคิดคือปลดล็อก GDF-15 เพื่อให้เนื้องอกตอบสนองต่อ immunotherapy ได้ดีขึ้น",
+    "เงินรอบก่อนขนาดใกล้เคียงกันใช้ทำ Phase 2 สองการศึกษาใน NSCLC คนละกลุ่ม",
+    "เงินรอบใหม่ใช้ทำ Phase 2 เพิ่มอีก 2 การศึกษา ในมะเร็งตับ (HCC) และภาวะ cachexia จากมะเร็ง",
+    "Cachexia ทำให้น้ำหนักลดและทนการรักษามะเร็งได้ยากขึ้น จึงเป็นอีกข้อบ่งใช้ที่น่าจับตาของยาเป้า GDF-15",
+    "เงินส่วนหนึ่งใช้เตรียมการศึกษา pivotal",
+    "ข่าวต้นทางไม่ได้ระบุชื่อนักลงทุนหรือข้อมูลประสิทธิผลใหม่"
+   ],
+   "kind": "news",
+   "key": "CatalYm ได้ทุน 153 ล้านดอลลาร์ ดันแอนติบอดีต้าน GDF-15 สู่ Phase 2 เพิ่ม",
+   "added": "2026-12-08",
+   "key_en": "CatalYm raises $153M to push its anti-GDF-15 antibody into more Phase 2 trials",
+   "points_en": [
+    "CatalYm (Munich and San Francisco) raised about $153 million in a Series E (Dec 2, 2026)",
+    "Visugromab targets GDF-15, an immune-dampening protein highly expressed in many cancers",
+    "The idea is to lift GDF-15 suppression so tumors respond better to immunotherapy",
+    "A similar-sized prior round funded two Phase 2 NSCLC studies in different settings",
+    "The new money funds two more Phase 2s: hepatocellular carcinoma and cancer cachexia",
+    "Cachexia causes weight loss and makes treatment harder to tolerate, a second use for GDF-15 blockade",
+    "Funds also go toward preparing pivotal trials",
+    "The source does not name investors or give new efficacy data"
+   ]
+  },
   {
    "id": "halozyme-merck-keytruda-sc-uk-patent-trial",
    "kind": "news",
@@ -769,40 +988,43 @@
    ]
   },
   {
-   "id": "thai-illegal-injectables-raid",
+   "id": "keytruda-biosimilar-patent-map-us-2028-eu-2031",
    "kind": "news",
-   "date": "2026-11-17",
-   "added": "2026-12-10",
+   "date": "2026-11-18",
+   "added": "2027-01-02",
    "added_time": "07:00",
-   "source": "Nation Thailand",
-   "url": "https://www.nationthailand.com/news/general/40073599",
-   "title": "บช.ก. และ อย. บุกค้นคลินิกคลองเตย ผลิตยาฉีดเถื่อนไม่ผ่าน GMP มูลค่ากว่า 10 ล้านบาท",
-   "title_en": "Thai police and FDA raid Bangkok clinic making illegal non-GMP injectables worth THB10M+",
-   "key": "ยึดของกลาง 3,367 รายการ รวมยาฉีดไม่มีทะเบียน 776 ขวด ผสมและบรรจุโดยไม่ฆ่าเชื้อ เสี่ยงติดเชื้อในกระแสเลือด",
-   "key_en": "3,367 items seized, including 776 bottles of unregistered injectables mixed and bottled without sterilization",
+   "source": "Sathguru (consultancy analysis)",
+   "url": "https://blog.sathguru.com/healthcare/keytruda-biosimilar-launch-dates-patents-us-eu/",
+   "title": "แผนที่สิทธิบัตร Keytruda: biosimilar อาจเปิดทางในสหรัฐฯ ปลายปี 2028 และ EU ปี 2031",
+   "title_en": "Keytruda patent map: biosimilar openings from late 2028 in the US and 2031 in the EU",
+   "key": "สิทธิบัตรหลักในสหรัฐฯ หมดอายุ ธ.ค. 2028 ส่วน EU คุ้มครองถึง 20 ม.ค. 2031",
+   "key_en": "The main US patent expires in December 2028; EU protection runs to January 20, 2031",
    "tags": [
-    "asia",
-    "reg",
-    "mfg",
-    "fda"
+    "patent",
+    "biosim",
+    "mab",
+    "io",
+    "reg"
    ],
    "points": [
-    "กองบังคับการสอบสวนกลาง (บช.ก.) ร่วมกับ อย. บุกค้นคลินิกในเขตคลองเตย กรุงเทพฯ",
-    "ยึดของกลาง 3,367 รายการ มูลค่ากว่า 10 ล้านบาท: ยาฉีดไม่มีทะเบียน 776 ขวด ฉลาก 2,160 ชิ้น และอุปกรณ์ผลิต/บรรจุ 431 รายการ",
-    "ส่วนหนึ่งของคลินิกใช้เป็นห้องแล็บเถื่อน ผสมและบรรจุยาโดยไม่ได้มาตรฐาน GMP และไม่ฆ่าเชื้อ",
-    "ข่าวระบุความเสี่ยงติดเชื้อในกระแสเลือดที่อาจถึงชีวิต",
-    "การสืบสวนเริ่มจากร้านออนไลน์ที่โฆษณายาฉีดไม่มีเลขทะเบียน และดำเนินการมาราว 2 ปี",
-    "ยาส่วนใหญ่อ้างว่าเป็นยานำเข้าด้านผิวพรรณ/ความงาม ขายให้ลูกค้าต่างชาติ คลินิกความงาม และประชาชน",
-    "เจ้าหน้าที่ดำเนินคดีฐานผลิตและขายยาโดยไม่ได้รับอนุญาตและยาไม่ขึ้นทะเบียน (ข่าวไม่ระบุบทลงโทษ)"
+    "บทวิเคราะห์ของบริษัทที่ปรึกษา Sathguru ระบุว่าสิทธิบัตรตัวยา pembrolizumab ในสหรัฐฯ หมดอายุ ธ.ค. 2028",
+    "สิทธิบัตรอีก 2 ฉบับในตระกูลเดียวกันมีอายุถึง พ.ค. และ พ.ย. 2029 ส่วนสิทธิ์ผูกขาดข้อมูล 12 ปีหมดไปแล้วเมื่อ ก.ย. 2026",
+    "ใน EU การคุ้มครองตามใบรับรอง SPC บวกส่วนขยายสำหรับเด็ก 6 เดือน มีผลถึง 20 ม.ค. 2031",
+    "ประเทศเอเชียต่างกันมาก โดยเกาหลีใต้ อินเดีย และจีนหมดอายุในปี 2028 แต่ญี่ปุ่นคุ้มครองถึงปี 2032–33",
+    "FYB206 ของ Formycon และ Zydus คาดว่าจะทราบผล FDA ใน Q3 2027 ส่วน Samsung Bioepis ยื่น SB27 เมื่อ 30 ต.ค. 2026",
+    "Keytruda Qlex แบบฉีดใต้ผิวหนังมีสิทธิบัตรคุ้มครองในสหรัฐฯ ถึงปี 2043",
+    "ผู้วิเคราะห์คาดว่าคดีสิทธิบัตรแรกในสหรัฐฯ อาจเกิดในครึ่งแรกของปี 2027 และการประนีประนอมน่าจะเป็นตัวกำหนดวันเปิดตัว",
+    "ข้อมูลของเกาหลีใต้และอินเดียมาจากแหล่งทุติยภูมิ และวันหมดอายุไม่ได้แปลว่าจะวางขายได้ทันที"
    ],
    "points_en": [
-    "Thailand's Central Investigation Bureau and Thai FDA raided a clinic in Bangkok's Khlong Toei district",
-    "They seized 3,367 items worth over THB10M: 776 bottles of unregistered injectables, 2,160 labels and 431 production/packaging items",
-    "Part of the clinic was an unauthorized lab mixing and bottling drugs without GMP or sterilization",
-    "The report warns of potentially fatal bloodstream infections",
-    "The probe began with an online shop advertising injectables without registration numbers; the operation ran about two years",
-    "Products were passed off as imported skin and cosmetic treatments, sold to foreign clients, beauty clinics and the public",
-    "Authorities are pursuing charges for unlicensed production and sale of unregistered drugs (penalties not specified)"
+    "An analysis by consultancy Sathguru says the US compound patent on pembrolizumab expires in December 2028.",
+    "Two related patents run to May and November 2029, while the 12-year reference exclusivity ended in September 2026.",
+    "In the EU, the supplementary protection certificate plus a six-month pediatric extension runs to January 20, 2031.",
+    "Asia varies widely: South Korea, India and China expire in 2028, while Japan is protected to 2032–33.",
+    "Formycon and Zydus expect an FDA decision on FYB206 in Q3 2027; Samsung Bioepis filed SB27 on October 30, 2026.",
+    "The subcutaneous version, Keytruda Qlex, is patent-protected in the US to 2043.",
+    "The authors expect a first US patent suit in the first half of 2027 and see settlement as the likely route to a launch date.",
+    "The South Korea and India dates come from secondary sources, and expiry does not guarantee immediate launch."
    ]
   },
   {
@@ -841,39 +1063,6 @@
     "The authors suggest testing it as adjuvant therapy after lung metastasectomy."
    ],
    "added": "2026-12-09"
-  },
-  {
-   "id": "neladalkib",
-   "date": "2026-11-17",
-   "source": "Targeted Oncology",
-   "url": "https://www.targetedonc.com/view/fda-oncology-roundup-november-2026",
-   "title": "Neladalkib ได้รับ accelerated approval ในมะเร็งปอด ALK บวกที่ดื้อยาเดิม",
-   "title_en": "Neladalkib accelerated approval in pretreated ALK+ NSCLC",
-   "tags": [
-    "fda",
-    "onc",
-    "reg"
-   ],
-   "points": [
-    "FDA ให้ accelerated approval แก่ neladalkib (Nelkarmi, Nuvalent) ยา TKI ที่จำเพาะต่อ ALK วันที่ 17 พ.ย. 2026",
-    "ข้อบ่งใช้: NSCLC ALK+ ระยะลุกลามที่เคยได้ alectinib หรือเคยได้ ALK TKI ≥2 ตัวร่วมกับเคมีบำบัด platinum",
-    "อิงข้อมูล Phase 1/2 ALKOVE-1 (NCT05384626)",
-    "กลุ่มที่เคยได้ alectinib อย่างเดียว (n=67): ORR 49% และ 52% ของผู้ตอบสนองคงอยู่ ≥1 ปี",
-    "กลุ่มที่เคยได้ TKI ≥2 ตัวและเคมีบำบัด (n=155): ORR 32% และ 51% ของผู้ตอบสนองคงอยู่ ≥1 ปี",
-    "ออกแบบมาให้จำเพาะต่อ ALK เพื่อรับมือการกลายพันธุ์ดื้อยา และต้องมีการศึกษายืนยันประโยชน์ต่อไป"
-   ],
-   "kind": "news",
-   "key": "ALK inhibitor รุ่นใหม่ได้อนุมัติสำหรับมะเร็งปอดที่ดื้อยาเดิม",
-   "added": "2026-12-08",
-   "key_en": "New ALK inhibitor approved for lung cancer resistant to earlier drugs",
-   "points_en": [
-    "FDA granted accelerated approval to neladalkib (Nelkarmi, Nuvalent), an ALK-selective TKI, on Nov 17, 2026",
-    "Indication: ALK+ advanced NSCLC after alectinib, or after ≥2 ALK TKIs plus platinum chemo",
-    "Based on Phase 1/2 ALKOVE-1 (NCT05384626)",
-    "After alectinib only (n=67): ORR 49%; 52% of responders lasted ≥1 year",
-    "After ≥2 TKIs and chemo (n=155): ORR 32%; 51% of responders lasted ≥1 year",
-    "Designed to be ALK-selective against resistance mutations; confirmatory evidence is required"
-   ]
   },
   {
    "id": "thai-bdms-siam-biocell-cart",
