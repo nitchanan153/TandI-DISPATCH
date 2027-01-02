@@ -34462,35 +34462,38 @@
    "id": "2026-w53",
    "start": "2026-12-28",
    "end": "2027-01-01",
-   "title": "สรุปสัปดาห์ 28–1 ม.ค. 2027",
-   "title_en": "Week of Dec 28–1, 2027",
+   "title": "สรุปสัปดาห์ 28 ธ.ค. 2026 – 1 ม.ค. 2027",
+   "title_en": "Week of Dec 28, 2026 – Jan 1, 2027",
    "summary": [
-    "Junshi รับเงินล่วงหน้า 218 ล้านหยวน และอาจได้ milestone เพิ่มสูงสุดราว 1.64 พันล้านหยวน",
-    "ตลาด Keytruda ใน 21 ประเทศนี้มียอดขายราว 10.6 พันล้านดอลลาร์ต่อปี และจะเริ่มยื่นขออนุมัติในยุโรปไตรมาสแรกปี 2027",
-    "YORWIDA ได้อนุมัติในตะวันออกกลางครั้งแรก สำหรับผู้ใหญ่ที่เป็น B-ALL กลับเป็นซ้ำหรือดื้อยา",
-    "เวกเตอร์ JWLV011 หนึ่งรุ่นการผลิตใช้รักษาผู้ป่วยได้มากกว่า 1,200 คน",
-    "BA1304 เป็น bispecific ADC ตัวแรกของ Boan ที่ถึงขั้นยื่นขอทดลองในคน แต่ยังมีเพียงข้อมูลก่อนคลินิก",
-    "การทดลองครั้งแรกในมนุษย์จะรับผู้ป่วยมะเร็งระยะลุกลาม 146 คนใน 2 ประเทศ"
+    "FDA อนุมัติยาใหม่ 61 รายการในปี 2026 (นับถึง 18 ธ.ค.) ทำลายสถิติเดิม 59 รายการของปี 2018",
+    "ซาอุดีอาระเบียอนุมัติ CAR-T จากจีน 2 ตัว คือ FUCASO ของ IASO Bio สำหรับ multiple myeloma และ YORWIDA ของ Juventas สำหรับ B-ALL ในผู้ใหญ่",
+    "GT801 ของ Vivacta ซึ่งเป็น in vivo CAR-T แบบ mRNA-LNP ได้อนุญาตให้ทดลองในคนทั้งในจีนและสหรัฐฯ",
+    "นักวิจัยพบความผิดปกติของเซลล์ CAR-T ในลำไส้ที่ทำให้ท้องเสียรุนแรงใน 17 จาก 1,462 คนที่ได้ cilta-cel (1.2%) และผู้ป่วยที่ศึกษา 16 คนเสียชีวิตครึ่งหนึ่ง",
+    "วัคซีน mKRAS-VAX กระตุ้น T cell ได้ใน 18 จาก 20 คนที่เสี่ยงมะเร็งตับอ่อนทางพันธุกรรม ส่วนวัคซีนหุ้มเปลือก DNA ที่ช่วยให้เซลล์เดนไดรต์รับวัคซีนได้ดีขึ้นยังมีผลเฉพาะในหนู",
+    "Zydus ได้สิทธิ์ขาย FYB206 ซึ่งเป็น biosimilar ของ Keytruda ใน 21 ตลาดยุโรป ที่ Keytruda มียอดขายรวมราว 10.6 พันล้านดอลลาร์ต่อปี",
+    "Samsung Biologics ขยายสัญญาผลิตยากับบริษัทยุโรปเป็น 201.4 ล้านดอลลาร์ ขณะที่กฎหมาย CDMO ฉบับใหม่ของเกาหลีเริ่มใช้ 31 ธ.ค."
    ],
    "summary_en": [
-    "Junshi gets RMB 218 million upfront and up to about RMB 1.64 billion in later milestones",
-    "Keytruda sells about $10.6 billion a year in these 21 markets; European filings are planned from Q1 2027",
-    "YORWIDA wins its first Middle East approval, for adults with relapsed or refractory B-ALL",
-    "One batch of the JWLV011 vector can support dosing of more than 1,200 patients",
-    "BA1304 is Boan's first bispecific ADC to reach clinical filing, with only preclinical data so far",
-    "The first-in-human trial will enrol 146 patients with advanced cancer in two countries"
+    "The FDA approved 61 novel drugs in 2026 (counted through Dec 18), beating the previous record of 59 set in 2018",
+    "Saudi Arabia approved two CAR-Ts from China: IASO Bio's FUCASO for multiple myeloma and Juventas' YORWIDA for adult B-ALL",
+    "Vivacta's GT801, an mRNA-LNP in vivo CAR-T, was cleared for human trials in both China and the US",
+    "Researchers found a CAR T-cell disorder of the gut causing severe diarrhea in 17 of 1,462 cilta-cel recipients (1.2%); half of the 16 patients studied died",
+    "The mKRAS-VAX vaccine triggered T-cell responses in 18 of 20 people at inherited risk of pancreatic cancer, while a DNA-shelled vaccine that improves dendritic-cell uptake has only mouse data so far",
+    "Zydus licensed FYB206, a Keytruda biosimilar, for 21 European markets where Keytruda sells about $10.6 billion a year",
+    "Samsung Biologics expanded a European manufacturing contract to $201.4 million, as Korea's new CDMO law took effect on Dec 31"
    ],
-   "watch": "สัปดาห์หน้า: J.P. Morgan Healthcare Conference (ถึง 14 ม.ค.) San Francisco; PDUFA: zipalertinib เดี่ยว ใน NSCLC EGFR exon 20",
-   "watch_en": "Next: J.P. Morgan Healthcare Conference (to Jan 14), San Francisco; PDUFA: zipalertinib monotherapy in EGFR exon 20 NSCLC",
+   "watch": "สัปดาห์หน้าไม่มีกำหนดการใหญ่ในปฏิทิน งานถัดไปคือ J.P. Morgan Healthcare Conference ที่ San Francisco (11–14 ม.ค.)",
+   "watch_en": "No major calendar events next week; the next one is the J.P. Morgan Healthcare Conference in San Francisco (Jan 11–14)",
    "top": [
-    "junshi-js203-cd20-cd3-fosun-wanbang-china-license",
-    "zydus-formycon-fyb206-pembrolizumab-europe-license",
+    "fda-record-61-novel-drug-approvals-2026",
+    "vivacta-gt801-in-vivo-car-t-china-us-trial-clearance",
     "juventas-yorwida-cd19-car-t-saudi-approval",
-    "jw-therapeutics-jwlv011-lentiviral-vector-relma-cel",
-    "boan-ba1304-egfr-b7h3-bispecific-adc-china-ind",
-    "aimed-bio-amb303-ror1-adc-fda-ind"
-   ],
-   "auto": true
+    "iaso-fucaso-bcma-car-t-saudi-approval",
+    "cilta-cel-intestinal-car-t-lymphoproliferative-disorder-blood",
+    "zydus-formycon-fyb206-pembrolizumab-europe-license",
+    "samsung-biologics-european-contract-201-million",
+    "mkras-vax-pancreatic-cancer-interception-phase-1"
+   ]
   }
  ],
  "updated_time": "07:00"
